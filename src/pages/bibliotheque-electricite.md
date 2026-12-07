@@ -1,0 +1,19 @@
+---
+title: "Bibliothèque de l’électricité : éclairage, normes et contrôles"
+description: "Comprendre les mesures d’éclairage et les rôles du RGIE, du NBN, de BELAC et des organismes de contrôle en Belgique."
+---
+# Bibliothèque de l’électricité
+
+Apprenez à lire une fiche technique, à choisir le bon sujet à vérifier et à comprendre qui définit les règles. Les explications se lisent séparément du texte réglementaire.
+
+## Éclairage
+
+- [Lumens, lux et watts : lire la fiche d’un spot](/lumens-lux-watts). Un calcul illustré pour comprendre ce qu’un spot annonce et ce que reçoit une surface.
+- [Éclairage de secours : points à vérifier dans le guide](/docs/checklist/luminaires-de-secours). Un sujet distinct de l’éclairage de confort.
+
+## Normes, accréditation et contrôle
+
+- [NBN, BELAC et organismes agréés : qui fait quoi ?](/nbn-belac-agrement). Comprendre la différence entre une norme et une autorisation de contrôler.
+- [Questions fréquentes sur le contrôle électrique](/questions-controle-electrique). Du constat sur un rapport à la bonne fiche détaillée.
+
+Pour suivre les changements, consultez les [actualités](/blog).

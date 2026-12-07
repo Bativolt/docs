@@ -55,6 +55,8 @@ Bij versie **R1** zitten de twee plannen en het bijbehorende verslag van ons voo
 
 ## Meer lezen
 
+- [Elektriciteitsbibliotheek: verlichting, normen en keuring](/bibliotheque-electricite)
+
 - [Wat als de elektrische schema’s ontbreken?](/docs/infractions/schema-electriques-absents)
 - [Wie ondertekent de schema’s en wat staat er in het verslag?](/docs/guide-rgie/partie-6-controles-installations)
 - [Officiële bron: AREI Boek 1, afdeling 3.1.2 over schema’s, plannen en documenten (Franstalige editie)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73). Voor bepaalde bestaande installaties gelden bijzondere bepalingen. Controleer welke regels op jouw situatie van toepassing zijn.
