@@ -23,6 +23,24 @@ Les dates ci-dessous distinguent la publication des arrêtés et leur entrée en
 
 - **1er décembre 2026 – vente d’un logement avec un rapport négatif.** Changement administratif distinct : le SPF Économie ne traite plus les nouvelles demandes de prolongation dans ce cadre. Il continue à traiter celles introduites avant le 1er décembre. L’échéance prévue par le RGIE ne disparaît pas. [Note officielle](https://economie.fgov.be/sites/default/files/Files/Energy/Note-Nota%20E2-HTEIP-2026-001099.pdf#page=1).
 
+## Comprendre le RGIE : quatre questions pour commencer
+
+### RGIE et AREI : est-ce le même règlement ?
+
+Oui. **RGIE** est le sigle français du règlement belge sur les installations électriques. **AREI** est son sigle néerlandais. Pour une maison ou un appartement, commencez généralement par le **Livre 1**, consacré à la basse et à la très basse tension. Une fiche explicative aide à s’orienter ; le texte officiel reste la référence.
+
+### Quels documents préparer avant un contrôle électrique ?
+
+Rassemblez le dernier rapport si vous en avez un, le **schéma unifilaire** et le **plan de position**. Le schéma représente l’organisation des circuits ; le plan indique où se trouvent leurs éléments dans le logement. Exemple : le schéma identifie le circuit des prises de la cuisine, le plan permet de retrouver ces prises sur place. Demandez à l’[organisme de contrôle agréé](/agences-agreees) la liste adaptée à votre visite. [Contrôles domestiques : SPF Économie](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations).
+
+### 30 mA et 30 Ω : pourquoi ce n’est pas la même chose ?
+
+Les **milliampères (mA)** se rapportent à la sensibilité du dispositif différentiel. Les **ohms (Ω)** mesurent ici la résistance de dispersion de la prise de terre. Une étiquette « 30 mA » sur le tableau n’indique donc pas la résistance de terre. Voir les [seuils et exemples de mesure](/docs/infractions/resistance-terre-non-conforme).
+
+### Un changement récent s’applique-t-il à mon installation existante ?
+
+Pas automatiquement. Identifiez **ce qui a été fait et quand** : installation neuve, modification importante ou installation existante inchangée. Cherchez ensuite le texte applicable et ses éventuelles dispositions transitoires. Le [guide des contrôles](/docs/guide-rgie/partie-6-controles-installations) aide à distinguer les types de visite.
+
 ## Mises à jour de la documentation
 
 ### 7 décembre 2026
