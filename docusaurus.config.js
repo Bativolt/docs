@@ -65,11 +65,6 @@ const config = {
       src: '/analytics.js',
       type: 'text/javascript',
     },
-    // Script pour le menu hamburger
-    {
-      src: '/customNavbar.js',
-      type: 'text/javascript',
-    },
   ],
   
   
@@ -97,10 +92,17 @@ const config = {
         { to: '/docs/guide-rgie/introduction', label: 'Guide R.G.I.E.', position: 'left' },
         { to: '/dossier-electrique-exemple', label: 'Dossier illustré', position: 'left' },
         { to: '/blog', label: 'Actualités', position: 'left' },
-        { to: '/docs/checklist/introduction', label: 'Checklist Conformité', position: 'left' },
-        { to: '/docs/infractions/introduction', label: 'Infractions & Résolutions', position: 'left' },
-        { to: '/electriciens-region', label: 'Trouver un Électricien', position: 'left' },
-        { to: '/agences-agreees', label: 'Organismes agréés', position: 'left' },
+        {
+          type: 'dropdown',
+          label: 'Contrôles',
+          position: 'left',
+          items: [
+            { to: '/docs/checklist/introduction', label: 'Checklist Conformité' },
+            { to: '/docs/infractions/introduction', label: 'Infractions & Résolutions' },
+            { to: '/agences-agreees', label: 'Organismes agréés' },
+            { to: '/electriciens-region', label: 'Trouver un Électricien' },
+          ],
+        },
         { href: 'https://www.bativolt.com', label: 'Bativolt.com', position: 'right' },
         { type: 'search', position: 'right' },
         { type: 'localeDropdown', position: 'right' }, // Menu déroulant pour le changement de langue

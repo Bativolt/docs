@@ -1,4 +1,8 @@
 {
+  "item.label.Contrôles": {
+    "message": "Inspections",
+    "description": "Navbar item with label Contrôles"
+  },
   "item.label.Actualités": {
     "message": "News",
     "description": "Navbar item with label Actualités"
