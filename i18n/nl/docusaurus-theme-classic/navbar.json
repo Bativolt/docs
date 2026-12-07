@@ -1,4 +1,16 @@
 {
+  "item.label.Questions fréquentes": {
+    "message": "Veelgestelde vragen",
+    "description": "Navbar item with label Questions fréquentes"
+  },
+  "item.label.Contrôles": {
+    "message": "Keuringen",
+    "description": "Navbar item with label Contrôles"
+  },
+  "item.label.Actualités": {
+    "message": "Nieuws",
+    "description": "Navbar item with label Actualités"
+  },
   "item.label.Dossier illustré": {
     "message": "Voorbeelddossier",
     "description": "Navbar item with label Dossier illustré"

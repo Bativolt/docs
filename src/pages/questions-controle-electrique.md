@@ -1,0 +1,51 @@
+---
+title: "Contrôle électrique en Belgique : 4 questions fréquentes sur le RGIE"
+description: "Prise sans terre, mesure d’isolement, contrôle négatif après un achat et schémas manquants : quatre réponses pour lire votre rapport électrique."
+---
+
+# Contrôle électrique en Belgique : que faire face à ces 4 constats ?
+
+**Commencez par relever les mots exacts de l’infraction, la mesure et son unité, puis la référence au règlement.** Cela évite de confondre deux constats qui se ressemblent mais ne demandent pas le même suivi.
+
+| Ce que vous cherchez | Où commencer |
+| --- | --- |
+| Une prise sans terre | Comparer le type de prise et son raccordement |
+| Une valeur d’isolement en MΩ | Identifier le circuit et la mesure d’isolement |
+| Un contrôle négatif après un achat | Vérifier le délai qui correspond à votre rapport |
+| Un schéma ou un plan manquant | Vérifier quelle pièce manque au dossier |
+
+## Une prise sans terre est-elle autorisée en Belgique ?
+
+**Ça dépend de l’installation et de la prise.** Ne confondez pas une prise conçue sans contact de terre avec une prise dont le contact de terre existe mais n’est pas raccordé. L’aspect de la prise ne suffit pas à vérifier son raccordement. Le contrôle doit aussi tenir compte des dispositions éventuellement applicables aux installations anciennes.
+
+**À regarder :** le repère du circuit, la formulation de l’infraction et les parties de l’installation visées. [Lire le guide sur les prises sans terre](/docs/infractions/absence-terre-sur-prises).
+
+## Comment lire une valeur d’isolement en MΩ ?
+
+Une mesure d’isolement ne mesure pas la résistance de la prise de terre. Relevez **le circuit, la valeur, l’unité et la tension d’essai**, si elle figure sur le rapport. Ne comparez pas une valeur en **MΩ** à une valeur de terre en **Ω** comme si c’étaient le même essai.
+
+:::tip[Exemple au tableau]
+```text
+0,35 MΩ = 350 000 Ω  →  exemple de valeur d’isolement
+46 Ω                 →  exemple de résistance de terre
+```
+Changer l’unité ne rend pas les deux mesures comparables : elles répondent à deux questions différentes.
+:::
+
+[Comprendre l’essai d’isolement](/docs/infractions/perte-electricite-isolation) · [Lire une mesure de terre](/docs/infractions/resistance-terre-non-conforme) · [Revoir les unités avec la loi d’Ohm](/blog/loi-ohm-exemple).
+
+## Quel délai après un contrôle électrique négatif lors d’un achat ?
+
+**Ne partez pas d’un délai universel.** Vérifiez le motif du contrôle, la disposition RGIE citée, la date de départ retenue dans votre cas et le délai indiqué. Si le rapport est ambigu, demandez à l’organisme de contrôle qui l’a établi de préciser la procédure avant de fixer une date de travaux.
+
+[Contrôle des installations domestiques : SPF Économie](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations) · [Chronologie des changements du RGIE](/dernieres-mises-a-jour).
+
+## Que faire si le schéma unifilaire ou le plan manque ?
+
+Le **schéma unifilaire** indique à quel circuit appartient un point ; le **plan de position** indique où il se trouve. Vérifiez d’abord si le document manque réellement ou si vous avez simplement le mauvais étage ou une ancienne version. Demandez les documents disponibles et faites vérifier qu’ils correspondent toujours à l’installation.
+
+[Suivre les repères C1 et C2 dans notre dossier fictif](/dossier-electrique-exemple) · [Que faire si les schémas sont absents ?](/docs/infractions/schema-electriques-absents).
+
+**Autre cas au blog :** [Salle de bains, chantier commencé avant mars 2025](/blog/salle-de-bains-rgie-transition-2025). Le bon régime dépend du cas, pas seulement de la date du contrôle.
+
+*Référence réglementaire : [RGIE, Livre 1, SPF Économie](https://economie.fgov.be/fr/publications/reglement-general-sur-les).*

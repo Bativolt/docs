@@ -1,0 +1,51 @@
+---
+title: "Electrical inspections in Belgium: 4 common questions about the RGIE"
+description: "Unearthed sockets, insulation readings, failed inspections after purchase and missing plans: four answers to help read a Belgian electrical inspection report."
+---
+
+# Belgian electrical inspections: what to do about four common findings
+
+**Start with the exact wording of the finding, the reading and its unit, and the regulation reference.** Similar-looking findings can require different follow-up.
+
+| What you are looking for | Where to start |
+| --- | --- |
+| A socket without earth | Compare the type of socket and its connection. |
+| An insulation reading in MΩ | Record the circuit and the details of the insulation test. |
+| A failed inspection after purchase | Identify the deadline that applies to your report. |
+| A missing diagram | Check which document or floor sheet is missing. |
+
+## Is a socket without earth allowed in Belgium?
+
+**It depends on the installation and the socket.** A socket without an earth contact is not the same as a socket with an earth contact that is not connected. You cannot confirm the connection from the appearance alone. Special provisions can apply to older installations.
+
+**Check:** the circuit reference, the wording of the finding and which part of the installation was inspected. [Read the guide to sockets without earth](/docs/infractions/absence-terre-sur-prises).
+
+## How do I read an insulation value in MΩ?
+
+An insulation test does not measure earth electrode resistance. Record **the circuit, the value, the unit, and the test voltage if stated**. An insulation reading in **MΩ** and an earth reading in **Ω** come from different tests.
+
+:::tip[Worked example]
+```text
+0.35 MΩ = 350,000 Ω  →  example insulation reading
+46 Ω                 →  example earth resistance reading
+```
+Putting the readings in the same unit does not make them comparable: they answer different questions.
+:::
+
+[Understand the insulation test](/docs/infractions/perte-electricite-isolation) · [Read an earth resistance measurement](/docs/infractions/resistance-terre-non-conforme) · [Practise electrical units with Ohm’s law](/blog/loi-ohm-exemple).
+
+## What deadline applies after a failed electrical inspection on purchase?
+
+**Do not assume there is one deadline for every case.** Check why the inspection was performed, the regulation reference, the starting date that applies and the deadline stated in the report. If the report is unclear, ask the issuing control body to explain which procedure applies before booking the work.
+
+[Belgian FPS Economy: inspections of domestic installations (French)](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations) · [Timeline of changes to the rules](/dernieres-mises-a-jour).
+
+## What if the single-line diagram or position plan is missing?
+
+The **single-line diagram** shows which circuit a point belongs to. The **position plan** shows where that point is located. Check whether the document is genuinely missing or whether you only have a different floor sheet or an old revision. Request the available records and check them against the actual installation.
+
+[Follow C1 and C2 in the fictional dossier](/dossier-electrique-exemple) · [What to do when drawings are missing](/docs/infractions/schema-electriques-absents).
+
+**Also on the blog:** [Bathroom work that began before March 2025](/blog/salle-de-bains-rgie-transition-2025). The applicable rules depend on the situation, not only the inspection date.
+
+*Regulatory source: [Belgian Electrical Regulations, Book 1 (French)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).*
