@@ -18,3 +18,5 @@ Pour un contrôle RGIE en Belgique, choisissez un **organisme de contrôle agré
 L’électricien peut préparer les travaux, mettre l’installation en conformité et établir les documents techniques. **Le contrôle réglementaire et son rapport relèvent de l’organisme agréé.** La liste du SPF Économie est la référence pour vérifier l’agrément, pas un ancien annuaire ni une simple mention commerciale.
 
 Consultez aussi le [guide des contrôles du Livre 1](/docs/guide-rgie/partie-6-controles-installations) et les [changements du RGIE depuis 2024](/dernieres-mises-a-jour).
+
+[Qui fait quoi : NBN, BELAC, SPF et organismes agréés](/nbn-belac-agrement).

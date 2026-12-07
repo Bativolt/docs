@@ -64,7 +64,7 @@
     "description": "The label of footer link with label=Confidentialité linking to /policy"
   },
   "copyright": {
-    "message": "© Bativolt. All rights reserved.",
+    "message": "<p class=\"footer__educational-note\">Educational information: check the rules that apply to your installation. These guides do not replace advice on your situation or a statutory inspection.</p>© Bativolt. All rights reserved.",
     "description": "The footer copyright"
   }
 }

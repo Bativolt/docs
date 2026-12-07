@@ -115,6 +115,8 @@ Une fois l’installation des luminaires de secours en place, il est aussi impor
 
 ---
 
+[Lumens, lux et watts : comprendre la différence](/lumens-lux-watts).
+
 **Disclaimer :**  
 Les contenus de ce site, docs.bativolt.com, sont fournis par Bativolt, entreprise d'électricité agréée. Destinés à un usage éducatif, ils reposent sur notre interprétation et notre expérience avec le Règlement Général sur les Installations Électriques (RGIE). Bativolt ne peut être tenu responsable d'un mauvais usage ou d'une interprétation erronée du RGIE ou de notre documentation.
 

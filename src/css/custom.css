@@ -139,3 +139,11 @@
 .heroBanner {
   padding: clamp(2rem, 5vw, 4rem);
 }
+
+.footer__educational-note {
+  max-width: 62ch;
+  margin: 0 auto .65rem;
+  padding-inline: .5rem;
+  font-size: .9rem;
+  line-height: 1.55;
+}

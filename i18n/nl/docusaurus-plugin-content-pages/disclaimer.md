@@ -2,7 +2,7 @@
 title: "Aansprakelijkheid en gebruik"
 ---
 
-**Juridische toelichting:**
+# Juridische toelichting
 
 De informatie op de website [docs.bativolt.com](https://docs.bativolt.com) wordt aangeboden door Bativolt, een erkend elektriciteitsbedrijf, en is uitsluitend bedoeld voor educatieve en informatieve doeleinden. Deze site is bedoeld om gebruikers te helpen bij het begrijpen en interpreteren van het Algemeen Reglement op de Elektrische Installaties (AREI) en andere elektriciteitsgerelateerde onderwerpen.
 

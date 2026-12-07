@@ -141,7 +141,7 @@ const config = {
           ],
         },
       ],
-      copyright: '© Bativolt. Tous droits réservés.',
+      copyright: '<p class="footer__educational-note">Information pédagogique : vérifiez les règles applicables à votre installation. Ces fiches ne remplacent ni un avis sur votre cas ni un contrôle réglementaire.</p>© Bativolt. Tous droits réservés.',
     },
   },
 };

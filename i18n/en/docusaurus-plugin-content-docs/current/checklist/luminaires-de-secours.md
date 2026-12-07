@@ -115,6 +115,8 @@ Once emergency lighting installation is complete, it is also important to docume
 
 ---
 
+[Lumens, lux and watts: understand the difference](/lumens-lux-watts).
+
 **Disclaimer:**  
 The contents of this site, docs.bativolt.com, are provided by Bativolt, a licensed electrical company. Intended for educational purposes, they are based on our interpretation and experience with the Belgian Electrical Regulations. Bativolt cannot be held responsible for any misuse or misinterpretation of the regulations or our documentation.
 
