@@ -1,4 +1,19 @@
 {
+  "home.board.explanation": {
+    "message": "C is the circuit. 1 identifies the point, not the floor."
+  },
+  "home.board.ground": {
+    "message": "Living-room socket · ground floor"
+  },
+  "home.board.upstairs": {
+    "message": "Study socket · upstairs"
+  },
+  "home.hero.dossier": {
+    "message": "Explore the sample dossier"
+  },
+  "home.hero.kicker": {
+    "message": "Practical electrical guide · Belgium"
+  },
   "docs.bativolt.com - Le Guide RGIE et la Référence en Documentation de Conformité Électrique en Belgique": {
     "message": "docs.bativolt.com - The Electrical Regulations Guide and Compliance Documentation Reference in Belgium"
   },
