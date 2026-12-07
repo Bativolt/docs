@@ -201,21 +201,11 @@ Raadpleeg altijd een erkende elektricien voordat u belangrijke wijzigingen aanbr
 
 ---
 
-## Conclusion de la Partie 1 - Prescriptions Générales pour les Installations et Matériels Électriques
+## Samenvatting van Deel 1: algemene voorschriften
 
-La Partie 1 du RGIE pose les bases essentielles pour la sécurité et la conformité des installations électriques. Elle détaille les exigences à respecter concernant la sélection des matériaux, la conception des installations, et la protection contre les risques électriques. Cette première partie est cruciale pour toute installation, car elle couvre les aspects fondamentaux qui garantissent non seulement la sécurité des utilisateurs, mais aussi la durabilité et la performance des équipements électriques.
+Deel 1 van Boek 1 introduceert het doel, het toepassingsgebied en de algemene voorschriften voor elektrische installaties en elektrisch materieel. Begin bij dit deel om na te gaan of Boek 1 op uw installatie van toepassing is. Voor specifieke beschermingsmaatregelen leest u verder in [Deel 4](/docs/guide-rgie/partie-4-mesures-protection), voor de keuze en installatie van materieel in [Deel 5](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre) en voor de keuringen in [Deel 6](/docs/guide-rgie/partie-6-controles-installations).
 
-Les principaux points abordés incluent :
-
-- **Choix du Matériel** : Il est essentiel de sélectionner des matériaux et équipements adaptés aux caractéristiques de chaque installation, qu’elle soit domestique, industrielle, ou commerciale. Ce choix doit être effectué en respectant les normes de qualité et de sécurité, garantissant ainsi une installation conforme et durable.
-
-- **Protection Contre les Risques** : La protection des personnes et des biens est primordiale. Cela passe par l’installation de dispositifs de protection contre les chocs électriques, les surcharges, et les courts-circuits. Chaque matériel utilisé doit répondre aux normes d’isolation et de résistance pour assurer une sécurité optimale.
-
-- **Mise à la Terre et Schémas** : La mise à la terre des équipements constitue un point central de la sécurité électrique. Elle permet de réduire les risques d’électrocution en cas de défaut et doit être effectuée conformément aux schémas de mise à la terre recommandés. Les schémas électriques, unifilaires ou de position, doivent être clairs et précis pour faciliter la compréhension et la maintenance des installations.
-
-- **Documentation et Suivi** : La partie 1 insiste également sur l’importance de maintenir une documentation complète des installations, incluant les schémas, les rapports de conformité, et les caractéristiques des équipements. Cette documentation est un support indispensable pour toute modification ou intervention future, garantissant la transparence et la traçabilité de l’installation.
-
-En respectant ces prescriptions générales, les installations électriques deviennent plus sûres, fiables, et conformes aux exigences réglementaires. Elles posent les fondations d’une installation performante, limitant les risques d'accidents et facilitant les interventions de maintenance tout au long de leur cycle de vie.
+**Voorbeeld:** wie een woning renoveert, gebruikt Deel 1 om het toepassingsgebied te bepalen. De concrete eisen voor de beveiliging, de aanleg en de keuring staan in de daaropvolgende delen. Controleer ook of overgangsregels gelden voor een bestaand gedeelte van de installatie.
 
 :::tip Goede Praktijken - Samenvatting van Deel 1 🎯
 

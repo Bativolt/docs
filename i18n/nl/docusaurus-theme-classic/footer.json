@@ -44,7 +44,7 @@
     "description": "The label of footer link with label=Facebook Bativolt linking to https://www.facebook.com/bativolt"
   },
   "link.item.label.Dernières Mises à Jour": {
-    "message": "Laatste Updates",
+    "message": "AREI-wijzigingen en updates",
     "description": "The label of footer link with label=Dernières Mises à Jour linking to /dernieres-mises-a-jour"
   },
   "link.item.label.Bativolt.com": {
@@ -56,15 +56,15 @@
     "description": "The label of footer link with label=Contactez-nous linking to mailto:docs@bativolt.com"
   },
   "link.item.label.Disclaimer": {
-    "message": "Disclaimer",
+    "message": "Aansprakelijkheid en gebruik",
     "description": "The label of footer link with label=Disclaimer linking to /disclaimer"
   },
   "link.item.label.Confidentialité": {
-    "message": "Privacy",
+    "message": "Privacybeleid",
     "description": "The label of footer link with label=Confidentialité linking to /policy"
   },
   "copyright": {
-    "message": "Copyright © 2024 Bativolt. Alle rechten voorbehouden.",
+    "message": "© Bativolt. Alle rechten voorbehouden.",
     "description": "The footer copyright"
   }
 }

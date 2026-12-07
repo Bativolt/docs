@@ -136,7 +136,7 @@ const config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} Bativolt. Tous droits réservés.`,
+      copyright: '© Bativolt. Tous droits réservés.',
     },
   },
 };
