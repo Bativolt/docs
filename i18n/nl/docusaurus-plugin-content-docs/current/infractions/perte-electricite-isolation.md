@@ -31,24 +31,19 @@ Effectieve isolatie speelt verschillende cruciale rollen:
 
 ## 2. Conformiteitswaarden en Uitzonderingen
 
-Volgens het **AREI** moet de isolatieweerstand bepaalde minimale waarden bereiken om de veiligheid te waarborgen:
+[Boek 1 van het AREI, § 6.4.5.1 en tabel 6.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=213) bepaalt de minimumwaarden **per stroombaan** op basis van de nominale spanning en de meetspanning.
 
-- **0,5 MΩ** bij het begin van de hoofdinstallatie.
-- **0,25 MΩ** per afzonderlijk circuit.
+| Stroombaan | Meetspanning (gelijkspanning) | Minimale isolatieweerstand |
+| --- | ---: | ---: |
+| Zeer lage spanning met een veiligheidstransformator, indien gemeten | 250 V | 0,25 MΩ |
+| Nominale spanning tot en met 500 V, behalve de vorige categorie (waaronder gewone huishoudelijke stroombanen van 230/400 V) | 500 V | 0,50 MΩ |
+| Nominale spanning hoger dan 500 V en tot en met 1 000 V | 1 000 V | 1,00 MΩ |
+
+Volgens § 6.4.5.1 mag de meting achterwege blijven bij installaties op zeer lage spanning en bij meet- en controle-installaties.
 
 ### 2.1 Risico's van Niet-Conformiteit
 
-Een isolatieweerstand lager dan **0,01 MΩ** is kritiek en kan leiden tot uitschakeling van aardlekschakelaars, omdat deze lage isolatiewaarde wordt gedetecteerd als een gevaarlijke anomalie.
-
-:::warning
-**Waarschuwing:** Een isolatieweerstand lager dan 0,01 MΩ duidt op vrijwel geen isolatie, wat een groot risico op storingen en ongelukken betekent. Dit probleem moet onmiddellijk worden verholpen.
-:::
-
-> **AREI-Regelgeving:**
-> - **Artikel 271.1**: Vereist minimale isolatiewaarden om lekstromen te voorkomen en veiligheid te garanderen.
-> - **Artikel 271.3**: Bepaalt de vereiste isolatiewaarden voor afzonderlijke circuits en voor het beginpunt van de installatie.
-
----
+Bij een gewone huishoudelijke stroombaan van 230 V ligt **0,30 MΩ bij 500 V gelijkspanning onder het minimum van 0,50 MΩ**, als de meting onder de voorwaarden van tabel 6.1 wordt uitgevoerd. Een voldoende isolatieweerstand bewijst op zichzelf niet dat de volledige installatie conform is.
 
 ## 3. Testmethoden voor Isolatieweerstand
 
@@ -56,19 +51,7 @@ Het evalueren van de isolatieweerstand is essentieel om lekstromen te voorkomen,
 
 ### 3.1 Testen met een Megger
 
-De **megger** meet de isolatieweerstand door een hoge spanning toe te passen. Het testproces verloopt in de volgende stappen:
-
-| Stap                       | Beschrijving |
-|----------------------------|--------------|
-| **1. Voorbereiding van het Circuit** | Zorg ervoor dat de installatie spanningsloos is en ontkoppel gevoelige apparaten om schade tijdens de test te voorkomen. |
-| **2. Aansluiten van de Probes**    | Verbind de positieve probe met de fase en de negatieve probe met de aarde of de nul, afhankelijk van de configuratie. |
-| **3. Toepassen van de Spanning**   | De megger past een spanning van **500V tot 1000V** toe om lekstromen door de isolatie te detecteren. |
-| **4. Resultaten Interpreteren**    | - Een waarde **boven 0,5 MΩ** is acceptabel voor nieuwe installaties.  
-- Lagere waarden vereisen onmiddellijke reparaties. |
-
-> **💡 Tip:** Voor incidenteel gebruik kunt u een megger huren, wat een kostenefficiënte optie is voor nauwkeurige tests.
-
----
+Bij de gelijkvormigheidscontrole meet het erkende organisme de isolatieweerstand tussen elk actief deel en de aarde, met de gebruikstoestellen afgekoppeld, overeenkomstig § 6.4.5.1. Tabel 6.1 hierboven geeft de meetspanning en de grenswaarde.
 
 ### 3.2 Het Menselijk Lichaam en Weerstand
 
@@ -88,11 +71,7 @@ Elektrisch verlies door slechte isolatie kan verschillende oorzaken hebben en ve
 
 ### 4.1 Veroudering van Kabels
 
-Na verloop van tijd kunnen de isolatiematerialen van kabels **afbreken**, vooral bij blootstelling aan temperatuurschommelingen, chemicaliën of hoge luchtvochtigheid. Dit is een van de belangrijkste oorzaken van verminderde isolatieweerstand.
-
-:::info
-**Praktisch Advies:** Overweeg om oude kabels te vervangen. Een isolatietest om de tien jaar wordt aanbevolen voor woningen, en elke vijf jaar voor industriële installaties.
-:::
+Laat bij beschadigde kabelmantels of herhaalde uitschakelingen de oorzaak door een vakman onderzoeken. Wacht niet op de volgende periodieke controle.
 
 ### 4.2 Vocht en Omgevingsfactoren
 
@@ -116,23 +95,7 @@ Het meten van de isolatieweerstand is essentieel om eventuele lekstromen op te s
 
 ### 5.1 Gebruik van een Megohmmeter
 
-De **megohmmeter** is het standaardinstrument voor het meten van de isolatieweerstand in elektrische installaties. Door een hoge spanning toe te passen, vaak 500V voor laagspanningsinstallaties, kunnen lekstromen worden opgespoord die mogelijk wijzen op isolatieproblemen.
-
-#### Hoe gebruik je een Megohmmeter:
-
-| Stappen               | Beschrijving                                                                                       |
-|-----------------------|----------------------------------------------------------------------------------------------------|
-| **1. Voorbereiding**  | **Zorg ervoor dat de installatie spanningsloos is** om de veiligheid van de operator te garanderen. |
-| **2. Aansluiting**    | Sluit de sondes van de megohmmeter aan op beide uiteinden van de kabel of het te testen circuit.   |
-| **3. Uitvoering**     | Pas de testspanning toe (500V of 1000V, afhankelijk van het type installatie) en lees de waarden af.|
-| **4. Analyse**        | Een weerstand van **0,5 MΩ of meer** is conform, terwijl een waarde onder **0,25 MΩ** voor een circuit of onder **0,5 MΩ** voor de gehele installatie wijst op niet-conformiteit. |
-
-> **💡 Tip:** Voor degenen die geen megohmmeter hebben, overweeg er een te huren voor incidentele tests. Zo kunt u de veiligheid van uw installatie waarborgen zonder te investeren in een duur apparaat.
-
-:::warning
-**Voorbeeld van een Niet-Conform Resultaat:** Als een test een weerstand van 0,2 MΩ aangeeft, betekent dit dat het circuit niet conform is en onmiddellijke actie vereist om elektrische risico's te vermijden.
-:::
-
+Bij een gewone huishoudelijke stroombaan van 230 V ligt **0,30 MΩ bij 500 V gelijkspanning onder het minimum van 0,50 MΩ**, als de meting onder de voorwaarden van tabel 6.1 wordt uitgevoerd. Een voldoende isolatieweerstand bewijst op zichzelf niet dat de volledige installatie conform is.
 
 ## 5.2 Voorbeeldafbeeldingen: Gebruik van een Megohmmeter
 
@@ -178,26 +141,11 @@ Connectoren van lage kwaliteit of ongeschikte isolatiematerialen kunnen de isola
 
 ### 7.1 Eisen van het AREI
 
-Het **AREI** specificeert minimale waarden voor de isolatieweerstand van elektrische installaties:
-- **Volledige installatie:** De weerstand moet hoger zijn dan **0,5 MΩ**.
-- **Per individueel circuit:** De weerstand moet hoger zijn dan **0,25 MΩ**.
-
-Een weerstand onder deze drempels wordt als niet-conform beschouwd en vereist corrigerende maatregelen om de veiligheid en conformiteit van de installatie te waarborgen.
-
-:::warning
-**Belangrijk:** Een weerstand onder deze waarden kan aanzienlijke lekstromen veroorzaken, wat het risico op elektrische schokken en storingen vergroot. Het is essentieel om deze zwakke punten te identificeren en te corrigeren voor een veilige installatie.
-:::
-
+Tabel 6.1 bepaalt de minima per stroombaan. Het algemene isolatieniveau in het controleverslag van een huishoudelijke installatie is een afzonderlijk gegeven (§ 6.4.6.4 en § 6.5.7.2).
 
 ### 7.2 Periodieke Keuringen
 
-Het AREI beveelt regelmatige tests van de isolatieweerstand aan, vooral in omgevingen die worden blootgesteld aan vocht of temperatuurschommelingen, zoals kelders, keukens of badkamers.
-
-- **Keuring frequentie:** Installaties moeten om de **vijf jaar** worden gecontroleerd, maar in omgevingen met een hoog risico op vocht of extreme omstandigheden wordt vaker testen aanbevolen.
-
-:::tip
-**Tip:** Overweeg jaarlijkse tests in omgevingen met een hoge luchtvochtigheid om risico's te verminderen. Dit kan voortijdige degradatie van de isolatie voorkomen en dure reparaties op lange termijn vermijden.
-:::
+Voor een huishoudelijke installatie bedraagt de standaardtermijn voor periodieke controles na de gelijkvormigheidscontrole **25 jaar** (§ 6.5.2 van Boek 1). Raadpleeg het controleverslag voor de termijn die op de installatie van toepassing is. Een onderzoek naar een defect staat los van de periodieke controle.
 
 :::info Voorbeeldafbeelding 📸
 Een voorbeeldfoto zal hier binnenkort worden toegevoegd. Vanwege de omvang van de documentatie kunnen sommige secties tijdelijk ontbreken in visueel materiaal.
