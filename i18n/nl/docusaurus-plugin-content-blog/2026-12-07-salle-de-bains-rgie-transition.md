@@ -38,3 +38,5 @@ Een ongewijzigde oude badkamer is niet hetzelfde als een werf uit 2025 die voor 
 - De afwijking waarop je je beroept, als die op de werf van toepassing is.
 
 **Officiële bron:** [AREI, Boek 1, § 7.1.1.2 (Franstalige editie)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=227), met verwijzing naar §§ 6.5.8.1, punt 3, en 6.5.8.2, punt 4. Zie ook het [overzicht van de wijzigingen](/dernieres-mises-a-jour).
+
+[Vier veelgestelde vragen om een keuringsverslag te lezen](/questions-controle-electrique).

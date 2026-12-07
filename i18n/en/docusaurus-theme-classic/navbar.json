@@ -1,4 +1,8 @@
 {
+  "item.label.Questions fréquentes": {
+    "message": "Common questions",
+    "description": "Navbar item with label Questions fréquentes"
+  },
   "item.label.Contrôles": {
     "message": "Inspections",
     "description": "Navbar item with label Contrôles"

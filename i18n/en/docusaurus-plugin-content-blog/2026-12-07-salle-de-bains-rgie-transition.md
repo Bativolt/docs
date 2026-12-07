@@ -38,3 +38,5 @@ An unchanged older bathroom is not the same as a 2025 renovation being inspected
 - The exception you intend to rely on, if applicable to the work.
 
 **Official source:** [Belgian Electrical Regulations, Book 1, § 7.1.1.2 (French edition)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=227), which refers to §§ 6.5.8.1, item 3, and 6.5.8.2, item 4. See also the [timeline of changes](/dernieres-mises-a-jour).
+
+[Four common questions about electrical inspection reports](/questions-controle-electrique).

@@ -38,3 +38,5 @@ Une salle de bains ancienne laissée en l’état n’est pas le même cas qu’
 - La dérogation que vous demandez d’appliquer, si elle correspond au chantier.
 
 **Source officielle :** [RGIE, Livre 1, § 7.1.1.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=227), qui renvoie aux §§ 6.5.8.1, point 3, et 6.5.8.2, point 4. Voir aussi la [chronologie des changements](/dernieres-mises-a-jour).
+
+[Quatre questions fréquentes pour lire un rapport électrique](/questions-controle-electrique).

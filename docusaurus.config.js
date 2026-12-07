@@ -97,6 +97,7 @@ const config = {
           label: 'Contrôles',
           position: 'left',
           items: [
+            { to: '/questions-controle-electrique', label: 'Questions fréquentes' },
             { to: '/docs/checklist/introduction', label: 'Checklist Conformité' },
             { to: '/docs/infractions/introduction', label: 'Infractions & Résolutions' },
             { to: '/agences-agreees', label: 'Organismes agréés' },
