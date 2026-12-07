@@ -23,6 +23,24 @@ The date a royal decree was published is not necessarily the date it took effect
 
 - **1 December 2026 – home sale with a negative inspection report.** This is an administrative change: FPS Economy no longer handles new extension requests in this context. It still processes requests filed before 1 December. The regulatory deadline remains applicable. [Official note (FR/NL)](https://economie.fgov.be/sites/default/files/Files/Energy/Note-Nota%20E2-HTEIP-2026-001099.pdf#page=1).
 
+## Understanding the Belgian electrical rules: four questions to start with
+
+### Are RGIE and AREI the same regulations?
+
+Yes. **RGIE** is the French acronym for the Belgian electrical installation regulations; **AREI** is the Dutch acronym. For a house or apartment, generally start with **Book 1**, which covers low and extra-low voltage. A guide can help you navigate it, but the official text remains the reference.
+
+### What should I prepare for an electrical inspection?
+
+Gather the latest inspection report if available, the **single-line diagram**, and the **position plan**. The first shows how circuits are organised; the second shows where their components are located. For example, the diagram identifies the kitchen socket circuit, while the plan shows where those sockets are. Ask the [recognised control body](/agences-agreees) which documents are needed for your visit. [Domestic inspections: FPS Economy (FR)](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations).
+
+### How do 30 mA and 30 Ω differ?
+
+**Milliamperes (mA)** refer here to the sensitivity of the residual-current protection. **Ohms (Ω)** refer here to the earth electrode’s resistance. A “30 mA” marking on a device does not tell you the installation’s earth resistance. See the [thresholds and example readings](/docs/infractions/resistance-terre-non-conforme).
+
+### Does a recent change apply to my existing installation?
+
+Not automatically. Start with **what was done and when**: a new installation, a significant modification, or an unchanged existing installation. Then check the applicable text and any transitional provisions. The [inspection guide](/docs/guide-rgie/partie-6-controles-installations) explains the different types of inspection.
+
 ## Documentation updates
 
 ### 7 December 2026
