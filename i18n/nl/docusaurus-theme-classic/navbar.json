@@ -23,9 +23,9 @@
     "message": "Vind een Elektricien",
     "description": "Navbar item with label Trouver un Électricien"
   },
-  "item.label.Agences Agréées": {
-    "message": "Erkende Agentschappen",
-    "description": "Navbar item with label Agences Agréées"
+  "item.label.Organismes agréés": {
+    "message": "Erkende controleorganismen",
+    "description": "Navbar item with label Organismes agréés"
   },
   "item.label.Bativolt.com": {
     "message": "Bativolt.com",
