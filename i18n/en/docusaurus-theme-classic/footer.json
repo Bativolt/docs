@@ -27,9 +27,9 @@
     "message": "Find an Electrician",
     "description": "The label of footer link with label=Trouver un Électricien linking to /electriciens-region"
   },
-  "link.item.label.Agences Agréées": {
-    "message": "Certified Compliance Agencies",
-    "description": "The label of footer link with label=Agences Agréées linking to /agences-agreees"
+  "link.item.label.Organismes agréés": {
+    "message": "Recognised control bodies",
+    "description": "The label of footer link with label=Organismes agréés linking to /agences-agreees"
   },
   "link.item.label.Instagram Bativolt": {
     "message": "Bativolt Instagram",

@@ -1,0 +1,9 @@
+User-agent: Googlebot
+Disallow: /nogooglebot/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://docs.bativolt.com/sitemap.xml
+Sitemap: https://docs.bativolt.com/nl/sitemap.xml
+Sitemap: https://docs.bativolt.com/en/sitemap.xml

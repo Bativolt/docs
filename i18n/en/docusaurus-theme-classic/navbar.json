@@ -23,9 +23,9 @@
     "message": "Find an Electrician",
     "description": "Navbar item with label Trouver un Électricien"
   },
-  "item.label.Agences Agréées": {
-    "message": "Certified Compliance Agencies",
-    "description": "Navbar item with label Agences Agréées"
+  "item.label.Organismes agréés": {
+    "message": "Recognised control bodies",
+    "description": "Navbar item with label Organismes agréés"
   },
   "item.label.Bativolt.com": {
     "message": "Bativolt.com",

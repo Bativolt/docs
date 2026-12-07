@@ -98,7 +98,7 @@ const config = {
         { to: '/docs/checklist/introduction', label: 'Checklist Conformité', position: 'left' },
         { to: '/docs/infractions/introduction', label: 'Infractions & Résolutions', position: 'left' },
         { to: '/electriciens-region', label: 'Trouver un Électricien', position: 'left' },
-        { to: '/agences-agreees', label: 'Agences Agréées', position: 'left' },
+        { to: '/agences-agreees', label: 'Organismes agréés', position: 'left' },
         { href: 'https://www.bativolt.com', label: 'Bativolt.com', position: 'right' },
         { type: 'search', position: 'right' },
         { type: 'localeDropdown', position: 'right' }, // Menu déroulant pour le changement de langue
@@ -114,7 +114,7 @@ const config = {
             { label: 'Checklist Conformité', to: '/docs/checklist/introduction' },
             { label: 'Infractions Fréquentes', to: '/docs/infractions/introduction' },
             { label: 'Trouver un Électricien', to: '/electriciens-region' },
-            { label: 'Agences Agréées', to: '/agences-agreees' },
+            { label: 'Organismes agréés', to: '/agences-agreees' },
           ],
         },
         {
