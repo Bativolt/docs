@@ -38,7 +38,7 @@ Changer l’unité ne rend pas les deux mesures comparables : elles répondent �
 
 **Ne partez pas d’un délai universel.** Vérifiez le motif du contrôle, la disposition RGIE citée, la date de départ retenue dans votre cas et le délai indiqué. Si le rapport est ambigu, demandez à l’organisme de contrôle qui l’a établi de préciser la procédure avant de fixer une date de travaux.
 
-[Contrôle des installations domestiques : SPF Économie](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations) · [Chronologie des changements du RGIE](/dernieres-mises-a-jour).
+[Contrôle des installations domestiques : SPF Économie](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations) · [Chronologie des changements du RGIE](/dernieres-mises-a-jour). · [Contrôle après un achat : voir les deux cas](/blog/achat-rapport-electrique-negatif-delai-2026)
 
 ## Que faire si le schéma unifilaire ou le plan manque ?
 

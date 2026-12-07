@@ -38,7 +38,7 @@ Putting the readings in the same unit does not make them comparable: they answer
 
 **Do not assume there is one deadline for every case.** Check why the inspection was performed, the regulation reference, the starting date that applies and the deadline stated in the report. If the report is unclear, ask the issuing control body to explain which procedure applies before booking the work.
 
-[Belgian FPS Economy: inspections of domestic installations (French)](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations) · [Timeline of changes to the rules](/dernieres-mises-a-jour).
+[Belgian FPS Economy: inspections of domestic installations (French)](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations) · [Timeline of changes to the rules](/dernieres-mises-a-jour). · [Inspection after purchase: compare the two cases](/blog/achat-rapport-electrique-negatif-delai-2026)
 
 ## What if the single-line diagram or position plan is missing?
 
