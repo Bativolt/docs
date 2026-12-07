@@ -55,6 +55,8 @@ Le dossier **R1** comprend les deux plans et le rapport qui se rapporte à cette
 
 ## Pour aller plus loin
 
+- [Bibliothèque de l’électricité : éclairage, normes et contrôles](/bibliotheque-electricite)
+
 - [Que vérifier si les schémas électriques manquent ?](/docs/infractions/schema-electriques-absents)
 - [Qui signe les plans et que contient le rapport ?](/docs/guide-rgie/partie-6-controles-installations)
 - [Source officielle : RGIE, Livre 1, section 3.1.2, schémas, plans et documents](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73). Il existe des dispositions particulières pour certaines installations existantes : ne transposez pas l’exemple sans vérifier votre situation.

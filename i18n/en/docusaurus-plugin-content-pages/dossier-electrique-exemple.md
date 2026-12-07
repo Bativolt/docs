@@ -55,6 +55,8 @@ In our example, **R1** contains the two drawings and the report that refers to t
 
 ## Further reading
 
+- [Electrical library: lighting, standards and inspections](/bibliotheque-electricite)
+
 - [What if the electrical diagrams are missing?](/docs/infractions/schema-electriques-absents)
 - [Who signs the drawings and what is in the report?](/docs/guide-rgie/partie-6-controles-installations)
 - [Official source: Belgian Electrical Regulations, Book 1, section 3.1.2 (French edition)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73). Special provisions apply to some existing installations; check which rules apply to your case.
