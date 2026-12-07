@@ -375,7 +375,7 @@ Het schema van de aardingsinstallatie in **Figuur 2.10** toont hoe de geleiders 
 
 ### Belang van Aardingsweerstand
 
-De **aardingsweerstand (RE)** moet minder dan of gelijk aan 30 ohm zijn om een effectieve dissipatie van foutstromen te garanderen. Een te hoge RE kan de afvoercapaciteit beperken, wat het risico op elektrische schokken vergroot.
+Boek 1 van het AREI vereist in [§ 4.2.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=96) dat de spreidingsweerstand van de aardverbinding zo laag mogelijk en strikt lager dan **100 Ω** is voor huishoudelijke installaties en gemeenschappelijke delen van residentiële gehelen. Voor huishoudelijke installaties waarop [§ 4.2.4.3(b)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=113) van toepassing is, gelden boven **30 Ω** bijkomende eisen voor de differentieelbeveiliging en de verdeling van de stroombanen.
 
 :::warning Veiligheidsmaatregelen
 Controleer de aardingsweerstand bij de eerste installatie en vervolgens regelmatig, vooral in omgevingen waar vocht en temperatuur de eigenschappen van de grond kunnen beïnvloeden.
@@ -386,7 +386,7 @@ Controleer de aardingsweerstand bij de eerste installatie en vervolgens regelmat
 - **Aarde**: De grond of een geleidende stof die wordt gebruikt om foutstromen af te voeren.
 - **Aardelektrode**: Een geleidend element dat in de grond wordt begraven om een goede verbinding met de aarde te garanderen.
   - **Veelvoorkomende overtreding**: Oppervlakkige installatie of installatie in ongeschikte grond.
-  - **Oplossing**: Graaf de elektrode in onder de vorstgrens (60 cm) en zorg voor een **aardingsweerstand (RE) ≤ 30 ohm**.
+  - **Oplossing**: Streef naar een zo laag mogelijke aardingsweerstand. Ten hoogste 30 Ω is een praktisch streefdoel, geen algemeen reglementair maximum.
 
 :::warning Let op bij aardingsmetingen
 Een te hoge aardingsweerstand kan een risico vormen. Zorg voor een geschikte locatie voor de aardelektroden.
@@ -427,7 +427,7 @@ Equipotentiale zones minimaliseren het risico op gevaarlijke potentiaalverschill
 
 | Maatregel                         | Beschrijving                                                             |
 |-----------------------------------|-------------------------------------------------------------------------|
-| **Aardingsweerstand (RE)**        | Moet ≤ 30 ohm zijn voor een goede afvoer van foutstromen                |
+| **Aardingsweerstand (RE)**        | Strikt lager dan 100 Ω in de bedoelde gevallen; boven 30 Ω gelden mogelijk bijkomende maatregelen. |
 | **Aardimpedantie (ZE)**           | Meting van de totale weerstand tussen de aarde en de installatie        |
 | **Aardlusimpedantie (ZEB)**       | Meting van het circuit tussen de aardelektrode en de retourpaden        |
 
@@ -1436,7 +1436,7 @@ De regelmatige controle van elektrische installaties is essentieel om te voldoen
    - Regelmatige inspecties moeten worden gepland om te verzekeren dat de installatie conform blijft en om eventuele problemen vroegtijdig op te sporen.
 
    :::tip Tip  
-   Plan de inspecties met een frequentie die past bij de kenmerken van de installatie en de gebruiksomstandigheden (bijv. elke 5 jaar voor huishoudelijke installaties).  
+   Na de gelijkvormigheidscontrole voorziet het [AREI, Boek 1, afdeling 6.5.2](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de) in een periodiek controlebezoek **om de 25 jaar** voor huishoudelijke elektrische installaties. Raadpleeg uw laatste controleverslag voor de uiterste controledatum van uw installatie.
    :::
 
 3. **Controles na wijzigingen** 🔧 :

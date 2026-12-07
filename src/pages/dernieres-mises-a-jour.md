@@ -9,7 +9,26 @@ Bienvenue sur la page des mises à jour de la documentation Bativolt. Nous metto
 
 ---
 
-## Historique des Mises à Jour
+## Repères RGIE depuis 2024
+
+Les dates ci-dessous distinguent la publication des arrêtés et leur entrée en vigueur. Cette sélection n’est pas exhaustive. Pour une installation existante, consultez aussi les dispositions transitoires du Livre 1 et le dernier rapport de contrôle.
+
+- **28 octobre 2024 – arrêté du 3 octobre 2024.** Publié au Moniteur belge en 2024, il s’applique à partir du **1er mars 2025**. Le Livre 1 revoit notamment les règles pour les locaux avec baignoire ou douche (chapitre 7.1) ainsi que le choix et la mise en œuvre des socles de prises basse tension. La notion de lieu accessible au public est précisée dans les trois livres, avec des conséquences pour la documentation des installations non domestiques. [Texte de l’arrêté](https://etaamb.openjustice.be/fr/arrete-royal-du-03-octobre-2024_n2024009613.html) · [Historique du Livre 1 (SPF Économie)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=4).
+
+- **1er avril 2026 – courant continu (arrêté du 6 octobre 2025).** Le Livre 1 précise les schémas de liaison à la terre TN, TT et IT en courant continu et la protection contre les contacts indirects. Ces règles concernent notamment des installations comportant du photovoltaïque ou des batteries ; elles ne rendent pas un même schéma obligatoire dans tous les cas. [Explications du SPF Économie](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
+
+- **1er octobre 2026 – lignes aériennes (arrêté du 20 juillet 2026).** Le Livre 3 actualise notamment les prescriptions sur certains supports et dispositifs de sécurité des lignes aériennes à haute tension ainsi que sur les lignes temporaires. Ce n’est pas une modification des règles du tableau domestique. [Explications du SPF Économie](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
+
+- **1er novembre 2026 – fin du scellement obligatoire du différentiel d’origine (arrêté du 13 août 2026).** Les parties 4 et 6 du Livre 1 suppriment l’obligation pour l’organisme agréé de sceller ces dispositifs lors d’un contrôle conforme d’une installation domestique. L’obligation de protection différentielle et les contrôles ne sont pas supprimés. [Explications du SPF Économie](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [Lire l’article](/blog/differentiel-origine-scellement-2026).
+
+- **1er décembre 2026 – vente d’un logement avec un rapport négatif.** Changement administratif distinct : le SPF Économie ne traite plus les nouvelles demandes de prolongation dans ce cadre. Il continue à traiter celles introduites avant le 1er décembre. L’échéance prévue par le RGIE ne disparaît pas. [Note officielle](https://economie.fgov.be/sites/default/files/Files/Energy/Note-Nota%20E2-HTEIP-2026-001099.pdf#page=1).
+
+## Mises à jour de la documentation
+
+### 7 décembre 2026
+
+Clarification des seuils de résistance de terre et de la périodicité des contrôles domestiques. Correction du seuil d’isolement sur les circuits ordinaires. Ces corrections du guide ne sont pas des changements de loi. [Résistance de terre](/docs/infractions/resistance-terre-non-conforme).
+
 
 ### 5 Novembre 2024
 

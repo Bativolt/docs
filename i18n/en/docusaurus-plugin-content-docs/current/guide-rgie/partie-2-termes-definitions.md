@@ -388,7 +388,7 @@ The earthing diagram presented in **Figure 2.10** shows how conductors and earth
 
 ### Importance of Earth Resistance
 
-The **earth resistance** (RE) must be equal to or less than 30 ohms to guarantee effective fault current dissipation. A high RE could limit dissipation capacity, increasing the risk of electric shock.
+Book 1 of the Belgian RGIE, [§ 4.2.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=96), requires the earth electrode resistance to be as low as possible and strictly below **100 Ω** for domestic installations and common areas of residential complexes. For domestic installations covered by [§ 4.2.4.3(b)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=113), a reading above **30 Ω** triggers additional requirements for residual-current protection and circuit allocation.
 
 :::warning Safety Measures
 Ensure to check earth resistance during initial installation and at regular intervals, especially in environments where humidity and temperature can affect soil properties.
@@ -399,7 +399,7 @@ Ensure to check earth resistance during initial installation and at regular inte
 - **Earth**: The ground or a conductive material used to dissipate fault currents.
 - **Earth Electrode**: A buried conductive element that ensures a good connection with the earth.
   - **Common Violation**: Shallow installation or placement in unsuitable soil.
-  - **Solution**: Bury the electrode below the frost line (60 cm) and ensure an **earth resistance (RE) ≤ 30 ohms**.
+  - **Solution**: Aim for earth resistance as low as possible. A value of 30 Ω or less is a practical target, not the general regulatory maximum.
 
 :::warning Earthing Measurement Caution
 Excessive earth resistance can be a risk. Ensure to select an appropriate location for the electrodes.
@@ -440,7 +440,7 @@ Equipotential zones minimize the risk of dangerous potential differences. Proper
 
 | Measurement                         | Description                                                             |
 |------------------------------------|-------------------------------------------------------------------------|
-| **Earth Resistance (RE)**          | Must be ≤ 30 ohms for effective fault current dissipation               |
+| **Earth Resistance (RE)**          | Strictly below 100 Ω in the cases covered; check applicable additional measures above 30 Ω. |
 | **Earth Impedance (ZE)**           | Measures the overall resistance between the earth and the installation  |
 | **Earth Loop Impedance (ZEB)**     | Measures the circuit between the earth electrode and return paths       |
 
@@ -1477,7 +1477,7 @@ Regular inspection of electrical installations is essential to ensure compliance
    - Schedule regular control visits to ensure the installation remains compliant and to identify potential issues.
 
    :::tip Advice
-   Plan inspection frequency based on the installation characteristics and usage conditions (approximately every 5 years for domestic installations).
+   After the conformity assessment, the [Belgian RGIE, Book 1, section 6.5.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) requires a periodic inspection **every 25 years** for domestic electrical installations. Check your latest inspection report for the due date of your installation.
    :::
 
 3. **Inspections After Modifications** 🔧:

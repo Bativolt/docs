@@ -224,7 +224,7 @@ De **metingen van de aardingsweerstand** garanderen de veiligheid bij een elektr
 
 :::tip 💡 Belang van aardingsmetingen
 - **Meetmethode**: Voer de meting uit met een aardingsweerstandsmeter en meetpennen rond de aardelektrode.
-- **Veiligheidsnormen**: Een typische aanvaardbare weerstand is minder dan 30 ohm in huishoudelijke installaties, maar dit kan variëren afhankelijk van het type installatie.
+- **Grens en drempel**: § 4.2.3.2 vereist een zo laag mogelijke spreidingsweerstand, strikt lager dan 100 Ω, voor huishoudelijke installaties en gemeenschappelijke delen van residentiële gehelen. Controleer boven 30 Ω de bijkomende beschermingsmaatregelen die gelden voor de huishoudelijke installaties bedoeld in § 4.2.4.3(b).
 - **Interpretatie**: Hoge waarden wijzen op een verhoogd risico. In dit geval kan het nodig zijn om de aarding te versterken met extra geleiders.
 :::
 

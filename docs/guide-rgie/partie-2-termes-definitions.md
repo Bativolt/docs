@@ -387,7 +387,7 @@ Le schéma de la mise à la terre présenté dans la **Figure 2.10** montre comm
 
 ### Importance de la Résistance de Terre
 
-La **résistance de terre** (RE) doit être inférieure ou égale à 30 ohms pour garantir une dissipation efficace du courant de défaut. Un RE trop élevé pourrait limiter la capacité de dissipation, augmentant ainsi le risque de choc.
+Le [§ 4.2.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=96) du Livre 1 du RGIE exige que la résistance de dispersion de la prise de terre soit aussi faible que possible et strictement inférieure à **100 Ω** dans les installations domestiques et les parties communes des ensembles résidentiels. Pour les installations domestiques visées au [§ 4.2.4.3(b)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=113), une valeur supérieure à **30 Ω** déclenche des exigences supplémentaires de protection différentielle et de répartition des circuits.
 
 :::warning Mesures de sécurité
 Assurez-vous de vérifier la résistance de terre lors de l'installation initiale et à intervalles réguliers, notamment dans les environnements où l'humidité et la température peuvent influencer les propriétés du sol.
@@ -398,7 +398,7 @@ Assurez-vous de vérifier la résistance de terre lors de l'installation initial
 - **Terre** : Le sol ou une matière conductrice utilisée pour dissiper les courants de défaut.
 - **Électrode de terre** : Élément conducteur enfoui qui assure une bonne liaison avec la terre.
   - **Infraction courante** : Installation peu profonde ou dans un sol inadapté.
-  - **Solution** : Enterrer l’électrode sous la limite de gel (60 cm) et assurer une **résistance de terre (RE) ≤ 30 ohms**.
+  - **Solution** : Viser une résistance de terre aussi faible que possible ; 30 Ω ou moins est un objectif pratique, pas le maximum réglementaire général.
 
 :::warning Attention aux mesures de mise à la terre
 Une résistance de terre excessive peut poser un risque. Assurez-vous de choisir un emplacement adéquat pour les électrodes.
@@ -439,7 +439,7 @@ Les zones équipotentielles minimisent les risques d'écart de potentiel dangere
 
 | Mesure                          | Description                                                             |
 |---------------------------------|-------------------------------------------------------------------------|
-| **Résistance de terre (RE)**    | Doit être ≤ 30 ohms pour une bonne dissipation des courants            |
+| **Résistance de terre (RE)**    | Strictement inférieure à 100 Ω dans les cas visés ; au-dessus de 30 Ω, vérifier les mesures supplémentaires applicables. |
 | **Impédance de terre (ZE)**     | Mesure de la résistance globale entre la terre et l’installation       |
 | **Impédance de boucle de terre (ZEB)** | Mesure du circuit entre la prise de terre et les chemins de retour |
 
@@ -1477,7 +1477,7 @@ La vérification régulière des installations électriques est essentielle pour
    - Des visites de contrôle régulières doivent être planifiées pour s'assurer que l'installation reste en conformité et pour identifier tout problème potentiel.
 
    :::tip Astuce
-   Prévoir une fréquence de vérification adaptée aux caractéristiques de l’installation et aux conditions d’utilisation (environ tous les 5 ans pour les installations domestiques).
+   Après le contrôle de conformité, le [RGIE, Livre 1, section 6.5.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) prévoit une visite de contrôle périodique **tous les 25 ans** pour les installations électriques domestiques. Pour connaître l’échéance de votre installation, consultez votre dernier rapport de contrôle.
    :::
 
 3. **Contrôles après modifications** 🔧 :
