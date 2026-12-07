@@ -31,4 +31,4 @@ Si U reste à 12 V et que R double à 240 Ω, I est divisé par deux : **50 mA**
 Partageant un même nombre, **30 mA** et **30 Ω** ne mesurent pas la même chose. L’un est un courant, l’autre une résistance. Cet exercice n’est pas une méthode de contrôle d’une installation, de mesure de la terre ou de choix d’un différentiel.
 :::
 
-**Pour apprendre :** [le NIST explique la loi d’Ohm et ses unités](https://www.nist.gov/si-redefinition/ampere/ampere-present). Pour passer des grandeurs au repérage des circuits, consultez le [dossier électrique illustré](/dossier-electrique-exemple).
+**Pour continuer :** comparez les unités électriques aux [lumens, lux et watts](/lumens-lux-watts), puis repérez les circuits dans le [dossier électrique illustré](/dossier-electrique-exemple).

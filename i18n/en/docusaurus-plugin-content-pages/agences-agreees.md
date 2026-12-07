@@ -18,3 +18,5 @@ For an RGIE electrical inspection, choose a **recognised control body** for your
 An electrician can prepare and carry out remedial work and produce technical documents. **The recognised control body carries out the statutory inspection and issues its report.** Check the official FPS Economy list for recognition rather than relying on an old directory or a marketing claim.
 
 See also the [Book 1 inspection guide](/docs/guide-rgie/partie-6-controles-installations) and the [regulatory changes since 2024](/dernieres-mises-a-jour).
+
+[Who does what: NBN, BELAC, FPS Economy and recognised bodies](/nbn-belac-agrement).

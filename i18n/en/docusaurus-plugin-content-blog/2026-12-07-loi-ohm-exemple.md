@@ -31,4 +31,4 @@ Keep the voltage at 12 V and double R to 240 Ω: the current halves to **50 mA**
 **30 mA** and **30 Ω** share a number, not a physical quantity. One is current, the other resistance. This is not a procedure for testing an installation, measuring earth resistance or selecting an RCD.
 :::
 
-**Read more:** [NIST on Ohm’s law and electrical units](https://www.nist.gov/si-redefinition/ampere/ampere-present). See the [sample electrical dossier](/dossier-electrique-exemple) to learn how points and circuits are labelled on the drawings.
+**Further reading:** compare electrical units with [lumens, lux and watts](/lumens-lux-watts) and follow circuits in the [sample electrical dossier](/dossier-electrique-exemple).

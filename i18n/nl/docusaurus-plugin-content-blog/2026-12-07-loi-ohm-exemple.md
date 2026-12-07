@@ -31,4 +31,4 @@ Blijft U op 12 V en verdubbelt R naar 240 Ω, dan halveert I tot **50 mA**.
 **30 mA** en **30 Ω** hebben hetzelfde getal maar meten niet hetzelfde. De eerste waarde is een stroom, de tweede een weerstand. Dit is geen methode om een installatie te keuren, de aarding te meten of een differentieel te kiezen.
 :::
 
-**Verder leren:** [het NIST legt de wet van Ohm en de eenheden uit (Engels)](https://www.nist.gov/si-redefinition/ampere/ampere-present). Voor de aanduidingen op de schema’s kun je het [elektrisch voorbeelddossier](/dossier-electrique-exemple) raadplegen.
+**Verder leren:** vergelijk de elektrische eenheden met [lumen, lux en watt](/lumens-lux-watts) en bekijk de kringen in het [elektrisch voorbeelddossier](/dossier-electrique-exemple).

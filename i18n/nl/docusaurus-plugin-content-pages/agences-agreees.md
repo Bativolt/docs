@@ -18,3 +18,5 @@ Kies voor een elektrische keuring in België een **erkend controleorganisme** vo
 De elektricien kan werken voorbereiden, de installatie in orde brengen en technische documenten opstellen. **De wettelijke controle en het controleverslag zijn de taak van het erkende organisme.** Gebruik de officiële lijst van de FOD Economie om de erkenning na te gaan.
 
 Zie ook [controles volgens Boek 1](/docs/guide-rgie/partie-6-controles-installations) en [de AREI-wijzigingen sinds 2024](/dernieres-mises-a-jour).
+
+[Wie doet wat: NBN, BELAC, FOD en erkende controleorganismen](/nbn-belac-agrement).

@@ -2,7 +2,7 @@
 title: "Disclaimer"
 ---
 
-**Disclaimer:**
+# Disclaimer
 
 The information provided on the site [docs.bativolt.com](https://docs.bativolt.com) is offered by Bativolt, a certified electrical company, for educational and informational purposes only. This site aims to help users understand and interpret the General Regulations on Electrical Installations (RGIE) and other topics related to electricity.
 

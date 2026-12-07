@@ -2,9 +2,9 @@
 title: "Disclaimer"
 ---
 
-**Disclaimer :**
+# Disclaimer
 
-Les informations présentées sur le site [docs.bativolt.com](http://docs.bativolt.com) sont fournies par Bativolt, une entreprise d'électricité agréée, à des fins éducatives et d'information. Ce site a pour objectif d'aider les utilisateurs à comprendre et à interpréter le Règlement Général sur les Installations Électriques (RGIE) ainsi que d'autres sujets liés à l'électricité. 
+Les informations présentées sur le site [docs.bativolt.com](https://docs.bativolt.com) sont fournies par Bativolt, une entreprise d'électricité agréée, à des fins éducatives et d'information. Ce site a pour objectif d'aider les utilisateurs à comprendre et à interpréter le Règlement Général sur les Installations Électriques (RGIE) ainsi que d'autres sujets liés à l'électricité.
 
 Bien que Bativolt s'efforce de fournir des informations précises, fiables et à jour, nous ne garantissons pas l'exactitude, la fiabilité ou l'intégralité des contenus présents sur ce site. Les informations peuvent changer sans préavis, et nous vous conseillons de vérifier toute information avant de prendre une décision ou d'agir sur la base de celle-ci.
 
