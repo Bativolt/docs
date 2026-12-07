@@ -83,10 +83,10 @@ We werken de documentatie bij met uitleg, voorbeelden en bronverwijzingen. Een o
 
 ---
 
-**Disclaimer :**  
+**Juridische toelichting:**
 De inhoud van deze site, docs.bativolt.com, wordt aangeboden door Bativolt, een erkend elektrotechnisch bedrijf. De informatie is bedoeld voor educatief gebruik en is gebaseerd op onze interpretatie en ervaring met het Algemeen Reglement op de Elektrische Installaties (AREI). Bativolt kan niet verantwoordelijk worden gesteld voor misbruik of onjuiste interpretatie van het AREI of onze documentatie.
 
-**Copyright © {new Date().getFullYear()} Bativolt. Alle rechten voorbehouden.**  
+**Copyright © {new Date().getFullYear()} Bativolt. Alle rechten voorbehouden.**
 Het reproduceren van de inhoud van deze site, zelfs gedeeltelijk, is niet toegestaan zonder voorafgaande toestemming.
 
 ---
