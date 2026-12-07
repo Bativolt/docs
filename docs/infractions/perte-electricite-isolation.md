@@ -29,23 +29,19 @@ Une isolation efficace joue plusieurs rôles cruciaux :
 
 ## 2. Valeurs de Conformité et Dérogations
 
-Selon le **RGIE**, la résistance à l’isolation doit respecter certains seuils pour garantir la sécurité. Ces valeurs sont considérées comme minimales pour éviter les risques :
+Le [Livre 1 du RGIE, § 6.4.5.1 et tableau 6.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=213) fixe les valeurs minimales **par circuit**, en fonction de la tension nominale et de la tension d’essai.
 
-- **0,5 MΩ** au départ de l’installation principale.
-- **0,25 MΩ** par circuit individuel.
+| Circuit | Tension d’essai (courant continu) | Résistance d’isolement minimale |
+| --- | ---: | ---: |
+| Très basse tension alimentée par un transformateur de sécurité, si la mesure est effectuée | 250 V | 0,25 MΩ |
+| Tension nominale jusqu’à 500 V, hors cas précédent (dont les circuits domestiques ordinaires de 230/400 V) | 500 V | 0,50 MΩ |
+| Tension nominale supérieure à 500 V et jusqu’à 1 000 V | 1 000 V | 1,00 MΩ |
+
+Le § 6.4.5.1 permet de ne pas effectuer les mesures sur les installations à très basse tension et sur les installations de mesure et de contrôle.
 
 ### 2.1 Risques de Non-Conformité
 
-Une résistance inférieure à **0,01 MΩ** est critique : elle peut entraîner le déclenchement des disjoncteurs différentiels, car le système détecte cette faible isolation comme une anomalie dangereuse.
-
-:::warning
-**Attention :** Une résistance à l'isolation inférieure à 0,01 MΩ indique une isolation quasi inexistante, créant un risque majeur de défaillance et d'accidents. Il est impératif de corriger immédiatement ce problème.
-:::
-
-> **Réglementation du RGIE :**
-> - **Article 271.1** : Exige des valeurs d'isolation minimales pour prévenir les pertes de courant et assurer la sécurité.
-> - **Article 271.3** : Détaille les valeurs de résistance requises pour les circuits individuels et pour le point de départ de l’installation.
-
+Sur un circuit domestique ordinaire de 230 V contrôlé dans les conditions prévues au tableau 6.1, **0,30 MΩ à 500 V continu est inférieur au minimum de 0,50 MΩ**. Une mesure conforme au seuil d’isolement ne suffit pas à établir la conformité de l’installation entière.
 
 ## 3. Méthodes de Test de la Résistance à l'Isolation
 
@@ -53,19 +49,7 @@ Dans les installations électriques, évaluer la résistance à l’isolation es
 
 ### 3.1 Test au Mégohmmètre
 
-Le **mégohmmètre** est un outil spécialisé qui permet de mesurer la résistance d'un isolant en appliquant une tension élevée pour détecter les fuites de courant. Ce test se déroule en plusieurs étapes essentielles :
-
-| Étape                   | Description |
-|-------------------------|-------------|
-| **1. Préparation du Circuit**   | Avant tout, **assurez-vous que l'installation est hors tension** pour éviter tout risque d'accident. Débranchez les appareils sensibles pour éviter qu'ils ne soient endommagés pendant le test. |
-| **2. Connexion des Sondes**     | Connectez les sondes du mégohmmètre au circuit à tester : la **sonde positive** est reliée à la phase, tandis que la **sonde négative** est reliée à la terre ou au neutre selon la configuration de l’installation. |
-| **3. Application de la Tension** | Le mégohmmètre applique une tension de test, généralement comprise entre **500V et 1000V**. Cette tension permet de détecter les fuites de courant à travers l’isolant. |
-| **4. Interprétation des Résultats** | - Une lecture **supérieure à 0,5 MΩ** est considérée comme acceptable pour une installation neuve.  
-- Une valeur inférieure nécessite des **réparations immédiates** pour assurer la sécurité de l’installation. |
-
-
-> **💡 Astuce :** Pour ceux qui n'ont pas de mégohmmètre, il est possible d'en louer un pour un usage occasionnel. Cela vous permet de réaliser un test précis sans avoir à investir dans cet appareil coûteux.
-
+Lors du contrôle de conformité, l’organisme agréé effectue les mesures entre chacune des parties actives et la terre, appareils d’utilisation déconnectés, conformément au § 6.4.5.1. La tension d’essai et le seuil à appliquer sont ceux du tableau 6.1 ci-dessus.
 
 ## 3.2 Le Corps Humain et la Résistance
 
@@ -84,11 +68,7 @@ Les pertes d'électricité dues à une mauvaise isolation peuvent résulter de p
 
 ### 4.1 Vieillissement des Câbles
 
-Avec le temps, les gaines isolantes entourant les câbles peuvent se **dégrader**, notamment dans les environnements exposés à des variations de température, à des produits chimiques ou à une forte humidité. Ce vieillissement de l'isolation est l'une des causes principales de la baisse de la résistance à l'isolation.
-
-:::info
-**Conseil Pratique** : Pour les installations anciennes, pensez à remplacer les câbles usés. Un contrôle de l’isolation tous les dix ans est recommandé pour les installations résidentielles, et tous les cinq ans pour les installations industrielles.
-:::
+Si les gaines sont abîmées ou si des déclenchements se répètent, faites rechercher la cause par un professionnel sans attendre la prochaine visite périodique.
 
 ### 4.2 Humidité et Conditions Environnementales
 
@@ -113,23 +93,7 @@ La mesure de la résistance à l'isolation est essentielle pour détecter les é
 
 ### 5.1 Utilisation d'un Mégohmmètre
 
-Le **mégohmmètre** est l'outil standard pour mesurer la résistance à l'isolation dans les installations électriques. En appliquant une tension élevée, souvent de 500V pour les installations basse tension, il permet de détecter les fuites de courant qui pourraient indiquer des problèmes d’isolation.
-
-#### Comment Utiliser un Mégohmmètre :
-
-| Étapes             | Description                                                                                     |
-|--------------------|-------------------------------------------------------------------------------------------------|
-| **1. Préparation** | **Assurez-vous que l'installation est hors tension** pour garantir la sécurité de l’opérateur. |
-| **2. Connexion**   | Reliez les sondes du mégohmmètre aux deux extrémités du câble ou du circuit à tester.          |
-| **3. Exécution**   | Appliquez la tension de test (500V ou 1000V selon le type d’installation) et prenez la lecture. |
-| **4. Analyse**     | Une résistance de **0,5 MΩ ou plus** est conforme, tandis qu’une valeur en dessous de **0,25 MΩ** pour un circuit ou de **0,5 MΩ** pour l'installation globale indique une non-conformité. |
-
-> **💡 Astuce :** Pour ceux qui n'ont pas de mégohmmètre, pensez à en louer un pour des tests occasionnels. Cela vous permet de garantir la sécurité de votre installation sans avoir à investir dans un appareil coûteux.
-
-:::warning
-**Exemple de Résultat Non Conforme** : Si un test montre une résistance de 0,2 MΩ, cela signifie que le circuit est non conforme et nécessite une intervention immédiate pour éviter des risques électriques.
-:::
-
+Sur un circuit domestique ordinaire de 230 V contrôlé dans les conditions prévues au tableau 6.1, **0,30 MΩ à 500 V continu est inférieur au minimum de 0,50 MΩ**. Une mesure conforme au seuil d’isolement ne suffit pas à établir la conformité de l’installation entière.
 
 ## 5.2 Exemples d'Images : Utilisation d'un Mégohmmètre
 
@@ -175,26 +139,11 @@ Des connecteurs de faible qualité ou des isolants inadaptés peuvent réduire l
 
 ### 7.1 Exigences du RGIE
 
-Le **RGIE** spécifie des valeurs minimales pour la résistance à l'isolation des installations électriques :
-- **Installation complète** : La résistance doit être supérieure à **0,5 MΩ**.
-- **Par circuit individuel** : La résistance doit être supérieure à **0,25 MΩ**.
-
-Une résistance inférieure à ces seuils est jugée non conforme et requiert des actions correctives pour assurer la sécurité et la conformité de l’installation.
-
-:::warning
-**Important :** Une résistance en dessous de ces valeurs peut entraîner des fuites de courant importantes, augmentant ainsi les risques de chocs électriques et de dysfonctionnements. Il est impératif d'identifier et de corriger ces faiblesses pour une installation sécurisée.
-:::
-
+Le tableau 6.1 fixe les seuils par circuit. Le niveau d’isolement général repris dans le rapport de contrôle domestique est une donnée distincte (§ 6.4.6.4 et § 6.5.7.2).
 
 ### 7.2 Vérifications Périodiques
 
-Le RGIE recommande des tests réguliers de la résistance à l'isolation, surtout dans les environnements exposés à l'humidité ou aux variations de température, comme les sous-sols, cuisines ou salles de bain.
-
-- **Fréquence de contrôle** : Les installations doivent être contrôlées tous les **cinq ans**, mais il est conseillé de procéder à des contrôles plus fréquents dans des environnements particulièrement exposés aux risques d’humidité ou aux conditions extrêmes.
-  
-:::tip
-**Astuce :** Pour réduire les risques, envisagez des tests annuels dans les environnements à haute humidité. Cela peut prévenir les dégradations prématurées de l’isolation et éviter les réparations coûteuses à long terme.
-:::
+Pour une installation domestique, la périodicité standard des visites après le contrôle de conformité est de **25 ans** (§ 6.5.2 du Livre 1). Consultez le rapport de contrôle pour connaître l’échéance applicable. Un diagnostic en cas de défaut est distinct de la visite périodique.
 
 :::info Image d'Exemple 📸
 Une photo illustrative sera ajoutée ici prochainement. Vu l'ampleur de la documentation, il peut y avoir des sections en attente de visuels.

@@ -31,24 +31,19 @@ Effective insulation plays several crucial roles:
 
 ## 2. Compliance Values and Exemptions
 
-According to the **Belgian Electrical Regulations**, insulation resistance must meet specific thresholds to ensure safety. These values are considered the minimum to avoid risks:
+[Belgian Electrical Regulations (RGIE), Book 1, § 6.4.5.1 and Table 6.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=213) set minimum values **per circuit**, based on nominal voltage and test voltage.
 
-- **0.5 MΩ** at the main installation point.
-- **0.25 MΩ** per individual circuit.
+| Circuit | DC test voltage | Minimum insulation resistance |
+| --- | ---: | ---: |
+| Extra-low voltage supplied by a safety transformer, if measured | 250 V | 0.25 MΩ |
+| Nominal voltage up to and including 500 V, except the preceding case (including ordinary 230/400 V domestic circuits) | 500 V | 0.50 MΩ |
+| Nominal voltage above 500 V and up to and including 1,000 V | 1,000 V | 1.00 MΩ |
+
+Section 6.4.5.1 allows measurements to be omitted on extra-low-voltage installations and on measurement and control installations.
 
 ### 2.1 Risks of Non-Compliance
 
-An insulation resistance below **0.01 MΩ** is critical: it can trigger RCDs as the system detects this low insulation as a dangerous anomaly.
-
-:::warning
-**Caution:** Insulation resistance below 0.01 MΩ indicates almost nonexistent insulation, creating a major risk of failure and accidents. Immediate correction is necessary.
-:::
-
-> **Belgian Electrical Regulations:**
-> - **Article 271.1**: Requires minimum insulation values to prevent current leakage and ensure safety.
-> - **Article 271.3**: Details the required resistance values for individual circuits and the main installation point.
-
----
+On an ordinary 230 V domestic circuit tested under the conditions in Table 6.1, **0.30 MΩ at 500 V DC is below the 0.50 MΩ minimum**. Meeting the insulation threshold does not by itself establish compliance of the entire installation.
 
 ## 3. Insulation Resistance Testing Methods
 
@@ -56,19 +51,7 @@ Evaluating insulation resistance in electrical installations is essential to pre
 
 ### 3.1 Megohmmeter Testing
 
-A **megohmmeter** is a specialized tool used to measure insulation resistance by applying a high voltage to detect current leakage. The test involves several key steps:
-
-| Step                       | Description |
-|----------------------------|-------------|
-| **1. Circuit Preparation** | Ensure the installation is **powered off** to avoid accidents. Disconnect sensitive devices to prevent damage during testing. |
-| **2. Probe Connection**    | Connect the megohmmeter probes to the circuit: the **positive probe** to the phase and the **negative probe** to the earth or neutral, depending on the configuration. |
-| **3. Voltage Application** | The megohmmeter applies a test voltage, usually between **500V and 1000V**, to detect current leakage through the insulation. |
-| **4. Result Interpretation** | - A reading **above 0.5 MΩ** is considered acceptable for a new installation.  
-- Lower values require **immediate repairs** to ensure installation safety. |
-
-> **💡 Tip:** If you don't own a megohmmeter, consider renting one for occasional use. It allows you to conduct a precise test without the need for an expensive purchase.
-
----
+During the conformity inspection, the approved inspection body measures insulation resistance between each live part and earth with current-using equipment disconnected, in accordance with § 6.4.5.1. See Table 6.1 above for the test voltage and threshold.
 
 ## 3.2 The Human Body and Resistance
 
@@ -88,11 +71,7 @@ Electrical losses due to poor insulation can result from various factors, increa
 
 ### 4.1 Cable Aging
 
-Over time, the insulating sheaths surrounding cables can **deteriorate**, especially in environments exposed to temperature fluctuations, chemicals, or high humidity. Aging insulation is one of the primary causes of decreased insulation resistance.
-
-:::info
-**Practical Advice:** For older installations, consider replacing worn cables. Insulation checks are recommended every ten years for residential installations and every five years for industrial setups.
-:::
+If cable sheaths are damaged or protective devices trip repeatedly, have a qualified electrician investigate rather than waiting for the next periodic inspection.
 
 ### 4.2 Humidity and Environmental Conditions
 
@@ -117,24 +96,7 @@ Measuring insulation resistance is essential to detect potential current leakage
 
 ### 5.1 Using a Megohmmeter
 
-The **megohmmeter** is the standard tool for measuring insulation resistance in electrical installations. By applying a high voltage, often 500V for low-voltage installations, it helps detect current leakage that may indicate insulation problems.
-
-#### How to Use a Megohmmeter:
-
-| Step                | Description                                                                                     |
-|---------------------|-------------------------------------------------------------------------------------------------|
-| **1. Preparation**  | **Ensure the installation is powered off** to guarantee operator safety.                       |
-| **2. Connection**   | Connect the megohmmeter probes to both ends of the cable or circuit being tested.              |
-| **3. Execution**    | Apply the test voltage (500V or 1000V depending on the installation type) and take the reading. |
-| **4. Analysis**     | A resistance of **0.5 MΩ or higher** is compliant, while a value below **0.25 MΩ** for a circuit or **0.5 MΩ** for the overall installation indicates non-compliance. |
-
-> **💡 Tip:** If you do not own a megohmmeter, consider renting one for occasional testing. This allows you to ensure the safety of your installation without investing in an expensive device.
-
-:::warning
-**Example of Non-Compliant Result:** If a test shows a resistance of 0.2 MΩ, it indicates that the circuit is non-compliant and requires immediate intervention to avoid electrical hazards.
-:::
-
----
+On an ordinary 230 V domestic circuit tested under the conditions in Table 6.1, **0.30 MΩ at 500 V DC is below the 0.50 MΩ minimum**. Meeting the insulation threshold does not by itself establish compliance of the entire installation.
 
 ## 5.2 Example Images: Using a Megohmmeter
 
@@ -182,29 +144,11 @@ Low-quality connectors or unsuitable insulators can reduce the effectiveness of 
 
 ### 7.1 Compliance Requirements
 
-The **Belgian Electrical Regulations** specify minimum values for insulation resistance in electrical installations:
-- **Complete installation**: The resistance must be higher than **0.5 MΩ**.
-- **Per individual circuit**: The resistance must be higher than **0.25 MΩ**.
-
-A resistance below these thresholds is considered non-compliant and requires corrective actions to ensure safety and compliance.
-
-:::warning
-**Important:** Resistance below these values can lead to significant current leakage, increasing the risks of electric shocks and malfunctions. It is essential to identify and correct these weaknesses for a safe installation.
-:::
-
----
+Table 6.1 sets thresholds per circuit. The overall insulation level recorded in the domestic inspection report is a separate item (§ 6.4.6.4 and § 6.5.7.2).
 
 ### 7.2 Periodic Inspections
 
-The Belgian Electrical Regulations recommend regular insulation resistance tests, especially in environments exposed to humidity or temperature fluctuations, such as basements, kitchens, or bathrooms.
-
-- **Inspection Frequency**: Installations should be inspected every **five years**, but more frequent checks are advised in environments prone to humidity or extreme conditions.
-
-:::tip
-**Tip:** For high-humidity environments, consider annual testing to prevent premature insulation degradation and avoid costly repairs in the long term.
-:::
-
----
+For domestic installations, the standard interval for periodic visits after the conformity inspection is **25 years** (Book 1, § 6.5.2). Check the inspection report for the due date that applies to the installation. Investigating a fault is separate from the periodic inspection.
 
 :::info Example Image 📸
 An illustrative photo will be added here soon. Given the extent of the documentation, some sections may be awaiting visuals.
