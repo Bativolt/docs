@@ -15,13 +15,15 @@ De publicatiedatum van een koninklijk besluit is niet altijd de datum van inwerk
 
 - **28 oktober 2024 – besluit van 3 oktober 2024.** Gepubliceerd in 2024, van toepassing vanaf **1 maart 2025**. Boek 1 wijzigt onder meer de regels voor ruimten met een bad of douche (hoofdstuk 7.1) en de keuze en installatie van laagspanningscontactdozen. De drie boeken verduidelijken ook het begrip publiek toegankelijke ruimte, met gevolgen voor de documentatie van niet-huishoudelijke installaties. [Tekst van het besluit](https://etaamb.openjustice.be/fr/arrete-royal-du-03-octobre-2024_n2024009613.html) · [Versiehistoriek Boek 1 (FOD Economie)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=4).
 
+- **17 april 2025 – plug-and-playzonnepanelen en batterijen.** De aansluiting van gehomologeerde toestellen volgt de aansluitvoorschriften van Synergrid, te onderscheiden van het AREI. [Lees wat veranderde](/blog/solaire-plug-play-belgique-avril-2025).
+
 - **1 april 2026 – gelijkstroom (besluit van 6 oktober 2025).** Boek 1 werkt de TN-, TT- en IT-aardingsschema’s voor gelijkstroom en de bescherming tegen onrechtstreekse aanraking uit. Dat is onder meer relevant voor zonnepanelen en batterijen; niet elke installatie vereist hetzelfde schema. [FOD Economie](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
 
 - **1 oktober 2026 – bovengrondse lijnen (besluit van 20 juli 2026).** Boek 3 actualiseert onder meer de voorschriften voor bepaalde masten en veiligheidsvoorzieningen van hoogspanningslijnen en voor tijdelijke lijnen. De wijziging gaat niet over het huishoudelijk verdeelbord. [FOD Economie](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
 
 - **1 november 2026 – verzegeling van de hoofddifferentieel niet meer verplicht (besluit van 13 augustus 2026).** Delen 4 en 6 van Boek 1 schrappen de verzegelingsplicht voor die bescherming bij een gunstige keuring van een huishoudelijke installatie. De differentieelbeveiliging en de keuringen blijven vereist. [FOD Economie](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de) · [Lees het artikel](/blog/differentiel-origine-scellement-2026).
 
-- **1 december 2026 – woningverkoop met negatief verslag.** De FOD Economie behandelt geen nieuwe aanvragen tot verlenging meer in deze situatie. Aanvragen van vóór 1 december worden nog behandeld. De AREI-termijn blijft van toepassing. [Officiële nota](https://economie.fgov.be/sites/default/files/Files/Energy/Note-Nota%20E2-HTEIP-2026-001099.pdf#page=1).
+- **1 december 2026 – woningverkoop met negatief verslag.** De FOD Economie behandelt geen nieuwe aanvragen tot verlenging meer in deze situatie. Aanvragen van vóór 1 december worden nog behandeld. De AREI-termijn blijft van toepassing. [Officiële nota](https://economie.fgov.be/sites/default/files/Files/Energy/Note-Nota%20E2-HTEIP-2026-001099.pdf#page=1). [Vergelijk 12 en 18 maanden](/blog/achat-rapport-electrique-negatif-delai-2026).
 
 ## AREI in gewone taal: vier vragen om te starten
 

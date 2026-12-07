@@ -38,7 +38,7 @@ Dezelfde eenheid gebruiken maakt de twee metingen niet vergelijkbaar: ze beantwo
 
 **Ga niet uit van één termijn voor alle situaties.** Controleer waarom er is gekeurd, welke AREI-bepaling vermeld staat, op welke datum de termijn in jouw geval begint en welke termijn in het verslag staat. Is dat niet duidelijk, vraag het controleorganisme dat het verslag heeft opgesteld om de procedure te verduidelijken vóór je de werken plant.
 
-[Controle van huishoudelijke installaties: FOD Economie](https://economie.fgov.be/nl/themas/energie/energiebronnen/elektriciteit/veiligheid-en-controle-van/controle-van-huishoudelijke) · [Overzicht van de AREI-wijzigingen](/dernieres-mises-a-jour).
+[Controle van huishoudelijke installaties: FOD Economie](https://economie.fgov.be/nl/themas/energie/energiebronnen/elektriciteit/veiligheid-en-controle-van/controle-van-huishoudelijke) · [Overzicht van de AREI-wijzigingen](/dernieres-mises-a-jour). · [Keuring na aankoop: vergelijk de twee gevallen](/blog/achat-rapport-electrique-negatif-delai-2026)
 
 ## Wat als het eendraadschema of situatieschema ontbreekt?
 
