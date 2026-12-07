@@ -486,13 +486,13 @@
     "message": "Meer dan alleen documentatie, onze site is een educatieve bron die gebruikers helpt en begeleidt. Dankzij de nieuwste technologieën bieden we een vloeiende en betrouwbare navigatie-ervaring, zodat je je kunt concentreren op veiligheid en naleving."
   },
   "feature.miseEnRelation": {
-    "message": "Verbinden met Gecertificeerde Professionals"
+    "message": "Vind een erkend controleorganisme"
   },
   "feature.alt.miseEnRelation": {
-    "message": "Afbeelding van verbinding met gecertificeerde professionals"
+    "message": "Illustratie van een elektrische keuring"
   },
   "feature.description.miseEnRelation": {
-    "message": "Vind gemakkelijk gecertificeerde bureaus en gekwalificeerde elektriciens. docs.bativolt.com brengt je in contact met betrouwbare professionals om de veiligheid en naleving van je elektrische installaties te garanderen."
+    "message": "Raadpleeg de officiële lijst van erkende controleorganismen en controleer of ze erkend zijn voor uw type installatie en keuring."
   },
   "feature.interpretationNormes": {
     "message": "Interpretatie van AREI Normen en Overtredingen"
@@ -550,5 +550,26 @@
   },
   "search.invalidPostalCode": {
     "message": "De ingevoerde postcode wordt niet herkend. Controleer de ingevoerde postcode."
+  },
+  "home.hero.title": {
+    "message": "AREI-gids voor elektrische installaties in België"
+  },
+  "home.hero.subtitle": {
+    "message": "Begrijp het AREI met uitleg, voorbeelden en officiële bronnen over elektrische keuringen, schema’s, aarding en reglementswijzigingen."
+  },
+  "home.hero.guide": {
+    "message": "Lees de AREI-gids"
+  },
+  "home.hero.updates": {
+    "message": "Bekijk de wijzigingen sinds 2024"
+  },
+  "home.seo.title": {
+    "message": "AREI-gids België: elektrische installaties en keuringen"
+  },
+  "home.seo.description": {
+    "message": "Praktische gids over het Belgische AREI: elektrische keuringen, schema’s, aarding en wijzigingen sinds 2024. Met uitleg en officiële bronnen."
+  },
+  "home.features.label": {
+    "message": "Inhoud van de elektrische gids van Bativolt"
   }
 }

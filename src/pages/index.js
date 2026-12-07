@@ -1,14 +1,12 @@
 import React, { useEffect } from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
-import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 import HomepageFeatures from '@site/src/components/HomepageFeatures';
 import styles from './index.module.css';
 import Translate, { translate } from '@docusaurus/Translate';
 
 function HomepageHeader() {
-  const { siteConfig } = useDocusaurusContext();
 
   useEffect(() => {
     const script = document.createElement('script');
@@ -105,25 +103,14 @@ function HomepageHeader() {
       <div id="particles-js" style={{ position: 'absolute', top: 0, left: 0, width: '100%', height: '100%', zIndex: -1 }}></div>
       
       <div className="container" style={{ position: 'relative', zIndex: 1 }}>
-      <h1 className="hero__title">
-            <div>
-              <Translate>Bienvenue sur le Guide RGIE de Bativolt</Translate>
-              <br />
-              <Translate>Votre Référence en Conformité Électrique et Documentation des Installations en Belgique</Translate>
-              <br />
-              <Translate>Accédez à des Ressources pour Particuliers, Professionnels, et Électriciens Agréés</Translate>
-            </div>
-          </h1>
-          <p className="hero__subtitle">
-            <Translate>
-              Explorez notre Guide Complet du RGIE : Schémas Électriques, Conseils de Conformité, Assistance Gratuite pour la Sécurité et la Mise aux Normes des Installations, et Accès Direct aux Électriciens et Agences Agréées.
-            </Translate>
-          </p>
-        <div className={styles.buttons}>
-          <Link
-            className={clsx(styles.ctaButton)}
-            to="/docs/guide-rgie/introduction">
-            <Translate>Accéder au Guide RGIE</Translate>
+        <h1 className="hero__title"><Translate id="home.hero.title">Guide RGIE des installations électriques en Belgique</Translate></h1>
+        <p className="hero__subtitle"><Translate id="home.hero.subtitle">Comprenez le RGIE avec des explications, des exemples et les sources officielles : contrôles électriques, schémas, mise à la terre et changements du règlement.</Translate></p>
+        <div className={styles.buttons} style={{ gap: '0.75rem', flexWrap: 'wrap' }}>
+          <Link className={clsx(styles.ctaButton)} to="/docs/guide-rgie/introduction">
+            <Translate id="home.hero.guide">Lire le guide RGIE</Translate>
+          </Link>
+          <Link className="button button--secondary button--lg" to="/dernieres-mises-a-jour">
+            <Translate id="home.hero.updates">Voir les changements depuis 2024</Translate>
           </Link>
         </div>
       </div>
@@ -132,17 +119,10 @@ function HomepageHeader() {
 }
 
 export default function Home() {
-  const { siteConfig } = useDocusaurusContext();
   return (
     <Layout
-      title={translate({
-        message: "docs.bativolt.com - Guide RGIE et Documentation de Conformité Électrique en Belgique",
-        description: "Titre de la page d'accueil pour SEO",
-      })}
-      description={translate({
-        message: "Le guide RGIE et documentation gratuite pour la conformité électrique en Belgique. Ressources pratiques, articles RGIE, et mise en relation avec des professionnels agréés. Découvrez les normes de sécurité électrique facilement.",
-        description: "Description de la page d'accueil pour SEO",
-      })}
+      title={translate({ id: 'home.seo.title', message: "Guide RGIE en Belgique : installations et contrôles électriques" })}
+      description={translate({ id: 'home.seo.description', message: "Guide pratique du RGIE belge : contrôles, schémas électriques, mise à la terre et changements depuis 2024. Explications et références officielles." })}
     >
       <HomepageHeader />
       <main>

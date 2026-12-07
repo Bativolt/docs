@@ -486,13 +486,13 @@
     "message": "More than just documentation, our site is an educational resource aimed at educating and assisting users. We offer a smooth and reliable navigation experience, allowing you to focus on safety and compliance."
   },
   "feature.miseEnRelation": {
-    "message": "Connecting with Certified Professionals"
+    "message": "Find a recognised control body"
   },
   "feature.alt.miseEnRelation": {
-    "message": "Image showing connection with certified professionals"
+    "message": "Illustration of an electrical inspection"
   },
   "feature.description.miseEnRelation": {
-    "message": "Easily find certified agencies and verified electricians. docs.bativolt.com connects you with trusted professionals to ensure the safety and compliance of your electrical installations."
+    "message": "Check the official list of recognised bodies and confirm that the body is recognised for your type of installation and inspection."
   },
   "feature.interpretationNormes": {
     "message": "Interpretation of Belgian Regulations and Violations"
@@ -549,6 +549,27 @@
     "message": "📩 Contact us now at docs@bativolt.com to be added to our list and become one of the best certified electricians in the area. 🌟"
   },
   "search.invalidPostalCode": {
-      "message": "The postal code entered is not recognized. Please check the postal code you entered."
+    "message": "The postal code entered is not recognized. Please check the postal code you entered."
+  },
+  "home.hero.title": {
+    "message": "Guide to electrical installations and regulations in Belgium"
+  },
+  "home.hero.subtitle": {
+    "message": "Understand the Belgian Electrical Regulations (RGIE/AREI) with examples, plain-language explanations and official sources on inspections, diagrams, earthing and rule changes."
+  },
+  "home.hero.guide": {
+    "message": "Read the electrical regulations guide"
+  },
+  "home.hero.updates": {
+    "message": "See what changed since 2024"
+  },
+  "home.seo.title": {
+    "message": "Belgian electrical regulations: installation and inspection guide"
+  },
+  "home.seo.description": {
+    "message": "Practical guide to Belgium’s RGIE/AREI: electrical inspections, diagrams, earthing and changes since 2024. Clear explanations and official sources."
+  },
+  "home.features.label": {
+    "message": "Contents of the Bativolt electrical guide"
   }
 }

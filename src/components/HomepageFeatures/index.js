@@ -52,16 +52,16 @@ const FeatureList = [
   {
     title: translate({
       id: 'feature.miseEnRelation',
-      message: 'Mise en Relation avec des Professionnels Agréés',
+      message: "Trouver un organisme de contrôle agréé",
     }),
     Svg: require('@site/static/img/docs_bativolt_connecting_teams_re_hno7.svg').default,
     altText: translate({
       id: 'feature.alt.miseEnRelation',
-      message: 'Image représentant la mise en relation avec des professionnels agréés',
+      message: "Illustration d’un contrôle électrique",
     }),
     description: translate({
       id: 'feature.description.miseEnRelation',
-      message: 'Trouvez facilement des agences agréées et des électriciens vérifiés et qualifiés. docs.bativolt.com vous met en relation avec des professionnels de confiance pour assurer la sécurité et la conformité de vos installations électriques.',
+      message: "Consultez la liste officielle des organismes agréés et vérifiez que leur agrément couvre le type d’installation et de contrôle demandé.",
     }),
   },
   {
@@ -112,7 +112,7 @@ function Feature({ Svg, title, description, altText }) {
 
 export default function HomepageFeatures() {
   return (
-    <section className={styles.features} aria-label="Caractéristiques principales de docs.bativolt.com">
+    <section className={styles.features} aria-label={translate({id: 'home.features.label', message: "Contenu du guide électrique Bativolt"})}>
       <div className="container">
         <div className="row">
           {FeatureList.map((props, idx) => (
