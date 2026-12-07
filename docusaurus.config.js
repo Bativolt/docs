@@ -3,7 +3,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
-  title: 'Bativolt - Documentation RGIE en Belgique',
+  title: 'Bativolt Docs',
   tagline: 'La référence belge pour la conformité électrique, dédiée aux professionnels et particuliers.',
   favicon: 'img/favicon.ico',
 

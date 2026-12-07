@@ -254,13 +254,9 @@ Inspection reports must include:
 
 #### Subsection 6.4.6.2. Specific Provisions for Reports on New Electrical Installations
 
-For a new installation, the report must include:
+Before power is made available to a new installation, the person making that power available checks that a report confirms the installation’s conformity ([§ 6.4.6.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=214)). This does not create an owner-signature requirement for that report.
 
-- **Complete description**: Plans, schematics, and specifications of installed components.
-- **Compliance with standards**: All sections must adhere to the Belgian Electrical Regulations.
-- **Signatures**: Signed by both the owner and the inspector to attest authenticity.
-
-> **Important**: Signatures from all responsible parties reinforce the credibility and reliability of the report.
+For a compliant domestic installation after construction or a significant modification or extension, the person responsible for carrying out the work and the recognised control body sign and date the single-line diagrams and position plans ([§ 3.1.2.1(a)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73)).
 
 ---
 
@@ -282,13 +278,7 @@ The reports must demonstrate that additional precautions have been taken to mini
 
 #### Subsection 6.4.6.4. Content of Compliance Reports for Residential Installations
 
-For residential installations, the report should include:
-
-- **Protection system checks**: Verification of residual current devices, earth electrodes, and conductor continuity.
-- **Circuit compliance**: Assessment of cable conditions, connections, and appliances.
-- **Recommendations**: Suggestions for improvements and safety updates.
-
-> **Practical Advice**: Include a dedicated section for recommendations to facilitate future maintenance and upgrades.
+The report describes the installation and records the findings and result. If the result is favourable, the report confirms that the inspector endorsed the single-line diagrams and position plans and states the latest date for the next inspection ([§ 6.4.6.4(b.6)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=215)). See the subsection for the full list of required entries.
 
 ---
 
