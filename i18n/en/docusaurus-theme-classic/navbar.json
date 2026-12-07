@@ -1,4 +1,8 @@
 {
+  "item.label.Dossier illustré": {
+    "message": "Sample dossier",
+    "description": "Navbar item with label Dossier illustré"
+  },
   "title": {
     "message": "docs.bativolt",
     "description": "The title in the navbar"

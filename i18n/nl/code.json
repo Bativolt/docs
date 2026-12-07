@@ -1,4 +1,19 @@
 {
+  "home.board.explanation": {
+    "message": "C staat voor de kring. 1 is het volgnummer van het punt, niet de verdieping."
+  },
+  "home.board.ground": {
+    "message": "Stopcontact in de woonkamer · gelijkvloers"
+  },
+  "home.board.upstairs": {
+    "message": "Stopcontact in het bureau · verdieping"
+  },
+  "home.hero.dossier": {
+    "message": "Bekijk het voorbeelddossier"
+  },
+  "home.hero.kicker": {
+    "message": "Praktische AREI-gids · België"
+  },
   "docs.bativolt.com - Le Guide RGIE et la Référence en Documentation de Conformité Électrique en Belgique": {
     "message": "docs.bativolt.com - AREI-Gids en Documentatie voor Elektrische Keuringen in België"
   },
