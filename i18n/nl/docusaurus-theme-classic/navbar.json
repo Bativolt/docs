@@ -1,4 +1,8 @@
 {
+  "item.label.Actualités": {
+    "message": "Nieuws",
+    "description": "Navbar item with label Actualités"
+  },
   "item.label.Dossier illustré": {
     "message": "Voorbeelddossier",
     "description": "Navbar item with label Dossier illustré"

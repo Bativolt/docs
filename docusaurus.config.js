@@ -96,6 +96,7 @@ const config = {
       items: [
         { to: '/docs/guide-rgie/introduction', label: 'Guide R.G.I.E.', position: 'left' },
         { to: '/dossier-electrique-exemple', label: 'Dossier illustré', position: 'left' },
+        { to: '/blog', label: 'Actualités', position: 'left' },
         { to: '/docs/checklist/introduction', label: 'Checklist Conformité', position: 'left' },
         { to: '/docs/infractions/introduction', label: 'Infractions & Résolutions', position: 'left' },
         { to: '/electriciens-region', label: 'Trouver un Électricien', position: 'left' },
