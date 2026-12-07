@@ -12,23 +12,23 @@ Testing earth resistance is a crucial step in ensuring the safety of electrical 
 
 > **Example:** Here are two earth resistance test results using a **Fluke 1663 tester**:
 >
-> - **Non-Compliant**: 46.6 ohms (above the standard limit)
-> - **Compliant**: 23 ohms (below the 30-ohm threshold)
+> - **46.6 Ω**: check the applicable residual-current protection and circuit allocation. The reading alone does not establish non-compliance.
+> - **23 Ω**: below the 30 Ω threshold. The reading alone does not establish that the installation complies.
 
 ### Images: Earth Resistance Test Results
 > **Example:** Here are two earth resistance test results using a **Fluke 1663 tester**:
 >
-> - **Non-Compliant**: 46.6 ohms (above the standard limit)  
-![Non-Compliant Result - 46.6 ohms](/img/bativolt-resistance-terre-non-conforme.jpg)
+> - **46.6 Ω**: check the applicable residual-current protection and circuit allocation. The reading alone does not establish non-compliance.
+![Earth resistance reading: 46.6 Ω](/img/bativolt-resistance-terre-non-conforme.jpg)
 
-> - **Compliant**: 23 ohms (below the 30-ohm threshold)  
-![Compliant Result - 23 ohms](/img/bativolt-resistance-terre-conforme.jpg)
+> - **23 Ω**: below the 30 Ω threshold. The reading alone does not establish that the installation complies.
+![Earth resistance reading: 23 Ω](/img/bativolt-resistance-terre-conforme.jpg)
 
 ---
 
 ## 1. Why Test Earth Resistance?
 
-Earth resistance ensures that fault currents can safely dissipate into the ground. A value below 30 ohms is generally required to protect both users and equipment.
+Book 1 of the Belgian RGIE, [§ 4.2.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=96), requires the earth electrode resistance to be as low as possible and strictly below **100 Ω** for domestic installations and common areas of residential complexes. For domestic installations covered by [§ 4.2.4.3(b)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=113), a reading above **30 Ω** triggers additional requirements for residual-current protection and circuit allocation.
 
 :::info
 **Note:** Regular testing of earth resistance helps ensure that the grounding system functions properly and remains compliant with standards.
@@ -76,8 +76,10 @@ To support the community, you can contribute by sending your own relevant photos
 
 ### 3.3. Reading and Interpreting Results
 
-- **Compliant Result**: Below 30 ohms, indicating adequate resistance.
-- **Non-Compliant Result**: Above 30 ohms, indicating that improvements are needed to ensure safety.
+For the domestic installations and common areas covered above, subject to the provisions applicable to the installation:
+
+- **Up to and including 30 Ω**: the additional measures tied to this threshold are not triggered. Other requirements still apply.
+- **Above 30 Ω and below 100 Ω**: check the applicable additional measures. **100 Ω or higher**: the earth resistance limit is not met.
 
 :::caution
 **Warning:** If the results are non-compliant, additional ground rods may be required, or the contact with the soil may need improvement.

@@ -227,7 +227,7 @@ Les **mesures de résistance de dispersion des prises de terre** assurent la sé
 
 :::tip 💡 Importance des mesures de dispersion
 - **Technique de mesure** : Réaliser la mesure avec un ohmmètre de terre et des piquets de mesure autour de la prise.
-- **Normes de sécurité** : Une résistance typique acceptable est inférieure à 30 ohms dans les installations domestiques, mais peut varier selon les installations.
+- **Limite et seuil** : Le § 4.2.3.2 exige une résistance de dispersion aussi faible que possible et strictement inférieure à 100 Ω pour les installations domestiques et les parties communes des ensembles résidentiels. Au-dessus de 30 Ω, vérifier les mesures de protection supplémentaires applicables aux installations domestiques visées au § 4.2.4.3(b).
 - **Interprétation** : Des valeurs élevées indiquent un risque accru. Dans ce cas, renforcer la prise de terre avec des conducteurs supplémentaires peut être nécessaire.
 :::
 

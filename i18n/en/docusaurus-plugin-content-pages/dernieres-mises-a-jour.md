@@ -9,7 +9,26 @@ Welcome to the Bativolt documentation update page. We regularly update our conte
 
 ---
 
-## Update History
+## Belgian electrical regulation changes since 2024
+
+The date a royal decree was published is not necessarily the date it took effect. This is a selection of changes. For an existing installation, also check Book 1’s transitional provisions and the latest inspection report.
+
+- **28 October 2024 – decree of 3 October 2024.** Published in 2024 and applicable from **1 March 2025**. Book 1 revises, among other things, the rules for locations with a bath or shower (Chapter 7.1) and the selection and installation of low-voltage socket outlets. All three books clarify what counts as a place open to the public, with implications for the documentation of non-domestic installations. [Decree text](https://etaamb.openjustice.be/fr/arrete-royal-du-03-octobre-2024_n2024009613.html) · [Official Book 1 version history](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=4).
+
+- **1 April 2026 – direct current (decree of 6 October 2025).** Book 1 details TN, TT and IT earthing arrangements for DC and protection against indirect contact. This is relevant to installations including solar PV or batteries; the same arrangement is not mandatory for all systems. [FPS Economy explanation (FR)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
+
+- **1 October 2026 – overhead lines (decree of 20 July 2026).** Book 3 updates certain high-voltage overhead-line supports and safety devices, and introduces rules for temporary lines. It does not change the rules for domestic distribution boards. [FPS Economy explanation (FR)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
+
+- **1 November 2026 – sealing the main residual-current protection is no longer mandatory (decree of 13 August 2026).** Parts 4 and 6 of Book 1 remove the approved inspection body’s duty to seal the devices at the origin of a domestic installation after a successful inspection. Residual-current protection and inspection requirements remain. [FPS Economy explanation (FR)](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [Read the article](/blog/differentiel-origine-scellement-2026).
+
+- **1 December 2026 – home sale with a negative inspection report.** This is an administrative change: FPS Economy no longer handles new extension requests in this context. It still processes requests filed before 1 December. The regulatory deadline remains applicable. [Official note (FR/NL)](https://economie.fgov.be/sites/default/files/Files/Energy/Note-Nota%20E2-HTEIP-2026-001099.pdf#page=1).
+
+## Documentation updates
+
+### 7 December 2026
+
+Clarified earth resistance thresholds, domestic inspection intervals and the minimum insulation resistance for ordinary circuits. These are corrections to the guide, not new regulations. [Earth resistance](/docs/infractions/resistance-terre-non-conforme).
+
 
 ### November 5, 2024
 

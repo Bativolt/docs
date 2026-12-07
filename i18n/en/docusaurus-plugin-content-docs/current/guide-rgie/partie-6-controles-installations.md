@@ -226,7 +226,7 @@ Measurement inspections involve collecting precise data to evaluate the safety o
 
 :::tip 💡 Importance of Earth Electrode Measurements
 - **Measurement technique**: Use an earth resistance meter and test stakes placed around the electrode.
-- **Safety standards**: An acceptable resistance value is typically below 30 ohms for residential installations but may vary for different types of installations.
+- **Limit and threshold**: § 4.2.3.2 requires the earth electrode resistance to be as low as possible and strictly below 100 Ω for domestic installations and common areas of residential complexes. Above 30 Ω, check the additional protection measures applicable to domestic installations covered by § 4.2.4.3(b).
 - **Interpretation**: High resistance values indicate an increased risk. In such cases, enhancing the earth electrode with additional conductors may be necessary.
 :::
 

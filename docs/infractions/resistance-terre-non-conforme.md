@@ -13,22 +13,22 @@ Tester la résistance de terre est une étape essentielle pour garantir la sécu
 
 > **Exemple :** Voici deux résultats de test de résistance de terre avec un **testeur Fluke 1663** :
 >
-> - **Non Conforme** : 46,6 ohms (au-dessus de la norme)
-> - **Conforme** : 23 ohms (en dessous de la limite de 30 ohms)
+> - **46,6 Ω** : vérifier les protections différentielles et la répartition des circuits applicables ; cette mesure seule ne conclut pas à une non-conformité.
+> - **23 Ω** : sous le seuil de 30 Ω ; cette mesure seule ne confirme pas la conformité de l’installation.
 
 ### Images : Résultats de test de résistance de terre
 > **Exemple :** Voici deux résultats de test de résistance de terre avec un **testeur Fluke 1663** :
 >
-> - **Non Conforme** : 46,6 ohms (au-dessus de la norme)
-![Résultat Non Conforme - 46,6 ohms](../../static/img/bativolt-resistance-terre-non-conforme.jpg)
+> - **46,6 Ω** : vérifier les protections différentielles et la répartition des circuits applicables ; cette mesure seule ne conclut pas à une non-conformité.
+![Mesure de résistance de terre : 46,6 Ω](../../static/img/bativolt-resistance-terre-non-conforme.jpg)
 
-> - **Conforme** : 23 ohms (en dessous de la limite de 30 ohms)
-![Résultat Conforme - 23 ohms](../../static/img/bativolt-resistance-terre-conforme.jpg)
+> - **23 Ω** : sous le seuil de 30 Ω ; cette mesure seule ne confirme pas la conformité de l’installation.
+![Mesure de résistance de terre : 23 Ω](../../static/img/bativolt-resistance-terre-conforme.jpg)
 
 
 ## 1. Pourquoi Tester la Résistance de Terre ?
 
-La résistance de terre garantit que les courants de défauts peuvent être évacués vers le sol en toute sécurité. Une valeur inférieure à 30 ohms est généralement exigée pour protéger les utilisateurs et l'équipement. 
+Le [§ 4.2.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=96) du Livre 1 du RGIE exige que la résistance de dispersion de la prise de terre soit aussi faible que possible et strictement inférieure à **100 Ω** dans les installations domestiques et les parties communes des ensembles résidentiels. Pour les installations domestiques visées au [§ 4.2.4.3(b)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=113), une valeur supérieure à **30 Ω** déclenche des exigences supplémentaires de protection différentielle et de répartition des circuits.
 
 :::info
 **Note :** Tester régulièrement la résistance de terre permet de s'assurer que le système de mise à la terre fonctionne correctement et qu'il reste conforme aux normes.
@@ -73,8 +73,10 @@ Si vous souhaitez aider la communauté, vous pouvez contribuer avec une photo pe
 
 ### 3.3. Lecture et Interprétation des Résultats
 
-- **Résultat Conforme** : En dessous de 30 ohms, la résistance est adéquate.
-- **Résultat Non Conforme** : Au-dessus de 30 ohms, des améliorations sont nécessaires pour garantir la sécurité.
+Pour les installations domestiques et les parties communes visées ci-dessus, sous réserve des dispositions applicables à l’installation :
+
+- **Jusqu’à 30 Ω inclus** : les mesures supplémentaires liées à ce seuil ne sont pas déclenchées. Les autres exigences restent applicables.
+- **Au-dessus de 30 Ω et en dessous de 100 Ω** : vérifier les mesures supplémentaires applicables. **À partir de 100 Ω** : la limite de résistance de dispersion n’est pas respectée.
 
 :::caution
 **Attention :** Si les résultats sont non conformes, il peut être nécessaire d’ajouter des piquets ou d'améliorer le contact avec le sol.

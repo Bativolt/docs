@@ -12,21 +12,21 @@ Het testen van de aardingsweerstand is essentieel voor de veiligheid van elektri
 
 > **Voorbeeld:** Twee testresultaten van aardingsweerstand met een **Fluke 1663 tester**:
 >
-> - **Niet-conform:** 46,6 ohm (boven de norm)
-> - **Conform:** 23 ohm (onder de limiet van 30 ohm)
+> - **46,6 Ω**: controleer de toepasselijke differentieelbeveiliging en de verdeling van de stroombanen. Deze meting alleen bewijst geen non-conformiteit.
+> - **23 Ω**: onder de drempel van 30 Ω. Deze meting alleen bevestigt niet dat de installatie conform is.
 
 ### Afbeeldingen: Testresultaten van aardingsweerstand
 > **Voorbeeld:** Twee testresultaten van aardingsweerstand met een **Fluke 1663 tester**:
 >
-> - **Niet-conform:** 46,6 ohm (boven de norm)
-![Niet-conform Resultaat - 46,6 ohm](/img/bativolt-resistance-terre-non-conforme.jpg)
+> - **46,6 Ω**: controleer de toepasselijke differentieelbeveiliging en de verdeling van de stroombanen. Deze meting alleen bewijst geen non-conformiteit.
+![Meting aardingsweerstand: 46,6 Ω](/img/bativolt-resistance-terre-non-conforme.jpg)
 
-> - **Conform:** 23 ohm (onder de limiet van 30 ohm)
-![Conform Resultaat - 23 ohm](/img/bativolt-resistance-terre-conforme.jpg)
+> - **23 Ω**: onder de drempel van 30 Ω. Deze meting alleen bevestigt niet dat de installatie conform is.
+![Meting aardingsweerstand: 23 Ω](/img/bativolt-resistance-terre-conforme.jpg)
 
 ## 1. Waarom de Aardingsweerstand Testen?
 
-De aardingsweerstand zorgt ervoor dat foutstromen veilig naar de aarde worden geleid. Een waarde onder de 30 ohm is doorgaans vereist om gebruikers en apparatuur te beschermen.
+Boek 1 van het AREI vereist in [§ 4.2.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=96) dat de spreidingsweerstand van de aardverbinding zo laag mogelijk en strikt lager dan **100 Ω** is voor huishoudelijke installaties en gemeenschappelijke delen van residentiële gehelen. Voor huishoudelijke installaties waarop [§ 4.2.4.3(b)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=113) van toepassing is, gelden boven **30 Ω** bijkomende eisen voor de differentieelbeveiliging en de verdeling van de stroombanen.
 
 :::info
 **Opmerking:** Regelmatig testen van de aardingsweerstand zorgt ervoor dat het aardingssysteem goed functioneert en conform de normen blijft.
@@ -69,8 +69,10 @@ Wil je bijdragen aan de gemeenschap? Stuur je eigen foto naar [docs@bativolt.com
 
 ### 3.3. Resultaten Lezen en Interpreteren
 
-- **Conform Resultaat**: Onder de 30 ohm, wat aangeeft dat de weerstand voldoende is.
-- **Niet-conform Resultaat**: Boven de 30 ohm, wat betekent dat verbeteringen nodig zijn voor de veiligheid.
+Voor de hierboven bedoelde huishoudelijke installaties en gemeenschappelijke delen, rekening houdend met de bepalingen die op de installatie van toepassing zijn:
+
+- **Tot en met 30 Ω**: de bijkomende maatregelen die aan deze drempel gekoppeld zijn, zijn niet vereist. De overige eisen blijven gelden.
+- **Boven 30 Ω en onder 100 Ω**: controleer de toepasselijke bijkomende maatregelen. **Vanaf 100 Ω**: de grens voor de spreidingsweerstand wordt niet gerespecteerd.
 
 :::caution
 **Let op:** Bij niet-conforme resultaten kan het nodig zijn extra aardingspalen toe te voegen of het contact met de grond te verbeteren.
