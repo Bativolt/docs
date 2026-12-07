@@ -123,7 +123,7 @@ Equipotentiaalverbindingen zijn essentieel voor elektrische veiligheid en moeten
 
 ---
 
-**Disclaimer :**  
+**Juridische toelichting:**  
 De inhoud van deze site, docs.bativolt.com, wordt aangeboden door Bativolt, een erkend elektrotechnisch bedrijf. De informatie is bedoeld voor educatief gebruik en is gebaseerd op onze interpretatie en ervaring met het Algemeen Reglement op de Elektrische Installaties (AREI). Bativolt kan niet verantwoordelijk worden gesteld voor misbruik of onjuiste interpretatie van het AREI of onze documentatie.
 
 **Copyright © {new Date().getFullYear()} Bativolt. Alle rechten voorbehouden.**  

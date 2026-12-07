@@ -255,13 +255,9 @@ Les rapports de contrôle doivent inclure :
 
 #### Sous-section 6.4.6.2. Dispositions spécifiques concernant les rapports d’une nouvelle installation électrique
 
-Pour une nouvelle installation, le rapport doit inclure :
+Avant de mettre la puissance à disposition d’une nouvelle installation, la personne qui met cette puissance à disposition vérifie qu’un rapport confirme la conformité de l’installation ([§ 6.4.6.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=214)). Cette vérification ne signifie pas que le propriétaire doit signer ce rapport.
 
-- **Description complète** : Plans, schémas et caractéristiques des composants installés.
-- **Conformité aux normes** : Toutes les sections doivent respecter le RGIE.
-- **Signatures** : Attestation signée par le propriétaire et l'inspecteur.
-
-> **Attention** : Les signatures de toutes les parties responsables renforcent l'authenticité et la fiabilité du rapport.
+Pour une installation domestique déclarée conforme après réalisation, modification importante ou extension importante, le responsable de l’exécution des travaux et l’organisme agréé signent et datent les schémas unifilaires et les plans de position ([§ 3.1.2.1 a)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73)).
 
 ---
 
@@ -283,13 +279,7 @@ Les rapports doivent démontrer que des précautions supplémentaires ont été 
 
 #### Sous-section 6.4.6.4. Contenu du rapport de contrôle de conformité concernant les installations domestiques
 
-Pour les installations domestiques, le rapport doit inclure :
-
-- **Vérification des systèmes de protection** : Différentiels, prises de terre, continuité des conducteurs.
-- **Conformité des circuits** : État des câbles, connexions et appareils.
-- **Recommandations** : Conseils d’amélioration et mises à jour de sécurité.
-
-> **Conseil pratique** : Ajouter une section spécifique aux recommandations pour faciliter les futures maintenances et mises à jour.
+Le rapport de contrôle décrit l’installation et consigne les constatations et le résultat du contrôle. Si le contrôle est favorable, le rapport atteste notamment le visa des schémas unifilaires et des plans de position par l’agent-visiteur et indique la date limite de la prochaine visite ([§ 6.4.6.4 b.6](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=215)). Pour la liste complète des mentions, consultez cette sous-section.
 
 ---
 

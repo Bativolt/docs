@@ -252,13 +252,9 @@ De controlerapporten moeten het volgende bevatten:
 
 #### Subsectie 6.4.6.2. Specifieke vereisten voor rapporten van nieuwe elektrische installaties
 
-Voor een nieuwe installatie moet het rapport bevatten:
+Voor de terbeschikkingstelling van het vermogen van een nieuwe installatie gaat degene die dat vermogen ter beschikking stelt na of een verslag de gelijkvormigheid bevestigt ([§ 6.4.6.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=214)). Dit betekent niet dat de eigenaar het verslag moet ondertekenen.
 
-- **Volledige beschrijving**: Plannen, schema's en kenmerken van de geïnstalleerde componenten.
-- **Normconformiteit**: Alle onderdelen moeten voldoen aan de AREI-voorschriften.
-- **Handtekeningen**: Ondertekende verklaring door de eigenaar en de inspecteur.
-
-> **Belangrijk**: De handtekeningen van alle verantwoordelijke partijen verhogen de authenticiteit en betrouwbaarheid van het rapport.
+Bij een huishoudelijke installatie die na aanleg, belangrijke wijziging of belangrijke uitbreiding gelijkvormig wordt bevonden, ondertekenen en dateren de verantwoordelijke voor de uitvoering van de werken en het erkende organisme de eendraadschema’s en de situatieschema’s ([§ 3.1.2.1 a)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73)).
 
 ---
 
@@ -280,13 +276,7 @@ De rapporten moeten aantonen dat er extra voorzorgsmaatregelen zijn genomen om d
 
 #### Subsectie 6.4.6.4. Inhoud van het conformiteitsrapport voor huishoudelijke installaties
 
-Voor huishoudelijke installaties moet het rapport bevatten:
-
-- **Controle van beveiligingssystemen**: Differentieelschakelaars, aardingssystemen, continuïteit van de geleiders.
-- **Conformiteit van de circuits**: Staat van de kabels, aansluitingen en apparaten.
-- **Aanbevelingen**: Adviezen voor verbeteringen en veiligheidsupdates.
-
-> **Praktische tip**: Voeg een specifieke aanbevelingssectie toe om toekomstige onderhouds- en updatebehoeften te vergemakkelijken.
+Het controleverslag beschrijft de installatie en vermeldt de vaststellingen en het resultaat. Bij een gunstige controle bevestigt het verslag onder meer dat de inspecteur de eendraadschema’s en situatieschema’s heeft geviseerd. Het vermeldt ook de uiterste datum van het volgende controlebezoek ([§ 6.4.6.4 b.6](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=215)). Zie die onderafdeling voor alle verplichte vermeldingen.
 
 ---
 
@@ -539,7 +529,7 @@ Door deze best practices te volgen, waarborgt u een **hoog niveau van veiligheid
 
 ---
 
-**Disclaimer :**  
+**Juridische toelichting:**  
 De inhoud van deze site, docs.bativolt.com, wordt aangeboden door Bativolt, een erkend elektrotechnisch bedrijf. De informatie is bedoeld voor educatief gebruik en is gebaseerd op onze interpretatie en ervaring met het Algemeen Reglement op de Elektrische Installaties (AREI). Bativolt kan niet verantwoordelijk worden gesteld voor misbruik of onjuiste interpretatie van het AREI of onze documentatie.
 
 **Copyright © {new Date().getFullYear()} Bativolt. Alle rechten voorbehouden.**  
