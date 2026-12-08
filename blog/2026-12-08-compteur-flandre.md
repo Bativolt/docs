@@ -27,4 +27,6 @@ Des panneaux produisent 3 400 kWh et le logement en utilise directement 1 200. I
 
 Pour relire une facture de transition, repérez la date réelle d’échange et les index, puis distinguez fourniture, injection et distribution. Gardez aussi le rapport de mise en service et les plans de l’installation dans le [dossier électrique illustré](/dossier-electrique-exemple). Pour un autre exemple de règle régionale, voyez les [horaires bihoraires wallons](/blog/heures-creuses-wallonie-janvier-2026).
 
+En Wallonie, un compteur communicant ne supprime pas à lui seul un régime de compensation encore applicable. Comparez les deux dossiers dans [notre rétrospective sur la compensation photovoltaïque wallonne](/blog/compensation-photovoltaique-wallonie-2024).
+
 **Sources officielles :** [Vlaanderen, calendrier du compteur numérique](https://www.vlaanderen.be/bouwen-wonen-en-energie/elektriciteit-en-aardgas/digitale-meter) · [Vlaamse Nutsregulator, tarif prosommateur](https://www.vlaamsenutsregulator.be/elektriciteit-en-aardgas/nettarieven/prosumententarief) · [Vlaanderen, contrat d’injection](https://www.vlaanderen.be/bouwen-wonen-en-energie/elektriciteit-en-aardgas/energieleveranciers-en-energiecontracten/terugleveringscontract-voor-elektriciteit-die-u-zelf-produceert-en-op-het-distributienet-injecteert).
