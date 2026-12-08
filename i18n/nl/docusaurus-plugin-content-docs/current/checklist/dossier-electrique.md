@@ -37,4 +37,6 @@ De regels voor een huishoudelijk dossier volstaan niet. Bekijk de Codex over het
 
 [AREI-gids: schema’s, plannen en documenten](/docs/guide-rgie/partie-2-termes-definitions#hoofdstuk-212-schemas-plannen-en-documenten-van-elektrische-installaties).
 
+**Gebouw in mede-eigendom:** [Keuring van de gemeenschappelijke delen: documenten en termijnen](/docs/checklist/controle-parties-communes).
+
 **Officiële bronnen:** [Boek 1 van het AREI: §§3.1.2 en 9.1.2](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de) · [FOD Werkgelegenheid: elektrische installaties op arbeidsplaatsen](https://werk.belgie.be/nl/themas/welzijn-op-het-werk/arbeidsplaatsen/elektrische-installaties-en-arei).

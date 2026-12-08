@@ -155,11 +155,9 @@ These measures ensure that organisms remain accountable and strictly adhere to t
 
 ### Section 6.3.10. Electrical Installations in Public Services
 
-**Public service installations** require specific inspections due to their impact on the general public. The requirements for these installations include:
+Section 6.3.10 determines **who may inspect certain electrical installations of public services**. It does not impose a separate inspection schedule on every building open to the public. Federal authorities can use the federal inspection service responsible for the Buildings Agency. Regional authorities may also use their own inspection services. The Ministry of Defence and Belgian Railways may have the specified installations checked by their own services.
 
-- **More Frequent Inspections**: Due to intensive usage, public installations are subject to increased monitoring.
-- **Enhanced Safety Standards**: Safety standards are often stricter for these installations to protect users.
-- **Follow-Up After Modifications**: Any modification must be followed by an inspection to ensure continued optimal safety.
+[Official Book 1 text (French), §6.3.10](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=212).
 
 ---
 
@@ -371,15 +369,22 @@ Inspection visits include **administrative, visual, testing, and measurement che
 
 ### Section 6.5.2. Frequency of Inspection Visits
 
-The frequency of inspection visits depends on the type of installation:
+After the conformity inspection, section 6.5.2 sets **minimum inspection frequencies** for Book 1 (low and extra-low voltage). These are not correction deadlines following a negative report and do not postpone a check required before commissioning.
 
-| Type of Installation                | Recommended Frequency         |
-|-------------------------------------|-------------------------------|
-| Residential Installations           | Every 5 years                 |
-| Industrial Installations            | Annually                      |
-| High-Risk Zones (e.g., Hospitals)   | Every 3 years                 |
+| Installation under Book 1 | Minimum frequency |
+| --- | --- |
+| Domestic under the ordinary rules | Every 25 years |
+| Transportable, mobile or temporary as defined in Book 1 | Annual |
+| In an explosive hazardous area as defined in Chapter 7.102 | Annual |
+| Other electrical installations under Book 1 | Every 5 years |
 
-> **Important Note**: Adhere to the recommended frequency to ensure continuous protection of the installations.
+Read the deadline and scope on the latest report. A transitional provision, a follow-up visit to verify corrections or another applicable requirement can affect what is due in a particular case.
+
+#### Common portions of residential complexes: inspection interval {#periodicite-communs-residentiels}
+
+The usual interval for common areas classified as non-domestic is five years. A deadline set before 1 June 2023 may remain in place under Article 54 of the Royal Decree of 5 March 2023. Check the report for the actual scope, open violations and any subsequent major alterations: [common-area inspection checklist](/docs/checklist/controle-parties-communes).
+
+**Official sources:** [Book 1 section 6.5.2 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=217) · [Royal Decree of 5 March 2023, Articles 1 and 54 (French)](https://www.ejustice.just.fgov.be/eli/arrete/2023/03/05/2023041114/justel).
 
 ---
 
@@ -496,15 +501,11 @@ For residential installations, the provisions include:
 
 #### Subsection 6.5.8.2. Existing Parts of Non-Residential Installations Built After June 1, 2020
 
-For non-residential installations, the requirements include:
+##### Common-area dossier {#dossier-communs-residentiels}
 
-1. **Adherence to Current Standards** 📏: Any new part added after 2020 must conform to the latest regulations.
-2. **Specific Exemptions** 🛠️: Original configurations may be maintained if they still meet essential safety standards.
-3. **Update Reports** 📝: In the event of significant modifications, reports must be provided to confirm overall compliance.
+For **common areas in residential complexes** falling within this subsection, point 1 allows the dossier to be limited to the contents required for a domestic installation (section 9.1.2). This does not reclassify the installation as domestic or change its inspection interval. Other exceptions in the subsection cover specific features and have their own conditions, including date conditions.
 
-> :::info **Required Updates** 🕒
-> Existing installations require an update report for major modifications to ensure continued safety.
-> :::
+[Official Book 1 text (French), §6.5.8.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=221).
 
 ---
 

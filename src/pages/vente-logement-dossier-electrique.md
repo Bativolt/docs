@@ -32,4 +32,6 @@ Regardez la **référence de la visite** avant de compter les mois. Dans les sit
 
 [Contenu du dossier dans le Guide RGIE](/docs/guide-rgie/partie-9-prescriptions-personnes#transmettre-dossier-vente) · [Lire un rapport](/docs/checklist/rapport-conformite) · [Exemple illustré](/dossier-electrique-exemple) · [Organismes agréés](/agences-agreees).
 
+**Immeuble en copropriété :** [Contrôle des parties communes : échéances et pièces à préparer](/docs/checklist/controle-parties-communes).
+
 **Sources officielles :** [Livre 1 du RGIE, §8.4.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=294) · [§9.1.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=301) · [SPF Économie, note octobre 2026, p. 3](https://economie.fgov.be/sites/default/files/Files/Energy/Note-Nota%20E2-HTEIP-2026-001099.pdf#page=3).

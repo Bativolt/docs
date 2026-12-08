@@ -154,11 +154,9 @@ Deze maatregelen zorgen ervoor dat instanties verantwoordelijk blijven en hun ve
 
 ### Sectie 6.3.10. Elektrische installaties van openbare diensten
 
-De **installaties van openbare diensten** vereisen specifieke inspecties vanwege hun impact op het publiek. De eisen voor deze installaties omvatten:
+Afdeling 6.3.10 bepaalt **wie bepaalde elektrische installaties van openbare diensten kan keuren**. Ze legt niet op zich een andere keuringsfrequentie op voor elk publiek toegankelijk gebouw. Federale overheden kunnen de voor de Regie der Gebouwen bevoegde federale controledienst inschakelen; gewestelijke overheden kunnen ook eigen controlediensten inzetten. Defensie en de Belgische spoorwegen kunnen voor de bedoelde installaties eveneens hun eigen dienst inschakelen.
 
-- **Frequentere inspecties**: Door hun intensieve gebruik zijn openbare installaties onderworpen aan strengere controles.
-- **Verhoogde veiligheidsnormen**: De veiligheidsnormen zijn vaak strenger voor deze installaties om de gebruikers te beschermen.
-- **Opvolging bij wijzigingen**: Elke wijziging moet worden gevolgd door een inspectie om de optimale veiligheid te garanderen.
+[Officiële tekst, Boek 1 (Frans), §6.3.10](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=212).
 
 ---
 
@@ -362,15 +360,22 @@ De controlebezoeken omvatten **administratieve, visuele, test- en meetcontroles*
 
 ### Sectie 6.5.2. Frequentie van controlebezoeken
 
-De frequentie van de bezoeken hangt af van het type installatie:
+Na de gelijkvormigheidscontrole legt afdeling 6.5.2 voor Boek 1 (lage en zeer lage spanning) **minimale bezoekfrequenties** vast. Dat is geen hersteltermijn na een negatief verslag en geen uitstel van een controle vóór ingebruikname.
 
-| Type installatie                  | Aanbevolen frequentie            |
-|-----------------------------------|----------------------------------|
-| Huishoudelijke installaties       | Om de 5 jaar                     |
-| Industriële installaties          | Jaarlijks                        |
-| Installaties in risicogebieden (bv. ziekenhuizen) | Om de 3 jaar                     |
+| Installatie onder Boek 1 | Minimale periodiciteit |
+| --- | --- |
+| Huishoudelijk volgens de gewone regeling | 25 jaar |
+| Verplaatsbaar, mobiel of tijdelijk in de zin van Boek 1 | Jaarlijks |
+| Explosiegevaarlijke zone in de zin van hoofdstuk 7.102 | Jaarlijks |
+| Andere elektrische installatie onder Boek 1 | 5 jaar |
 
-> **Belangrijke opmerking**: Houd de aanbevolen frequentie aan om continue bescherming van de installaties te garanderen.
+Controleer de vervaldatum en de reikwijdte in het laatste verslag. Een overgangsbepaling, een herkeuring van inbreuken of een andere toepasselijke regel kan bepalen wat er in het concrete geval nodig is.
+
+#### Gemeenschappelijke delen van een residentieel geheel: periodiciteit {#periodicite-communs-residentiels}
+
+De normale periodiciteit van gemeenschappelijke delen die als niet-huishoudelijk worden beschouwd is vijf jaar. Een termijn die vóór 1 juni 2023 is vastgesteld, kan behouden blijven onder artikel 54 van het koninklijk besluit van 5 maart 2023. Lees het verslag met aandacht voor inbreuken, de reikwijdte en latere belangrijke wijzigingen: [checklist gemeenschappelijke delen](/docs/checklist/controle-parties-communes).
+
+**Officiële bronnen:** [Boek 1, afdeling 6.5.2 (Frans)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=217) · [Koninklijk besluit 5 maart 2023, art. 1 en 54](https://www.ejustice.just.fgov.be/eli/arrete/2023/03/05/2023041114/justel).
 
 ---
 
@@ -488,17 +493,14 @@ Voor huishoudelijke installaties omvatten de bepalingen:
 
 #### Subsectie 6.5.8.2. Bestaande delen van niet-huishoudelijke installaties gerealiseerd vanaf 1 juni 2020
 
-Voor niet-huishoudelijke installaties gelden de volgende eisen:
+##### Dossier van de gemeenschappelijke delen {#dossier-communs-residentiels}
 
-1. **Naleving van huidige normen** 📏: Alle nieuw toegevoegde onderdelen na 2020 moeten voldoen aan de nieuwe regelgeving.
-2. **Specifieke vrijstellingen** 🛠️: Originele configuraties kunnen behouden blijven indien zij nog voldoen aan de essentiële normen.
-3. **Actualisatierapporten** 📝: Bij grote wijzigingen moeten rapporten worden verstrekt om de algehele conformiteit aan te tonen.
+Punt 1 laat voor de **gemeenschappelijke delen van een residentieel geheel** die onder deze onderafdeling vallen toe dat de inhoud van het dossier beperkt blijft tot wat voor een huishoudelijke installatie wordt gevraagd (afdeling 9.1.2). Daardoor wordt de installatie niet huishoudelijk en verandert de keuringsfrequentie niet. Andere afwijkingen gelden voor specifieke onderdelen, elk met eigen voorwaarden, onder meer voor de uitvoeringsdatum.
 
-> :::info **Vereiste updates** 🕒
-> Bestaande installaties vereisen een actualisatierapport bij grote wijzigingen om doorlopende veiligheid te waarborgen.
-> :::
+[Officiële tekst, Boek 1 (Frans), §6.5.8.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=221).
 
 ---
+
 ## Conclusie van Deel 6 - Controle van Installaties
 
 Deel 6 van het AREI richt zich op de controle van elektrische installaties, een cruciale stap om de veiligheid, conformiteit en betrouwbaarheid van elektrische systemen te waarborgen. Regelmatige inspecties, uitgevoerd door erkende en gekwalificeerde instanties, maken het mogelijk om afwijkingen op te sporen, de staat van de installaties te documenteren en een strikt toezicht te houden om risico’s te voorkomen.

@@ -32,4 +32,6 @@ Zoek eerst de **referentie van de keuring** en tel dan pas de maanden. In de sit
 
 [Dossier in de AREI-gids](/docs/guide-rgie/partie-9-prescriptions-personnes#transmettre-dossier-vente) · [Een verslag lezen](/docs/checklist/rapport-conformite) · [Voorbeelddossier](/dossier-electrique-exemple) · [Erkende controleorganismen](/agences-agreees).
 
+**Gebouw in mede-eigendom:** [Keuring van de gemeenschappelijke delen: documenten en termijnen](/docs/checklist/controle-parties-communes).
+
 **Officiële bronnen :** [Boek 1 en verplichtingen bij verkoop: FOD Economie](https://economie.fgov.be/nl/themas/energie/bronnen-en-dragers-van-energie/elektriciteit/veiligheid-en-controle-van/boek-1-van-het-algemeen) · [Boek 1, afdeling 9.1.2 (Frans)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=301) · [FOD Economie, nota oktober 2026, p. 3](https://economie.fgov.be/sites/default/files/Files/Energy/Note-Nota%20E2-HTEIP-2026-001099.pdf#page=3).
