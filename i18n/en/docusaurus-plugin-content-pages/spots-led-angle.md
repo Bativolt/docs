@@ -31,6 +31,8 @@ That diameter is not a circle of light with sharp edges. In the CIE’s photomet
 The geometry does not give real lux levels, recommended spacing or regulatory compliance. For wet locations, workplaces or emergency lighting, check the requirements for that location and use.
 :::
 
+After installation, [measure the light reaching the work surface](/mesurer-eclairement-lux). For consistent white light across a row of spots, also check [CCT, Duv and chromaticity tolerance](/temperature-couleur-cct).
+
 [Lumens, lux and watts](/lumens-lux-watts) · [Emergency lighting](/docs/checklist/luminaires-de-secours) · [Electrical library](/bibliotheque-electricite).
 
 [CIE, definition of beam angle](https://cie.co.at/eilvterm/17-27-077).

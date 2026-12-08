@@ -38,4 +38,6 @@ Do not simply divide the lumens printed on the box by the room area. Losses, lig
 
 Assess [emergency lighting](/docs/checklist/luminaires-de-secours) separately from ordinary lighting: identify the building’s safety objectives and requirements. To practise electrical units, see [the Ohm’s law example](/blog/loi-ohm-exemple).
 
+To check an estimate, follow the [step-by-step lux meter method](/mesurer-eclairement-lux). If you are comparing warm and cool white, see [how kelvin, tint and colour rendering differ](/temperature-couleur-cct).
+
 **Sources:** CIE, [luminous flux](https://cie.co.at/eilvterm/17-21-039) and [illuminance](https://cie.co.at/eilvterm/17-21-060); European Commission, [light source energy label](https://energy-efficient-products.ec.europa.eu/product-list/light-sources_en).

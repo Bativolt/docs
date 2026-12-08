@@ -38,4 +38,6 @@ Deel het aantal lumen op de verpakking niet zomaar door de oppervlakte van de ka
 
 [Noodverlichting](/docs/checklist/luminaires-de-secours) heeft een andere functie dan comfortverlichting. Kijk naar de doelstellingen en eisen van het gebouw. Elektrische eenheden oefenen kan met [de wet van Ohm](/blog/loi-ohm-exemple).
 
+Wil je de schatting controleren? Volg [de meetmethode met een luxmeter](/mesurer-eclairement-lux). Gaat je vraag over warm of koel wit? Lees dan [hoe kelvin, tint en kleurweergave verschillen](/temperature-couleur-cct).
+
 **Bronnen:** CIE, [lichtstroom](https://cie.co.at/eilvterm/17-21-039) en [verlichtingssterkte](https://cie.co.at/eilvterm/17-21-060); Europese Commissie, [label voor lichtbronnen](https://energy-efficient-products.ec.europa.eu/product-list/light-sources_en).

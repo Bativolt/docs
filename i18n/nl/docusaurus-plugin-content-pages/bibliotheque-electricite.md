@@ -10,6 +10,8 @@ Leer een technische fiche lezen, het juiste controlepunt vinden en begrijpen wie
 
 - [Lumen, lux en watt op de fiche van een ledspot](/lumens-lux-watts). Een berekening toont het verschil tussen lichtstroom en licht op een oppervlak.
 - [Een ledspot kiezen: hoek en hoogte](/spots-led-angle). Vergelijk 24° en 60° op een verlicht vlak.
+- [Kleurtemperatuur: CCT, CRI, Duv en SDCM](/temperature-couleur-cct). Lees een ledfiche en ontdek waarom twee spots van 3.000 K toch anders ogen.
+- [Verlichtingssterkte in lux meten](/mesurer-eclairement-lux). Plaats de luxmeter, meet op negen punten en bereken gemiddelde en gelijkmatigheid.
 - [Noodverlichting: controlepunten in de gids](/docs/checklist/luminaires-de-secours). Een ander onderwerp dan de gewone verlichting.
 
 ## Stopcontacten en aansluitingen

@@ -38,4 +38,6 @@ Ne divisez pas automatiquement les lumens imprimés sur l’emballage par la sur
 
 L’[éclairage de secours](/docs/checklist/luminaires-de-secours) se traite séparément de l’éclairage de confort : les objectifs et exigences du bâtiment doivent être identifiés. Pour les unités électriques, voir [le calcul de la loi d’Ohm](/blog/loi-ohm-exemple).
 
+Pour passer de l’estimation au relevé, suivez [la méthode de mesure au luxmètre](/mesurer-eclairement-lux). Et si votre question est « blanc chaud ou blanc froid ? », consultez [la fiche sur les kelvins, la teinte et le rendu des couleurs](/temperature-couleur-cct).
+
 **Sources :** CIE, [flux lumineux](https://cie.co.at/eilvterm/17-21-039) et [éclairement](https://cie.co.at/eilvterm/17-21-060) ; Commission européenne, [étiquette des sources lumineuses](https://energy-efficient-products.ec.europa.eu/product-list/light-sources_en).
