@@ -1,60 +1,34 @@
 ---
-title: Introduction au Guide RGIE - Livre 2
-sidebar_label: Introduction au Livre 2
-description: Guide RGIE - Livre 2, une extension pour approfondir les normes électriques et la sécurité des installations en Belgique. Bientôt disponible en raison d'une forte demande !
+title: "RGIE Livre 2 : à quelles installations s’applique la haute tension ?"
+sidebar_label: "Introduction au Livre 2"
+description: "Distinguez le Livre 2 du RGIE, consacré à la haute tension, du Livre 1 basse tension et du Livre 3 transport et distribution."
 ---
 
-# Introduction au Guide RGIE - Livre 2
+# RGIE Livre 2 : comprendre le périmètre de la haute tension
 
-:::important Information Clé ⚠️
-Le **Livre 2 du Guide RGIE** est un **complément** au **Livre 1**, destiné à couvrir des aspects plus avancés des installations électriques. **Il ne s'applique pas aux installations domestiques**. Pour tout ce qui concerne les normes domestiques, veuillez consulter le **Livre 1**.
-:::
+Le **Livre 2** vise les **installations électriques à haute tension**. Il ne s’applique pas à une installation simplement parce que le bâtiment est professionnel ou industriel. Un atelier, un commerce ou un immeuble de bureaux alimenté en basse tension relève en principe du **Livre 1** pour ses installations basse tension.
 
-Bienvenue dans le **Livre 2 du Guide RGIE**, une suite très attendue après le succès du **Livre 1**. Ce second volume a été créé pour fournir des ressources avancées sur les **normes et conformités électriques en milieu professionnel et industriel** en Belgique, en réponse à une forte demande de la part des professionnels du secteur. Chez **Bativolt**, nous travaillons activement à rendre ce guide aussi accessible et complet que possible.
+| Ce qu’on examine | Par où commencer |
+| --- | --- |
+| Tableau 230/400 V d’un commerce ou d’un logement | [Livre 1 : basse et très basse tension](/docs/guide-rgie/introduction). |
+| Partie haute tension d’une cabine de transformation privée | Livre 2 : identifier le périmètre haute tension sur les documents de l’installation avant de choisir les prescriptions. |
+| Ouvrage du réseau de transport ou de distribution | [Livre 3 : transport et distribution](/docs/guide-rgie-livre3/introduction). Vérifier le périmètre exact de l’ouvrage. |
 
-## Pourquoi un Livre 2 du Guide RGIE ? 📘
+<span id="pourquoi-un-livre-2-du-guide-rgie--" />
 
-Suite à l’enthousiasme généré par le **Livre 1**, de nombreux professionnels nous ont exprimé le besoin de disposer d'un contenu plus spécialisé. Le **Livre 2 du Guide RGIE** répond à cette demande en développant des chapitres avancés, abordant les installations dans des environnements complexes et industriels, et détaillant les dernières pratiques de sécurité.
+## Exemple : un même site, des périmètres différents {#exemple-site-mixte}
 
-:::tip À venir 🎯
-- **Normes spécifiques avancées** : Explication des règles pour les installations dans des milieux à haut risque.
-- **Bonnes pratiques de mise en œuvre** : Guide pour optimiser la sécurité et la durabilité en milieu professionnel.
-- **Dernières mises à jour** : Un survol des nouvelles exigences pour garantir une conformité à jour.
-:::
+Un bâtiment professionnel est desservi par une cabine privée qui transforme la haute tension en basse tension. La présence de cette cabine ne fait pas basculer le tableau 230/400 V de l’atelier dans le Livre 2. Commencez par repérer, sur les schémas et les rapports, ce qui concerne la partie haute tension, la partie basse tension et le raccordement. Si leur frontière n’est pas claire, faites-la confirmer par l’exploitant et l’organisme de contrôle avant d’appliquer un chapitre.
 
-## Structure du Livre 2
+<span id="en-cours-de-construction-" />
+<span id="participez-au-développement-de-ce-guide-" />
 
-Le **Livre 2** couvrira plusieurs sections dédiées, chacune abordant des points essentiels et avancés pour les installations électriques industrielles et professionnelles. Voici un aperçu de ce qui sera inclus dans les futures sections :
+## Par où commencer la lecture {#structure-du-livre-2}
 
-1. **Installations spécialisées en milieu industriel** : Prescriptions détaillées pour des environnements où les risques sont élevés.
-2. **Évaluation et maintenance des équipements critiques** : Les normes pour les équipements spécifiques et leur entretien en vue de la sécurité des installations.
-3. **Mesures de protection avancées** : Conseils pour optimiser la protection des installations en milieu professionnel.
-4. **Nouveautés réglementaires** : Des mises à jour pour rester en conformité avec les dernières évolutions du RGIE.
+Le **chapitre 1.2** définit le domaine d’application et ses exceptions. Le **chapitre 2.3** aide à distinguer les domaines de tension. Pour la suite, utilisez le sommaire officiel : les fiches BATIVOLT du Livre 2 ne couvrent pas encore l’ensemble des prescriptions. Pour classer les schémas et rapports, consultez aussi le [dossier électrique illustré](/dossier-electrique-exemple).
 
-Nous nous engageons à publier ces sections dans les plus brefs délais pour répondre à vos besoins en matière de conformité et sécurité.
+Lisez aussi [la délimitation de l’installation](/docs/guide-rgie-livre2/partie-1-prescriptions-generales) et [les notions de tension](/docs/guide-rgie-livre2/partie-2-termes-definitions).
 
----
+**Source officielle :** [RGIE Livre 2, parties 1 et 2, SPF Économie](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf).
 
-### En cours de construction 🚧
-
-![Page en construction](/img/bativolt_under_construction.svg)
-
-Ce Livre 2 est actuellement en cours de rédaction pour satisfaire la demande des **professionnels du secteur électrique**. Revenez bientôt pour découvrir un contenu de qualité qui vous accompagnera dans vos projets d'installation, de maintenance et de conformité avancée.
-
-:::warning Attention ⚠️
-Les informations de ce Livre 2 sont conçues comme un support éducatif et ne remplacent pas le RGIE officiel. Elles sont orientées vers des installations professionnelles et industrielles, à l’exception des installations domestiques.
-:::
-
-## Participez au développement de ce guide !
-
-Nous croyons en une démarche collaborative. Si vous avez des suggestions ou des besoins spécifiques pour ce **Livre 2**, n’hésitez pas à nous contacter via [docs@bativolt.com](mailto:docs@bativolt.com). Ensemble, enrichissons ce guide pour mieux répondre aux défis du secteur électrique.
-
----
-
-**Disclaimer :**  
-Les contenus de ce site, docs.bativolt.com, sont fournis par Bativolt, entreprise d'électricité agréée. Destinés à un usage éducatif, ils reposent sur notre interprétation et notre expérience avec le Règlement Général sur les Installations Électriques (RGIE). Bativolt ne peut être tenu responsable d'un mauvais usage ou d'une interprétation erronée du RGIE ou de notre documentation.
-
-**Copyright © {new Date().getFullYear()} Bativolt. Tous droits réservés.**  
-La reproduction, même partielle, du contenu de ce site est interdite sans autorisation préalable.
-
----
+**Note :** Cette page explique comment repérer le bon livre. Elle ne remplace ni le texte officiel, ni l’étude, ni le contrôle d’une installation haute tension.

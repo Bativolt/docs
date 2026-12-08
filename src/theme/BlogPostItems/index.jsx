@@ -32,7 +32,13 @@ export default function BativoltBlogPostItems(props) {
   const blogPath = useBaseUrl('/blog');
   const libraryPath = useBaseUrl('/bibliotheque-electricite');
   const timelinePath = useBaseUrl('/dernieres-mises-a-jour');
-  const isBlogIndex = pathname.replace(/\/$/, '') === blogPath.replace(/\/$/, '');
+  const cleanPath = pathname.replace(/\/$/, '');
+  const cleanBlog = blogPath.replace(/\/$/, '');
+  const isBlogIndex = cleanPath === cleanBlog;
+  const pageNumber = cleanPath.startsWith(`${cleanBlog}/page/`)
+    ? cleanPath.slice(`${cleanBlog}/page/`.length)
+    : '';
+  const isPaginated = /^[2-9]$|^[1-9]\d+$/.test(pageNumber);
   const labels = copy[currentLocale] ?? copy.fr;
   return (
     <>
@@ -41,6 +47,12 @@ export default function BativoltBlogPostItems(props) {
           <h1>{labels.heading}</h1>
           <p>{labels.intro}</p>
           <p><Link to={libraryPath}>{labels.library}</Link>{' · '}<Link to={timelinePath}>{labels.timeline}</Link></p>
+        </header>
+      )}
+      {isPaginated && (
+        <header className="margin-bottom--lg">
+          <h1>{labels.heading} · {currentLocale === 'nl' ? 'Pagina' : 'Page'} {pageNumber}</h1>
+          <p><Link to={blogPath}>{labels.heading}</Link></p>
         </header>
       )}
       <BlogPostItems {...props} />

@@ -1,60 +1,34 @@
 ---
-title: Introductie tot de AREI-gids - Boek 2
-sidebar_label: Introductie van Boek 2
-description: AREI-gids - Boek 2, een uitbreiding voor het verdiepen van de elektrische normen en veiligheid van installaties in België. Binnenkort beschikbaar vanwege grote vraag!
+title: "AREI Boek 2: op welke installaties is hoogspanning van toepassing?"
+sidebar_label: "Introductie tot Boek 2"
+description: "Onderscheid AREI Boek 2 voor hoogspanning van Boek 1 voor laagspanning en Boek 3 voor transmissie en distributie."
 ---
 
-# Introductie tot de AREI-gids - Boek 2
+# AREI Boek 2: het toepassingsgebied voor hoogspanning
 
-:::important Belangrijke Informatie ⚠️
-Het **Boek 2 van de AREI-gids** is een **aanvulling** op **Boek 1**, gericht op meer geavanceerde aspecten van elektrische installaties. **Het is niet van toepassing op huishoudelijke installaties**. Voor alles wat betrekking heeft op huishoudelijke normen, raadpleeg **Boek 1**.
-:::
+**Boek 2** gaat over **elektrische installaties op hoogspanning**. Een gebouw valt niet onder Boek 2 louter omdat het voor een beroep of industriële activiteit wordt gebruikt. Voor de laagspanningsinstallatie van een winkel, werkplaats of kantoor is **Boek 1** in principe het vertrekpunt.
 
-Welkom bij het **Boek 2 van de AREI-gids**, een langverwacht vervolg na het succes van **Boek 1**. Dit tweede deel is gecreëerd om geavanceerde bronnen te bieden over de **normen en conformiteiten van elektrische installaties in professionele en industriële omgevingen** in België, als reactie op de sterke vraag vanuit de sector. Bij **Bativolt** werken we actief aan het zo toegankelijk en compleet mogelijk maken van deze gids.
+| Wat bekijk je? | Waar begin je? |
+| --- | --- |
+| Verdeelbord 230/400 V in een winkel of woning | [Boek 1: laagspanning en zeer lage spanning](/docs/guide-rgie/introduction). |
+| Hoogspanningsgedeelte van een private transformatorcabine | Boek 2: baken eerst het hoogspanningsgedeelte af aan de hand van de installatiedocumenten. |
+| Infrastructuur van het transmissie- of distributienet | [Boek 3: transmissie en distributie](/docs/guide-rgie-livre3/introduction). Controleer het precieze toepassingsgebied. |
 
-## Waarom een Boek 2 van de AREI-gids? 📘
+<span id="waarom-een-boek-2-van-de-arei-gids-" />
 
-Na het enthousiasme rondom **Boek 1** hebben veel professionals aangegeven behoefte te hebben aan meer gespecialiseerde inhoud. Het **Boek 2 van de AREI-gids** speelt hierop in door geavanceerde hoofdstukken te ontwikkelen, waarin installaties in complexe en industriële omgevingen worden besproken en de laatste veiligheidspraktijken worden toegelicht.
+## Voorbeeld: verschillende gedeelten op één locatie {#exemple-site-mixte}
 
-:::tip Binnenkort beschikbaar 🎯
-- **Geavanceerde specifieke normen**: Uitleg van de regels voor installaties in risicovolle omgevingen.
-- **Goede implementatiepraktijken**: Gids om de veiligheid en duurzaamheid in professionele omgevingen te optimaliseren.
-- **Laatste updates**: Een overzicht van nieuwe vereisten om naleving te garanderen.
-:::
+Een bedrijfsgebouw krijgt stroom via een private cabine die hoogspanning omzet naar laagspanning. Daardoor valt het 230/400 V-verdeelbord van de werkplaats niet automatisch onder Boek 2. Zoek in de schema’s en verslagen welke delen bij de hoogspanning, de laagspanning en de netaansluiting horen. Laat de afbakening bij twijfel bevestigen door de exploitant en het keuringsorganisme voordat je een hoofdstuk toepast.
 
-## Structuur van Boek 2
+<span id="in-aanbouw-" />
+<span id="draag-bij-aan-de-ontwikkeling-van-deze-gids" />
 
-Het **Boek 2** zal verschillende toegewijde secties bevatten, die elk essentiële en geavanceerde punten voor industriële en professionele elektrische installaties behandelen. Hier is een overzicht van wat in de toekomstige secties zal worden opgenomen:
+## Waar begin je te lezen? {#structuur-van-boek-2}
 
-1. **Gespecialiseerde installaties in industriële omgevingen**: Gedetailleerde voorschriften voor omgevingen met hoge risico’s.
-2. **Evaluatie en onderhoud van kritieke apparatuur**: Normen voor specifieke apparatuur en hun onderhoud om de veiligheid van installaties te waarborgen.
-3. **Geavanceerde beschermingsmaatregelen**: Adviezen om de bescherming van installaties in professionele omgevingen te optimaliseren.
-4. **Regelgevende nieuwigheden**: Updates om aan de laatste ontwikkelingen van het AREI te voldoen.
+**Hoofdstuk 1.2** bepaalt het toepassingsgebied en de uitzonderingen. **Hoofdstuk 2.3** helpt de spanningsdomeinen te onderscheiden. Gebruik voor verdere opzoekingen de officiële inhoudstafel: de BATIVOLT-fiches over Boek 2 behandelen nog niet alle voorschriften. In het [geïllustreerde elektrische dossier](/dossier-electrique-exemple) zie je hoe je schema’s en verslagen ordent.
 
-We streven ernaar om deze secties zo snel mogelijk te publiceren om te voldoen aan uw behoeften op het gebied van conformiteit en veiligheid.
+Lees ook [de afbakening van de installatie](/docs/guide-rgie-livre2/partie-1-prescriptions-generales) en [de begrippen over spanning](/docs/guide-rgie-livre2/partie-2-termes-definitions).
 
----
+**Officiële bron:** [AREI Boek 2, delen 1 en 2, FOD Economie](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-2-installaties-op-hoogspanning-2026.pdf).
 
-### In aanbouw 🚧
-
-![Pagina in aanbouw](/img/bativolt_under_construction.svg)
-
-Dit Boek 2 is momenteel in ontwikkeling om te voldoen aan de vraag van **professionals in de elektrische sector**. Kom binnenkort terug voor inhoud van hoge kwaliteit die u zal begeleiden in uw projecten op het gebied van installatie, onderhoud en geavanceerde conformiteit.
-
-:::warning Let op ⚠️
-De informatie in dit Boek 2 is bedoeld als educatieve ondersteuning en vervangt niet het officiële AREI. De inhoud richt zich op professionele en industriële installaties, met uitzondering van huishoudelijke installaties.
-:::
-
-## Draag bij aan de ontwikkeling van deze gids!
-
-Wij geloven in een samenwerkingsaanpak. Als u suggesties of specifieke behoeften heeft voor dit **Boek 2**, neem dan gerust contact met ons op via [docs@bativolt.com](mailto:docs@bativolt.com). Samen kunnen we deze gids verrijken om beter in te spelen op de uitdagingen van de elektrische sector.
-
----
-
-**Juridische toelichting:**  
-De inhoud van deze site, docs.bativolt.com, wordt aangeboden door Bativolt, een erkend elektrotechnisch bedrijf. De informatie is bedoeld voor educatief gebruik en is gebaseerd op onze interpretatie en ervaring met het Algemeen Reglement op de Elektrische Installaties (AREI). Bativolt kan niet verantwoordelijk worden gesteld voor misbruik of onjuiste interpretatie van het AREI of onze documentatie.
-
-**Copyright © {new Date().getFullYear()} Bativolt. Alle rechten voorbehouden.**  
-Het reproduceren van de inhoud van deze site, zelfs gedeeltelijk, is niet toegestaan zonder voorafgaande toestemming.
-
----
+**Opmerking:** Deze pagina helpt je het juiste boek te vinden. Ze vervangt de officiële tekst, een studie of de keuring van een hoogspanningsinstallatie niet.
