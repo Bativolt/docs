@@ -96,173 +96,51 @@ Installaties die voldoen aan oude normen moeten worden aangepast om aan de huidi
 
 ---
 
-## HOOFDSTUK 8.4. KEURINGEN VAN BESTAANDE ELEKTRISCHE INSTALLATIES
-
-Dit hoofdstuk beschrijft de verplichte keuringen voor oudere elektrische installaties die nooit zijn geïnspecteerd volgens het oude AREI, om hun veiligheid en conformiteit te waarborgen.
-
-### Afdeling 8.4.1. Keuring bij vermogensverhoging ⚡
-
-Voordat een verhoging van de aansluitcapaciteit wordt uitgevoerd, is een keuring vereist om te controleren of de installatie deze nieuwe capaciteit veilig kan ondersteunen.
-
-:::info Voorbeeldafbeelding 📸
-
-Een illustratieve foto wordt hier toegevoegd. Als u een foto heeft die relevant is voor dit onderwerp, stuur deze naar [docs@bativolt.com](mailto:docs@bativolt.com), en deze zal worden toegevoegd met vermelding van uw naam.
-
-:::
-
----
-
-## Conclusie van Deel 8 - Bijzondere Voorschriften voor Bestaande Installaties
-
-Deel 8 van het AREI biedt richtlijnen voor het waarborgen van de veiligheid van bestaande elektrische installaties, rekening houdend met hun ouderdom en specifieke kenmerken. Deze voorschriften helpen gebruikers en eigenaren om geleidelijk aan de huidige normen te voldoen, met behoud van de bestaande infrastructuur waar mogelijk.
-
-Door het volgen van deze richtlijnen, kunnen risico’s worden geminimaliseerd en wordt de veiligheid van zowel gebruikers als de omgeving gewaarborgd.
-
----
-
-:::tip Samenvatting van Beste Praktijken ⚡
-
-- **Veiligheid Prioriteren** 🛡️: Pas aanvullende beveiligingsmaatregelen toe om risico's te beperken.
-- **Regelmatige Keuringen** 🔍: Voer periodieke controles uit om de staat van de installaties te beoordelen.
-- **Gebruik van Tijdelijke Oplossingen** 🛠️: Implementeer tijdelijke beveiligingen totdat volledige updates kunnen worden uitgevoerd.
-- **Documentatie en Rapportage** 📋: Houd gedetailleerde rapporten bij van inspecties en aanpassingen voor naleving en traceerbaarheid.
-
-Het naleven van deze beste praktijken zorgt voor een verhoogde veiligheid en conformiteit, in lijn met de eisen van het AREI.
-
-:::
+<span id="hoofdstuk-84-keuringen-van-bestaande-elektrische-installaties" />
+<span id="afdeling-841-keuring-bij-vermogensverhoging-" />
+<span id="conclusie-van-deel-8---bijzondere-voorschriften-voor-bestaande-installaties" />
 
 ## HOOFDSTUK 8.4. CONTROLES VAN BESTAANDE ELEKTRISCHE INSTALLATIES
 
+Hoofdstuk 8.4 gaat over controlebezoeken bij bepaalde bestaande installaties. Bepaal eerst het gebruik, de keuringsgeschiedenis en de aanleiding voor de controle.
+
 ### Afdeling 8.4.1. Controle bij vermogensverhoging ⚡
 
-**Doel van de controle:**  
-💡 **Verzeker** dat de bestaande installatie een verhoging van het vermogen aankan zonder risico op overbelasting of storingen.
-
-**Te Inspecteren Elementen:**
-
-1. 🛠️ **Elektrisch Paneel**: Controle van schakelaars, zekeringen en aardlekschakelaars om te verzekeren dat ze conform en in goede staat zijn.
-2. 🔌 **Elektrische Bekabeling**: Beoordeling van de staat en capaciteit van de bestaande kabels om oververhitting of potentiële overbelasting te voorkomen.
-
-**Inspectierapport:**  
-📋 Het rapport moet aangeven of er aanpassingen nodig zijn voordat de installatie wordt aangesloten op een hoger vermogen.
-
-:::tip **Beste Praktijken** 🎯
-- Voer regelmatig controles uit op uw installaties.
-- Plan updates zodra er tekenen van slijtage worden gedetecteerd.
-- Gebruik tijdelijke beveiligingen om de veiligheid te garanderen vóór een volledige update.
-:::
-
----
+Bij een aanvraag tot **verhoging van het aansluitvermogen** van een wooneenheid op het openbare net vraag je aan de netbeheerder en een erkend controleorganisme welk verslag nodig is. Afdeling 8.4.1 betreft de keuring van oude installaties die onder dat toepassingsgebied vallen. Alleen de meter vervangen is niet noodzakelijk hetzelfde als het aansluitvermogen verhogen.
 
 ### Afdeling 8.4.2. Controle voor de verkoop van een woning 🏡
 
-Bij de verkoop van een woning is een inspectie verplicht om ervoor te zorgen dat de installatie veilig is voor de nieuwe eigenaar.
+#### Welke keuring geldt bij de verkoop? {#controle-vente-ancienne-installation}
+
+De procedure van afdeling 8.4.2 geldt bij bepaalde verkopen van een **wooneenheid met een oude huishoudelijke installatie**. Ze geldt niet bij iedere verkoop of voor iedere oude installatie en staat los van de dossieroverdracht volgens [afdeling 9.1.2](/docs/guide-rgie/partie-9-prescriptions-personnes#transmettre-dossier-vente).
 
 #### Onderafdeling 8.4.2.1. Toepassingsgebied 📄
 
-Van toepassing op alle wooneenheden waarvan de elektrische installatie oud is en nooit eerder is geïnspecteerd. Deze controle helpt eventuele afwijkingen van de huidige normen te identificeren, waardoor de veiligheid van toekomstige bewoners wordt gewaarborgd.
+Het gaat om een huishoudelijke installatie die geheel of gedeeltelijk vóór **1 oktober 1981** is uitgevoerd en sindsdien geen belangrijke wijziging of uitbreiding heeft ondergaan, of die wel gewijzigd of uitgebreid werd maar waarvan het gedeelte van voor die datum nog niet werd gecontroleerd. Ga bij mede-eigendom na wat tot de privatieve installatie behoort. Een kelder op de gemeenschappelijke meter valt niet automatisch onder deze verkoopkeuring.
 
 #### Onderafdeling 8.4.2.2. Wijze van Controle 🔍
 
-**Controle Stappen:**
-
-| 📝 Controle Stap                | Beschrijving                                                  |
-|--------------------------------|---------------------------------------------------------------|
-| 👁️ Visuele Inspectie           | Controle van stopcontacten, schakelaars, bedrading en verdeelkasten. |
-| ⚙️ Functionele Test            | Test van zekeringen en aardlekschakelaars om hun reactie op overbelasting te controleren. |
-| 🌍 Aarding Controle             | Verzekeren van de continuïteit en effectiviteit van de aarding. |
-
-:::example Praktisch Voorbeeld 🔧
-Stel dat u een woning verkoopt met een oude installatie. De controle zal onthullen of de zekeringen en schakelaars geschikt zijn of dat ze moeten worden vervangen om de veiligheid van de nieuwe eigenaar te waarborgen.
-:::
+De verkoper laat keuren en overhandigt het verslag aan de koper. De authentieke akte vermeldt de datum van het verslag en de overhandiging. Bij een akkoord over afbraak of **volledige vernieuwing van de elektrische installatie** voorziet Boek 1 een uitzondering met specifieke vermeldingen in de akte en een melding aan de FOD. Een gedeeltelijke renovatie volstaat daarvoor niet. Laat de notaris de voorwaarden nagaan.
 
 #### Onderafdeling 8.4.2.3. Rapport, overtredingen en toekomstige controles 📑
 
-**Inhoud van het Rapport:**
+Bij een negatief verslag onder afdeling 8.4.2 in het geval beschreven door de FOD heeft de koper **18 maanden vanaf de authentieke akte** om de inbreuken te verhelpen en een herkeuring door een erkend organisme naar keuze te laten doen. Een ander soort negatief verslag kan een andere termijn en startdatum hebben. De [tabel 12 of 18 maanden](/blog/achat-rapport-electrique-negatif-delai-2026) legt ook uit wat op 1 december 2026 veranderde voor nieuwe verlengingsaanvragen.
 
-- **Testresultaten**: Samenvatting van de tests met aanduiding van conformiteiten en niet-conformiteiten.
-- **Geregistreerde Overtredingen**: Lijst van overtredingen met risicobeoordeling en aanbevelingen voor conformiteit.
-- **Toekomstige Controles**: Aanbevolen frequentie van controles op basis van de gedetecteerde risico’s.
+[Verkoop: over te dragen documenten en een voorbeeld](/vente-logement-dossier-electrique).
 
----
+### Afdeling 8.4.3. Ander noodzakelijk controlebezoek bij een oude huishoudelijke installatie {#afdeling-843-preventieve-controle-voor-niet-conforme-installaties-️}
 
-### Afdeling 8.4.3. Preventieve Controle voor Niet-Conforme Installaties 🛠️
+Is een controle van een oude huishoudelijke installatie nodig buiten de gevallen in afdelingen 8.4.1 en 8.4.2, dan gebeurt die volgens afdeling 8.4.3 door een **erkend controleorganisme**. Het verslag gaat in het dossier. Dit is geen vrijblijvend adviesbezoek of bijzondere verkoopkeuring.
 
-Voor huishoudelijke installaties die niet te koop zijn en geen vermogensverhoging ondergaan, kan een preventieve inspectie worden uitgevoerd om de algemene veiligheid te waarborgen.
+### Afdeling 8.4.4. Oude niet-huishoudelijke installatie zonder personen bedoeld in de welzijnswet {#afdeling-844-controle-voor-zelden-gebruikte-niet-huishoudelijke-installaties-}
 
-- **Algemene Risicobeoordeling:**  
-  🛡️ Inspectie van aansluitingen, beveiligingsapparaten en bedrading om mogelijke zwakke punten te identificeren.
+Het criterium is of **personen bedoeld in artikel 2 van de wet van 4 augustus 1996** er tewerkgesteld zijn, niet hoe vaak men er binnenkomt. Als een controle nodig is in het bedoelde geval, toetst een erkend organisme de toepasselijke bepalingen en wordt het verslag aan het dossier toegevoegd. Een ruimte wordt niet lichter gekeurd enkel omdat ze weinig wordt bezocht.
 
-- **Inspectierapport:**  
-  📋 Dit rapport documenteert de observaties en aanbevelingen voor een verbeterde veiligheid.
-
-:::warning Let op! ⚠️
-Ook als uw installatie niet te koop is, kan een preventieve controle incidenten voorkomen door zwakke punten te detecteren voordat ze ernstige problemen veroorzaken.
-:::
-
----
-
-### Afdeling 8.4.4. Controle voor zelden gebruikte niet-huishoudelijke installaties 🏢
-
-Deze afdeling is van toepassing op niet-huishoudelijke installaties, zoals technische ruimtes of magazijnen die zelden worden gebruikt en waar regelmatige controles vaak minimaal zijn.
-
-1. **Basiscontrole:**  
-   🔍 Inspectie van beveiligingsapparatuur, bedrading en aarding om de veiligheid te waarborgen.
-
-2. **Minimale Veiligheidsvereisten:**  
-   🛡️ De installaties moeten voldoen aan de minimale veiligheidsnormen, inclusief bescherming tegen kortsluitingen en overbelasting.
-
-3. **Rapport en Aanbevelingen:**  
-   📋 Een rapport documenteert de verbeterpunten en aanbevelingen, zelfs voor zelden gebruikte locaties.
-
-| 🛠️ Controle                       | Beschrijving                                               |
-|----------------------------------|------------------------------------------------------------|
-| 🔍 Basiscontrole                 | Inspectie van beveiligingsapparaten en aarding             |
-| 🛡️ Minimale Veiligheidsvereisten | Bescherming tegen kortsluitingen en overbelasting          |
-| 📋 Rapport en Aanbevelingen      | Documentatie van noodzakelijke verbeteringen               |
-
-De hier beschreven controles garanderen een continue en geleidelijke veiligheid van oudere installaties, zelfs voor zelden gebruikte locaties, om de bescherming van gebruikers te waarborgen.
-
-:::info Voorbeeldafbeelding 📸
-
-Een illustratieve foto wordt hier toegevoegd voor niet-huishoudelijke installaties. Als u wilt bijdragen, stuur een foto naar [docs@bativolt.com](mailto:docs@bativolt.com), en deze zal worden toegevoegd met vermelding van uw naam.
-
-:::
+**Officiële bronnen:** [Boek 1 en verplichtingen bij verkoop: FOD Economie](https://economie.fgov.be/nl/themas/energie/bronnen-en-dragers-van-energie/elektriciteit/veiligheid-en-controle-van/boek-1-van-het-algemeen) · [Boek 1, afdelingen 8.4.3 en 8.4.4 (Frans)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=296).
 
 ## Conclusie van Deel 8 - Controles en Veiligheid van Bestaande Elektrische Installaties
 
-Deel 8 van het AREI richt zich op de controle- en veiligheidsmaatregelen voor bestaande elektrische installaties, in het bijzonder voor installaties die nooit eerder zijn geïnspecteerd of waarvan de conformiteit gedeeltelijk is. Dit deel benadrukt het belang van inspecties om de veiligheid te beoordelen en te controleren of deze installaties voldoen aan de huidige eisen, vooral wanneer er wijzigingen plaatsvinden zoals een vermogensverhoging of bij de verkoop van een woning. De belangrijkste punten zijn:
-
-- **Doel van de Controles**: Zekerstellen dat bestaande installaties veilig aan de vraag kunnen voldoen, waarbij mogelijke zwakke punten worden geïdentificeerd. Een volledige evaluatie helpt te bepalen of er wijzigingen nodig zijn om de veiligheid te verbeteren.
-
-- **Specifieke Inspecties**: Elke controle omvat specifieke stappen, van visuele inspectie tot de verificatie van beschermingsapparaten en aardingssystemen. Deze inspecties helpen risico’s zoals overbelasting en kortsluiting te voorkomen.
-
-- **Conformiteitsrapporten en Aanbevelingen**: Na elke controle wordt een rapport opgesteld met de resultaten, de eventuele overtredingen en aanbevelingen voor toekomstige controles, wat zorgt voor een continue verbetering van de veiligheid.
-
-- **Verplichte Controles bij Verkoop**: Bij de verkoop van een woning is een controle verplicht om ervoor te zorgen dat de installaties veilig zijn voor de nieuwe eigenaar.
-
-- **Preventieve Controles voor Niet-Woongebouwen**: In zelden gebruikte ruimten zoals magazijnen of technische ruimtes worden basisinspecties uitgevoerd om te controleren of de minimale veiligheidsvoorzieningen aanwezig zijn, ook al voldoen de installaties niet aan de nieuwste normen.
-
-Door deze aanbevelingen op te volgen, kunnen oudere installaties veilig worden gehouden en geleidelijk worden bijgewerkt, in overeenstemming met het AREI en met een minimale risico voor gebruikers en eigenaren.
-
----
-
-:::tip Beste Praktijken - Samenvatting van Deel 8 🎯
-
-- **Doel van de Controles** 🔍: Zorg ervoor dat de installatie veilig kan voldoen aan nieuwe eisen, zoals een vermogensverhoging, zonder risico op overbelasting of storing.
-
-- **Essentiële Inspecties** 🛠️: Voer visuele en functionele controles uit om de staat van elektrische verdeelkasten, bekabeling en beschermingsapparaten te verifiëren.
-
-- **Rapportage en Overtredingsopvolging** 📋: Zorg voor een volledig rapport met de testresultaten, geïdentificeerde overtredingen en aanbevelingen voor toekomstige controles.
-
-- **Controles bij Verkoop** 🏠: Laat de installatie inspecteren voordat u de woning verkoopt om de veiligheid van de nieuwe bewoners te garanderen.
-
-- **Preventieve Controles voor Zelden Gebruikte Ruimtes** 🏢: Controleer de beschermingsapparaten en zorg ervoor dat de minimale veiligheidsvereisten worden nageleefd in niet-woongebouwen die zelden worden gebruikt.
-
-- **Regelmatig Onderhoud en Updates** 🔧: Plan geleidelijke updates en regelmatig onderhoud om een continue veiligheid te garanderen in oudere installaties.
-
-Door deze beste praktijken te volgen, zorgt u voor een **verhoogde veiligheid** en een **duurzame naleving** van uw installaties, in overeenstemming met de AREI-vereisten voor oudere infrastructuren.
-:::
+Noteer het gecontroleerde deel, de wettelijke referentie en het resultaat. Bereid het [elektrisch dossier](/docs/checklist/dossier-electrique) voor. Bewaar de opeenvolgende verslagen en vraag het [erkende controleorganisme](/agences-agreees) zo nodig welke delen gedekt zijn.
 
 ---
 

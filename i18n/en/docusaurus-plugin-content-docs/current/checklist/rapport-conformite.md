@@ -33,4 +33,6 @@ For domestic installations, §6.5.2 sets the ordinary periodic interval at 25 ye
 
 [How to clarify a workmanship finding](../infractions/installation-non-realisee-regles-art.md#exemple-boite-noircie).
 
+[Book 1 guide: which inspection applies under section 8.4.2?](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#controle-vente-ancienne-installation) · [Selling a home: documents to hand over](/vente-logement-dossier-electrique).
+
 **Official sources:** [Book 1, §§6.4.6.4, 6.5.2 and 6.5.7.2 (French)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).

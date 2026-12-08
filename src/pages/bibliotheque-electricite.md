@@ -24,6 +24,8 @@ Apprenez à lire une fiche technique, à choisir le bon sujet à vérifier et à
 - [Questions fréquentes sur le contrôle électrique](/questions-controle-electrique). Du constat sur un rapport à la bonne fiche détaillée.
 - [Dossier électrique : documents à préparer](/docs/checklist/dossier-electrique). Distinguer le plan, le schéma et les rapports.
 
+- [Vente d’un logement : les documents à remettre](/vente-logement-dossier-electrique).
+
 ## Tarifs et usages
 
 - [Heures creuses en Wallonie : le nouvel horaire 2026](/blog/heures-creuses-wallonie-janvier-2026). Distinguer le bihoraire, le tarif Impact et le contrat fournisseur.

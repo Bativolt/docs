@@ -46,5 +46,21 @@
   "item.label.Bativolt.com": {
     "message": "Bativolt.com",
     "description": "Navbar item with label Bativolt.com"
+  },
+  "item.label.Ressources": {
+    "message": "Hulpmiddelen",
+    "description": "Navbar item with label Ressources"
+  },
+  "item.label.Vente d’un logement": {
+    "message": "Een woning verkopen",
+    "description": "Navbar item with label Vente d’un logement"
+  },
+  "item.label.Bibliothèque de l’électricité": {
+    "message": "Elektriciteitsbibliotheek",
+    "description": "Navbar item with label Bibliothèque de l’électricité"
+  },
+  "item.label.Chronologie des changements": {
+    "message": "Tijdlijn van wijzigingen",
+    "description": "Navbar item with label Chronologie des changements"
   }
 }

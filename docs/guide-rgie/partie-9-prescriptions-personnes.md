@@ -27,17 +27,18 @@ Les propriétaires et gestionnaires de locaux non-domestiques, tels que les entr
 
 ### Section 9.1.2. Responsabilités pour les installations domestiques 🏠
 
-Pour les installations domestiques, les propriétaires ont des **obligations spécifiques** pour garantir la sécurité des habitants et faciliter les transactions immobilières :
+Le propriétaire, le gestionnaire ou l’exploitant détient le dossier domestique en deux exemplaires. Il assure l’entretien, le transmet au nouveau propriétaire, gestionnaire ou exploitant et met une copie à disposition d’un éventuel locataire. Conservez les schémas, plans, rapports et, selon l’installation, les consignes et les références du matériel. Pour un accident électrique impliquant une personne, le §9.1.2 prévoit d’aviser immédiatement le fonctionnaire de surveillance compétent pour l’énergie.
 
-- **Évaluation de Conformité** 🧰 : Avant toute vente ou rénovation majeure, **assurez-vous que l’installation respecte les normes** actuelles.
-- **Maintenance** 🔧 : Corrigez les infractions ou dysfonctionnements pour minimiser les risques électriques et éviter les accidents.
-- **Documentation** 📑 : **Conservez les rapports de conformité**, un atout lors de la vente d'un bien pour prouver la sécurité de l'installation.
+#### Transmettre le dossier lors d’une vente {#transmettre-dossier-vente}
 
-:::warning Note Importante pour les Propriétaires Domestiques ⚠️
-Une **conformité électrique prouvée** est indispensable pour la vente d'une propriété en Belgique. Assurez-vous que votre installation respecte les standards pour éviter des retards dans les transactions.
-:::
+La remise du dossier est distincte du contrôle de vente particulier du [§8.4.2](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#controle-vente-ancienne-installation). Le §9.1.2 **n’exige pas un rapport positif pour toute vente**. Si le dossier n’est plus en ordre ou si le rapport est négatif, le propriétaire et l’acheteur doivent identifier la procédure qui leur est applicable.
+
+[Vente : les pièces à remettre et un exemple de dossier mixte](/vente-logement-dossier-electrique).
+
+**Sources officielles :** [Livre 1, §9.1.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=301).
 
 ---
+
 
 ### Section 9.1.3. Gestion des installations en infraction ⚠️
 

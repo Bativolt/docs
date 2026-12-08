@@ -31,4 +31,6 @@ Verlengingsaanvragen die al **vóór 1 december 2026** waren ingediend, vallen b
 
 **Verder lezen:** [veelgestelde vragen over keuring](/questions-controle-electrique), [officiële lijst van erkende controleorganismen](/agences-agreees) en [overzicht van wijzigingen](/dernieres-mises-a-jour).
 
+[AREI-gids: de verkoopkeuring volgens afdeling 8.4.2](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#controle-vente-ancienne-installation) · [Verkoop van een woning: welke documenten geef je door?](/vente-logement-dossier-electrique).
+
 **Officiële bron:** [FOD Economie, nota E2-HTEIP-2026-001099, pagina’s 1 tot 3](https://economie.fgov.be/sites/default/files/Files/Energy/Note-Nota%20E2-HTEIP-2026-001099.pdf).

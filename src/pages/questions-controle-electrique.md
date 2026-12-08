@@ -40,6 +40,8 @@ Changer l’unité ne rend pas les deux mesures comparables : elles répondent �
 
 [Contrôle des installations domestiques : SPF Économie](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations) · [Chronologie des changements du RGIE](/dernieres-mises-a-jour). · [Contrôle après un achat : voir les deux cas](/blog/achat-rapport-electrique-negatif-delai-2026)
 
+[Vente d’un logement : les documents à remettre](/vente-logement-dossier-electrique).
+
 ## Que faire si le schéma unifilaire ou le plan manque ?
 
 Le **schéma unifilaire** indique à quel circuit appartient un point ; le **plan de position** indique où il se trouve. Vérifiez d’abord si le document manque réellement ou si vous avez simplement le mauvais étage ou une ancienne version. Demandez les documents disponibles et faites vérifier qu’ils correspondent toujours à l’installation.

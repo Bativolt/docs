@@ -27,17 +27,18 @@ Property owners and managers of non-domestic premises, such as businesses and in
 
 ### Section 9.1.2. Responsibilities for Domestic Installations 🏠
 
-For domestic installations, property owners have **specific obligations** to ensure the safety of residents and facilitate property transactions:
+The owner, manager or operator keeps the domestic electrical dossier in duplicate, arranges maintenance, transfers the dossier to the new owner, manager or operator and makes a copy available to a tenant. Keep diagrams, reports and, as applicable, the safety instructions and equipment details. When an electrical accident affects a person, section 9.1.2 requires immediate notification of the competent energy surveillance official.
 
-- **Compliance Assessment** 🧰: Before any sale or major renovation, **ensure the installation meets current standards**.
-- **Maintenance** 🔧: Address violations or malfunctions to minimize electrical risks and prevent accidents.
-- **Documentation** 📑: **Keep compliance reports**, an asset during the sale of a property to demonstrate installation safety.
+#### Passing on the dossier when selling {#transmettre-dossier-vente}
 
-:::warning Important Note for Homeowners ⚠️
-A **proven electrical compliance** is mandatory for the sale of a property in Belgium. Ensure your installation meets standards to avoid delays in transactions.
-:::
+Handing over the dossier is distinct from the special pre-sale inspection in [section 8.4.2](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#controle-vente-ancienne-installation). Section 9.1.2 **does not require a positive report for every home sale**. If the dossier is not in order or the report is negative, identify which procedure applies to the case.
+
+[Sale: documents to hand over and a worked example](/vente-logement-dossier-electrique).
+
+**Official sources:** [Book 1, section 9.1.2 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=301).
 
 ---
+
 
 ### Section 9.1.3. Managing Non-Compliant Installations ⚠️
 
