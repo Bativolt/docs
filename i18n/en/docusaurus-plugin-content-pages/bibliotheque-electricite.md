@@ -16,6 +16,7 @@ Learn to read specifications, find the relevant inspection question and understa
 
 - [NBN, BELAC and recognised control bodies: who does what?](/nbn-belac-agrement). Distinguish a standard from official recognition to carry out an inspection.
 - [Common electrical inspection questions](/questions-controle-electrique). Start from what the report says and find the detailed guide.
+- [Electrical file: what documents to prepare](/docs/checklist/dossier-electrique). Distinguish the plan, diagram and reports.
 
 ## Tariffs and energy use
 

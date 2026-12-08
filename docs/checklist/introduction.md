@@ -49,7 +49,7 @@ Voici un aperçu des différentes sections abordées dans cette checklist, avec 
 5. [**Analyse des Facteurs de Risques**](https://docs.bativolt.com/docs/checklist/analyse-risques)  
    Évaluez les dangers potentiels de l'installation, en particulier dans les environnements professionnels, pour anticiper les risques et prévenir les accidents (**Article 105.4**).
 
-6. [**Luminaires de Secours**](https://docs.bativolt.com/docs/checklist/luminaires-secours)  
+6. [**Luminaires de Secours**](./luminaires-de-secours.md)<br />
    Installez et entretenez les luminaires de secours pour garantir un éclairage minimal en cas d'évacuation d'urgence, conformément à l'**Article 104.1**.
 
 7. [**Documentation des Machines**](https://docs.bativolt.com/docs/checklist/documentation-machines)  

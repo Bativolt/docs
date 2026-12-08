@@ -56,6 +56,8 @@ In our example, **R1** contains the two drawings and the report that refers to t
 ## Further reading
 
 - [Electrical library: lighting, standards and inspections](/bibliotheque-electricite)
+- [What belongs in the electrical file?](/docs/checklist/dossier-electrique)
+- [How do you read the inspection report?](/docs/checklist/rapport-conformite)
 
 - [What if the electrical diagrams are missing?](/docs/infractions/schema-electriques-absents)
 - [Who signs the drawings and what is in the report?](/docs/guide-rgie/partie-6-controles-installations)

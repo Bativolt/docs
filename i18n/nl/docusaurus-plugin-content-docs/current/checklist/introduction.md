@@ -49,7 +49,7 @@ Hier is een overzicht van de verschillende secties van deze checklist, met een d
 5. [**Analyse van Risicofactoren**](https://docs.bativolt.com/nl/docs/checklist/analyse-risques)  
    Beoordeel de potentiële gevaren van de installatie, vooral in professionele omgevingen, om risico’s te anticiperen en ongevallen te voorkomen (**Artikel 105.4**).
 
-6. [**Noodverlichting**](https://docs.bativolt.com/nl/docs/checklist/luminaires-secours)  
+6. [**Noodverlichting**](./luminaires-de-secours.md)<br />
    Installeer en onderhoud de noodverlichting om minimale verlichting te garanderen in geval van noodontruiming, in overeenstemming met **Artikel 104.1**.
 
 7. [**Documentatie van Machines**](https://docs.bativolt.com/nl/docs/checklist/documentation-machines)  

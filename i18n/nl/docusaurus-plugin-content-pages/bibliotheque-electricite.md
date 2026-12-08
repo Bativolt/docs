@@ -16,6 +16,7 @@ Leer een technische fiche lezen, het juiste controlepunt vinden en begrijpen wie
 
 - [NBN, BELAC en erkende controleorganismen: wie doet wat?](/nbn-belac-agrement). Het verschil tussen een norm en een erkenning om te keuren.
 - [Veelgestelde vragen over elektrische keuring](/questions-controle-electrique). Van de vaststelling in het verslag naar de juiste uitleg.
+- [Elektrisch dossier: de nodige documenten](/docs/checklist/dossier-electrique). Onderscheid het plan, het schema en de verslagen.
 
 ## Tarieven en verbruik
 

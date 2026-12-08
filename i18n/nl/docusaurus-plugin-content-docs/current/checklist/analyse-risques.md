@@ -88,7 +88,7 @@ De analyse van risicofactoren is onmisbaar om de veiligheid en conformiteit van 
 Na het afronden van de analyse en het toepassen van de aanbevelingen, vergeet niet de installatie van noodverlichting te controleren, vooral in openbare en commerciële gebouwen. Deze voorzieningen zijn van cruciaal belang in geval van stroomuitval.
 
 :::important Volgende Stap
-Raadpleeg onze sectie over [Noodverlichting en het Belang Hiervan](https://docs.bativolt.com/nl/docs/checklist/luminaires-secours) voor extra veiligheid in uw installatie.
+Raadpleeg onze sectie over [Noodverlichting en het Belang Hiervan](./luminaires-de-secours.md) voor extra veiligheid in uw installatie.
 :::
 
 ---

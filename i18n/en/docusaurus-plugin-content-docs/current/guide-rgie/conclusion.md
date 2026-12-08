@@ -13,23 +13,23 @@ We have completed our exploration of the **nine key sections of the Belgian Elec
 
 Each part of the guide was thoroughly analyzed to provide clear explanations and practical advice:
 
-1. **[Part 1 - General Requirements](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-1-general-requirements)**: Basic principles governing all electrical installations.
+1. **[Part 1 - General Requirements](./partie-1-prescriptions-generales.md)**: Basic principles governing all electrical installations.
   
-2. **[Part 2 - Terms and Definitions](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-2-terms-definitions)**: A glossary of essential terms for a comprehensive understanding of the electrical standards.
+2. **[Part 2 - Terms and Definitions](./partie-2-termes-definitions.md)**: A glossary of essential terms for a comprehensive understanding of the electrical standards.
   
-3. **[Part 3 - Determining Characteristics](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-3-determining-characteristics)**: Technical criteria for reliable and efficient electrical supply.
+3. **[Part 3 - Determining Characteristics](./partie-3-determination-caracteristiques.md)**: Technical criteria for reliable and efficient electrical supply.
   
-4. **[Part 4 - Protection Measures](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-4-protection-measures)**: Necessary safety devices and protection requirements.
+4. **[Part 4 - Protection Measures](./partie-4-mesures-protection.md)**: Necessary safety devices and protection requirements.
   
-5. **[Part 5 - Selection and Installation Practices](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-5-selection-installation)**: Guidelines for choosing and installing electrical equipment correctly.
+5. **[Part 5 - Selection and Installation Practices](./partie-5-choix-mise-en-oeuvre.md)**: Guidelines for choosing and installing electrical equipment correctly.
   
-6. **[Part 6 - Inspection Procedures](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-6-inspection-procedures)**: Pre-commissioning inspections to ensure compliance.
+6. **[Part 6 - Inspection Procedures](./partie-6-controles-installations.md)**: Pre-commissioning inspections to ensure compliance.
   
-7. **[Part 7 - Special Installations and Environments](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-7-special-installations)**: Specific rules for unique or high-risk environments.
+7. **[Part 7 - Special Installations and Environments](./partie-7-regles-installations-emplacements.md)**: Specific rules for unique or high-risk environments.
   
-8. **[Part 8 - Standards for Existing Installations](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-8-existing-installations)**: Guidelines for upgrading and ensuring safety in existing installations.
+8. **[Part 8 - Standards for Existing Installations](./partie-8-prescriptions-installations-existantes.md)**: Guidelines for upgrading and ensuring safety in existing installations.
   
-9. **[Part 9 - Responsibilities of Stakeholders](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-9-stakeholder-responsibilities)**: General responsibilities for those managing electrical systems.
+9. **[Part 9 - Responsibilities of Stakeholders](./partie-9-prescriptions-personnes.md)**: General responsibilities for those managing electrical systems.
 
 This guide does not cover **Book 2**, which focuses more on industrial applications, but may be expanded based on demand.
 
