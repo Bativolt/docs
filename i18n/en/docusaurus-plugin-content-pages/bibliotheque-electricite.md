@@ -25,5 +25,6 @@ Learn to read specifications, find the relevant inspection question and understa
 ## Tariffs and energy use
 
 - [Walloon off-peak hours: the 2026 schedule](/blog/heures-creuses-wallonie-janvier-2026). Distinguish dual rate, the Impact distribution tariff and your supply contract.
+- [Green certificates for solar PV in Brussels](/blog/certificats-verts-bruxelles-avril-2026). The conformity date and the April 2026 changeover.
 
 Follow changes in [News](/blog).

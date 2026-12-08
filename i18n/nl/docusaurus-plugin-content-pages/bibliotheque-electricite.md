@@ -25,5 +25,6 @@ Leer een technische fiche lezen, het juiste controlepunt vinden en begrijpen wie
 ## Tarieven en verbruik
 
 - [Daluren in Wallonië: het nieuwe tijdschema voor 2026](/blog/heures-creuses-wallonie-janvier-2026). Onderscheid het tweevoudig tarief, Impact en het leverancierscontract.
+- [Groenestroomcertificaten voor zonnepanelen in Brussel](/blog/certificats-verts-bruxelles-avril-2026). De datum van gelijkvormigheid en de overgang in april 2026.
 
 Volg de wijzigingen onder [Nieuws](/blog).

@@ -25,5 +25,6 @@ Apprenez à lire une fiche technique, à choisir le bon sujet à vérifier et à
 ## Tarifs et usages
 
 - [Heures creuses en Wallonie : le nouvel horaire 2026](/blog/heures-creuses-wallonie-janvier-2026). Distinguer le bihoraire, le tarif Impact et le contrat fournisseur.
+- [Certificats verts photovoltaïques à Bruxelles](/blog/certificats-verts-bruxelles-avril-2026). La date de conformité et la transition d’avril 2026.
 
 Pour suivre les changements, consultez les [actualités](/blog).
