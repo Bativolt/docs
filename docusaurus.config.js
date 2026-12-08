@@ -41,6 +41,11 @@ const config = {
         docs: {
           sidebarPath: './sidebars.js',
         },
+        blog: {
+          blogTitle: 'Actualités de l’électricité en Belgique',
+          blogDescription: 'Les changements de règles et les guides pratiques de BATIVOLT, de l’éclairage au contrôle et à la consommation.',
+          blogSidebarTitle: 'Articles récents',
+        },
         theme: {
           customCss: './src/css/custom.css',
         },
