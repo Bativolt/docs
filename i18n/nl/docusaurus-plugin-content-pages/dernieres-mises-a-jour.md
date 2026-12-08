@@ -19,7 +19,7 @@ De publicatiedatum van een koninklijk besluit is niet altijd de datum van inwerk
 
 - **1 april 2026 – gelijkstroom (besluit van 6 oktober 2025).** Boek 1 werkt de TN-, TT- en IT-aardingsschema’s voor gelijkstroom en de bescherming tegen onrechtstreekse aanraking uit. Dat is onder meer relevant voor zonnepanelen en batterijen; niet elke installatie vereist hetzelfde schema. [FOD Economie](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de). [Lees de terugblik](/blog/courant-continu-rgie-avril-2026).
 
-- **1 oktober 2026 – bovengrondse lijnen (besluit van 20 juli 2026).** Boek 3 actualiseert onder meer de voorschriften voor bepaalde masten en veiligheidsvoorzieningen van hoogspanningslijnen en voor tijdelijke lijnen. De wijziging gaat niet over het huishoudelijk verdeelbord. [FOD Economie](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
+- **1 oktober 2026 – bovengrondse lijnen (besluit van 20 juli 2026).** Boek 3 actualiseert onder meer de voorschriften voor bepaalde masten en veiligheidsvoorzieningen van hoogspanningslijnen en voor tijdelijke lijnen. De wijziging gaat niet over het huishoudelijk verdeelbord. [FOD Economie](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de). [Lees de terugblik](/blog/lignes-aeriennes-livre-3-octobre-2026).
 
 - **1 november 2026 – verzegeling van de hoofddifferentieel niet meer verplicht (besluit van 13 augustus 2026).** Delen 4 en 6 van Boek 1 schrappen de verzegelingsplicht voor die bescherming bij een gunstige keuring van een huishoudelijke installatie. De differentieelbeveiliging en de keuringen blijven vereist. [FOD Economie](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de) · [Lees het artikel](/blog/differentiel-origine-scellement-2026).
 

@@ -1,0 +1,11 @@
+{
+  "title": {
+    "message": "Electrical news from Belgium"
+  },
+  "description": {
+    "message": "Rule changes and practical BATIVOLT guides on lighting, inspections and energy use."
+  },
+  "sidebar.title": {
+    "message": "Recent articles"
+  }
+}
