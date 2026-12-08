@@ -31,4 +31,6 @@ Voor een huishoudelijke installatie legt §6.5.2 de gewone periodiciteit vast op
 
 **Leesvoorbeeld:** vermeldt je verslag een inbreuk op een toegevoegde kring? Zoek de kring in het schema en op het situatieschema. Noteer de eventuele herkeuringstermijn en de reden ervan afzonderlijk. Het [uitgewerkte voorbeeld](/dossier-electrique-exemple) toont hoe je documenten terugvindt; [de terugblik over een negatief verslag bij aankoop](/blog/achat-rapport-electrique-negatif-delai-2026) helpt de termijnen uit elkaar te houden.
 
+[Een vaststelling over goed vakmanschap verduidelijken](../infractions/installation-non-realisee-regles-art.md#exemple-boite-noircie).
+
 **Officiële bronnen:** [Boek 1, §§6.4.6.4, 6.5.2 en 6.5.7.2](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
