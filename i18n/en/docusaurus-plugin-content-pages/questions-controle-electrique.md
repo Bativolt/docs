@@ -40,6 +40,8 @@ Putting the readings in the same unit does not make them comparable: they answer
 
 [Belgian FPS Economy: inspections of domestic installations (French)](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations) · [Timeline of changes to the rules](/dernieres-mises-a-jour). · [Inspection after purchase: compare the two cases](/blog/achat-rapport-electrique-negatif-delai-2026)
 
+[Selling a home: documents to hand over](/vente-logement-dossier-electrique).
+
 ## What if the single-line diagram or position plan is missing?
 
 The **single-line diagram** shows which circuit a point belongs to. The **position plan** shows where that point is located. Check whether the document is genuinely missing or whether you only have a different floor sheet or an old revision. Request the available records and check them against the actual installation.

@@ -98,147 +98,45 @@ Les installations conformes aux normes anciennes nécessitent des ajustements po
 
 ## CHAPITRE 8.4. VISITES DE CONTRÔLE DES INSTALLATIONS ÉLECTRIQUES EXISTANTES
 
-Ce chapitre explique les visites de contrôle obligatoires pour les installations électriques anciennes qui n'ont jamais été inspectées selon l’ancien RGIE, assurant ainsi leur sécurité et leur conformité.
+Le chapitre 8.4 traite des visites de contrôle de certaines installations existantes. Pour choisir une procédure, identifiez l’usage de l’installation, son historique de contrôle et le motif de la visite.
 
 ### Section 8.4.1. Visite de contrôle pour augmentation de puissance ⚡
 
-Avant toute augmentation de puissance de raccordement, un contrôle est requis pour vérifier si l’installation peut supporter cette nouvelle capacité sans danger.
-
-:::info Image d'Exemple 📸
-
-Une photo illustrative sera ajoutée ici. Si vous souhaitez contribuer avec une photo en lien avec cette section, envoyez-la à [docs@bativolt.com](mailto:docs@bativolt.com), et elle sera ajoutée avec mention de votre nom.
-
-:::
-
-**Objectif du Contrôle :**  
-💡 **Assurer** que l’installation existante peut gérer une augmentation de puissance sans risque de surcharge ou de défaillance.
-
-**Éléments à Inspecter :**
-
-1. 🛠️ **Tableau électrique** : Vérification des disjoncteurs, fusibles et interrupteurs pour s'assurer qu'ils sont conformes et en bon état.
-2. 🔌 **Canalisations électriques** : Validation de l'état et de la capacité des câbles existants afin d’éviter toute surchauffe ou surcharge potentielle.
-
-**Rapport de Visite :**  
-📋 Le rapport doit indiquer si des modifications sont nécessaires avant de procéder au raccordement à une puissance supérieure.
-
-:::tip **Bonnes Pratiques** 🎯
-- Réalisez des contrôles réguliers de vos installations.
-- Planifiez des mises à jour dès que des signes d’usure sont détectés.
-- Utilisez des protections temporaires pour garantir la sécurité avant une mise à jour complète.
-:::
-
----
+Lors d’une demande de **renforcement de la puissance de raccordement** d’une unité d’habitation sur le réseau public, vérifiez avec le gestionnaire de réseau et un organisme de contrôle agréé quel rapport est nécessaire. Le §8.4.1 concerne la visite des anciennes installations dans son domaine d’application ; un changement de compteur sans renforcement n’est pas à assimiler automatiquement à cette demande.
 
 ### Section 8.4.2. Visite de contrôle avant la vente 🏡
 
-Lors de la vente d'un bien, une visite de contrôle est obligatoire pour s'assurer que l'installation est sécurisée pour le futur propriétaire.
+#### Identifier le contrôle applicable à la vente {#controle-vente-ancienne-installation}
+
+La procédure du §8.4.2 concerne certaines ventes d’une **unité d’habitation équipée d’une ancienne installation domestique**. Elle ne s’applique pas à toute vente immobilière ni à toute installation ancienne. Elle est distincte de la remise du dossier prévue par le [§9.1.2](/docs/guide-rgie/partie-9-prescriptions-personnes#transmettre-dossier-vente).
 
 #### Sous-section 8.4.2.1. Domaine d’application 📄
 
-Applicable à toutes les unités d’habitation dont l’installation électrique est ancienne et n’a jamais été inspectée. Ce contrôle permet d'identifier d’éventuels écarts par rapport aux normes actuelles, assurant ainsi la sécurité des futurs occupants.
+Le cas visé est celui d’une installation domestique réalisée en tout ou en partie **avant le 1er octobre 1981**, sans modification importante ou extension notable depuis, ou avec une modification importante ou extension notable mais sans visite de contrôle de la partie antérieure à cette date. En copropriété, vérifiez le périmètre privatif : une cave alimentée par le compteur commun ne relève pas automatiquement de ce contrôle de vente.
 
 #### Sous-section 8.4.2.2. Modalités de la visite de contrôle 🔍
 
-**Étapes du Contrôle :**
-
-| 📝 Étape de la Visite          | Description                                                      |
-|--------------------------------|------------------------------------------------------------------|
-| 👁️ Inspection Visuelle         | Examen des prises, interrupteurs, câblages et tableaux de répartition. |
-| ⚙️ Vérification Fonctionnelle   | Tests des disjoncteurs et fusibles pour vérifier leur réaction aux surcharges. |
-| 🌍 Contrôle de la Mise à la Terre | Assurer la continuité et l'efficacité de la mise à la terre.      |
-
-:::example Exemple Pratique 🔧
-Imaginez que vous vendez un bien avec une installation ancienne. Le contrôle révèlera si les fusibles et disjoncteurs sont adaptés ou s'ils nécessitent une mise à niveau pour une sécurité optimale du nouvel occupant.
-:::
+Le vendeur fait effectuer la visite et remet le rapport à l’acheteur. La date du rapport et sa remise sont mentionnées dans l’acte authentique. Si les parties s’accordent sur une démolition ou une **rénovation complète de l’installation**, le texte prévoit une exception assortie de mentions précises dans l’acte et d’une information du SPF ; une rénovation partielle n’est pas la même chose. Faites vérifier les conditions par le notaire.
 
 #### Sous-section 8.4.2.3. Rapport, infractions et contrôles futurs 📑
 
-**Contenu du Rapport :**
+Si ce contrôle du §8.4.2 est négatif dans le cas décrit par le SPF, l’acheteur dispose de **18 mois à partir de l’acte authentique** pour corriger les infractions et faire réaliser le nouveau contrôle par un organisme agréé de son choix. Un rapport négatif établi sous une autre référence peut avoir un autre délai et un autre point de départ. Le [tableau 12 ou 18 mois](/blog/achat-rapport-electrique-negatif-delai-2026) explique aussi la fin des nouvelles prolongations dans le cadre visé au 1er décembre 2026.
 
-- **Résultats des Tests** : Résumé des tests avec indication des conformités et non-conformités.
-- **Infractions Notées** : Liste des infractions avec une évaluation des risques et des recommandations de mise en conformité.
-- **Contrôles Futurs** : Fréquence des contrôles recommandés en fonction des risques détectés.
+[Vente : les pièces à remettre et un exemple de dossier mixte](/vente-logement-dossier-electrique).
 
----
+### Section 8.4.3. Autre visite nécessaire d’une ancienne installation domestique {#section-843-contrôle-préventif-pour-les-installations-non-conformes-️}
 
-### Section 8.4.3. Contrôle Préventif pour les Installations non conformes 🛠️
+Lorsqu’une visite d’une ancienne installation domestique est nécessaire hors des cas des §§8.4.1 et 8.4.2, elle relève du §8.4.3 et est réalisée par un **organisme agréé**. Le rapport est classé dans le dossier. Ce n’est ni une simple visite de conseil ni le régime particulier du contrôle de vente.
 
-Pour les installations domestiques qui ne sont pas en vente ni en processus de renforcement de puissance, une visite préventive peut être effectuée pour garantir une sécurité générale.
+### Section 8.4.4. Ancienne installation non domestique sans personnes visées par la loi sur le bien-être au travail {#section-844-contrôle-pour-les-installations-non-domestiques-peu-fréquentées-}
 
-- **Évaluation des Risques Généraux :**  
-  🛡️ Inspection des connexions, dispositifs de protection et câblages pour identifier d'éventuelles faiblesses.
+Ce qui compte est la **présence ou non de personnes visées par l’article 2 de la loi du 4 août 1996**, et non la fréquence des passages. Lorsqu’une visite est nécessaire dans le cas visé, un organisme agréé contrôle les prescriptions applicables et le rapport est classé dans le dossier. Un local peu fréquenté ne bénéficie pas, pour ce seul motif, d’un contrôle allégé.
 
-- **Rapport de Visite :**  
-  📋 Ce rapport documente les observations et les recommandations pour une sécurité renforcée.
-
-:::warning Attention ! ⚠️
-Même si votre installation n’est pas en vente, un contrôle préventif peut éviter des incidents en détectant les points faibles avant qu’ils ne deviennent des problèmes majeurs.
-:::
-
----
-
-### Section 8.4.4. Contrôle pour les installations non-domestiques peu fréquentées 🏢
-
-Cette section s'applique aux installations non-domestiques, comme les locaux techniques ou entrepôts rarement utilisés, où les contrôles réguliers sont souvent minimaux.
-
-1. **Contrôle de Base** :  
-   🔍 Inspection des équipements de protection, des câblages et de la mise à la terre pour s'assurer de leur sécurité.
-
-2. **Conformité aux Exigences Minimales** :  
-   🛡️ Les installations doivent répondre aux exigences minimales de sécurité, incluant la protection contre les courts-circuits et les surcharges.
-
-3. **Rapport et Recommandations** :  
-   📋 Un rapport documente les points d’amélioration et les recommandations, même pour les lieux peu fréquentés.
-
-| 🛠️ Contrôle                       | Description                                                    |
-|----------------------------------|----------------------------------------------------------------|
-| 🔍 Contrôle de Base               | Inspection des équipements de protection et de la mise à la terre |
-| 🛡️ Conformité aux Exigences Minimales | Protection contre les courts-circuits et surcharges             |
-| 📋 Rapport et Recommandations     | Documentation des améliorations nécessaires                    |
-
-Les contrôles décrits ici assurent une sécurité continue et progressive des installations anciennes, même pour des lieux peu fréquentés, afin de garantir la protection des usagers.
-
-:::info Image d'Exemple 📸
-
-Une photo illustrative sera ajoutée ici pour les installations en milieu non-domestique. Si vous souhaitez contribuer, envoyez une photo à [docs@bativolt.com](mailto:docs@bativolt.com) et elle sera ajoutée avec mention de votre nom.
-
-:::
+**Sources officielles :** [Livre 1, §8.4.2, conditions de la visite](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=294) · [Livre 1, §§8.4.3 et 8.4.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=296).
 
 ## Conclusion de la Partie 8 - Contrôles et Sécurité des Installations Électriques Anciennes
 
-La Partie 8 du RGIE se concentre sur les mesures de contrôle et de sécurité pour les installations électriques existantes, en particulier celles qui n'ont jamais été inspectées ou dont la mise en conformité reste partielle. Cette partie met en évidence l'importance des visites de contrôle pour évaluer la sécurité et la capacité de ces installations à répondre aux besoins actuels, en particulier lorsqu’elles sont soumises à des changements comme une augmentation de puissance ou lors de la vente d'un bien. Les points clés abordés sont :
-
-- **Objectif des Visites de Contrôle** : Assurer que les installations existantes peuvent gérer les demandes en toute sécurité, tout en identifiant les éventuelles zones de faiblesse. Une évaluation complète permet de déterminer si des modifications sont nécessaires pour renforcer la sécurité.
-
-- **Inspections Spécifiques** : Chaque visite de contrôle comporte des étapes précises, allant de l’inspection visuelle à la vérification des dispositifs de protection, en passant par le contrôle de la mise à la terre. Ces inspections permettent de prévenir les risques de surcharges et de courts-circuits.
-
-- **Rapports de Conformité et Recommandations** : À l’issue de chaque contrôle, un rapport documente les résultats, identifie les infractions éventuelles, et propose des recommandations pour les visites ultérieures, garantissant une amélioration continue de la sécurité.
-
-- **Visites Obligatoires en Cas de Vente** : Lors de la vente d'un bien, une visite de contrôle est obligatoire pour garantir que les installations sont sécurisées pour le futur propriétaire.
-
-- **Contrôles Préventifs pour les Installations Non-Domestiques** : Dans les locaux peu fréquentés, comme les entrepôts ou les espaces techniques, des inspections de base sont réalisées pour s'assurer que les dispositifs de sécurité minimaux sont en place, même si ces installations ne sont pas conformes aux dernières normes.
-
-En suivant ces recommandations, les installations anciennes peuvent être sécurisées et mises à jour progressivement, respectant ainsi les exigences du RGIE tout en limitant les risques pour les utilisateurs et les propriétaires.
-
----
-
-:::tip Bonnes Pratiques - Résumé de la Partie 8 🎯
-
-- **Objectif des Contrôles** 🔍 : Assurez-vous que l’installation peut répondre à de nouvelles demandes, comme une augmentation de puissance, sans risque de surcharge ni de panne.
-
-- **Inspections Essentielles** 🛠️ : Effectuez des contrôles visuels et fonctionnels pour vérifier l’état des tableaux électriques, canalisations et dispositifs de protection.
-
-- **Rapport et Suivi des Infractions** 📋 : Fournissez un rapport complet incluant les résultats des tests, les infractions identifiées, et les recommandations pour des contrôles futurs.
-
-- **Contrôles en Cas de Vente** 🏠 : Avant toute vente, faites inspecter l’installation pour garantir la sécurité des nouveaux occupants.
-
-- **Contrôles Préventifs pour les Locaux Peu Fréquentés** 🏢 : Dans les espaces non-domestiques rarement utilisés, vérifiez les équipements de protection et assurez que les exigences de sécurité minimales sont respectées.
-
-- **Mise à Jour et Maintenance Régulière** 🔧 : Prévoyez des mises à jour progressives et des maintenances régulières pour garantir une sécurité continue dans les installations anciennes.
-
-En appliquant ces bonnes pratiques, vous assurez une **sécurité accrue** et une **conformité durable** de vos installations, en conformité avec les exigences du RGIE pour les infrastructures anciennes.
-:::
-
+Identifiez la partie concernée, la référence réglementaire de la visite et le résultat. Préparez le [dossier électrique](/docs/checklist/dossier-electrique), gardez les rapports successifs et demandez à l’[organisme agréé](/agences-agreees) de préciser le périmètre si plusieurs époques ou installations coexistent.
 
 ---
 

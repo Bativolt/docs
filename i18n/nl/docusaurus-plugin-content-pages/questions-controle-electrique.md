@@ -40,6 +40,8 @@ Dezelfde eenheid gebruiken maakt de twee metingen niet vergelijkbaar: ze beantwo
 
 [Controle van huishoudelijke installaties: FOD Economie](https://economie.fgov.be/nl/themas/energie/energiebronnen/elektriciteit/veiligheid-en-controle-van/controle-van-huishoudelijke) · [Overzicht van de AREI-wijzigingen](/dernieres-mises-a-jour). · [Keuring na aankoop: vergelijk de twee gevallen](/blog/achat-rapport-electrique-negatif-delai-2026)
 
+[Verkoop van een woning: welke documenten geef je door?](/vente-logement-dossier-electrique).
+
 ## Wat als het eendraadschema of situatieschema ontbreekt?
 
 Het **eendraadschema** toont bij welke kring een punt hoort. Het **situatieschema** toont waar het punt zich bevindt. Ga eerst na of het document echt ontbreekt, of je alleen het blad van een andere verdieping of een oude versie hebt. Vraag de beschikbare documenten op en laat nagaan of ze nog met de installatie overeenstemmen.

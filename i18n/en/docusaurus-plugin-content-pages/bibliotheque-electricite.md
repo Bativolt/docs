@@ -24,6 +24,8 @@ Learn to read specifications, find the relevant inspection question and understa
 - [Common electrical inspection questions](/questions-controle-electrique). Start from what the report says and find the detailed guide.
 - [Electrical file: what documents to prepare](/docs/checklist/dossier-electrique). Distinguish the plan, diagram and reports.
 
+- [Selling a home: documents to hand over](/vente-logement-dossier-electrique).
+
 ## Tariffs and energy use
 
 - [Walloon off-peak hours: the 2026 schedule](/blog/heures-creuses-wallonie-janvier-2026). Distinguish dual rate, the Impact distribution tariff and your supply contract.

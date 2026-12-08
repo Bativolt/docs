@@ -31,4 +31,6 @@ Extension requests already filed **before 1 December 2026** are excepted from th
 
 **Further reading:** [common electrical inspection questions](/questions-controle-electrique), [recognised control bodies](/agences-agreees), and [timeline of changes](/dernieres-mises-a-jour).
 
+[Book 1 guide: which inspection applies under section 8.4.2?](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#controle-vente-ancienne-installation) · [Selling a home: documents to hand over](/vente-logement-dossier-electrique).
+
 **Official source:** [FPS Economy, note E2-HTEIP-2026-001099, pages 1–3 (French and Dutch)](https://economie.fgov.be/sites/default/files/Files/Energy/Note-Nota%20E2-HTEIP-2026-001099.pdf).

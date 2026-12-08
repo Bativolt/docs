@@ -24,6 +24,8 @@ Leer een technische fiche lezen, het juiste controlepunt vinden en begrijpen wie
 - [Veelgestelde vragen over elektrische keuring](/questions-controle-electrique). Van de vaststelling in het verslag naar de juiste uitleg.
 - [Elektrisch dossier: de nodige documenten](/docs/checklist/dossier-electrique). Onderscheid het plan, het schema en de verslagen.
 
+- [Verkoop van een woning: welke documenten geef je door?](/vente-logement-dossier-electrique).
+
 ## Tarieven en verbruik
 
 - [Daluren in Wallonië: het nieuwe tijdschema voor 2026](/blog/heures-creuses-wallonie-janvier-2026). Onderscheid het tweevoudig tarief, Impact en het leverancierscontract.
