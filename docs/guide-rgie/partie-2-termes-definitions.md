@@ -1,7 +1,7 @@
 ---
 title: Partie 2 - Termes et Définitions
 sidebar_label: 2. Termes et Définitions
-description: Guide des termes et définitions essentiels pour comprendre les installations électriques en Belgique. Assurez-vous de la conformité avec le vocabulaire et les schémas de mise à la terre du RGIE.
+description: Comprendre TT, TN et IT et lire I²t dans le vocabulaire du RGIE
 ---
 
 # Partie 2 - Termes et Définitions
@@ -44,54 +44,37 @@ La terminologie utilisée dans les installations électriques est primordiale po
 
 #### Sous-section 2.2.1.2. Schémas de mise à la terre
 
-La **mise à la terre** est essentielle pour canaliser les courants de fuite et prévenir les chocs électriques. Voici un aperçu des schémas courants :
+Dans un schéma de liaison à la terre, **la première lettre décrit le réseau d’alimentation** et **la deuxième décrit les masses de l’installation**. Une masse est une partie conductrice accessible qui peut se retrouver sous tension à la suite d’un défaut d’isolement.
 
-| Schéma              | Description                                                                                     | Usage courant          |
-|---------------------|-------------------------------------------------------------------------------------------------|-------------------------|
-| **TT (Terre-Terre)** | Chaque installation a sa propre prise de terre indépendante.                                    | Résidentiel, domestique |
-| **TN (Terre-Neutre)** | Neutre du réseau relié directement à la terre.                                                  | Industriel, commercial  |
-| **IT (Isolation-Terre)** | Réseau isolé par rapport à la terre avec une mise à la terre indirecte.                      | Environnements sensibles (ex. hôpitaux) |
-
-:::info Importance de la Mise à la Terre
-Une bonne mise à la terre protège les occupants contre les risques électriques et permet d’évacuer les surcharges vers la terre. Chaque schéma a ses avantages et est choisi en fonction de l’usage et des contraintes de sécurité.
-:::
+| Schéma | Côté alimentation | Côté masses |
+| --- | --- | --- |
+| **TT** | Un point du réseau est relié directement à la terre. | Une ou plusieurs prises de terre indépendantes de la terre du réseau. |
+| **TN** | Un point du réseau est relié directement à la terre. | Liaison à ce point par des conducteurs de protection. |
+| **IT** | Réseau isolé de la terre ou relié à elle par une impédance. | Masses reliées à la terre. |
 
 ---
 
 ### b. Descriptions des schémas de mise à la terre
 
-Les variantes de mise à la terre suivantes sont détaillées dans le RGIE, chacune ayant des applications spécifiques :
-
-- **Schéma TN-S** : Séparation complète du neutre et de la protection, idéal pour des installations modernes.
-- **Schéma TN-C-S** : Combinaison du neutre et de la protection dans une partie du circuit, puis séparation, offrant une flexibilité pour des environnements divers.
-- **Schéma TT** : Système avec prise de terre indépendante pour chaque installation, courant dans les habitations.
-- **Schéma IT** : Isolation de l'alimentation par rapport à la terre, adapté aux environnements sensibles comme les hôpitaux.
+Les lettres suivantes précisent comment les fonctions de neutre et de protection sont réparties dans le schéma TN.
 
 #### b.1. Les variantes du schéma TN
 
-Le schéma **TN** relie un point de l'alimentation (souvent le neutre) à la terre. Trois variantes existent :
+- **TN-S** : conducteur neutre (N) et conducteur de protection (PE) séparés sur l’ensemble du schéma.
+- **TN-C** : fonctions de neutre et de protection réunies dans un conducteur PEN sur l’ensemble du schéma.
+- **TN-C-S** : fonctions réunies dans une partie du schéma et séparées dans une autre.
 
-- **Schéma TN-S** : Séparation entre le conducteur neutre (N) et le conducteur de protection (PE) sur toute l’installation. Cela minimise les risques de perturbations électriques.
-- **Schéma TN-C** : Le neutre et la protection sont combinés dans un seul conducteur (PEN), couramment utilisé dans les anciennes installations.
-- **Schéma TN-C-S** : Combinaison des deux systèmes pour une meilleure adaptation dans les infrastructures modernes.
-
-:::warning Attention !
-Les schémas TN-C peuvent présenter des risques supplémentaires dans des installations modernes, car ils n’offrent pas une séparation complète entre le neutre et la protection.
-:::
+Ce vocabulaire décrit le réseau : il ne suffit pas pour décider du raccordement ou choisir les protections.
 
 #### b.2. Le schéma TT
 
-Le schéma **TT** diffère du TN en ayant une prise de terre indépendante pour chaque installation, offrant une sécurité accrue dans les environnements résidentiels.
-
-- **Avantage** : Chaque installation a une protection indépendante contre les défauts.
-- **Limite** : Demande une prise de terre spécifique pour chaque installation.
+L’indépendance s’apprécie **par rapport à la terre du réseau**, pas entre chaque appareil. Par exemple, plusieurs machines dont les masses sont raccordées à la même prise de terre côté installation peuvent relever du schéma TT, si cette terre est électriquement indépendante de celle du réseau. Cette description ne préjuge pas de la conformité des protections.
 
 #### b.3. Le schéma IT
 
-Dans le schéma **IT**, l’alimentation est isolée de la terre, ce qui réduit les risques de courts-circuits dans des environnements sensibles.
+La continuité après un premier défaut à la terre n’est pas inconditionnelle : elle dépend des mesures de protection et de la situation. Un premier défaut signalé doit être recherché ; un deuxième défaut sur un conducteur actif différent peut nécessiter une coupure automatique. Le régime IT ne dispense donc ni de la surveillance prévue, ni des vérifications propres à l’installation.
 
-- **Usage courant** : Hôpitaux, laboratoires, environnements nécessitant une haute continuité de service.
-- **Particularité** : En cas de défaut, les installations continuent de fonctionner, offrant un temps de réaction supplémentaire pour les interventions.
+**Sources** : [RGIE Livre 1, §§ 2.2.1.2 et 4.2.3.4](https://economie.fgov.be/fr/publications/reglement-general-sur-les). Voir aussi [ce qui a changé pour les schémas en courant continu en avril 2026](/blog/courant-continu-rgie-avril-2026).
 
 ---
 
@@ -213,7 +196,7 @@ Les domaines de tension en courant continu (DC) suivent également des classific
 
 ---
 
-# CHAPITRE 2.4. PROTECTION CONTRE LES CHOCS ÉLECTRIQUES
+## CHAPITRE 2.4. PROTECTION CONTRE LES CHOCS ÉLECTRIQUES
 
 La **protection contre les chocs électriques** est primordiale dans toute installation électrique pour garantir la sécurité des utilisateurs et éviter les infractions graves. Ce chapitre décrit les termes essentiels, les types d'isolation, et la classification des équipements pour une protection optimale.
 
@@ -335,7 +318,7 @@ Ces volumes sont calculés pour chaque installation en fonction de la **tension 
 > **Info pratique** : Les distances minimales assurent un espace sécurisé autour des installations en limitant le risque de contact. Assurez-vous de respecter ces valeurs dans tous les environnements de travail.
 
 
-# CHAPITRE 2.5. MISES À LA TERRE
+## CHAPITRE 2.5. MISES À LA TERRE
 
 ### Installation de mise à la terre
 
@@ -445,7 +428,7 @@ Les zones équipotentielles minimisent les risques d'écart de potentiel dangere
 
 ---
 
-# CHAPITRE 2.6. CIRCUITS ÉLECTRIQUES
+## CHAPITRE 2.6. CIRCUITS ÉLECTRIQUES
 
 Les **circuits électriques** constituent le cœur des installations, reliant les appareils à la source d’alimentation. Bien comprendre les composants, la conception et les dispositifs de protection est crucial pour une installation sûre et conforme.
 
@@ -591,11 +574,12 @@ Courant que le dispositif peut supporter sur une longue durée sans déclencher.
 - **Exemple** : Un disjoncteur de 16 A peut fonctionner en sécurité juste en dessous de cette limite, même sur une période prolongée.
 
 #### Intégrale de Joule
-Quantifie l’énergie dissipée par le dispositif de protection pendant son déclenchement.
-- **Exemple pratique** : Essentiel pour vérifier que les dispositifs résistent aux conditions de court-circuit sans dommages internes.
-  :::info Intégrale de Joule
-  L’intégrale de Joule mesure la résistance des disjoncteurs et fusibles face aux surcharges prolongées, garantissant qu’ils restent fonctionnels après un court-circuit.
-  :::
+
+L’intégrale I²t additionne le carré du courant sur une durée. Elle s’exprime en **A²·s**, pas en joules : pour une résistance constante R, l’énergie dissipée dans cette résistance vaut R × I²t.
+
+:::tip Exemple de calcul, pas de dimensionnement
+À courant constant, 10 A pendant 0,10 s donnent 10² × 0,10 = **10 A²·s**. À durée égale, doubler le courant quadruple le résultat. Ce calcul illustre seulement l’unité ; il ne valide ni une protection ni un câble.
+:::
 
 #### Courant d’intersection
 La valeur limite de surintensité au-delà de laquelle le disjoncteur ne peut plus arrêter l'arc électrique en cas de court-circuit.

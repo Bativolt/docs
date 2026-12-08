@@ -25,3 +25,5 @@ Do not infer that a battery terminal should be earthed. Which requirements and e
 [RGIE timeline](/dernieres-mises-a-jour) · [Illustrated electrical file](/dossier-electrique-exemple) · [Plug & Play devices](/blog/solaire-plug-play-belgique-avril-2025).
 
 [FPS Economy, Books 1 to 3 and decree summary (French)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
+
+Further reading: [definitions of TT, TN and IT](/en/docs/guide-rgie/partie-2-termes-definitions).

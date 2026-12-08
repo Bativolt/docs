@@ -1,7 +1,7 @@
 ---
 title: Part 2 - Terms and Definitions
 sidebar_label: 2. Terms and Definitions
-description: Guide to essential terms and definitions for understanding electrical installations in Belgium. Ensure compliance with vocabulary and earthing diagrams according to the Belgian Electrical Regulations.
+description: Understand TT, TN, IT and I²t in Belgian electrical regulations
 ---
 
 # Part 2 - Terms and Definitions
@@ -44,54 +44,37 @@ The terminology used in electrical installations is critical for a consistent un
 
 #### Subsection 2.2.1.2. Earthing Diagrams
 
-**Earthing** is essential to channel leakage currents and prevent electric shocks. Below is an overview of common earthing systems:
+In an earthing arrangement, **the first letter describes the supply** and **the second describes the exposed conductive parts**. These are touchable conductive parts that may become live if insulation fails.
 
-| Diagram            | Description                                                                                     | Common Usage           |
-|--------------------|-------------------------------------------------------------------------------------------------|------------------------|
-| **TT (Earth-Earth)** | Each installation has its own independent earth electrode.                                     | Residential, domestic  |
-| **TN (Earth-Neutral)** | Network neutral directly connected to earth.                                                 | Industrial, commercial |
-| **IT (Insulated-Earth)** | Network isolated from earth with indirect earthing.                                        | Sensitive environments (e.g., hospitals) |
-
-:::info Importance of Earthing
-Proper earthing protects occupants from electrical hazards and helps to safely dissipate overloads to the ground. Each earthing system has its advantages and is chosen based on the application and safety requirements.
-:::
+| Arrangement | Supply side | Exposed conductive parts |
+| --- | --- | --- |
+| **TT** | One point of the supply is directly earthed. | Connected to one or more electrodes electrically independent of the supply earth. |
+| **TN** | One point of the supply is directly earthed. | Connected to that point through protective conductors. |
+| **IT** | The supply is isolated from earth or connected to it through an impedance. | Connected to earth. |
 
 ---
 
 ### b. Descriptions of Earthing Systems
 
-The following earthing variants are detailed in the Belgian Electrical Regulations, each with specific applications:
-
-- **TN-S System**: Full separation of the neutral and protective conductors, ideal for modern installations.
-- **TN-C-S System**: Combination of neutral and protective conductors in part of the circuit, then separation, offering flexibility for diverse environments.
-- **TT System**: Independent earthing for each installation, commonly used in residential properties.
-- **IT System**: Insulated supply from earth, suitable for sensitive environments like hospitals.
+The additional letters in a TN arrangement indicate how neutral and protective functions are assigned.
 
 #### b.1. TN System Variants
 
-The **TN system** connects a point of the supply (often the neutral) to earth. There are three variants:
+- **TN-S**: separate neutral (N) and protective (PE) conductors throughout the arrangement.
+- **TN-C**: a PEN conductor combines the neutral and protective functions throughout the arrangement.
+- **TN-C-S**: these functions are combined in one part of the arrangement and separate in another.
 
-- **TN-S System**: Separation between the neutral conductor (N) and the protective conductor (PE) throughout the installation. This minimizes the risk of electrical interference.
-- **TN-C System**: The neutral and protective functions are combined in a single conductor (PEN), often found in older installations.
-- **TN-C-S System**: A combination of both systems, providing better adaptation in modern infrastructures.
-
-:::warning Warning!
-TN-C systems can present additional risks in modern installations, as they do not offer complete separation between neutral and protection.
-:::
+This terminology describes the network. It does not by itself determine how to connect equipment or which protective device to use.
 
 #### b.2. TT System
 
-The **TT system** differs from TN by having an independent earth electrode for each installation, providing enhanced safety in residential environments.
-
-- **Advantage**: Each installation has independent protection against faults.
-- **Limitation**: Requires a specific earth electrode for each installation.
+The earth must be independent **of the supply earth**, not separate for each appliance. For example, the exposed conductive parts of several machines may share an electrode in a TT arrangement if it is electrically independent of the supply earth. That does not establish whether the installation’s protection is compliant.
 
 #### b.3. IT System
 
-In the **IT system**, the supply is isolated from earth, reducing the risk of short circuits in sensitive environments.
+Continued operation after a first earth fault is not unconditional: it depends on circumstances and protective measures. An indicated first fault must be investigated. A second fault on another live conductor may require automatic disconnection. An IT arrangement does not remove the need for the applicable monitoring and installation checks.
 
-- **Common Usage**: Hospitals, laboratories, environments requiring high service continuity.
-- **Feature**: In the event of a fault, installations continue to operate, allowing additional time for intervention.
+**Sources**: [Belgian RGIE Book 1, §§ 2.2.1.2 and 4.2.3.4 (French)](https://economie.fgov.be/fr/publications/reglement-general-sur-les). See also [the April 2026 changes to DC earthing arrangements](/en/blog/courant-continu-rgie-avril-2026).
 
 ---
 
@@ -213,7 +196,7 @@ Direct current (DC) voltage ranges also follow classifications for installation 
 
 ---
 
-# CHAPTER 2.4. PROTECTION AGAINST ELECTRIC SHOCKS
+## CHAPTER 2.4. PROTECTION AGAINST ELECTRIC SHOCKS
 
 **Protection against electric shocks** is essential in any electrical installation to ensure user safety and prevent severe violations. This chapter outlines key terms, types of insulation, and equipment classification for optimal protection.
 
@@ -336,7 +319,7 @@ These volumes are calculated for each installation based on the **nominal voltag
 
 > **Practical Info**: Minimum distances ensure a safe space around installations, reducing the risk of accidental contact. Make sure to respect these values in all work environments.
 
-# CHAPTER 2.5. EARTHING SYSTEMS
+## CHAPTER 2.5. EARTHING SYSTEMS
 
 ### Earthing Installation
 
@@ -446,7 +429,7 @@ Equipotential zones minimize the risk of dangerous potential differences. Proper
 
 ---
 
-# CHAPTER 2.6. ELECTRICAL CIRCUITS
+## CHAPTER 2.6. ELECTRICAL CIRCUITS
 
 **Electrical circuits** are the core of installations, connecting devices to the power source. Understanding the components, design, and protection devices is essential for a safe and compliant installation.
 
@@ -593,11 +576,12 @@ The current that the device can withstand for an extended period without trippin
 - **Example**: A 16 A circuit breaker can safely operate just below this limit, even for prolonged periods.
 
 #### Joule Integral
-Quantifies the energy dissipated by the protective device during tripping.
-- **Practical Example**: Essential for ensuring that devices can withstand short-circuit conditions without internal damage.
-  :::info Joule Integral
-  The Joule integral measures the endurance of circuit breakers and fuses against prolonged overloads, ensuring they remain functional after a short circuit.
-  :::
+
+The I²t integral adds up the square of the current over a period of time. Its unit is **A²·s**, not joules. For a constant resistance R, the energy dissipated in that resistance is R × I²t.
+
+:::tip Worked example, not equipment sizing
+A constant 10 A for 0.10 s gives 10² × 0.10 = **10 A²·s**. For the same duration, twice the current gives four times the result. This illustrates the unit; it does not validate any protective device or cable.
+:::
 
 #### Intersection Current
 The maximum overcurrent value beyond which the circuit breaker cannot interrupt the electric arc in the event of a short circuit.

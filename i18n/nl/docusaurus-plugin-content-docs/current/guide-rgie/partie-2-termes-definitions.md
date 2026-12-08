@@ -1,7 +1,7 @@
 ---
 title: Deel 2 - Termen en Definities
 sidebar_label: 2. Termen en Definities
-description: Gids voor essentiële termen en definities om elektrische installaties in België te begrijpen. Zorg voor naleving met het vocabulaire en de aarding-schema's van het AREI.
+description: Begrijp TT, TN en IT en lees I²t in het AREI
 ---
 
 # Deel 2 - Termen en Definities
@@ -44,65 +44,41 @@ De gebruikte terminologie in elektrische installaties is essentieel voor een uni
 
 #### Subsectie 2.2.1.2. Aarding-schema's
 
-De **aarding** is essentieel om lekstromen af te voeren en elektrische schokken te voorkomen. Hier is een overzicht van de gangbare schema’s:
+Bij een geaard netsysteem beschrijft **de eerste letter de voeding** en **de tweede letter de massa’s van de installatie**. Een massa is een aanraakbaar geleidend deel dat bij een isolatiefout onder spanning kan komen.
 
-| Schema               | Beschrijving                                                                                   | Gebruikelijk gebruik       |
-|----------------------|------------------------------------------------------------------------------------------------|----------------------------|
-| **TT (Terra-Terra)** | Elke installatie heeft een eigen, onafhankelijke aardelektrode.                               | Residentieel, huishoudelijk |
-| **TN (Terra-Neutraal)** | Netneutraal direct verbonden met aarde.                                                      | Industrieel, commercieel   |
-| **IT (Isolatie-Terra)** | Geïsoleerd netwerk ten opzichte van aarde met indirecte aarding.                            | Gevoelige omgevingen (bijv. ziekenhuizen) |
-
-:::info Belang van Aarding
-Een goede aarding beschermt bewoners tegen elektrische risico’s en voert overspanningen af naar de aarde. Elk schema heeft zijn voordelen en wordt gekozen afhankelijk van het gebruik en de veiligheidseisen.
-:::
+| Schema | Aan de voedingszijde | Aan de zijde van de massa’s |
+| --- | --- | --- |
+| **TT** | Een punt van het net is rechtstreeks geaard. | Eén of meer aardelektroden, elektrisch onafhankelijk van de aarding van het net. |
+| **TN** | Een punt van het net is rechtstreeks geaard. | Verbonden met dat punt via beschermingsgeleiders. |
+| **IT** | Het net is van de aarde geïsoleerd of via een impedantie geaard. | De massa’s zijn geaard. |
 
 ---
 
 ### b. Beschrijvingen van Aarding-schema's
 
-De volgende aarding-varianten worden in het AREI gedetailleerd beschreven, elk met specifieke toepassingen:
-
-- **TN-S-schema**: Volledige scheiding van de neutrale en beschermingsgeleider, ideaal voor moderne installaties.
-- **TN-C-S-schema**: Combinatie van neutraal en bescherming in een deel van het circuit, daarna gescheiden, biedt flexibiliteit voor diverse omgevingen.
-- **TT-schema**: Systeem met een onafhankelijke aardelektrode voor elke installatie, gangbaar in woningen.
-- **IT-schema**: Isolatie van de voeding ten opzichte van de aarde, geschikt voor gevoelige omgevingen zoals ziekenhuizen.
+De aanvullende letters bij TN geven aan hoe de functies van de nulgeleider en de beschermingsgeleider zijn verdeeld.
 
 #### b.1. Varianten van het TN-schema
 
-Het **TN-schema** verbindt een punt van de voeding (meestal de neutraal) met de aarde. Er zijn drie varianten:
+- **TN-S**: afzonderlijke nulgeleider (N) en beschermingsgeleider (PE) in het volledige schema.
+- **TN-C**: nul- en beschermingsfunctie gecombineerd in een PEN-geleider in het volledige schema.
+- **TN-C-S**: beide functies gecombineerd in een deel van het schema en gescheiden in een ander deel.
 
-- **TN-S-schema**: Scheiding tussen de neutrale geleider (N) en de beschermingsgeleider (PE) over de hele installatie. Dit minimaliseert elektrische storingen.
-- **TN-C-schema**: Neutraal en bescherming zijn gecombineerd in één geleider (PEN), veel gebruikt in oudere installaties.
-- **TN-C-S-schema**: Combinatie van beide systemen voor betere aanpassing in moderne infrastructuren.
-
-:::warning Let op!
-TN-C-schema’s kunnen extra risico’s met zich meebrengen in moderne installaties, omdat ze geen volledige scheiding tussen neutraal en bescherming bieden.
-:::
+Deze benamingen beschrijven het net. Ze bepalen op zichzelf niet hoe je aansluit of welke beveiliging nodig is.
 
 #### b.2. Het TT-schema
 
-Het **TT-schema** verschilt van TN door een onafhankelijke aardelektrode voor elke installatie, wat verhoogde veiligheid biedt in residentiële omgevingen.
-
-- **Voordeel**: Elke installatie heeft een onafhankelijke bescherming tegen defecten.
-- **Beperking**: Vereist een specifieke aardelektrode voor elke installatie.
+De aarding is onafhankelijk **ten opzichte van de netaarding**, niet voor elk toestel afzonderlijk. De massa’s van verschillende machines mogen in de beschrijving van een TT-schema bijvoorbeeld met dezelfde aardelektrode verbonden zijn, zolang die elektrisch onafhankelijk is van de netaarding. Dat zegt nog niets over de conformiteit van de beveiliging.
 
 #### b.3. Het IT-schema
 
-In het **IT-schema** is de voeding geïsoleerd van de aarde, wat het risico op kortsluiting in gevoelige omgevingen vermindert.
+Continuïteit na een eerste aardfout is niet vanzelfsprekend: ze hangt af van de situatie en de beschermingsmaatregelen. Een gemelde eerste fout moet worden opgespoord; een tweede fout op een andere actieve geleider kan automatische uitschakeling vereisen. Een IT-schema maakt de voorgeschreven bewaking en controles dus niet overbodig.
 
-- **Gebruikelijk gebruik**: Ziekenhuizen, laboratoria, omgevingen met hoge continuïteit van service.
-- **Bijzonderheid**: Bij een defect blijven de installaties werken, waardoor extra tijd wordt gewonnen voor interventie.
+**Bronnen**: [AREI Boek 1, §§ 2.2.1.2 en 4.2.3.4](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de). Zie ook [wat in april 2026 veranderde voor gelijkstroomschema’s](/nl/blog/courant-continu-rgie-avril-2026).
 
 ---
----
-title: Deel 2 - Termen en Definities
-sidebar_label: 2. Termen en Definities
-description: Gids voor essentiële termen en definities om elektrische installaties in België te begrijpen. Zorg voor naleving met het vocabulaire en de aarding-schema's van het AREI.
----
 
-# Deel 2 - Termen en Definities
-
-## HOOFDSTUK 2.2. GROOTTEN EN EENHEDEN
+### Sectie 2.2.2. Grootheden en eenheden {#hoofdstuk-22-grootten-en-eenheden}
 
 De grootheden en eenheden zijn fundamenteel voor het correct dimensioneren van kabels, het kiezen van de juiste zekeringen en het controleren van de capaciteit van installaties. Ze waarborgen veiligheid en prestaties in elke installatie.
 
@@ -202,7 +178,7 @@ De domeinen van wisselspanning (AC) worden geclassificeerd voor verschillende to
 > - **Hoogspanning (HV)** : Gebruikt voor industriële toepassingen met geavanceerde beveiligingen.
 
 ---
-# HOOFDSTUK 2.4. BESCHERMING TEGEN ELEKTRISCHE SCHOKKEN
+## HOOFDSTUK 2.4. BESCHERMING TEGEN ELEKTRISCHE SCHOKKEN
 
 De **bescherming tegen elektrische schokken** is essentieel in elke elektrische installatie om de veiligheid van de gebruikers te garanderen en ernstige overtredingen te voorkomen. Dit hoofdstuk beschrijft de belangrijkste termen, isolatietypes en de classificatie van apparatuur voor optimale bescherming.
 
@@ -323,7 +299,7 @@ Deze volumes worden berekend voor elke installatie op basis van de **nominale sp
 
 > **Praktische info**: De minimale afstanden zorgen voor een veilige ruimte rond de installaties, waardoor het risico op contact wordt beperkt. Zorg ervoor dat u deze waarden respecteert in alle werkomgevingen.
 
-# HOOFDSTUK 2.5. AARDING
+## HOOFDSTUK 2.5. AARDING
 
 ### Aardingsinstallatie
 
@@ -433,7 +409,7 @@ Equipotentiale zones minimaliseren het risico op gevaarlijke potentiaalverschill
 
 ---
 
-# HOOFDSTUK 2.6. ELEKTRISCHE CIRCUITS
+## HOOFDSTUK 2.6. ELEKTRISCHE CIRCUITS
 
 De **elektrische circuits** vormen het hart van de installaties en verbinden de apparaten met de voedingsbron. Een goed begrip van de componenten, het ontwerp en de beschermingsapparatuur is essentieel voor een veilige en conforme installatie.
 
@@ -579,11 +555,12 @@ De stroom die het apparaat langdurig kan dragen zonder uit te schakelen.
 - **Voorbeeld**: Een schakelaar van 16 A kan veilig functioneren net onder deze limiet, zelfs voor een lange periode.
 
 #### Joule-integrale
-Meet de energie die door het beveiligingsapparaat wordt afgevoerd tijdens het uitschakelen.
-- **Praktisch voorbeeld**: Belangrijk om te controleren of apparaten bestand zijn tegen kortsluitomstandigheden zonder interne schade.
-  :::info Joule-integrale
-  De Joule-integrale meet de weerstand van schakelaars en zekeringen tegen langdurige overbelastingen, waardoor ze operationeel blijven na een kortsluiting.
-  :::
+
+De integraal I²t telt het kwadraat van de stroom op over een bepaalde tijd. De eenheid is **A²·s**, niet joule: bij een constante weerstand R is de daarin gedissipeerde energie R × I²t.
+
+:::tip Rekenvoorbeeld, geen dimensionering
+Bij een constante stroom geeft 10 A gedurende 0,10 s: 10² × 0,10 = **10 A²·s**. Bij dezelfde duur verviervoudigt het resultaat als de stroom verdubbelt. Dit illustreert de eenheid en is geen beoordeling van een beveiliging of kabel.
+:::
 
 #### Overschrijdingsstroom
 De limietwaarde van de overstroom waarboven de schakelaar de elektrische boog niet meer kan onderbreken bij kortsluiting.

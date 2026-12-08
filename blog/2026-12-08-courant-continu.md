@@ -25,3 +25,5 @@ N’en déduisez pas qu’une borne de batterie doit être reliée à la terre. 
 [Chronologie du RGIE](/dernieres-mises-a-jour) · [Dossier électrique illustré](/dossier-electrique-exemple) · [Appareils Plug & Play](/blog/solaire-plug-play-belgique-avril-2025).
 
 [SPF Économie, Livres 1 à 3 et détails de l’arrêté](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
+
+Pour approfondir : [définitions des schémas TT, TN et IT](/docs/guide-rgie/partie-2-termes-definitions).
