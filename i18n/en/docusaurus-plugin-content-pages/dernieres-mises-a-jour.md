@@ -17,7 +17,7 @@ The date a royal decree was published is not necessarily the date it took effect
 
 - **17 April 2025 – plug-and-play solar and batteries.** Connection of approved devices is covered by Synergrid’s connection rules, distinct from the electrical regulations. [Read what changed](/blog/solaire-plug-play-belgique-avril-2025).
 
-- **1 April 2026 – direct current (decree of 6 October 2025).** Book 1 details TN, TT and IT earthing arrangements for DC and protection against indirect contact. This is relevant to installations including solar PV or batteries; the same arrangement is not mandatory for all systems. [FPS Economy explanation (FR)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
+- **1 April 2026 – direct current (decree of 6 October 2025).** Book 1 details TN, TT and IT earthing arrangements for DC and protection against indirect contact. This is relevant to installations including solar PV or batteries; the same arrangement is not mandatory for all systems. [FPS Economy explanation (FR)](https://economie.fgov.be/fr/publications/reglement-general-sur-les). [Read the retrospective](/blog/courant-continu-rgie-avril-2026).
 
 - **1 October 2026 – overhead lines (decree of 20 July 2026).** Book 3 updates certain high-voltage overhead-line supports and safety devices, and introduces rules for temporary lines. It does not change the rules for domestic distribution boards. [FPS Economy explanation (FR)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
 
