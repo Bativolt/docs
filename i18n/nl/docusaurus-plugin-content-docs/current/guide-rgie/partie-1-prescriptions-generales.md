@@ -79,38 +79,18 @@ Elektrische installaties moeten voldoen aan **fundamentele principes** om veilig
 
 De installaties moeten worden ontworpen met inachtneming van de **nominale spanning**, een belangrijke parameter die de technische en veiligheidsvereisten van de apparatuur bepaalt.
 
-| Spanning         | Beschrijving                                                                                        |
-|------------------|-----------------------------------------------------------------------------------------------------|
-| **2x230V**       | Eenfase zonder nuldraad, geschikt voor eenvoudige huishoudelijke installaties (verlichting, kleine apparaten). |
-| **3x230V**       | Driefase zonder nuldraad, gebruikt in oudere of specifieke installaties.                           |
-| **1x400V+N**     | Eenfase met nuldraad, voor standaard huishoudelijke apparaten (verlichting, keuken).               |
-| **3x400V+N**     | Driefase met nuldraad, ideaal voor het verdelen van de belasting en het gebruik van krachtige apparatuur. |
+| Aansluiting | Spanning en nulgeleider |
+| --- | --- |
+| **Eenfasig 230 V** | 230 V tussen de twee voedingsgeleiders. Afhankelijk van het net zijn dat twee fasen of een fase en de nulgeleider. |
+| **Driefasig 3 × 230 V** | 230 V tussen de fasen, zonder verdeelde nulgeleider. |
+| **Driefasig 3 × 400 V + N** | 400 V tussen de fasen en 230 V tussen een fase en de nulgeleider. |
 
 ### Verschillen, voordelen en nadelen van de verschillende spanningen:
 
-- **2x230V** :
-  - **Voordelen**: Eenvoudig en geschikt voor kleine apparaten.
-  - **Nadelen**: Beperkt vermogen voor moderne, krachtige apparatuur.
-  - **Toepassing**: Ideaal voor verlichting en kleine huishoudelijke apparaten.
+De spanning alleen bepaalt het beschikbare vermogen niet. Controleer vóór de keuze van een laadpunt, warmtepomp of ander toestel met een groot vermogen het aansluitingstype, de beschikbare stroomsterkte en de aansluitmogelijkheden volgens de fabrikant. De netbeheerder kan de mogelijkheden op het betrokken adres bevestigen.
 
-- **3x230V** :
-  - **Voordelen**: Driefasige distributie zonder nuldraad.
-  - **Nadelen**: Minder compatibel met moderne apparaten die een nuldraad vereisen.
-  - **Toepassing**: Oudere of specifieke installaties.
+**Bron over aansluitingen:** [ORES, technische informatie herkennen](https://www.ores.be/particulieren/technische-informatie-herkennen).
 
-- **1x400V+N** :
-  - **Voordelen**: Compatibel met standaard huishoudelijke apparaten.
-  - **Nadelen**: Beperkt vermogen voor industriële apparatuur.
-  - **Toepassing**: Geschikt voor moderne residentiële installaties.
-
-- **3x400V+N** :
-  - **Voordelen**: Ideaal voor belastingverdeling, compatibel met krachtige apparatuur.
-  - **Nadelen**: Complexere en duurdere installatie.
-  - **Toepassing**: Aanbevolen voor moderne huizen met hoge energiebehoeften.
-
-:::info Praktische Tips 💡
-Voor nieuwe installaties is het aanbevolen om **3x400V+N** te kiezen, omdat dit de belasting beter verdeelt en het energieverbruik optimaliseert, vooral in huizen met energievretende apparatuur zoals laadstations voor elektrische voertuigen.
-:::
 #### Subsectie 1.4.1.2. Regels van goed vakmanschap − Naleving van normen
 
 De installaties moeten worden uitgevoerd volgens de **regels van goed vakmanschap**, wat betekent dat ze voldoen aan erkende en goedgekeurde normen, hetzij door een Koninklijk Besluit of door het NBN (Belgisch Bureau voor Normalisatie). Deze normen garanderen een hoog niveau van veiligheid en betrouwbaarheid, in overeenstemming met de wettelijke vereisten en de beste praktijken van de sector.

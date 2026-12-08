@@ -79,38 +79,17 @@ Electrical installations must adhere to **fundamental principles** to ensure saf
 
 Electrical installations must be designed based on the **nominal voltage**, a critical parameter that determines the technical and safety specifications of the equipment.
 
-| Voltage Type     | Description                                                                                           |
-|------------------|-------------------------------------------------------------------------------------------------------|
-| **2x230V**       | Single-phase without neutral, suitable for basic domestic setups (lighting, small appliances).        |
-| **3x230V**       | Three-phase without neutral, found in older or specific installations.                                |
-| **1x400V+N**     | Single-phase with neutral, standard for domestic appliances (lighting, kitchen).                      |
-| **3x400V+N**     | Three-phase with neutral, ideal for distributing loads and powering high-demand appliances.           |
+| Connection | Voltage and neutral |
+| --- | --- |
+| **Single-phase 230 V** | 230 V between the two supply conductors. Depending on the network, these can be two phases or one phase and neutral. |
+| **Three-phase 3 × 230 V** | 230 V between phases, with no distributed neutral. |
+| **Three-phase 3 × 400 V + N** | 400 V between phases and 230 V between one phase and neutral. |
 
 #### Comparison of Voltage Types
 
-- **2x230V**:
-  - **Pros**: Simple, easy to implement for small appliances.
-  - **Cons**: Limited capacity for modern high-power devices.
-  - **Typical Use**: Lighting, small domestic appliances.
+Voltage alone does not determine the available capacity. Before choosing an EV charger, heat pump or other high-load appliance, check the connection type, available current and the manufacturer's supported supply configurations. The distribution network operator can confirm what is available at the site.
 
-- **3x230V**:
-  - **Pros**: Allows for three-phase distribution without neutral.
-  - **Cons**: Less compatible with modern appliances requiring a neutral wire.
-  - **Typical Use**: Legacy installations or specific setups.
-
-- **1x400V+N**:
-  - **Pros**: Suitable for standard domestic appliances.
-  - **Cons**: Limited power capacity for industrial equipment.
-  - **Typical Use**: Modern residential installations.
-
-- **3x400V+N**:
-  - **Pros**: Ideal for balancing consumption, compatible with high-power equipment.
-  - **Cons**: More complex and costly installation.
-  - **Typical Use**: Recommended for modern homes with high energy demand (e.g., EV chargers).
-
-:::info Practical Tip 💡
-For new installations, opting for **3x400V+N** helps in better load distribution and optimizes energy consumption, especially in homes with high-demand devices like electric vehicle chargers.
-:::
+**Connection reference (French):** [ORES, how to identify your connection specifications](https://www.ores.be/particulier/reconnaitre-informations-techniques/).
 
 #### Section 1.4.1.2. Best Practices − Compliance with Standards
 
