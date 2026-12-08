@@ -17,7 +17,7 @@ Les dates ci-dessous distinguent la publication des arrêtés et leur entrée en
 
 - **17 avril 2025 – solaire et batteries Plug & Play.** L’ouverture du raccordement des appareils homologués relève des prescriptions de raccordement Synergrid, à distinguer du RGIE. [Comprendre le changement](/blog/solaire-plug-play-belgique-avril-2025).
 
-- **1er avril 2026 – courant continu (arrêté du 6 octobre 2025).** Le Livre 1 précise les schémas de liaison à la terre TN, TT et IT en courant continu et la protection contre les contacts indirects. Ces règles concernent notamment des installations comportant du photovoltaïque ou des batteries ; elles ne rendent pas un même schéma obligatoire dans tous les cas. [Explications du SPF Économie](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
+- **1er avril 2026 – courant continu (arrêté du 6 octobre 2025).** Le Livre 1 précise les schémas de liaison à la terre TN, TT et IT en courant continu et la protection contre les contacts indirects. Ces règles concernent notamment des installations comportant du photovoltaïque ou des batteries ; elles ne rendent pas un même schéma obligatoire dans tous les cas. [Explications du SPF Économie](https://economie.fgov.be/fr/publications/reglement-general-sur-les). [Lire la rétrospective](/blog/courant-continu-rgie-avril-2026).
 
 - **1er octobre 2026 – lignes aériennes (arrêté du 20 juillet 2026).** Le Livre 3 actualise notamment les prescriptions sur certains supports et dispositifs de sécurité des lignes aériennes à haute tension ainsi que sur les lignes temporaires. Ce n’est pas une modification des règles du tableau domestique. [Explications du SPF Économie](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
 

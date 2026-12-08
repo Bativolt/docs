@@ -17,7 +17,7 @@ De publicatiedatum van een koninklijk besluit is niet altijd de datum van inwerk
 
 - **17 april 2025 – plug-and-playzonnepanelen en batterijen.** De aansluiting van gehomologeerde toestellen volgt de aansluitvoorschriften van Synergrid, te onderscheiden van het AREI. [Lees wat veranderde](/blog/solaire-plug-play-belgique-avril-2025).
 
-- **1 april 2026 – gelijkstroom (besluit van 6 oktober 2025).** Boek 1 werkt de TN-, TT- en IT-aardingsschema’s voor gelijkstroom en de bescherming tegen onrechtstreekse aanraking uit. Dat is onder meer relevant voor zonnepanelen en batterijen; niet elke installatie vereist hetzelfde schema. [FOD Economie](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
+- **1 april 2026 – gelijkstroom (besluit van 6 oktober 2025).** Boek 1 werkt de TN-, TT- en IT-aardingsschema’s voor gelijkstroom en de bescherming tegen onrechtstreekse aanraking uit. Dat is onder meer relevant voor zonnepanelen en batterijen; niet elke installatie vereist hetzelfde schema. [FOD Economie](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de). [Lees de terugblik](/blog/courant-continu-rgie-avril-2026).
 
 - **1 oktober 2026 – bovengrondse lijnen (besluit van 20 juli 2026).** Boek 3 actualiseert onder meer de voorschriften voor bepaalde masten en veiligheidsvoorzieningen van hoogspanningslijnen en voor tijdelijke lijnen. De wijziging gaat niet over het huishoudelijk verdeelbord. [FOD Economie](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
 
@@ -92,4 +92,3 @@ De inhoud van deze site, docs.bativolt.com, wordt aangeboden door Bativolt, een 
 Het reproduceren van de inhoud van deze site, zelfs gedeeltelijk, is niet toegestaan zonder voorafgaande toestemming.
 
 ---
-
