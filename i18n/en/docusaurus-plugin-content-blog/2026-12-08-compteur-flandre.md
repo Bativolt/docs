@@ -27,4 +27,6 @@ Solar panels generate 3,400 kWh and the home uses 1,200 kWh directly, leaving 2,
 
 When reading a bill around a meter exchange, check the actual exchange date and the readings, then separate supply, export and distribution. Keep the commissioning report and installation drawings in the [illustrated electrical file](/dossier-electrique-exemple). For another regional example, see [Wallonia’s off-peak hours](/blog/heures-creuses-wallonie-janvier-2026).
 
+In Wallonia, a smart meter does not by itself end net metering for an eligible system. Compare the two schemes in [our look at Walloon solar net metering](/blog/compensation-photovoltaique-wallonie-2024).
+
 **Official sources:** [Vlaanderen, digital meter rollout](https://www.vlaanderen.be/bouwen-wonen-en-energie/elektriciteit-en-aardgas/digitale-meter) · [Flemish Utility Regulator, prosumer tariff](https://www.vlaamsenutsregulator.be/elektriciteit-en-aardgas/nettarieven/prosumententarief) · [Vlaanderen, export contract](https://www.vlaanderen.be/bouwen-wonen-en-energie/elektriciteit-en-aardgas/energieleveranciers-en-energiecontracten/terugleveringscontract-voor-elektriciteit-die-u-zelf-produceert-en-op-het-distributienet-injecteert).

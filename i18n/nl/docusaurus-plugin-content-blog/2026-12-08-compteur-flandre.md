@@ -27,4 +27,6 @@ De zonnepanelen produceren 3.400 kWh. De woning gebruikt daarvan 1.200 kWh recht
 
 Zoek op een overgangsfactuur eerst de werkelijke wisseldatum en meterstanden. Splits daarna levering, injectie en distributie uit. Bewaar ook het indienststellingsverslag en de plannen bij het [geïllustreerde elektrische dossier](/dossier-electrique-exemple). Een ander regionaal voorbeeld staat bij de [Waalse daluren](/blog/heures-creuses-wallonie-janvier-2026).
 
+In Wallonië doet een digitale meter de compensatie niet automatisch vervallen. Vergelijk de twee stelsels in [onze terugblik op de Waalse PV-compensatie](/blog/compensation-photovoltaique-wallonie-2024).
+
 **Officiële bronnen:** [Vlaanderen, planning digitale meter](https://www.vlaanderen.be/bouwen-wonen-en-energie/elektriciteit-en-aardgas/digitale-meter) · [Vlaamse Nutsregulator, prosumententarief](https://www.vlaamsenutsregulator.be/elektriciteit-en-aardgas/nettarieven/prosumententarief) · [Vlaanderen, terugleveringscontract](https://www.vlaanderen.be/bouwen-wonen-en-energie/elektriciteit-en-aardgas/energieleveranciers-en-energiecontracten/terugleveringscontract-voor-elektriciteit-die-u-zelf-produceert-en-op-het-distributienet-injecteert).
