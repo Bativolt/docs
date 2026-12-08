@@ -31,6 +31,8 @@ De diameter is geen lichtcirkel met scherpe randen. In de fotometrische definiti
 Deze meetkundige berekening geeft geen werkelijke luxwaarden, vereiste tussenafstanden of conformiteit. Voor vochtige ruimten, werkplekken en noodverlichting hangen de eisen af van de plaats en het gebruik.
 :::
 
+Hangen de spots al? [Meet de verlichtingssterkte op het werkvlak](/mesurer-eclairement-lux). Voor een egale witkleur in een reeks spots kijk je ook naar [CCT, Duv en kleurtolerantie](/temperature-couleur-cct).
+
 [Lumen, lux en watt](/lumens-lux-watts) · [Noodverlichting](/docs/checklist/luminaires-de-secours) · [Elektriciteitsbibliotheek](/bibliotheque-electricite).
 
 [CIE, definitie van bundelhoek](https://cie.co.at/eilvterm/17-27-077).

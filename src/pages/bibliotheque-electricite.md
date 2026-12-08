@@ -10,6 +10,8 @@ Apprenez à lire une fiche technique, à choisir le bon sujet à vérifier et à
 
 - [Lumens, lux et watts : lire la fiche d’un spot](/lumens-lux-watts). Un calcul illustré pour comprendre ce qu’un spot annonce et ce que reçoit une surface.
 - [Choisir un spot LED : angle et hauteur](/spots-led-angle). Comparer 24° et 60° sur un plan éclairé.
+- [Température de couleur : CCT, IRC, Duv et SDCM](/temperature-couleur-cct). Lire une fiche LED et comprendre pourquoi deux blancs à 3 000 K peuvent différer.
+- [Mesurer l’éclairement en lux](/mesurer-eclairement-lux). Placer le luxmètre, relever neuf points et calculer la moyenne et l’uniformité.
 - [Éclairage de secours : points à vérifier dans le guide](/docs/checklist/luminaires-de-secours). Un sujet distinct de l’éclairage de confort.
 
 ## Prises et raccordements

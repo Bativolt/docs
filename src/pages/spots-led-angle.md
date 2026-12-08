@@ -31,6 +31,8 @@ Ce diamètre n’est pas un cercle lumineux aux bords nets. Dans la définition 
 Ce calcul géométrique ne donne ni les lux réels, ni l’espacement à adopter, ni une conformité. Pour un local humide, un lieu de travail ou un éclairage de secours, les exigences se vérifient selon le lieu et l’usage.
 :::
 
+Une fois les spots posés, [mesurez l’éclairement sur la surface](/mesurer-eclairement-lux). Pour obtenir un blanc homogène sur une série de spots, vérifiez aussi [la CCT, le Duv et la tolérance de couleur](/temperature-couleur-cct).
+
 [Lumens, lux et watts](/lumens-lux-watts) · [Éclairage de secours](/docs/checklist/luminaires-de-secours) · [Bibliothèque électricité](/bibliotheque-electricite).
 
 [CIE, définition de l’angle du faisceau](https://cie.co.at/eilvterm/17-27-077).
