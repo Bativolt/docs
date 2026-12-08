@@ -26,4 +26,4 @@ N’en déduisez pas qu’une borne de batterie doit être reliée à la terre. 
 
 [SPF Économie, Livres 1 à 3 et détails de l’arrêté](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
 
-Pour approfondir : [définitions des schémas TT, TN et IT](/docs/guide-rgie/partie-2-termes-definitions).
+Pour approfondir : [définitions des schémas TT, TN et IT](/docs/guide-rgie/partie-2-termes-definitions#sous-section-2212-schémas-de-mise-à-la-terre).

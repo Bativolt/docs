@@ -32,7 +32,9 @@ De veiligheidsbron zit in het armatuur. Controleer of het toestel reageert wanne
 
 ### 2.2. Centrale veiligheidsbron {#22-noodverlichting-aangesloten-op-het-netwerk}
 
-Een afzonderlijke bron kan meerdere armaturen voeden. Het [AREI, boek 1, §§ 5.5.3 tot 5.5.5](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de) behandelt de identificatie van veiligheidsinstallaties, het functiebehoud en het uitvallen van de normale bron. Ongeacht de gekozen opbouw moeten de kringen, de omschakeling en de vereiste duur worden gecontroleerd.
+Een afzonderlijke bron kan meerdere armaturen voeden. Het [AREI-gids: functiebehoud en omschakeling](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#afdeling-554-bepaling-van-de-bedrijfstijd-van-veiligheidsvoorzieningen) behandelt de identificatie van veiligheidsinstallaties, het functiebehoud en het uitvallen van de normale bron. Ongeacht de gekozen opbouw moeten de kringen, de omschakeling en de vereiste duur worden gecontroleerd.
+
+Zie ook de [maatregelen bij uitval van de normale bron](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#afdeling-555-maatregelen-bij-uitval-van-de-normale-bron).
 
 ### 2.3. Verlichting en signalering {#23-signaleringsverlichting}
 

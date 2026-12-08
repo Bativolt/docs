@@ -1386,12 +1386,13 @@ Le choix des installations de sécurité dépend du **type de bâtiment**, du **
 
 ### Section 5.5.4. Détermination du temps de maintien de la fonction des consommateurs de sécurité
 
-Les équipements de sécurité doivent rester fonctionnels pendant un **temps prédéfini**, en fonction des normes et de la configuration du lieu. Le **temps de maintien** varie en fonction des types d’installations :
+Le référentiel applicable ou, à défaut, l’analyse des risques fixe la durée à retenir pour chaque équipement de sécurité. Inscrivez la durée et son origine dans la liste des installations de sécurité. Ne déduisez pas une autonomie universelle du seul mot « éclairage ».
 
-| **Type d'installation**   | **Temps de maintien recommandé** |
-|---------------------------|----------------------------------|
-| **Éclairage de secours**  | Minimum 1 heure                 |
-| **Systèmes de ventilation**| Jusqu’à 3 heures               |
+**Exemple fictif :** une fiche de luminaire annonce 90 minutes. Si le dossier applicable exige 60 minutes pour ce point, la valeur annoncée ne suffit pas : il faut encore vérifier que le luminaire tient effectivement la durée requise en mode secours. Ces valeurs illustrent la méthode et ne constituent pas une règle générale.
+
+Pour passer du texte au terrain, voir [l’exemple d’éclairage de sécurité, du commerce à la copropriété](/docs/checklist/luminaires-de-secours) et [la différence entre lux et lumens](/lumens-lux-watts).
+
+[Texte officiel à vérifier](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=195)
 
 ---
 
@@ -1401,11 +1402,11 @@ Les dispositifs de sécurité peuvent intégrer ou non une source de secours. De
 
 #### Sous-section 5.5.5.1. Consommateurs de sécurité avec source de sécurité intégrée
 
-Certains dispositifs, comme l'éclairage de secours, sont dotés de **sources de sécurité intégrées** (batteries, accumulateurs) qui prennent le relais en cas de coupure. Ces solutions offrent une **réactivité immédiate**, assurant une continuité sans interruption.
+Une batterie intégrée doit se mettre en service automatiquement à la perte de la source normale et tenir au moins la durée retenue en §5.5.4. Un voyant de charge ne prouve pas l’autonomie réelle.
 
 #### Sous-section 5.5.5.2. Consommateurs de sécurité avec source de sécurité non-intégrée
 
-D’autres systèmes dépendent d'une source de sécurité externe, telle qu’un générateur de secours. Ces systèmes sont recommandés pour les installations plus vastes et nécessitent des **tests périodiques** pour garantir leur efficacité.
+Avec une source séparée, vérifiez l’alimentation automatique des appareils concernés à la perte de la source normale, sa durée et les exigences du projet sur la commutation et les essais.
 
 ---
 

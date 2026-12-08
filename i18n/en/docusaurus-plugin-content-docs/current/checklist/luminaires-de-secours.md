@@ -32,7 +32,9 @@ The safety power source is built into the luminaire. Check that the device respo
 
 ### 2.2. Central safety supply {#22-networked-emergency-lights}
 
-A separate power source can feed several luminaires. [RGIE Book 1 §§5.5.3–5.5.5](https://economie.fgov.be/fr/publications/reglement-general-sur-les) covers identifying safety installations, how long they must keep working, and loss of the normal supply. The chosen design still needs checks on its circuits, changeover and required operating time.
+A separate power source can feed several luminaires. [RGIE guide: operating duration and changeover](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#section-554-determining-the-duration-of-safety-equipment-operation) covers identifying safety installations, how long they must keep working, and loss of the normal supply. The chosen design still needs checks on its circuits, changeover and required operating time.
+
+See also the [measures for loss of the normal supply](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#section-555-measures-to-take-in-case-of-loss-of-normal-power-supply).
 
 ### 2.3. Lighting and signs {#23-exit-sign-lighting}
 
