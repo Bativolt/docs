@@ -9,11 +9,16 @@ Learn to read specifications, find the relevant inspection question and understa
 ## Lighting
 
 - [Lumens, lux and watts on an LED spotlight specification](/lumens-lux-watts). A worked calculation explains the difference between light output and light arriving at a surface.
+- [Choose an LED spotlight by beam angle and height](/spots-led-angle). Compare 24° and 60° on the illuminated plane.
 - [Emergency lighting: checks to consider](/docs/checklist/luminaires-de-secours). A distinct topic from ordinary lighting.
 
 ## Standards, accreditation and inspection
 
 - [NBN, BELAC and recognised control bodies: who does what?](/nbn-belac-agrement). Distinguish a standard from official recognition to carry out an inspection.
 - [Common electrical inspection questions](/questions-controle-electrique). Start from what the report says and find the detailed guide.
+
+## Tariffs and energy use
+
+- [Walloon off-peak hours: the 2026 schedule](/blog/heures-creuses-wallonie-janvier-2026). Distinguish dual rate, the Impact distribution tariff and your supply contract.
 
 Follow changes in [News](/blog).

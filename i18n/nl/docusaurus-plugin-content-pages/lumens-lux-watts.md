@@ -30,6 +30,8 @@ Verdubbelt het oppervlak bij dezelfde ontvangen lichtstroom, dan daalt het gemid
 
 Niet noodzakelijk. Een smalle bundel concentreert de lichtstroom; een brede bundel spreidt hem. Vergelijk minstens de montagehoogte, bundelhoek en taak die je wilt verlichten. De opgegeven lichtstroom is niet hetzelfde als wat het werkvlak effectief bereikt.
 
+Bekijk [het voorbeeld met twee bundelhoeken](/spots-led-angle), op dezelfde afstand.
+
 :::caution[Let op]
 Deel het aantal lumen op de verpakking niet zomaar door de oppervlakte van de kamer. Verliezen, lichtverdeling en geometrie beïnvloeden het licht dat de vloer of het werkblad bereikt.
 :::

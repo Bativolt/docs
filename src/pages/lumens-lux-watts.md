@@ -30,6 +30,8 @@ Si la surface éclairée double et reçoit le même flux, l’éclairement moyen
 
 Pas forcément. Un spot étroit concentre davantage le faisceau ; un faisceau large couvre une zone plus grande. Comparez au moins la hauteur de pose, l’ouverture du faisceau et la tâche à éclairer. Retenez aussi la différence entre le flux annoncé pour une source et le flux réellement reçu sur la surface.
 
+Voir [l’exemple de deux angles de faisceau](/spots-led-angle), avec le même recul.
+
 :::caution[Le piège]
 Ne divisez pas automatiquement les lumens imprimés sur l’emballage par la surface de la pièce. Les pertes, la répartition du flux et la géométrie influencent ce qui arrive au sol ou sur le bureau.
 :::
