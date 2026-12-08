@@ -103,6 +103,12 @@ Het **document over externe invloeden** evalueert de omgevingsfactoren (vocht, h
 Zorg ervoor dat elke zone is uitgerust met apparaten die bestand zijn tegen specifieke condities zoals temperatuur, vochtigheid of chemische blootstelling.
 :::
 
+#### Voor het publiek toegankelijke ruimten vermelden {#document-influences-externes-lieux-publics}
+
+De eigenaar, beheerder of uitbater vermeldt op het document van de uitwendige invloeden welke ruimten voor het publiek toegankelijk zijn zonder voorafgaande toestemming. Openingsuren of algemene toegangsvoorwaarden sluiten een ruimte niet op zich uit. Zijn er geen, dan vermeldt hij dat op het document.
+
+Voor **niet-huishoudelijke installaties aangelegd vóór 1 maart 2025** die onder het koninklijk besluit van 3 oktober 2024 vallen, loopt de overgangstermijn tot **1 maart 2027**. Een ander document dat de publiek toegankelijke ruimten al vermeldt, zoals een situatieplan, kan aan die documentatieplicht voldoen. Zie ook het [praktijkvoorbeeld van een winkel](/blog/lieux-accessibles-au-public-rgie-mars-2027).
+
 ---
 
 ### Sectie 9.1.7. Zonering voor risicogebieden 🔥
