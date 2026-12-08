@@ -34,6 +34,8 @@ const config = {
     },
   },  
 
+  plugins: ['./plugins/clean-static-html'],
+
   presets: [
     [
       'classic',

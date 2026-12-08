@@ -28,4 +28,6 @@ Repérez la pièce, le circuit et la phrase exacte du constat. Une **absence de 
 
 [Quatre questions de contrôle](/questions-controle-electrique) · [Résistance de terre](./resistance-terre-non-conforme.md) · [Dossier illustré](/dossier-electrique-exemple).
 
+[Comprendre la broche d’une prise belge](/prise-belge-type-e).
+
 [Livre 1 du RGIE](https://economie.fgov.be/fr/publications/reglement-general-sur-les).

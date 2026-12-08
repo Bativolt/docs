@@ -28,4 +28,6 @@ Noteer de kamer, de stroombaan en de exacte vaststelling. **Geen continuïteit**
 
 [Vier vragen over de keuring](/questions-controle-electrique) · [Aardingsweerstand](./resistance-terre-non-conforme.md) · [Geïllustreerd dossier](/dossier-electrique-exemple).
 
+[De aardingspen van een Belgisch stopcontact begrijpen](/prise-belge-type-e).
+
 [Boek 1 van het AREI](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).

@@ -12,6 +12,10 @@ Leer een technische fiche lezen, het juiste controlepunt vinden en begrijpen wie
 - [Een ledspot kiezen: hoek en hoogte](/spots-led-angle). Vergelijk 24° en 60° op een verlicht vlak.
 - [Noodverlichting: controlepunten in de gids](/docs/checklist/luminaires-de-secours). Een ander onderwerp dan de gewone verlichting.
 
+## Stopcontacten en aansluitingen
+
+- [Belgisch type E-stopcontact: de rol van de aardingspen](/prise-belge-type-e). Dat een stekker past bewijst geen werkende aarding.
+
 ## Normen, accreditatie en keuring
 
 - [NBN, BELAC en erkende controleorganismen: wie doet wat?](/nbn-belac-agrement). Het verschil tussen een norm en een erkenning om te keuren.
