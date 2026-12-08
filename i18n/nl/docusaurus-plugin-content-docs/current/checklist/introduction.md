@@ -64,6 +64,8 @@ Een checklist helpt bij de voorbereiding, maar vervangt geen beoordeling van de 
 
 ---
 
+**Gebouw in mede-eigendom:** [Keuring van de gemeenschappelijke delen: documenten en termijnen](/docs/checklist/controle-parties-communes).
+
 ## Gebruik van deze Checklist
 
 Door deze checklist te volgen, zorgt u niet alleen voor de **wettelijke conformiteit** van uw installatie, maar ook voor de **veiligheid van de gebruikers** en de **betrouwbaarheid van de apparatuur**. Deze checklist is bedoeld voor een breed publiek, van particulieren tot professionals in de elektrische sector, en kan worden gebruikt als referentie om te garanderen dat installaties voldoen aan de strengste eisen.

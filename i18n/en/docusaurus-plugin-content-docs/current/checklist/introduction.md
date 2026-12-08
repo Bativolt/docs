@@ -64,6 +64,8 @@ A checklist helps you prepare, but cannot replace an assessment of the installat
 
 ---
 
+**Apartment building:** [Common-area inspections: deadlines and documents](/docs/checklist/controle-parties-communes).
+
 ## Using This Checklist
 
 By following this checklist, you not only ensure the **regulatory compliance** of your installation but also guarantee the **safety of users** and the **reliability of equipment**. This checklist is designed for a broad audience, from homeowners to industry professionals, and can be used as a reference resource to guarantee installations that meet the highest standards.

@@ -156,11 +156,9 @@ Ces mesures garantissent que les organismes restent responsables et respectent r
 
 ### Section 6.3.10. Installations électriques des services publics
 
-Les **installations des services publics** nécessitent des inspections spécifiques, étant donné leur impact sur le public. Les exigences pour ces installations incluent :
+Le §6.3.10 précise **qui peut contrôler certaines installations du secteur public**. Il n’instaure pas à lui seul un calendrier spécial pour tout bâtiment accessible au public. Les autorités fédérales peuvent recourir au service de contrôle fédéral compétent pour la Régie des Bâtiments. Les autorités régionales peuvent également utiliser leurs propres services. La Défense et les Chemins de fer belges disposent aussi, pour les installations visées, de la possibilité de les faire contrôler par leurs propres services.
 
-- **Des inspections plus fréquentes** : En raison de leur usage intensif, les installations publiques sont soumises à une surveillance accrue.
-- **Des standards de sécurité renforcés** : Les normes de sécurité sont souvent plus strictes pour ces installations, afin de protéger les usagers.
-- **Suivi en cas de modifications** : Toute modification doit être suivie d'une inspection pour garantir le maintien de la sécurité optimale.
+[Texte officiel, Livre 1, §6.3.10](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=212).
 
 ---
 
@@ -366,15 +364,22 @@ Les visites de contrôle incluent des **contrôles administratifs, visuels, essa
 
 ### Section 6.5.2. Périodicité des visites de contrôle
 
-La fréquence des visites dépend du type d'installation :
+Après le contrôle de conformité, le §6.5.2 fixe des **fréquences minimales** pour le Livre 1 (basse et très basse tension). Elles ne constituent ni un délai de correction après un rapport négatif, ni un délai permettant de reporter un contrôle avant mise en usage.
 
-| Type d'installation                | Périodicité recommandée        |
-|------------------------------------|--------------------------------|
-| Installations domestiques          | Tous les 5 ans                 |
-| Installations industrielles        | Annuellement                   |
-| Installations dans des zones à risque (ex. : hôpitaux) | Tous les 3 ans |
+| Installation relevant du Livre 1 | Périodicité minimale |
+| --- | --- |
+| Domestique dans le régime ordinaire | 25 ans |
+| Transportable, mobile ou temporaire au sens du Livre 1 | Annuelle |
+| Zone dangereuse explosive au sens du chapitre 7.102 | Annuelle |
+| Autre installation relevant du Livre 1 | 5 ans |
 
-> **Note importante** : Respecter la périodicité recommandée pour assurer une protection continue des installations.
+Lisez l’échéance et le périmètre sur le dernier rapport. Une disposition transitoire, un contrôle devant constater la levée d’infractions ou une autre prescription applicable peut modifier ce qui est dû dans le cas concret.
+
+#### Espaces communs d’un ensemble résidentiel : périodicité {#periodicite-communs-residentiels}
+
+La périodicité ordinaire des communs classés non domestiques est de cinq ans. Une échéance fixée avant le 1er juin 2023 peut subsister dans le cas transitoire de l’article 54 de l’arrêté royal du 5 mars 2023. Lisez le rapport en tenant compte des infractions éventuelles, du périmètre et des modifications importantes ultérieures : [voir la checklist pour les communs](/docs/checklist/controle-parties-communes).
+
+**Sources officielles :** [Livre 1, §6.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=217) · [Arrêté royal du 5 mars 2023, art. 1 et 54](https://www.ejustice.just.fgov.be/eli/arrete/2023/03/05/2023041114/justel).
 
 ---
 
@@ -493,15 +498,11 @@ Pour les installations domestiques, les dispositions incluent :
 
 #### Sous-section 6.5.8.2. Parties existantes des installations non-domestiques réalisées à partir du 1er juin 2020
 
-Pour les installations non-domestiques, les exigences incluent :
+##### Dossier des parties communes {#dossier-communs-residentiels}
 
-1. **Respect des normes actuelles** 📏 : Toute nouvelle partie ajoutée après 2020 doit être conforme aux nouvelles réglementations.
-2. **Exemptions spécifiques** 🛠️ : Certaines configurations d’origine peuvent être maintenues si elles respectent encore les normes essentielles.
-3. **Rapports d’actualisation** 📝 : En cas de modifications importantes, des rapports doivent être fournis pour attester de la conformité globale.
+Le point 1 permet, pour les **parties communes d’un ensemble résidentiel** dans le champ de cette sous-section, de limiter le contenu de leur dossier à celui prévu pour une installation domestique (§9.1.2). Cela ne les requalifie pas en installation domestique et ne change pas leur périodicité. Les autres dérogations de cette sous-section concernent des éléments déterminés et répondent à leurs propres conditions, notamment de date.
 
-> :::info **Mise à jour requise** 🕒
-> Les installations existantes nécessitent un rapport d’actualisation en cas de modifications majeures pour garantir la sécurité continue.
-> :::
+[Texte officiel, Livre 1, §6.5.8.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=221).
 
 ---
 

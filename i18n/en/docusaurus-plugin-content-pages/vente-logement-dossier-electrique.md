@@ -32,4 +32,6 @@ Find the **inspection reference** before counting the months. The start date and
 
 [Book 1 guide: handover of the dossier](/docs/guide-rgie/partie-9-prescriptions-personnes#transmettre-dossier-vente) · [Read an inspection report](/docs/checklist/rapport-conformite) · [Illustrated sample dossier](/dossier-electrique-exemple) · [Recognised inspection bodies](/agences-agreees).
 
+**Apartment building:** [Common-area inspections: deadlines and documents](/docs/checklist/controle-parties-communes).
+
 **Official sources :** [Belgian Book 1 section 8.4.2 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=294) · [Section 9.1.2 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=301) · [FPS Economy, October 2026 note, p. 3 (French and Dutch)](https://economie.fgov.be/sites/default/files/Files/Energy/Note-Nota%20E2-HTEIP-2026-001099.pdf#page=3).

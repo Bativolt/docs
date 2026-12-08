@@ -64,6 +64,8 @@ Une checklist aide à préparer la vérification, mais ne remplace ni l’examen
 
 ---
 
+**Immeuble en copropriété :** [Contrôle des parties communes : échéances et pièces à préparer](/docs/checklist/controle-parties-communes).
+
 ## Utilisation de cette Checklist
 
 En suivant cette checklist, vous vous assurez non seulement de la **conformité réglementaire** de votre installation, mais aussi de la **sécurité des usagers** et de la **fiabilité des équipements**. Cette checklist s’adresse à un large public, allant des particuliers aux professionnels du secteur électrique, et peut être utilisée comme une ressource de référence pour garantir des installations conformes aux exigences les plus strictes.
