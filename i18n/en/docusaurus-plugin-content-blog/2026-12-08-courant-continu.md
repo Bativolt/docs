@@ -26,4 +26,4 @@ Do not infer that a battery terminal should be earthed. Which requirements and e
 
 [FPS Economy, Books 1 to 3 and decree summary (French)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
 
-Further reading: [definitions of TT, TN and IT](/en/docs/guide-rgie/partie-2-termes-definitions).
+Further reading: [definitions of TT, TN and IT earthing arrangements](/docs/guide-rgie/partie-2-termes-definitions#subsection-2212-earthing-diagrams).

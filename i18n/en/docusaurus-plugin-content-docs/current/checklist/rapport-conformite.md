@@ -27,4 +27,8 @@ For domestic installations, §6.5.2 sets the ordinary periodic interval at 25 ye
 
 [Electrical file](./dossier-electrique.md) · [Illustrated example](/dossier-electrique-exemple) · [Deadlines after a purchase with an adverse report](/blog/achat-rapport-electrique-negatif-delai-2026).
 
-[Book 1, §§6.4.6.4, 6.5.2 and 6.5.7.2 (French)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
+[RGIE guide: contents of a domestic report](/docs/guide-rgie/partie-6-controles-installations#subsection-6464-content-of-compliance-reports-for-residential-installations) · [frequency of inspection visits](/docs/guide-rgie/partie-6-controles-installations#section-652-frequency-of-inspection-visits).
+
+**Reading example:** does the report list a fault on an added circuit? Locate it on the single-line diagram and layout plan, then note separately any follow-up deadline and why it applies. The [worked file example](/dossier-electrique-exemple) shows where to look; the [post-purchase inspection article](/blog/achat-rapport-electrique-negatif-delai-2026) explains why deadlines differ.
+
+**Official sources:** [Book 1, §§6.4.6.4, 6.5.2 and 6.5.7.2 (French)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).

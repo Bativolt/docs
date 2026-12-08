@@ -27,4 +27,8 @@ Voor een huishoudelijke installatie legt §6.5.2 de gewone periodiciteit vast op
 
 [Elektrisch dossier](./dossier-electrique.md) · [Geïllustreerd voorbeeld](/dossier-electrique-exemple) · [Termijnen bij een negatief verslag na aankoop](/blog/achat-rapport-electrique-negatif-delai-2026).
 
-[Boek 1, §§6.4.6.4, 6.5.2 en 6.5.7.2](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
+[AREI-gids: inhoud van het huishoudelijke verslag](/docs/guide-rgie/partie-6-controles-installations#subsectie-6464-inhoud-van-het-conformiteitsrapport-voor-huishoudelijke-installaties) · [frequentie van controlebezoeken](/docs/guide-rgie/partie-6-controles-installations#sectie-652-frequentie-van-controlebezoeken).
+
+**Leesvoorbeeld:** vermeldt je verslag een inbreuk op een toegevoegde kring? Zoek de kring in het schema en op het situatieschema. Noteer de eventuele herkeuringstermijn en de reden ervan afzonderlijk. Het [uitgewerkte voorbeeld](/dossier-electrique-exemple) toont hoe je documenten terugvindt; [de terugblik over een negatief verslag bij aankoop](/blog/achat-rapport-electrique-negatif-delai-2026) helpt de termijnen uit elkaar te houden.
+
+**Officiële bronnen:** [Boek 1, §§6.4.6.4, 6.5.2 en 6.5.7.2](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).

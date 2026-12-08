@@ -35,4 +35,6 @@ The domestic file rules are not enough. Where Book III, Title 2 of the Belgian C
 
 [How do you read the inspection report?](./rapport-conformite.md).
 
-[RGIE Book 1: §§3.1.2 and 9.1.2 (French)](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [FPS Employment: electrical installations in workplaces (French)](https://emploi.belgique.be/fr/themes/bien-etre-au-travail/lieux-de-travail/installations-electriques-et-rgie).
+[RGIE guide: schematics, plans and documents](/docs/guide-rgie/partie-2-termes-definitions#chapter-212-schematics-plans-and-documents-of-electrical-installations).
+
+**Official sources:** [RGIE Book 1: §§3.1.2 and 9.1.2 (French)](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [FPS Employment: electrical installations in workplaces (French)](https://emploi.belgique.be/fr/themes/bien-etre-au-travail/lieux-de-travail/installations-electriques-et-rgie).

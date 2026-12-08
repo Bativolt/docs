@@ -1386,12 +1386,13 @@ The choice of safety installations depends on the **building type**, **number of
 
 ### Section 5.5.4. Determining the Duration of Safety Equipment Operation
 
-Safety equipment must remain operational for a **predetermined duration**, based on standards and the specific site configuration. The **operation duration** varies depending on the type of installation:
+The applicable requirements or, in their absence, the safety installation risk assessment determine how long each safety device needs to operate. Record the duration and its basis in the list of safety installations. The word ‘lighting’ alone does not establish a universal run time.
 
-| **Type of Installation**   | **Recommended Operation Duration** |
-|----------------------------|------------------------------------|
-| **Emergency Lighting**     | Minimum 1 hour                     |
-| **Ventilation Systems**    | Up to 3 hours                      |
+**Fictional example:** a luminaire’s data sheet lists 90 minutes. If the applicable project file requires 60 minutes at that location, the rating is not enough on its own: verify that the luminaire lasts for at least the required duration in emergency mode. The figures illustrate the method; they are not a general rule.
+
+See [emergency lighting examples for a shop and a block of flats](/docs/checklist/luminaires-de-secours) and [the difference between lux and lumens](/lumens-lux-watts).
+
+[Official text for verification (FR)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=195)
 
 ---
 
@@ -1401,11 +1402,11 @@ Safety devices may include or exclude a backup power source. Two types of safety
 
 #### Subsection 5.5.5.1. Safety Consumers with Integrated Backup Source
 
-Certain devices, such as emergency lighting, are equipped with **integrated backup sources** (batteries, accumulators) that immediately take over in case of a power outage. These solutions provide **instantaneous response**, ensuring uninterrupted continuity.
+An integrated battery must start automatically when the normal supply fails and last at least as long as specified under §5.5.4. A charge indicator does not establish actual run time.
 
 #### Subsection 5.5.5.2. Safety Consumers with Non-Integrated Backup Source
 
-Other systems rely on an external backup source, such as a standby generator. These systems are recommended for larger installations and require **regular testing** to ensure effectiveness.
+For a separate supply, verify automatic supply to the relevant devices when the normal supply fails, its duration, and the project requirements for changeover and testing.
 
 ---
 

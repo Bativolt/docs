@@ -32,7 +32,9 @@ La source de secours est intégrée au luminaire. Il faut vérifier que le dispo
 
 ### 2.2. Source de sécurité centralisée {#22-luminaires-de-secours-reliés-au-réseau}
 
-Une source distincte peut alimenter plusieurs appareils. Le [RGIE, livre 1, §§ 5.5.3 à 5.5.5](https://economie.fgov.be/fr/publications/reglement-general-sur-les) traite de l’identification des installations de sécurité, du maintien de leur fonction et de la perte de la source normale. Le choix de l’architecture ne dispense pas de vérifier les circuits, la commutation et la durée requise.
+Une source distincte peut alimenter plusieurs appareils. Le [guide RGIE : maintien de la fonction et basculement](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#section-554-détermination-du-temps-de-maintien-de-la-fonction-des-consommateurs-de-sécurité) traite de l’identification des installations de sécurité, du maintien de leur fonction et de la perte de la source normale. Le choix de l’architecture ne dispense pas de vérifier les circuits, la commutation et la durée requise.
+
+Voir aussi les [mesures à la perte de l’alimentation normale](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#section-555-mesures-à-prendre-en-cas-de-perte-de-la-source-normale).
 
 ### 2.3. Éclairage et signalisation {#23-luminaires-de-signalisation}
 

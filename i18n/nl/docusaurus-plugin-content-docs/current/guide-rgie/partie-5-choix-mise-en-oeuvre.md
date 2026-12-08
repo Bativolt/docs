@@ -1380,12 +1380,13 @@ De keuze van veiligheidsinstallaties hangt af van het **type gebouw**, het **aan
 
 ### Afdeling 5.5.4. Bepaling van de bedrijfstijd van veiligheidsvoorzieningen
 
-Veiligheidsapparatuur moet gedurende een **vooraf bepaalde tijd** operationeel blijven, afhankelijk van de normen en configuratie van de locatie. De **bedrijfstijd** varieert afhankelijk van het type installatie:
+Het toepasselijke referentiekader of, bij gebrek daaraan, de risicoanalyse bepaalt hoelang elk veiligheidstoestel moet blijven werken. Noteer de duur en de herkomst ervan in de lijst van veiligheidsinstallaties. Uit het woord ‘verlichting’ volgt geen universele autonomie.
 
-| **Type installatie**      | **Aanbevolen bedrijfstijd**       |
-|---------------------------|-----------------------------------|
-| **Noodverlichting**       | Minimaal 1 uur                    |
-| **Ventilatiesystemen**    | Tot 3 uur                         |
+**Fictief voorbeeld:** voor een armatuur staat 90 minuten in de productfiche. Als het toepasselijke dossier voor die plaats 60 minuten vereist, volstaat die verklaring niet: controleer ook of het armatuur de vereiste duur in noodmodus haalt. Die getallen verduidelijken de aanpak en vormen geen algemene regel.
+
+Zie [veiligheidsverlichting in een winkel en in de gemeenschappelijke delen](/docs/checklist/luminaires-de-secours) en [het verschil tussen lux en lumen](/lumens-lux-watts).
+
+[Officiële tekst ter verificatie](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=192)
 
 ---
 
@@ -1395,11 +1396,11 @@ Veiligheidsvoorzieningen kunnen al dan niet een eigen noodvoeding bevatten. Er z
 
 #### Onderafdeling 5.5.5.1. Veiligheidsverbruikers met geïntegreerde noodvoeding
 
-Bepaalde apparaten, zoals noodverlichting, zijn voorzien van **geïntegreerde noodvoeding** (batterijen, accu's) die onmiddellijk inschakelen bij een storing. Deze oplossingen bieden een **ononderbroken continuïteit**.
+Een ingebouwde batterij moet automatisch inschakelen wanneer de normale bron uitvalt en minstens de duur uit §5.5.4 halen. Een laadindicator bewijst niet hoelang ze werkelijk werkt.
 
 #### Onderafdeling 5.5.5.2. Veiligheidsverbruikers met externe noodvoeding
 
-Andere systemen zijn afhankelijk van een externe noodvoeding, zoals een noodgenerator. Deze systemen worden aanbevolen voor grotere installaties en vereisen **regelmatige tests** om hun effectiviteit te waarborgen.
+Controleer bij een afzonderlijke bron de automatische voeding van de betrokken toestellen bij uitval, de duur en de projecteisen voor omschakeling en testen.
 
 ---
 
