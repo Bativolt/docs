@@ -9,11 +9,16 @@ Apprenez à lire une fiche technique, à choisir le bon sujet à vérifier et à
 ## Éclairage
 
 - [Lumens, lux et watts : lire la fiche d’un spot](/lumens-lux-watts). Un calcul illustré pour comprendre ce qu’un spot annonce et ce que reçoit une surface.
+- [Choisir un spot LED : angle et hauteur](/spots-led-angle). Comparer 24° et 60° sur un plan éclairé.
 - [Éclairage de secours : points à vérifier dans le guide](/docs/checklist/luminaires-de-secours). Un sujet distinct de l’éclairage de confort.
 
 ## Normes, accréditation et contrôle
 
 - [NBN, BELAC et organismes agréés : qui fait quoi ?](/nbn-belac-agrement). Comprendre la différence entre une norme et une autorisation de contrôler.
 - [Questions fréquentes sur le contrôle électrique](/questions-controle-electrique). Du constat sur un rapport à la bonne fiche détaillée.
+
+## Tarifs et usages
+
+- [Heures creuses en Wallonie : le nouvel horaire 2026](/blog/heures-creuses-wallonie-janvier-2026). Distinguer le bihoraire, le tarif Impact et le contrat fournisseur.
 
 Pour suivre les changements, consultez les [actualités](/blog).

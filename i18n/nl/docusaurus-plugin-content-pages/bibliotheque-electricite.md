@@ -9,11 +9,16 @@ Leer een technische fiche lezen, het juiste controlepunt vinden en begrijpen wie
 ## Verlichting
 
 - [Lumen, lux en watt op de fiche van een ledspot](/lumens-lux-watts). Een berekening toont het verschil tussen lichtstroom en licht op een oppervlak.
+- [Een ledspot kiezen: hoek en hoogte](/spots-led-angle). Vergelijk 24° en 60° op een verlicht vlak.
 - [Noodverlichting: controlepunten in de gids](/docs/checklist/luminaires-de-secours). Een ander onderwerp dan de gewone verlichting.
 
 ## Normen, accreditatie en keuring
 
 - [NBN, BELAC en erkende controleorganismen: wie doet wat?](/nbn-belac-agrement). Het verschil tussen een norm en een erkenning om te keuren.
 - [Veelgestelde vragen over elektrische keuring](/questions-controle-electrique). Van de vaststelling in het verslag naar de juiste uitleg.
+
+## Tarieven en verbruik
+
+- [Daluren in Wallonië: het nieuwe tijdschema voor 2026](/blog/heures-creuses-wallonie-janvier-2026). Onderscheid het tweevoudig tarief, Impact en het leverancierscontract.
 
 Volg de wijzigingen onder [Nieuws](/blog).

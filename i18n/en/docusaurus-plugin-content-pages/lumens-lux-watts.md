@@ -30,6 +30,8 @@ If the area doubles with the same flux reaching it, the average drops to **100 l
 
 Not necessarily. A narrow beam concentrates the light; a wide beam spreads it. Compare mounting height, beam angle and the task you want to light. The declared light output is not the same as the amount that reaches the work surface.
 
+See the [worked example comparing two beam angles](/spots-led-angle) at the same distance.
+
 :::caution[Common mistake]
 Do not simply divide the lumens printed on the box by the room area. Losses, light distribution and geometry affect what reaches the floor or desk.
 :::

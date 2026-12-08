@@ -85,7 +85,7 @@ The electrical dossier is much more than a mere compliance document. It is the *
 
 By following this checklist and adhering to the relevant articles of the regulations, your installation will meet the highest compliance standards, ensuring the safety of all users. This concludes our comprehensive guide on the **electrical compliance checklist**.
 
-> **Additional Resource**: For more information on common compliance violations, check out our dedicated page on [Violations and Resolutions](https://doc
+> **Read next:** [four common inspection questions](/questions-controle-electrique) and [an illustrated example of the electrical file](/dossier-electrique-exemple).
 
 ---
 
