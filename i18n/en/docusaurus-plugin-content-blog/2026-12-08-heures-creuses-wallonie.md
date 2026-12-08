@@ -28,3 +28,5 @@ Impact is **a different distribution tariff structure**. It is optional and subj
 [Electrical library](/bibliotheque-electricite) · [Plug & Play solar and batteries](/blog/solaire-plug-play-belgique-avril-2025) · [Illustrated electrical file](/dossier-electrique-exemple).
 
 [CWaPE: distribution tariff changes in 2026 (French)](https://www.cwape.be/news/changements-en-2026-au-niveau-des-tarifs-de-distribution-pour-lensemble-des-utilisateurs-du).
+
+Flanders’ [end of the solar digital meter deferral](/blog/compteur-numerique-solaire-flandre-fin-report-2024) involved a separate regional rule, unrelated to Wallonia’s time bands.

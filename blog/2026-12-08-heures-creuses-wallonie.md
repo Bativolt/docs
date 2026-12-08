@@ -28,3 +28,5 @@ Le tarif Impact est une **autre structure de distribution**, optionnelle et soum
 [Bibliothèque électricité](/bibliotheque-electricite) · [Panneaux et batteries Plug & Play](/blog/solaire-plug-play-belgique-avril-2025) · [Dossier électrique illustré](/dossier-electrique-exemple).
 
 [CWaPE : changements des tarifs de distribution en 2026](https://www.cwape.be/news/changements-en-2026-au-niveau-des-tarifs-de-distribution-pour-lensemble-des-utilisateurs-du).
+
+En Flandre, le [passage du solaire au compteur numérique](/blog/compteur-numerique-solaire-flandre-fin-report-2024) concernait une autre règle régionale, distincte du bihoraire wallon.

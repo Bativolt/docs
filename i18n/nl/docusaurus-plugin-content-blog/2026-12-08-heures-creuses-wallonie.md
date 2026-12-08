@@ -28,3 +28,5 @@ Impact is **een andere distributietariefstructuur**, met voorwaarden voor aanslu
 [Elektriciteitsbibliotheek](/bibliotheque-electricite) · [Plug-and-playtoestellen](/blog/solaire-plug-play-belgique-avril-2025) · [Geïllustreerd dossier](/dossier-electrique-exemple).
 
 [CWaPE: wijziging van de distributietarieven in 2026 (Frans)](https://www.cwape.be/news/changements-en-2026-au-niveau-des-tarifs-de-distribution-pour-lensemble-des-utilisateurs-du).
+
+Het [einde van het uitstel voor digitale meters in Vlaanderen](/blog/compteur-numerique-solaire-flandre-fin-report-2024) ging over een andere regionale regel dan de Waalse daluren.
