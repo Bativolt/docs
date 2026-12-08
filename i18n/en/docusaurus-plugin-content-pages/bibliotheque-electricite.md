@@ -12,6 +12,10 @@ Learn to read specifications, find the relevant inspection question and understa
 - [Choose an LED spotlight by beam angle and height](/spots-led-angle). Compare 24° and 60° on the illuminated plane.
 - [Emergency lighting: checks to consider](/docs/checklist/luminaires-de-secours). A distinct topic from ordinary lighting.
 
+## Sockets and connections
+
+- [Belgian Type E sockets: the earth pin explained](/prise-belge-type-e). A plug that fits does not prove that the earth connection works.
+
 ## Standards, accreditation and inspection
 
 - [NBN, BELAC and recognised control bodies: who does what?](/nbn-belac-agrement). Distinguish a standard from official recognition to carry out an inspection.

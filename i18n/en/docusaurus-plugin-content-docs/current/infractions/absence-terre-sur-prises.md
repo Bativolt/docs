@@ -28,4 +28,6 @@ Note the room, circuit and exact finding. **Missing continuity** is not the same
 
 [Four inspection questions](/questions-controle-electrique) · [Earth electrode resistance](./resistance-terre-non-conforme.md) · [Illustrated file](/dossier-electrique-exemple).
 
+[Understand the earth pin on a Belgian socket](/prise-belge-type-e).
+
 [RGIE Book 1 (French)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
