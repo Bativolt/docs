@@ -25,3 +25,5 @@ Leid hier niet uit af dat een batterijklem moet worden geaard. Welke voorschrift
 [AREI-tijdlijn](/dernieres-mises-a-jour) · [Geïllustreerd dossier](/dossier-electrique-exemple) · [Plug-and-playtoestellen](/blog/solaire-plug-play-belgique-avril-2025).
 
 [FOD Economie, Boeken 1 tot 3 en toelichting](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
+
+Meer uitleg: [definities van TT, TN en IT](/nl/docs/guide-rgie/partie-2-termes-definitions).
