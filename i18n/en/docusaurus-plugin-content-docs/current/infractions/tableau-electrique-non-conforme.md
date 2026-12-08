@@ -115,6 +115,10 @@ The cost of replacing a non-compliant electrical panel varies based on the type 
 
 ---
 
+## Does replacing a distribution board require inspection? {#remplacement-tableau-controle}
+
+The Belgian regulations list **non-identical replacement** as an example of a major modification, even when the cables stay in place. Like-for-like replacement, a major modification and bringing a whole installation into compliance are different things. See [the guide to § 6.4.7.3 and the heating panel example](/docs/guide-rgie/partie-6-controles-installations#controle-modification-extension).
+
 ## Conclusion
 
 Ensuring the compliance of electrical panels is crucial for user safety. The risks associated with non-compliant panels, such as fires and power surges, can have severe consequences. It is highly recommended to have panels inspected and, if necessary, replaced by qualified professionals.

@@ -105,6 +105,10 @@ De kosten voor het vervangen van een niet-conform schakelbord variëren afhankel
 **Budgetadvies:** Vraag offertes aan bij professionals voor een nauwkeurige schatting van de kosten voor het conform maken van uw schakelbord.
 :::
 
+## Is een controle nodig na vervanging van het verdeelbord? {#remplacement-tableau-controle}
+
+Het AREI noemt een **niet-identieke vervanging** als voorbeeld van een belangrijke wijziging, ook als de kabels behouden blijven. Maak het onderscheid tussen identieke vervanging, belangrijke wijziging en het conform maken van de hele installatie. Zie [de gids § 6.4.7.3 en het voorbeeld van een verwarmingsbord](/docs/guide-rgie/partie-6-controles-installations#controle-modification-extension).
+
 ## Conclusie
 
 Het conform maken van elektrische schakelborden is essentieel om de veiligheid van gebruikers te waarborgen. De risico's van niet-conforme schakelborden, zoals brand en overspanning, kunnen ernstige gevolgen hebben. Het wordt sterk aanbevolen om schakelborden te laten inspecteren en, indien nodig, te laten vervangen door gekwalificeerde professionals.
