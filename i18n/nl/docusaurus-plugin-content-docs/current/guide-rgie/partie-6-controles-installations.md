@@ -323,15 +323,25 @@ Verplaatsbare en tijdelijke installaties omvatten werven, evenementen en noodvoo
 
 ### Sectie 6.4.7.3. Wijziging of uitbreiding
 
-Bij wijziging of uitbreiding van een installatie is een conformiteitscontrole vereist voordat deze opnieuw in gebruik wordt genomen. De evaluatiepunten omvatten:
+#### Wanneer is een nieuwe keuring nodig? {#controle-modification-extension}
 
-- **Impact op de oorspronkelijke installatie**: De wijziging mag de veiligheid of prestaties niet aantasten.
-- **Compatibiliteit van de apparatuur**: De nieuwe apparatuur moet compatibel en conform zijn.
-- **Geactualiseerde documentatie**: Alle wijzigingen moeten worden opgenomen in de schema’s van de installatie.
+Een **gelijkvormigheidscontrole vóór ingebruikname** is vereist bij een **belangrijke wijziging of uitbreiding**. Het erkende organisme controleert het toegevoegde of gewijzigde deel. Als de werken een kenmerk van een bestaand deel beïnvloeden, komt die invloed in het verslag en wordt dat kenmerk gecontroleerd. Een verslag over de werken verklaart dus niet automatisch de hele installatie gelijkvormig.
 
-:::note 📋 Wijziging of uitbreiding
-Werk de documentatie bij na elke wijziging om de traceerbaarheid van de installatie te behouden.
+| Situatie | Hoe maakt u het onderscheid? |
+| --- | --- |
+| Identieke vervanging van elektrisch materieel | Een werkelijk identieke vervanging is een voorbeeld van een niet-belangrijke wijziging. Kijk naar wat er echt verandert, niet alleen naar het formaat van de kast. |
+| Niet-identieke vervanging van een verdeelbord | Boek 1 noemt dit als voorbeeld van een belangrijke wijziging. Hergebruik van de bestaande kabels neemt de controleplicht niet weg. |
+| Nieuwe stroombaan in een huishoudelijke installatie | Belangrijke wijziging, ook als u een beveiliging gebruikt die al in reserve was. Een stopcontact bijplaatsen in het verlengde van een bestaande stopcontactenkring is iets anders. |
+
+:::tip[Voorbeeld: van smeltzekering naar automaat]
+Een oud verwarmingsbord wordt vervangen door een nieuw bord met een automaat. Ook als de kabels blijven liggen, mag u niet uitgaan van een identieke vervanging: het materieel en de beveiliging veranderen. Laat de ingreep beoordelen en plan de vereiste controle vóór u het gewijzigde deel gebruikt. Een nieuwe kast verhelpt geen kabel- of aardingsgebrek dat de veiligheid in gevaar brengt.
 :::
+
+Voor een niet-belangrijke wijziging waarvoor in een **niet-huishoudelijke installatie** geen voorafgaande controle vereist is, vult de installatieverantwoordelijke het dossier aan voor het volgende controlebezoek. De uitzondering die controle tot 30 dagen na ingebruikname toestaat, geldt alleen **niet-huishoudelijk**, bij dwingende exploitatieredenen en nadat alle maatregelen zijn genomen om gevaar te voorkomen. Dat gebeurt onder verantwoordelijkheid van de eigenaar, beheerder of uitbater. Voor huishoudelijke installaties geldt die uitzondering niet.
+
+Lees ook: [niet-conform elektrisch verdeelbord](/docs/infractions/tableau-electrique-non-conforme#remplacement-tableau-controle) en [controleverslag](/docs/checklist/rapport-conformite).
+
+**Bronnen:** AREI Boek 1, §§ 2.11.2 en 6.4.7.3 via het [officiële AREI-portaal](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de) ; FOD Economie, [huishoudelijke controle](https://economie.fgov.be/nl/themas/energie/energiebronnen/elektriciteit/veiligheid-en-controle-van/controle-van-huishoudelijke) en [thematische fiche 018 (FR)](https://economie.fgov.be/fr/file/378267/download?token=Be3tOFTh#page=69).
 
 ---
 

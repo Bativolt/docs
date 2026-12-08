@@ -327,15 +327,25 @@ Les installations temporaires incluent des chantiers, événements et équipemen
 
 #### Sous-section 6.4.7.3. Modification ou extension
 
-Lors de la modification ou de l'extension d'une installation, un contrôle de conformité est nécessaire avant remise en service. Les points évalués incluent :
+##### Quand faut-il un nouveau contrôle ? {#controle-modification-extension}
 
-- **Impact sur l’installation d’origine** : La modification ne doit pas altérer la sécurité ni la performance.
-- **Compatibilité des équipements** : Les nouveaux équipements doivent être compatibles et conformes.
-- **Documentation mise à jour** : Tous les changements doivent être intégrés aux schémas de l’installation.
+Un **contrôle de conformité avant mise en usage** est requis pour une **modification ou une extension importante**. L’organisme agréé contrôle la partie ajoutée ou modifiée. Si les travaux affectent une caractéristique d’une partie existante, cet impact est repris dans le rapport et cette caractéristique est contrôlée. Un rapport sur les travaux ne rend donc pas automatiquement conforme toute l’installation.
 
-:::note 📋 Modification ou extension
-Mettre à jour la documentation après chaque modification pour maintenir une traçabilité de l'installation.
+| Situation | Comment la distinguer |
+| --- | --- |
+| Remplacement à l’identique d’un matériel électrique | Un remplacement réellement identique est un exemple de modification non importante. Vérifiez ce qui change effectivement, pas seulement la taille du coffret. |
+| Remplacement non identique d’un tableau de répartition | Le Livre 1 le cite comme exemple de modification importante. Réutiliser les anciens câbles ne dispense pas du contrôle. |
+| Ajout d’un circuit dans une installation domestique | Modification importante, même si on utilise une protection déjà présente en réserve. Ajouter une prise dans la continuité d’un circuit de prises existant n’est pas la même chose. |
+
+:::tip[Exemple : du fusible au disjoncteur]
+Un ancien coffret de chauffage reçoit un nouveau tableau avec disjoncteur. Même si les câbles restent en place, il ne faut pas présumer un remplacement identique : le matériel et la protection changent. Faites qualifier les travaux et prévoir le contrôle requis avant l’utilisation de la partie modifiée. Si l’état d’un câble ou de la terre compromet la sécurité, le changement de coffret ne résout pas ce problème.
 :::
+
+Pour une modification non importante qui ne nécessite pas de contrôle préalable en **non-domestique**, le chargé de l’installation complète le dossier pour la prochaine visite. L’exception permettant un contrôle dans les 30 jours suivant la mise en usage vise uniquement le **non-domestique**, si des raisons impératives d’exploitation le justifient et si toutes les mesures pour éviter le danger ont été prises, sous la responsabilité du propriétaire, du gestionnaire ou de l’exploitant. Ce n’est pas un délai de grâce domestique.
+
+À lire ensuite : [tableau électrique non conforme](/docs/infractions/tableau-electrique-non-conforme#remplacement-tableau-controle) et [rapport de contrôle](/docs/checklist/rapport-conformite).
+
+**Sources :** Livre 1 du RGIE, [§ 2.11.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=59) et [§ 6.4.7.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=216) ; SPF Économie, [contrôle domestique](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations) et [fiche thématique 018](https://economie.fgov.be/fr/file/378267/download?token=Be3tOFTh#page=69).
 
 ---
 

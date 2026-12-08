@@ -106,6 +106,10 @@ Le coût de remplacement d’un tableau électrique non conforme varie selon le 
 **Budget Prévisionnel :** Demandez des devis auprès de professionnels pour une estimation précise des coûts liés à la mise en conformité de votre tableau.
 :::
 
+## Faut-il un contrôle après le remplacement du tableau ? {#remplacement-tableau-controle}
+
+Un **remplacement non identique** figure parmi les modifications importantes du RGIE, même lorsque les câbles restent en place. Ne confondez pas remplacement à l’identique, modification importante et remise en conformité de toute l’installation. Voir [le guide § 6.4.7.3 et l’exemple du coffret de chauffage](/docs/guide-rgie/partie-6-controles-installations#controle-modification-extension).
+
 ## Conclusion
 
 Assurer la conformité des tableaux électriques est essentiel pour garantir la sécurité des utilisateurs. Les risques associés aux tableaux non conformes, comme les incendies et les surtensions, peuvent avoir des conséquences graves. Il est fortement recommandé de faire inspecter et, si nécessaire, de remplacer les tableaux par des professionnels qualifiés. 

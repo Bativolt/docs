@@ -332,15 +332,25 @@ Temporary installations include construction sites, events, and emergency equipm
 
 #### Subsection 6.4.7.3. Modifications or Extensions
 
-When modifying or extending an installation, a compliance check is required before recommissioning. Evaluated aspects include:
+##### When is a new inspection required? {#controle-modification-extension}
 
-- **Impact on the Original Installation**: The modification must not compromise safety or performance.
-- **Equipment Compatibility**: New equipment must be compatible and conform to standards.
-- **Updated Documentation**: All changes must be reflected in the installation schematics.
+An **inspection before putting the work into service** is required for a **major modification or extension**. The approved inspection body checks the added or changed part. If the work affects a characteristic of an unchanged part, the report records that impact and that characteristic is checked too. A report for one job does not automatically certify the entire installation.
 
-:::note 📋 Modification or Extension
-Update the documentation after each modification to maintain traceability of the installation.
+| Situation | How to tell the difference |
+| --- | --- |
+| Like-for-like replacement of electrical equipment | A genuinely identical replacement is an example of a minor modification. Check what actually changes, not just the size of the enclosure. |
+| Non-identical replacement of a distribution board | Book 1 gives this as an example of a major modification. Keeping the old cables does not remove the need for inspection. |
+| Adding a circuit to a domestic installation | A major modification, even if a spare protective device is already fitted. Adding a socket as a continuation of an existing socket circuit is different. |
+
+:::tip[Example: replacing a fuse with a circuit breaker]
+An old heating panel is replaced with a new board fitted with a circuit breaker. Even with the same cables, do not assume like-for-like replacement: the equipment and protection change. Have the scope assessed and arrange the required inspection before putting the changed part into service. A new enclosure does not fix a cable or earthing defect that makes use unsafe.
 :::
+
+For a minor modification in a **non-domestic installation** that does not require prior inspection, the person in charge completes the documentation for the next inspection visit. The exception allowing an inspection within 30 days after putting the work into service is **non-domestic only**. It requires compelling operational reasons and all measures to avoid danger, under the responsibility of the owner, manager or operator. It is not a domestic grace period.
+
+See also: [non-compliant electrical panel](/docs/infractions/tableau-electrique-non-conforme#remplacement-tableau-controle) and [electrical inspection report](/docs/checklist/rapport-conformite).
+
+**Sources (FR):** Belgian electrical regulations, Book 1, [§ 2.11.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=59) and [§ 6.4.7.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=216); FPS Economy, [domestic inspections](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations) and [thematic note 018](https://economie.fgov.be/fr/file/378267/download?token=Be3tOFTh#page=69).
 
 ---
 
