@@ -31,4 +31,6 @@ Pour le résidentiel domestique, le §6.5.2 fixe la périodicité ordinaire à 2
 
 **Exemple de lecture :** ton rapport mentionne un écart sur un circuit ajouté ? Repère ce circuit dans le schéma et le plan de position, puis note séparément la limite et le motif d’un éventuel nouveau contrôle. Le [cas illustré](/dossier-electrique-exemple) montre comment retrouver les documents ; la [rétrospective après achat](/blog/achat-rapport-electrique-negatif-delai-2026) aide à distinguer les délais selon le cas.
 
+[Constat sur les règles de l’art : comment le préciser](../infractions/installation-non-realisee-regles-art.md#exemple-boite-noircie).
+
 **Sources officielles :** [Livre 1, §§6.4.6.4, 6.5.2 et 6.5.7.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les).

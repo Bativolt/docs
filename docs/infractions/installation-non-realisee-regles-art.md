@@ -8,7 +8,7 @@ description: "Analyse approfondie des risques liés aux installations non confor
 
 ## Introduction
 
-Une **installation électrique non conforme aux règles de l'art** représente une infraction fréquente, souvent issue d'un manque de formation, de choix de matériaux inappropriés, ou de pratiques hâtives. Ces installations non conformes présentent des risques importants pour la sécurité des personnes et des biens. Comprendre les raisons de cette non-conformité, les dangers encourus, et les solutions adaptées est essentiel pour garantir une sécurité maximale.
+Si un rapport mentionne les **règles de l’art**, demandez quel élément est concerné, où il se trouve et quelle prescription est applicable. Le libellé seul ne dit pas s’il s’agit d’une connexion, d’un matériel inadapté au local ou d’un défaut de protection.
 
 :::danger Avertissement ⚠️
 Une installation défectueuse augmente le risque de chocs électriques, d'incendies, et peut entraîner des poursuites juridiques. **La sécurité ne doit jamais être compromise.**
@@ -19,12 +19,16 @@ Une installation défectueuse augmente le risque de chocs électriques, d'incend
 ### 1.1. Définition
 
 Une installation conforme respecte les normes en vigueur, en particulier le **Règlement Général sur les Installations Électriques (RGIE)**. Cela implique :
-- L'utilisation de matériaux certifiés
+- Utiliser du matériel adapté à l’usage, aux conditions de pose et à l’environnement.
 - L'application de techniques d'installation appropriées
 - Le respect des spécificités de l'environnement
 
-:::tip Info Technique
-Les installations conformes respectent des articles spécifiques du RGIE, comme **l’article 104** qui précise l'obligation de réaliser les installations selon les bonnes pratiques.
+:::tip[Repères dans le Livre 1]
+On retrouve ces règles dans plusieurs sections du Livre 1. Il n’existe pas un seul article à appliquer à tous les défauts de réalisation. Pour un rapport ancien, vérifiez l’édition applicable et les éventuelles dispositions transitoires.
+
+- [Connexions (§5.2.6)](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#section-526-connexions-)
+- [Adaptation du matériel aux influences externes (§5.3.2)](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#section-532-choix-et-mise-en-œuvre-des-machines-et-appareils-électriques-en-fonction-des-influences-externes-️)
+- [Protection contre les surintensités (§4.4.1.1)](/docs/guide-rgie/partie-4-mesures-protection#sous-section-4411-principe-de-la-protection-contre-les-surintensités)
 :::
 
 ### 1.2. Importance de la Conformité
@@ -63,17 +67,15 @@ Des câbles mal isolés, des connexions lâches ou des câbles sous-dimensionné
 
 L'emploi de matériaux inadaptés, comme des câbles non protégés dans des environnements humides, compromet la sécurité.
 
-:::info Image d'Exemple 📸
-
-Une photo illustrative sera ajoutée ici prochainement. Vu l'ampleur de la documentation, il peut y avoir des sections en attente de visuels.
-
-Si vous souhaitez aider la communauté, vous pouvez contribuer avec une photo personnelle en lien avec cette section ! Envoyez-la à [docs@bativolt.com](mailto:docs@bativolt.com), et nous l'intégrerons en mentionnant votre nom en tant que contributeur. Ensemble, enrichissons l’expérience éducative de Bativolt !
-
-:::
-
 ### 3.3. Absence de Protection
 
 L'absence de disjoncteurs ou de fusibles expose l'installation aux courts-circuits et aux surcharges, ce qui peut être particulièrement dangereux dans les zones à forte consommation électrique.
+
+### Exemple : une boîte noircie dans le garage {#exemple-boite-noircie}
+
+:::caution
+Un rapport signale une boîte de dérivation noircie près de la porte du garage. La trace d’échauffement ne prouve pas à elle seule une surcharge : une connexion dégradée peut aussi produire de la chaleur. Faites sécuriser le circuit concerné et localiser la cause ; changer seulement le couvercle ne règle pas le défaut. Pour préparer l’intervention, relevez le local, la référence du circuit et le libellé exact du constat.
+:::
 
 ## 4. Résolutions Possibles
 
@@ -81,9 +83,7 @@ L'absence de disjoncteurs ou de fusibles expose l'installation aux courts-circui
 
 Il est impératif de faire évaluer les installations suspectes par un électricien qualifié. Cette évaluation permet de détecter les non-conformités et de proposer des solutions.
 
-:::info Pourquoi faire appel à un professionnel ?
-Les électriciens agréés sont familiarisés avec les normes RGIE et peuvent garantir une mise en conformité selon les règles en vigueur.
-:::
+Un électricien peut diagnostiquer et corriger le défaut. Le contrôle réglementaire, lorsqu’il est requis, revient à un organisme de contrôle agréé.
 
 ### 4.2. Mise à Niveau des Installations
 
@@ -97,11 +97,11 @@ La sensibilisation aux règles du RGIE et aux pratiques correctes réduit les in
 
 ### 5.1. Évaluation et Inspection
 
-Une inspection approfondie coûte entre **100 € et 300 €** en fonction de la taille de l'installation et de la complexité des travaux.
+Le diagnostic de l’électricien et la visite de l’organisme de contrôle sont deux prestations distinctes. Demandez qu’elles soient chiffrées séparément.
 
 ### 5.2. Réparations et Mises à Niveau
 
-Les coûts de mise en conformité varient selon la nature des travaux, allant de **quelques centaines à plusieurs milliers d'euros**.
+Le prix des travaux dépend notamment du nombre de points concernés, de l’accessibilité et de la nécessité de reprendre le câblage.
 
 ### 5.3. Importance de l'Investissement
 
@@ -118,6 +118,8 @@ Une installation non réalisée selon les règles de l'art est un risque majeur 
 :::info
 **Sécurité et Conformité :** Respecter les normes n'est pas une option ; c'est une obligation pour protéger la vie et les biens.
 :::
+
+[Lire le rapport de contrôle](../checklist/rapport-conformite.md) · **Source officielle :** [Livre 1 du RGIE](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
 
 ---
 

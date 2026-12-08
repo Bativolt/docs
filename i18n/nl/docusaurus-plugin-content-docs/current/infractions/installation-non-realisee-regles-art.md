@@ -8,7 +8,7 @@ description: "Diepgaande analyse van de risico's van installaties die niet voldo
 
 ## Introductie
 
-Een **elektrische installatie die niet voldoet aan goed vakmanschap** is een veelvoorkomende overtreding. Dit komt vaak door een gebrek aan opleiding, het gebruik van ongeschikte materialen of haastig uitgevoerde werkzaamheden. Dergelijke installaties brengen aanzienlijke veiligheidsrisico's met zich mee voor zowel personen als eigendommen. Het begrijpen van de oorzaken van deze niet-conformiteit, de gevaren, en de geschikte oplossingen is essentieel om maximale veiligheid te waarborgen.
+Vermeldt een keuringsverslag de **regels van goed vakmanschap**? Vraag welk onderdeel het betreft, waar het zich bevindt en welk voorschrift van toepassing is. De omschrijving alleen zegt niet of het om een verbinding, ongeschikt materieel of een beveiliging gaat.
 
 :::danger Waarschuwing ⚠️
 Een gebrekkige installatie verhoogt het risico op elektrische schokken, branden, en kan leiden tot juridische vervolging. **Veiligheid mag nooit in het gedrang komen.**
@@ -19,12 +19,16 @@ Een gebrekkige installatie verhoogt het risico op elektrische schokken, branden,
 ### 1.1. Definitie
 
 Een conforme installatie voldoet aan de geldende normen, met name het **Algemeen Reglement op de Elektrische Installaties (AREI)**. Dit betekent:
-- Gebruik van gecertificeerde materialen
+- Gebruik materieel dat past bij het gebruik, de plaatsingswijze en de omgeving.
 - Toepassing van correcte installatietechnieken
 - Rekening houden met de specifieke omgevingsfactoren
 
-:::tip Technische Info
-Conforme installaties voldoen aan specifieke artikelen van het AREI, zoals **artikel 104**, dat de verplichting voorschrijft om installaties uit te voeren volgens goed vakmanschap.
+:::tip[Verwijzingen in Boek 1]
+Deze voorschriften staan verspreid over Boek 1. Er is niet één artikel dat op alle uitvoeringsgebreken van toepassing is. Controleer bij een oud verslag welke versie en eventuele overgangsbepalingen gelden.
+
+- [Verbindingen (§5.2.6)](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#onderafdeling-526-verbindingen-)
+- [Materieel en uitwendige invloeden (§5.3.2)](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#onderafdeling-532-keuze-en-installatie-van-machines-en-elektrische-apparaten-op-basis-van-externe-invloeden-️)
+- [Overstroombeveiliging (§4.4.1.1)](/docs/guide-rgie/partie-4-mesures-protection#ondersectie-4411-principe-van-overstroombeveiliging)
 :::
 
 ### 1.2. Belang van Conformiteit
@@ -67,15 +71,19 @@ Het gebruik van ongeschikte materialen, zoals kabels zonder bescherming in vocht
 
 Het ontbreken van aardlekschakelaars of zekeringen stelt de installatie bloot aan kortsluiting en overbelasting, wat vooral gevaarlijk kan zijn in gebieden met hoge stroomvraag.
 
+### Voorbeeld: een zwartgeblakerde aftakdoos in de garage {#exemple-boite-noircie}
+
+:::caution
+Een verslag vermeldt een zwartgeblakerde aftakdoos naast de garagepoort. Een spoor van verhitting bewijst op zich geen overbelasting: een slechte verbinding kan ook warmte veroorzaken. Laat de betrokken stroomkring beveiligen en de oorzaak opsporen; enkel het deksel vervangen verhelpt het gebrek niet. Noteer de ruimte, de kringreferentie en de precieze tekst van de vaststelling.
+:::
+
 ## 4. Mogelijke Oplossingen
 
 ### 4.1. Professionele Evaluatie
 
 Het is essentieel om verdachte installaties te laten inspecteren door een gekwalificeerde elektricien. Deze evaluatie kan niet-conformiteiten opsporen en oplossingen voorstellen.
 
-:::info Waarom een professional inschakelen?
-Gecertificeerde elektriciens kennen de AREI-normen en kunnen zorgen voor een conformiteit volgens de geldende voorschriften.
-:::
+Een elektricien kan het gebrek opsporen en verhelpen. Als een wettelijke controle vereist is, voert een erkend controleorganisme die uit.
 
 ### 4.2. Upgraden van de Installaties
 
@@ -89,11 +97,11 @@ Het vergroten van de bewustwording over de AREI-regels en goede praktijken helpt
 
 ### 5.1. Evaluatie en Inspectie
 
-Een grondige inspectie kost gemiddeld tussen **€100 en €300**, afhankelijk van de grootte en complexiteit van de installatie.
+De diagnose door een elektricien en het bezoek van het controleorganisme zijn afzonderlijke diensten. Vraag voor elk een aparte prijs.
 
 ### 5.2. Reparaties en Upgrades
 
-De kosten voor het updaten van de installatie kunnen variëren van **enkele honderden tot duizenden euro's**, afhankelijk van de noodzakelijke werkzaamheden.
+De prijs van de werken hangt onder meer af van het aantal betrokken punten, de toegankelijkheid en de noodzaak om de bekabeling te herstellen.
 
 ### 5.3. Belang van Investeringen
 
@@ -110,6 +118,8 @@ Een installatie die niet volgens goed vakmanschap is uitgevoerd, vormt een groot
 :::info
 **Veiligheid en Conformiteit:** Het naleven van normen is geen keuze, maar een verplichting om leven en eigendommen te beschermen.
 :::
+
+[Het keuringsverslag lezen](../checklist/rapport-conformite.md) · **Officiële bron :** [Boek 1 van het AREI](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
 
 ---
 

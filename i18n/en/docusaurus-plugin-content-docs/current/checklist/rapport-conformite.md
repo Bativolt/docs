@@ -31,4 +31,6 @@ For domestic installations, §6.5.2 sets the ordinary periodic interval at 25 ye
 
 **Reading example:** does the report list a fault on an added circuit? Locate it on the single-line diagram and layout plan, then note separately any follow-up deadline and why it applies. The [worked file example](/dossier-electrique-exemple) shows where to look; the [post-purchase inspection article](/blog/achat-rapport-electrique-negatif-delai-2026) explains why deadlines differ.
 
+[How to clarify a workmanship finding](../infractions/installation-non-realisee-regles-art.md#exemple-boite-noircie).
+
 **Official sources:** [Book 1, §§6.4.6.4, 6.5.2 and 6.5.7.2 (French)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
