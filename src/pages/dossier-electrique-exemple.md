@@ -56,6 +56,8 @@ Le dossier **R1** comprend les deux plans et le rapport qui se rapporte à cette
 ## Pour aller plus loin
 
 - [Bibliothèque de l’électricité : éclairage, normes et contrôles](/bibliotheque-electricite)
+- [Quels documents faut-il dans le dossier électrique ?](/docs/checklist/dossier-electrique)
+- [Comment lire le rapport de contrôle ?](/docs/checklist/rapport-conformite)
 
 - [Que vérifier si les schémas électriques manquent ?](/docs/infractions/schema-electriques-absents)
 - [Qui signe les plans et que contient le rapport ?](/docs/guide-rgie/partie-6-controles-installations)

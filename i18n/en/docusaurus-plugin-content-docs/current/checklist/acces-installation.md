@@ -84,7 +84,7 @@ To ensure continuous secure and compliant access, perform regular inspections. I
 
 Ensuring adequate and secure access to electrical installations is not only a regulatory obligation under the Belgian Electrical Regulations but also a key measure to protect users and technicians. By following this checklist and taking simple precautions, you can guarantee compliance and safety for your installation.
 
-> **📞 Need help?** For any questions about compliance with your electrical installation access, contact a licensed electrician or a control agency. You can also check our guide on [Belgian Electrical Regulations](https://docs.bativolt.com/en/checklist/introduction) for more details.
+> **📞 Need help?** For any questions about compliance with your electrical installation access, contact a licensed electrician or a control agency. You can also check our guide on [Belgian Electrical Regulations](./introduction.md) for more details.
 
 ---
 

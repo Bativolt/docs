@@ -88,7 +88,7 @@ Risk factor analysis is indispensable for ensuring the safety and compliance of 
 After completing the analysis and implementing the recommendations, do not forget to verify the installation of emergency lighting, especially in public and commercial buildings. These devices play a crucial role in the event of a power outage.
 
 :::important Next Step
-Check out our section on [Emergency Lighting and Its Importance](https://docs.bativolt.com/en/checklist/luminaires-secours) for an added layer of safety in your installation.
+Check out our section on [Emergency Lighting and Its Importance](./luminaires-de-secours.md) for an added layer of safety in your installation.
 :::
 
 ---

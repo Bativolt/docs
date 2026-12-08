@@ -49,7 +49,7 @@ Below is an overview of the different sections covered in this checklist, with d
 5. [**Risk Factor Analysis**](https://docs.bativolt.com/en/docs/checklist/analyse-risques)  
    Assess potential hazards of the installation, especially in professional environments, to anticipate risks and prevent accidents (**Article 105.4**).
 
-6. [**Emergency Lighting**](https://docs.bativolt.com/en/docs/checklist/luminaires-secours)  
+6. [**Emergency Lighting**](./luminaires-de-secours.md)<br />
    Install and maintain emergency lighting to provide minimal illumination during evacuations, in compliance with **Article 104.1**.
 
 7. [**Machine Documentation**](https://docs.bativolt.com/en/docs/checklist/documentation-machines)  

@@ -20,25 +20,25 @@ We aim to become THE go-to resource for understanding Belgian Electrical Standar
 
 This guide is divided into nine main sections, covering every aspect of the Belgian Electrical Code to provide a comprehensive and educational overview. Each section includes detailed explanations, practical examples, and, when necessary, specific warnings or helpful tips.
 
-1. **[Part 1 - General Requirements](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-1-general-requirements)**: Covers the fundamentals and basic principles of electrical installations, including general limits and requirements.
+1. **[Part 1 - General Requirements](./partie-1-prescriptions-generales.md)**: Covers the fundamentals and basic principles of electrical installations, including general limits and requirements.
 
-2. **[Part 2 - Terms and Definitions](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-2-terms-definitions)**: A glossary of essential terms and specific features of electrical installations.
+2. **[Part 2 - Terms and Definitions](./partie-2-termes-definitions.md)**: A glossary of essential terms and specific features of electrical installations.
 
-3. **[Part 3 - Determining Characteristics](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-3-determining-characteristics)**: A guide for assessing the technical features of installations.
+3. **[Part 3 - Determining Characteristics](./partie-3-determination-caracteristiques.md)**: A guide for assessing the technical features of installations.
 
-4. **[Part 4 - Protection Measures](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-4-protection-measures)**: Explains the necessary safety measures to ensure compliance.
+4. **[Part 4 - Protection Measures](./partie-4-mesures-protection.md)**: Explains the necessary safety measures to ensure compliance.
 
-5. **[Part 5 - Selection and Installation Practices](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-5-selection-installation)**: Best practices for selecting and installing electrical equipment.
+5. **[Part 5 - Selection and Installation Practices](./partie-5-choix-mise-en-oeuvre.md)**: Best practices for selecting and installing electrical equipment.
 
-6. **[Part 6 - Inspection Procedures](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-6-inspection-procedures)**: Outlines the steps for pre-commissioning inspections to ensure regulatory compliance.
+6. **[Part 6 - Inspection Procedures](./partie-6-controles-installations.md)**: Outlines the steps for pre-commissioning inspections to ensure regulatory compliance.
 
-7. **[Part 7 - Rules for Special Installations](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-7-special-installations)**: Specific rules for specialized environments, such as industrial sites and high-risk areas.
+7. **[Part 7 - Rules for Special Installations](./partie-7-regles-installations-emplacements.md)**: Specific rules for specialized environments, such as industrial sites and high-risk areas.
 
-8. **[Part 8 - Standards for Existing Installations](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-8-existing-installations)**: Guidelines for ensuring compliance in already established installations.
+8. **[Part 8 - Standards for Existing Installations](./partie-8-prescriptions-installations-existantes.md)**: Guidelines for ensuring compliance in already established installations.
 
-9. **[Part 9 - Responsibilities of Stakeholders](https://docs.bativolt.com/en/docs/guide-electrical-standards/part-9-stakeholder-responsibilities)**: Outlines the general responsibilities of individuals overseeing electrical installations.
+9. **[Part 9 - Responsibilities of Stakeholders](./partie-9-prescriptions-personnes.md)**: Outlines the general responsibilities of individuals overseeing electrical installations.
 
-**[Conclusion](https://docs.bativolt.com/en/docs/guide-electrical-standards/conclusion)**: A final summary with practical advice for maintaining compliance.
+**[Conclusion](./conclusion.md)**: A final summary with practical advice for maintaining compliance.
 
 :::warning Caution 🛑
 This guide does not replace the official Belgian Electrical Code. It is intended as an educational support to help you better understand and apply the standards. For official legal references, please consult the texts provided by the Belgian Federal Public Service (FPS Economy).

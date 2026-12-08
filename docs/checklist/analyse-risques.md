@@ -88,7 +88,7 @@ L'analyse des facteurs de risques est indispensable pour assurer la sécurité e
 Après avoir finalisé l’analyse et appliqué les recommandations, n'oubliez pas de vérifier l'installation des luminaires de secours, surtout pour les bâtiments publics et commerciaux. Ces dispositifs jouent un rôle fondamental en cas de coupure d’électricité.
 
 :::important Prochaine Étape
-Consultez notre section sur les [Luminaires de Secours et leur Importance](https://docs.bativolt.com/docs/checklist/luminaires-secours) pour un complément de sécurité dans votre installation.
+Consultez notre section sur les [Luminaires de Secours et leur Importance](./luminaires-de-secours.md) pour un complément de sécurité dans votre installation.
 :::
 
 ---

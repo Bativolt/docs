@@ -56,6 +56,8 @@ Bij versie **R1** zitten de twee plannen en het bijbehorende verslag van ons voo
 ## Meer lezen
 
 - [Elektriciteitsbibliotheek: verlichting, normen en keuring](/bibliotheque-electricite)
+- [Welke documenten horen in het elektrisch dossier?](/docs/checklist/dossier-electrique)
+- [Hoe lees je het keuringsverslag?](/docs/checklist/rapport-conformite)
 
 - [Wat als de elektrische schema’s ontbreken?](/docs/infractions/schema-electriques-absents)
 - [Wie ondertekent de schema’s en wat staat er in het verslag?](/docs/guide-rgie/partie-6-controles-installations)

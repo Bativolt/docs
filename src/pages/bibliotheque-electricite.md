@@ -16,6 +16,7 @@ Apprenez à lire une fiche technique, à choisir le bon sujet à vérifier et à
 
 - [NBN, BELAC et organismes agréés : qui fait quoi ?](/nbn-belac-agrement). Comprendre la différence entre une norme et une autorisation de contrôler.
 - [Questions fréquentes sur le contrôle électrique](/questions-controle-electrique). Du constat sur un rapport à la bonne fiche détaillée.
+- [Dossier électrique : documents à préparer](/docs/checklist/dossier-electrique). Distinguer le plan, le schéma et les rapports.
 
 ## Tarifs et usages
 

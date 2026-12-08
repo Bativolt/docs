@@ -1,98 +1,38 @@
 ---
-title: "Dossier Électrique - Conformité RGIE et Sécurité des Installations"
-sidebar_label: Dossier Électrique
-description: "Découvrez l'importance du dossier électrique pour la conformité RGIE en Belgique. Guide complet incluant les exigences, la checklist essentielle et les normes de sécurité pour les particuliers et entreprises."
+title: "Dossier électrique en Belgique : quels documents préparer ?"
+sidebar_label: "Dossier électrique"
+description: "Schéma unifilaire, plan de position, rapports et pièces photovoltaïques : distinguez leur rôle et retrouvez les textes belges applicables."
 ---
 
-# Dossier Électrique
+# Dossier électrique : quels documents garder et présenter ?
 
-Le **dossier électrique** est le document de référence qui regroupe toutes les informations nécessaires à la conformité et à la sécurité d'une installation électrique en Belgique. Indispensable pour répondre aux normes du **Règlement Général sur les Installations Électriques (RGIE)**, il assure la transparence et facilite les interventions pour les techniciens, les assureurs, et les contrôleurs.
+Le **schéma unifilaire** décrit les circuits ; le **plan de position** aide à retrouver les éléments sur place ; le **rapport** consigne les résultats du contrôle. Ces trois documents ne se remplacent pas.
 
----
+## Pour un logement
 
-## 1. Importance du Dossier Électrique
+Le Livre 1, §9.1.2, prévoit que le propriétaire, le gestionnaire ou l’exploitant détient le dossier en **deux exemplaires**. Le dossier est transmis au nouveau propriétaire, gestionnaire ou exploitant. Son contenu évolue avec les travaux et les rapports.
 
-### 1.1. Conformité et Sécurité
+| Document | Question à poser |
+| --- | --- |
+| Schéma unifilaire | Représente-t-il les circuits réellement installés ? |
+| Plan de position | Couvre-t-il les différents niveaux et permet-il de retrouver les éléments ? |
+| Rapports de contrôle | Quel contrôle a été fait, sur quelle partie, et quels constats restent ouverts ? |
+| Pièces liées aux travaux | Dispose-t-on des documents mis à jour ou du descriptif des changements selon leur importance ? |
 
-Le dossier électrique est conçu pour garantir la **sécurité des utilisateurs** et la conformité aux normes RGIE. Voici ses principales fonctions :
+## Si le logement comporte du photovoltaïque
 
-- **Validation des Installations** : Le dossier prouve que toutes les parties de l’installation respectent les exigences de sécurité.
-- **Contrôle des Modifications** : En cas de modifications, un rapport de conformité mis à jour assure que les modifications sont réalisées selon les standards actuels.
+Pour les installations domestiques visées au chapitre 7.112, le dossier comprend aussi les notices d’utilisation et de maintenance, les consignes de sécurité et les caractéristiques du matériel installé.
 
-:::tip Astuce pour Particuliers et Professionnels
-Conservez le dossier électrique près du tableau principal pour un accès rapide. Cette pratique simplifie les inspections et réduit les risques de non-conformité.
+:::tip[Exemple : un plan de l’étage manque]
+Une extension est reprise sur le schéma mais le plan envoyé ne montre que le rez-de-chaussée. Il faut retrouver la bonne version du plan ou la faire actualiser. Conserver un rapport antérieur reste utile, mais il ne prouve pas qu’il couvre les travaux récents.
 :::
 
-### 1.2. Facilitation des Interventions
+## Pour un lieu de travail
 
-Un dossier complet et à jour permet aux électriciens et contrôleurs de **mieux comprendre l’installation** et de repérer rapidement les points critiques, facilitant ainsi :
+Les règles du dossier domestique ne suffisent pas. L’employeur examine le Code du bien-être au travail, Livre III, titre 2 : analyse des risques (art. III.2-3) et dossier (art. III.2-21 et annexe III.2-2) lorsque ce titre s’applique. Le contenu à réunir dépend de l’installation et de son usage.
 
-- **Les Interventions** : Les techniciens accèdent rapidement aux informations clés, comme les schémas et rapports de conformité.
-- **La Prévention des Risques** : Les contrôleurs peuvent facilement identifier les potentielles non-conformités et vérifier que les installations sont conformes aux articles du RGIE.
+[Cas illustré](/dossier-electrique-exemple) · [Questions de contrôle](/questions-controle-electrique) · [Lire un rapport après l’achat](/blog/achat-rapport-electrique-negatif-delai-2026).
 
-> **À Savoir** : Un dossier complet est essentiel pour passer les inspections, réduire les risques et garantir la protection des biens et des personnes.
+[Comment lire le rapport de contrôle ?](./rapport-conformite.md).
 
----
-
-## 2. Exigences selon le RGIE
-
-### 2.1. Obligations pour les Particuliers
-
-Pour les habitations résidentielles, le **RGIE** impose certaines exigences spécifiques. Les éléments suivants sont essentiels dans le dossier électrique :
-
-- **Accès à l'Installation Électrique** : Conformément à **l'Article 206.5 du RGIE**, l'accès doit être clairement identifié et dégagé.
-- **Identification du Compteur** : Le compteur doit être identifiable et facilement accessible pour faciliter les contrôles, en accord avec **l'Article 211.2**.
-- **Schémas Électriques** : Ces schémas doivent être présents pour chaque circuit, selon **l'Article 178.3 du RGIE**.
-
-:::info Exemple Pratique
-Les schémas électriques unifilaires et de position permettent aux contrôleurs de visualiser les installations et de vérifier rapidement la conformité.
-:::
-
-### 2.2. Obligations Supplémentaires pour les Entreprises et Espaces Communs
-
-Dans le cas des entreprises et des espaces communs, des exigences supplémentaires s’appliquent pour répondre aux risques spécifiques de ces environnements :
-
-- **Analyse des Risques** : Conformément à **l'Article 105.4 du RGIE**, une analyse des risques doit être effectuée pour identifier les dangers potentiels.
-- **Documentation des Machines** : Bien que non obligatoire selon le RGIE, elle est fortement recommandée pour les équipements présentant des risques élevés.
-
-> **Attention** : Les installations industrielles et commerciales doivent disposer d'une documentation détaillée pour éviter les sanctions en cas de non-conformité.
-
----
-
-## 3. Checklist du Dossier Électrique
-
-Voici une **checklist complète** pour s'assurer que le dossier électrique est conforme aux exigences RGIE, en distinguant les éléments obligatoires pour les particuliers et pour les entreprises :
-
-| **Élément**                         | **Particuliers** | **Entreprises** | **Description**                                                                                          |
-|-------------------------------------|------------------|-----------------|----------------------------------------------------------------------------------------------------------|
-| **Accès à l'Installation**          | ✔️               | ✔️              | L'accès doit être clairement dégagé pour les inspections, selon l'**Article 206.5 du RGIE**.             |
-| **Identification du Compteur**      | ✔️               | ✔️              | Identification obligatoire pour faciliter les contrôles, en accord avec l'**Article 211.2**.             |
-| **Rapport de Conformité**           | Si disponible   | Si disponible   | Si des modifications ont été effectuées, un rapport de conformité récent est recommandé.                 |
-| **Schémas Électriques**             | ✔️               | ✔️              | Les schémas unifilaires et de position sont obligatoires, conformément à l'**Article 178.3**.           |
-| **Analyse des Risques**             | Non             | ✔️              | Obligatoire pour les entreprises, cette analyse identifie les risques liés à l'installation (**Article 105.4**). |
-| **Luminaires de Secours**           | Non             | ✔️              | Obligatoire pour les entreprises et espaces publics ; ils doivent être installés et entretenus selon l'**Article 104.1 du RGIE** pour assurer la sécurité des évacuations. |
-| **Documentation des Machines**      | Non             | Non (recommandé) | Recommandée pour les équipements à risque, mais non obligatoire selon le RGIE.                           |
-
-> **Conseil pour les Entreprises** : Mettez à jour régulièrement votre analyse des risques pour garantir la sécurité et éviter les interruptions lors des inspections.
-
----
-
-## 4. Conclusion
-
-Le dossier électrique est bien plus qu'un simple document de conformité. Il est le **pilier de la sécurité et de la transparence** pour toute installation électrique en Belgique. En maintenant un dossier complet, conforme et à jour, vous assurez non seulement la sécurité des occupants, mais vous facilitez également les inspections et interventions nécessaires pour toute modification ou mise à jour de l’installation.
-
-> **📢 Rappel Final** : Gardez tous les éléments du dossier électrique dans un lieu accessible, de préférence à proximité du tableau principal, et vérifiez que chaque document est à jour et conforme aux exigences du RGIE.
-
-En suivant cette checklist et en respectant les articles pertinents du RGIE, votre installation répondra aux standards de conformité les plus élevés, assurant ainsi la sécurité de tous les usagers. Cela conclut notre guide complet de la **checklist de conformité électrique**.
-
-> **Ressource Complémentaire** : Pour plus d'informations sur les infractions courantes en matière de conformité électrique, consultez notre page dédiée aux [Infractions et Résolutions RGIE](https://docs.bativolt.com/docs/infractions/).
-
----
-
-**Disclaimer :**  
-Les contenus de ce site, docs.bativolt.com, sont fournis par Bativolt, entreprise d'électricité agréée. Destinés à un usage éducatif, ils reposent sur notre interprétation et notre expérience avec le Règlement Général sur les Installations Électriques (RGIE). Bativolt ne peut être tenu responsable d'un mauvais usage ou d'une interprétation erronée du RGIE ou de notre documentation.
-
-**Copyright © {new Date().getFullYear()} Bativolt. Tous droits réservés.**  
-La reproduction, même partielle, du contenu de ce site est interdite sans autorisation préalable.
-
----
+[Livre 1 du RGIE : §§3.1.2 et 9.1.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [SPF Emploi : installations électriques sur les lieux de travail](https://emploi.belgique.be/fr/themes/bien-etre-au-travail/lieux-de-travail/installations-electriques-et-rgie).
