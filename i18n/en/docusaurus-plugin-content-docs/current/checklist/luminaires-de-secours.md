@@ -1,121 +1,82 @@
 ---
-title: "Emergency Lighting - Safety and Compliance with Belgian Electrical Regulations"
+title: "Emergency lighting in Belgium: when it is needed and what to check"
 sidebar_label: Emergency Lighting
-description: "Comprehensive guide on emergency lighting for safety and compliance with Belgian Electrical Regulations. Learn about installation requirements, maintenance, and types of lights to ensure a secure evacuation."
+description: "Emergency escape lighting in Belgium: building and workplace rules, lux versus lumens, safety power supplies, testing and records."
 ---
 
-# Emergency Lighting and Compliance with Belgian Electrical Regulations
+# Emergency lighting in Belgium: when it is needed and what to check
 
-Emergency lighting is essential for ensuring the safety of occupants in buildings, particularly in businesses and public spaces. These lights are designed to automatically turn on during a power outage, allowing for a safe evacuation. Their installation and maintenance must comply with the **Belgian Electrical Regulations**, specifically **Article 104**, which sets strict requirements for safety lighting.
+Emergency escape lighting helps people find and use escape routes when normal lighting fails. **First identify which rules apply to the building and its use.** The Belgian Electrical Regulations (RGIE/AREI) then govern the electrical side of safety installations. They do not, on their own, set a blanket 1 lux requirement for every building.
 
----
+## 1. Which rules apply? {#1-importance-of-emergency-lighting}
 
-## 1. Importance of Emergency Lighting
+### 1.1. Workplaces {#11-occupant-safety}
 
-### 1.1. Occupant Safety
+The [Belgian Code on Well-being at Work, Book III, Title 3, Art. III.3-11 §3](https://www.emploi.belgique.be/sites/default/files/content/documents/Bien-%C3%AAtre%20au%20travail/R%C3%A9glementation/Code%20livre%20III%20titre%203%20Pr%C3%A9vention%20de%20l%E2%80%99incendie%20sur%20les%20lieux%20de%20travail.pdf#page=5) requires safety lighting and suitable signs for escape routes, exits and emergency exits. In a staffed shop, start with the evacuation plan and fire risk assessment with the prevention adviser. A visible exit sign does not by itself light the stairs.
 
-The primary purpose of emergency lighting is to ensure the safety of people present in case of an emergency:
+### 1.2. Buildings and permits {#12-legal-compliance}
 
-- **Emergency Illumination**: Provides sufficient lighting to guide occupants towards emergency exits, in accordance with **Article 104.2**, which mandates a minimum level of lighting in evacuation paths.
-- **Visibility of Exits**: Emergency lights must be installed near exits and along evacuation routes to keep these areas visible in darkness, as specified in **Article 104.4**.
+The [basic fire safety standards under the Royal Decree of 7 July 1994](https://securitecivile.be/fr/reglementation/arrete-royal-du-7-juillet-1994-fixant-les-normes-de-base-en-matiere-de-prevention) depend on its scope, the building category and the date of the permit application. For an existing building, also check local or sector-specific rules and permit conditions. The building’s age alone does not settle the question.
 
-:::tip 💡 Safety Tip
-Install additional emergency lights in complex areas, such as staircases and long corridors, to ensure optimal visibility of emergency exits.
+| Situation | First document to check | Key question |
+| --- | --- | --- |
+| Staffed shop | Evacuation plan and fire risk assessment | Which routes and exits must remain usable without normal lighting? |
+| Block of flats | Permit, applicable annex and available fire-service report | Which communal stairs, landings or corridors are covered? |
+| Single-family home | Permit conditions and actual use | Is this an optional backup lamp or a requirement linked to the use? |
+
+## 2. Built-in battery or central supply? {#2-types-of-emergency-lighting}
+
+### 2.1. Self-contained luminaire {#21-standalone-emergency-lights}
+
+The safety power source is built into the luminaire. Check that the device responds if normal lighting fails **in the relevant area**, not only during a site-wide power cut.
+
+### 2.2. Central safety supply {#22-networked-emergency-lights}
+
+A separate power source can feed several luminaires. [RGIE Book 1 §§5.5.3–5.5.5](https://economie.fgov.be/fr/publications/reglement-general-sur-les) covers identifying safety installations, how long they must keep working, and loss of the normal supply. The chosen design still needs checks on its circuits, changeover and required operating time.
+
+### 2.3. Lighting and signs {#23-exit-sign-lighting}
+
+A luminaire lights the route so people can use it. A sign shows the way. Check both functions, even when a single unit combines them.
+
+## 3. What should you check on the plan and on site? {#3-installation-requirements-according-to-belgian-regulations}
+
+### 3.1. Locations {#31-placement-of-emergency-lights}
+
+Mark the whole route to a place of safety, including stairs, changes of level or direction, and exits. Confirm the areas that need coverage against the requirements that apply to the project.
+
+### 3.2. Lux, lumens and operating time {#32-illumination-levels}
+
+:::tip The number on the box is not the reading at floor level
+**Lumens** describe light emitted. **Lux** describes light received at a particular point. With the same lumen output, mounting height, distance and optics can change the reading. Use photometric data for emergency mode and check the measurement points set out by the applicable requirements. See [lumens, lux and watts](/lumens-lux-watts).
 :::
 
-### 1.2. Legal Compliance
+The applicable annex may refer to technical standards. For example, Annex 3/1 §6.5.4 cites EN 1838 and EN 50172 among others. Check the edition that applies to the project and the relevant measurement and duration criteria before choosing a value. The catalogue entries for [NBN EN 1838:2024](https://app.nbn.be/data/r/platform/frontend/detail?p40_id=2676494&p_lang=fr) and [NBN EN 50172:2024](https://app.nbn.be/data/r/platform/frontend/detail?p40_id=2627291&p_lang=fr) identify the standards but do not replace their full text.
 
-The installation of emergency lighting is often a legal requirement, and the **Belgian Electrical Regulations** impose strict standards:
+### 3.3. Exit sign visibility {#33-exit-pictograms}
 
-- **Regulatory Requirements (Article 104.1)**: All public and commercial buildings must be equipped with functional emergency lighting. Building owners and managers are responsible for compliance and maintenance.
-- **Regular Inspections (Article 106)**: Periodic inspections are necessary to ensure that emergency lights are operational and meet current standards.
+Walk the actual route and check that signs can be seen wherever people need to decide which way to go. A new partition or shelving unit can hide a previously visible sign.
 
-> **🔍 Important**: According to the regulations, emergency lights must be tested at regular intervals to guarantee their effectiveness during emergencies.
+## 4. Tests and maintenance: what should be recorded? {#4-emergency-lighting-checks-and-maintenance}
 
----
+For workplaces, Art. III.3-22 provides for at least annual checks of fire protection equipment where no stricter requirements apply, as well as maintenance and recording results. It distinguishes these checks from periodic electrical installation inspections. Art. III.3-24 sets out what belongs in the fire prevention file.
 
-## 2. Types of Emergency Lighting
+| Record | Fictional example |
+| --- | --- |
+| ID and location | B07, first-floor landing, marked on the plan |
+| Function, supply and required duration | Escape-route lighting, self-contained unit; duration from the project file |
+| Test, outcome and follow-up | Changed to emergency mode; duration to be checked at the planned test, with owner and date |
 
-### 2.1. Standalone Emergency Lights
-
-These devices operate on internal batteries and automatically activate during a power outage:
-
-- **Easy Installation**: Do not require complex wiring, making them ideal for areas needing minimal lighting.
-- **Applications**: Suitable for small spaces or buildings with limited electrical installations.
-
-### 2.2. Networked Emergency Lights
-
-These lights are connected to the main power supply and have an integrated backup system:
-
-- **Reliability**: Provide a more stable source of light, used in large commercial buildings.
-- **Monitoring System**: Some models can be integrated into a building management system for real-time monitoring.
-
-### 2.3. Exit Sign Lighting
-
-These lights indicate the direction to follow during an emergency with exit pictograms:
-
-- **Key Signage**: Essential for guiding occupants to exits, especially in complex environments like offices and shopping centers.
-- **Permanent Visibility**: Pictograms must be illuminated or luminescent to remain visible even during a power outage.
-
-:::example 📘 Example
-Exit sign lighting with pictograms is particularly useful in large commercial spaces to indicate directions to emergency exits.
+:::note Two tests, two questions
+A function test checks changeover to emergency mode. A duration test checks whether the system runs for the required time. A charge indicator does not establish how long the lamp will run or how much light reaches the route.
 :::
 
----
+## Conclusion {#conclusion}
 
-## 3. Installation Requirements According to Belgian Regulations
+Keep the applicable requirements, plans, records and corrective actions together. See the [compliance checklist](./introduction.md), the [electrical file](./dossier-electrique.md) and the [electrical library](/bibliotheque-electricite).
 
-### 3.1. Placement of Emergency Lights
-
-The regulations require emergency lights to be placed in strategic locations:
-
-- **Emergency Exits (Article 104.3)**: Each exit must be clearly illuminated by an emergency light for immediate visibility.
-- **Evacuation Routes (Article 104.5)**: Lights must be installed along evacuation routes to ensure adequate visibility.
-
-> **💼 For Businesses**: Ensure that all evacuation routes are well-lit, including hallways, staircases, and exit doors.
-
-### 3.2. Illumination Levels
-
-The illumination levels provided by emergency lights must comply with the regulations to ensure safety:
-
-- **Minimum Lumen Output (Article 104.6)**: Emergency lights must provide at least **1 lux on the ground** in evacuation areas, ensuring adequate visibility.
-- **Visibility of Emergency Exits**: Every occupant should be able to see an illuminated exit sign from any point in the room.
-
-> **⚠️ Caution**: Inadequate lighting in evacuation routes can result in non-compliance and increased risks during an evacuation.
-
-### 3.3. Exit Pictograms
-
-In addition to emergency lights, exit pictograms must be installed visibly and comply with the regulations:
-
-- **Illumination (Article 104.7)**: Pictograms must be illuminated or luminescent to remain visible during a power outage.
-- **Positioning**: Place exit pictograms at eye level and at every corridor intersection.
+*This educational guide does not replace building assessment, design or a required inspection.*
 
 ---
-
-## 4. Emergency Lighting Checks and Maintenance
-
-Regular maintenance of emergency lights is essential to ensure their proper functioning:
-
-- **Functionality Tests (Article 106.2)**: Periodic tests must be conducted to verify that emergency lights activate correctly during a power outage. These tests may include monthly or quarterly checks, depending on the manufacturer’s recommendations.
-- **Battery Replacement**: The batteries of standalone emergency lights should be replaced according to the manufacturer’s guidelines to ensure optimal autonomy.
-
-:::info 🛠️ Maintenance
-The regulations require that emergency lights be tested regularly to ensure their reliability. Record the results of each test to facilitate compliance inspections.
-:::
-
----
-
-## Conclusion
-
-Emergency lights are crucial for ensuring the **safety** of occupants and **compliance with Belgian Electrical Regulations**. Their installation, maintenance, and adherence to legal requirements are key to guaranteeing a safe evacuation during emergencies.
-
-Once emergency lighting installation is complete, it is also important to document all machines and safety devices to ensure full compliance. For more information, refer to the next section of our checklist on [Machine Documentation](https://docs.bativolt.com/en/docs/checklist/documentation-machines).
-
-> **📢 Safety Reminder**: Ensure that all emergency lights and exit pictograms are accessible and visible to guarantee a smooth evacuation when needed.
-
----
-
-[Lumens, lux and watts: understand the difference](/lumens-lux-watts).
 
 **Disclaimer:**  
 The contents of this site, docs.bativolt.com, are provided by Bativolt, a licensed electrical company. Intended for educational purposes, they are based on our interpretation and experience with the Belgian Electrical Regulations. Bativolt cannot be held responsible for any misuse or misinterpretation of the regulations or our documentation.

@@ -35,22 +35,22 @@ Keep this checklist handy during inspections and installation modifications. It 
 Below is an overview of the different sections covered in this checklist, with direct links to each step for easy navigation:
 
 1. [**Access to Electrical Installation**](https://docs.bativolt.com/en/docs/checklist/acces-installation)  
-   Ensure the installation is easily accessible for inspections and emergency interventions, in accordance with **Article 206.5** of the regulations.
+   Ensure the installation is easily accessible for inspections and emergency interventions.
 
 2. [**Meter Identification**](https://docs.bativolt.com/en/docs/checklist/identification-compteurs)  
-   Ensure clear identification and accessibility of meters for efficient consumption management and regular checks (**Article 211.2**).
+   Ensure clear identification and accessibility of meters for efficient consumption management and regular checks.
 
 3. [**Compliance Report**](https://docs.bativolt.com/en/docs/checklist/rapport-conformite)  
    Verify the presence of a recent compliance report and its validity, ensuring it reflects any modifications made to the installation, as required by the regulations.
 
 4. [**Electrical Schematics**](https://docs.bativolt.com/en/docs/checklist/plans-schemas-electriques)  
-   Ensure clear and up-to-date single-line and layout diagrams, essential for the safety and understanding of the installations (**Article 178.3**).
+   Ensure clear and up-to-date single-line and layout diagrams, essential for the safety and understanding of the installations.
 
 5. [**Risk Factor Analysis**](https://docs.bativolt.com/en/docs/checklist/analyse-risques)  
-   Assess potential hazards of the installation, especially in professional environments, to anticipate risks and prevent accidents (**Article 105.4**).
+   Assess potential hazards of the installation, especially in professional environments, to anticipate risks and prevent accidents.
 
 6. [**Emergency Lighting**](./luminaires-de-secours.md)<br />
-   Install and maintain emergency lighting to provide minimal illumination during evacuations, in compliance with **Article 104.1**.
+   Identify the applicable fire-safety requirements, the escape routes to cover and the tests to record.
 
 7. [**Machine Documentation**](https://docs.bativolt.com/en/docs/checklist/documentation-machines)  
    Collect user manuals, technical data sheets, and compliance certificates for the machines used in the installation, especially for high-risk equipment, even though this may not always be mandatory under the regulations.
@@ -59,7 +59,7 @@ Below is an overview of the different sections covered in this checklist, with d
    Maintain a complete and up-to-date electrical dossier containing all necessary documents (schematics, reports, analyses) for full compliance and facilitated interventions.
 
 :::info 📝 Important Note
-For each section, we have included direct references to the relevant articles of the Belgian Electrical Regulations to clarify legal and technical requirements. These details are crucial for inspectors, electricians, and property owners.
+A checklist helps you prepare, but cannot replace an assessment of the installation or a required inspection.
 :::
 
 ---

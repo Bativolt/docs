@@ -35,22 +35,22 @@ Houd deze checklist bij de hand tijdens inspecties en aanpassingen aan de instal
 Hier is een overzicht van de verschillende secties van deze checklist, met een directe link naar elke stap om de navigatie te vergemakkelijken:
 
 1. [**Toegang tot de Elektrische Installatie**](https://docs.bativolt.com/nl/docs/checklist/acces-installation)  
-   Zorg ervoor dat de installatie gemakkelijk toegankelijk is voor controles en noodinterventies, volgens **Artikel 206.5 van het AREI**.
+   Zorg ervoor dat de installatie gemakkelijk toegankelijk is voor controles en noodinterventies.
 
 2. [**Identificatie van de Tellers**](https://docs.bativolt.com/nl/docs/checklist/identification-compteurs)  
-   Zorg voor een duidelijke identificatie en toegankelijkheid van de tellers voor een efficiënt beheer van het verbruik en regelmatige controles (**Artikel 211.2**).
+   Zorg voor een duidelijke identificatie en toegankelijkheid van de tellers voor een efficiënt beheer van het verbruik en regelmatige controles.
 
 3. [**Conformiteitsrapport**](https://docs.bativolt.com/nl/docs/checklist/rapport-conformite)  
    Controleer de aanwezigheid van een recent conformiteitsrapport en de geldigheid ervan, en zorg ervoor dat het de aangebrachte wijzigingen aan de installatie weerspiegelt, zoals vereist door het AREI.
 
 4. [**Plannen en Elektrische Schema’s**](https://docs.bativolt.com/nl/docs/checklist/plans-schemas-electriques)  
-   Zorg voor duidelijke en actuele eenlijnige schema’s en positieschema’s, die essentieel zijn voor de veiligheid en het begrip van de installaties (**Artikel 178.3**).
+   Zorg voor duidelijke en actuele eenlijnige schema’s en positieschema’s, die essentieel zijn voor de veiligheid en het begrip van de installaties.
 
 5. [**Analyse van Risicofactoren**](https://docs.bativolt.com/nl/docs/checklist/analyse-risques)  
-   Beoordeel de potentiële gevaren van de installatie, vooral in professionele omgevingen, om risico’s te anticiperen en ongevallen te voorkomen (**Artikel 105.4**).
+   Beoordeel de potentiële gevaren van de installatie, vooral in professionele omgevingen, om risico’s te anticiperen en ongevallen te voorkomen.
 
 6. [**Noodverlichting**](./luminaires-de-secours.md)<br />
-   Installeer en onderhoud de noodverlichting om minimale verlichting te garanderen in geval van noodontruiming, in overeenstemming met **Artikel 104.1**.
+   Bepaal welke brandvoorschriften gelden, welke evacuatiewegen verlichting nodig hebben en welke proeven u moet registreren.
 
 7. [**Documentatie van Machines**](https://docs.bativolt.com/nl/docs/checklist/documentation-machines)  
    Verzamel de handleidingen, technische fiches en conformiteitscertificaten voor de gebruikte machines in de installatie, vooral voor risicovolle apparatuur, hoewel dit niet altijd verplicht is volgens het AREI.
@@ -59,7 +59,7 @@ Hier is een overzicht van de verschillende secties van deze checklist, met een d
    Houd een volledig en up-to-date elektrisch dossier bij dat alle benodigde documenten (schema’s, rapporten, analyses) bevat voor volledige conformiteit en gemakkelijke interventies.
 
 :::info 📝 Belangrijke Opmerking
-Voor elke sectie hebben we directe verwijzingen opgenomen naar de artikelen van het AREI om de wettelijke en technische vereisten te verduidelijken. Deze informatie is essentieel voor controleurs, elektriciens en eigenaren.
+Een checklist helpt bij de voorbereiding, maar vervangt geen beoordeling van de installatie of een verplichte keuring.
 :::
 
 ---
