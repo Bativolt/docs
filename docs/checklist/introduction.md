@@ -35,22 +35,22 @@ Gardez cette checklist accessible lors des inspections et des modifications d'in
 Voici un aperçu des différentes sections abordées dans cette checklist, avec un lien direct vers chaque étape pour faciliter la navigation :
 
 1. [**Accès à l'Installation Électrique**](https://docs.bativolt.com/docs/checklist/acces-installation)  
-   Assurez-vous que l'installation est facilement accessible pour les contrôles et les interventions d'urgence, conformément à l'**Article 206.5 du RGIE**.
+   Assurez-vous que l'installation est facilement accessible pour les contrôles et les interventions d'urgence.
 
 2. [**Identification des Compteurs**](https://docs.bativolt.com/docs/checklist/identification-compteurs)  
-   Garantissez l'identification claire et l'accessibilité des compteurs pour une gestion efficace de la consommation et des vérifications régulières (**Article 211.2**).
+   Garantissez l'identification claire et l'accessibilité des compteurs pour une gestion efficace de la consommation et des vérifications régulières.
 
 3. [**Rapport de Conformité**](https://docs.bativolt.com/docs/checklist/rapport-conformite)  
    Vérifiez la présence d'un rapport de conformité récent et sa validité, en s'assurant qu'il reflète les modifications apportées à l'installation, tel qu'exigé par le RGIE.
 
 4. [**Plans et Schémas Électriques**](https://docs.bativolt.com/docs/checklist/plans-schemas-electriques)  
-   Assurez-vous de disposer de schémas unifilaires et de position clairs et à jour, indispensables pour la sécurité et la compréhension des installations (**Article 178.3**).
+   Assurez-vous de disposer de schémas unifilaires et de position clairs et à jour, indispensables pour la sécurité et la compréhension des installations.
 
 5. [**Analyse des Facteurs de Risques**](https://docs.bativolt.com/docs/checklist/analyse-risques)  
-   Évaluez les dangers potentiels de l'installation, en particulier dans les environnements professionnels, pour anticiper les risques et prévenir les accidents (**Article 105.4**).
+   Évaluez les dangers potentiels de l'installation, en particulier dans les environnements professionnels, pour anticiper les risques et prévenir les accidents.
 
 6. [**Luminaires de Secours**](./luminaires-de-secours.md)<br />
-   Installez et entretenez les luminaires de secours pour garantir un éclairage minimal en cas d'évacuation d'urgence, conformément à l'**Article 104.1**.
+   Identifiez les prescriptions incendie applicables, les voies d’évacuation à couvrir et les essais à consigner.
 
 7. [**Documentation des Machines**](https://docs.bativolt.com/docs/checklist/documentation-machines)  
    Réunissez les manuels, fiches techniques et certificats de conformité pour les machines utilisées dans l'installation, particulièrement pour les équipements à risque, bien que cela ne soit pas toujours obligatoire selon le RGIE.
@@ -59,7 +59,7 @@ Voici un aperçu des différentes sections abordées dans cette checklist, avec 
    Conservez un dossier électrique complet et à jour regroupant tous les documents nécessaires (schémas, rapports, analyses) pour une conformité totale et des interventions facilitées.
 
 :::info 📝 Remarque Importante
-Pour chaque section, nous avons inclus des références directes aux articles du RGIE pour clarifier les exigences légales et techniques. Ces informations sont cruciales pour les contrôleurs, les électriciens, et les propriétaires.
+Une checklist aide à préparer la vérification, mais ne remplace ni l’examen de l’installation ni un contrôle obligatoire.
 :::
 
 ---

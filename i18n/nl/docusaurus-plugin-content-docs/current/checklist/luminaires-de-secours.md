@@ -1,121 +1,82 @@
 ---
-title: "Noodverlichting - Veiligheid en Conformiteit AREI"
+title: "Veiligheidsverlichting in België: wanneer is ze nodig en hoe controleer je ze?"
 sidebar_label: Noodverlichting
-description: "Volledige gids over noodverlichting voor veiligheid en conformiteit volgens het AREI in België. Ontdek de vereisten voor installatie, onderhoud, en de verschillende soorten verlichting om een veilige evacuatie te garanderen."
+description: "Veiligheidsverlichting in België: verplichtingen per gebouwgebruik, lux en lumen, autonome armaturen, testen en opvolging."
 ---
 
-# Noodverlichting en Conformiteit AREI
+# Veiligheidsverlichting in België: wanneer is ze nodig en hoe controleer je ze?
 
-Noodverlichting is essentieel om de veiligheid van de bewoners te waarborgen in gebouwen, met name in bedrijven en openbare ruimtes. Ze zijn ontworpen om automatisch aan te gaan bij stroomuitval, waardoor een veilige evacuatie mogelijk is. De installatie en het onderhoud moeten voldoen aan de normen van het **Algemeen Reglement op de Elektrische Installaties (AREI)**, met name **Artikel 104**, dat strikte eisen stelt aan noodverlichting.
+Veiligheidsverlichting helpt aanwezigen de evacuatiewegen te vinden en te gebruiken wanneer de normale verlichting uitvalt. **Bepaal eerst welke regels gelden voor het gebouw en zijn gebruik.** Het AREI regelt vervolgens het elektrische deel van de veiligheidsinstallaties. Het legt niet op zichzelf een algemene eis van 1 lux op voor alle gebouwen.
 
----
+## 1. Welke regels gelden? {#1-belang-van-noodverlichting}
 
-## 1. Belang van Noodverlichting
+### 1.1. Arbeidsplaatsen {#11-veiligheid-van-de-bewoners}
 
-### 1.1. Veiligheid van de Bewoners
+De [Codex over het welzijn op het werk, boek III, titel 3, art. III.3-11, § 3](https://werk.belgie.be/sites/default/files/content/documents/Welzijn%20op%20het%20werk/Regelgeving/Codex_over_het_welzijn_op_het_werk.pdf#page=245) schrijft veiligheidsverlichting en passende signalering voor op evacuatiewegen, aan uitgangen en nooduitgangen. Vertrek voor een winkel met personeel van het evacuatieplan en de brandrisicoanalyse, samen met de preventieadviseur. Een zichtbaar pictogram maakt de traptreden op zich nog niet zichtbaar.
 
-Het hoofddoel van noodverlichting is om de veiligheid van de aanwezigen te waarborgen in geval van nood:
+### 1.2. Gebouwen en vergunningen {#12-wettelijke-conformiteit}
 
-- **Noodverlichting**: Zorgt voor voldoende verlichting om de bewoners naar de nooduitgangen te begeleiden, in overeenstemming met **Artikel 104.2 van het AREI**, dat een minimaal verlichtingsniveau voorschrijft voor vluchtwegen.
-- **Zichtbaarheid van Uitgangen**: Noodverlichting moet worden geplaatst bij uitgangen en langs de vluchtwegen, zodat deze gebieden zichtbaar blijven in het donker, zoals gespecificeerd in **Artikel 104.4**.
+De [basisnormen voor brandpreventie van het koninklijk besluit van 7 juli 1994](https://civieleveiligheid.be/nl/regelgeving/koninklijk-besluit-van-7-juli-1994-tot-vaststelling-van-de-basisnormen-voor-de) gelden volgens hun toepassingsgebied, de gebouwcategorie en de datum van de vergunningsaanvraag. Kijk bij een bestaand gebouw ook naar plaatselijke of sectorale voorschriften en vergunningsvoorwaarden. De leeftijd van het gebouw volstaat niet om te besluiten.
 
-:::tip 💡 Veiligheidstip
-Installeer extra noodverlichting in complexe gebieden, zoals trappen en lange gangen, om optimale zichtbaarheid van de nooduitgangen te garanderen.
+| Situatie | Eerste document | Te beantwoorden vraag |
+| --- | --- | --- |
+| Winkel met personeel | Evacuatieplan en brandrisicoanalyse | Welke uitgangen en routes moeten bruikbaar blijven zonder normale verlichting? |
+| Appartementsgebouw | Vergunning, toepasselijke bijlage en beschikbaar brandweerverslag | Om welke gemeenschappelijke trappen, bordessen en gangen gaat het? |
+| Eengezinswoning | Voorwaarden bij de vergunning en werkelijk gebruik | Gaat het om een vrijwillige reservelamp of een gebruiksgebonden verplichting? |
+
+## 2. Ingebouwde batterij of centrale voeding? {#2-soorten-noodverlichting}
+
+### 2.1. Autonoom toestel {#21-autonome-noodverlichting}
+
+De veiligheidsbron zit in het armatuur. Controleer of het toestel reageert wanneer de normale verlichting **in de betrokken zone** uitvalt, niet alleen bij een algemene stroomuitval.
+
+### 2.2. Centrale veiligheidsbron {#22-noodverlichting-aangesloten-op-het-netwerk}
+
+Een afzonderlijke bron kan meerdere armaturen voeden. Het [AREI, boek 1, §§ 5.5.3 tot 5.5.5](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de) behandelt de identificatie van veiligheidsinstallaties, het functiebehoud en het uitvallen van de normale bron. Ongeacht de gekozen opbouw moeten de kringen, de omschakeling en de vereiste duur worden gecontroleerd.
+
+### 2.3. Verlichting en signalering {#23-signaleringsverlichting}
+
+Verlichting maakt de route begaanbaar. Een pictogram toont de richting. Controleer beide functies, ook als één toestel ze combineert.
+
+## 3. Wat controleer je op het plan en ter plaatse? {#3-installatie-eisen-volgens-het-arei}
+
+### 3.1. Plaatsing {#31-plaatsing-van-noodverlichting}
+
+Volg op het plan de hele route tot een veilige plaats: trappen, niveauverschillen, richtingsveranderingen en uitgangen. Laat de te verlichten zones bepalen aan de hand van de voorschriften voor het project.
+
+### 3.2. Lux, lumen en autonomie {#32-verlichtingsniveaus}
+
+:::tip De waarde op de verpakking is niet de waarde op de vloer
+**Lumen** drukt de uitgezonden lichtstroom uit. **Lux** geeft de verlichtingssterkte op een bepaalde plaats aan. Bij dezelfde lichtstroom kunnen hoogte, afstand en optiek het resultaat veranderen. Gebruik gegevens voor de noodmodus en controleer de meetpunten volgens het toepasselijke referentiekader. Zie [lumen, lux en watt](/lumens-lux-watts).
 :::
 
-### 1.2. Wettelijke Conformiteit
+De toepasselijke bijlage kan naar technische normen verwijzen. Bijlage 3/1, § 6.5.4 van de basisnormen noemt bijvoorbeeld EN 1838 en EN 50172. Kijk welke editie geldt en welke meet- en autonomiecriteria van toepassing zijn voordat je een waarde overneemt. De catalogusfiches voor [NBN EN 1838:2024](https://app.nbn.be/data/r/platform/frontend/detail?p40_id=2676494&p_lang=nl) en [NBN EN 50172:2024](https://app.nbn.be/data/r/platform/frontend/detail?p40_id=2627291&p_lang=nl) identificeren de normen maar vervangen hun tekst niet.
 
-De installatie van noodverlichting is vaak een wettelijke verplichting, en het **AREI** stelt strikte eisen:
+### 3.3. Zichtbaarheid van de uitgangen {#33-uitgangspictogrammen}
 
-- **Eisen van het AREI (Artikel 104.1)**: Alle openbare en commerciële gebouwen moeten zijn uitgerust met functionerende noodverlichting. Eigenaren en beheerders zijn verantwoordelijk voor de conformiteit en het onderhoud ervan.
-- **Regelmatige Inspectie (Artikel 106)**: Periodieke inspecties zijn noodzakelijk om ervoor te zorgen dat de noodverlichting in goede staat verkeert en voldoet aan de geldende normen.
+Controleer op de werkelijke route of de signalen zichtbaar blijven waar iemand een richting moet kiezen. Een nieuwe wand of rek kan een eerder zichtbaar bord aan het zicht onttrekken.
 
-> **🔍 Wist u dat**: Volgens het AREI moet de noodverlichting regelmatig worden gecontroleerd om de effectiviteit ervan in geval van nood te waarborgen.
+## 4. Testen en onderhoud: wat noteer je? {#4-controle-en-onderhoud-van-noodverlichting}
 
----
+Voor arbeidsplaatsen schrijft art. III.3-22 minstens een jaarlijkse controle van de brandbeschermingsmiddelen voor als er geen strengere voorschriften gelden, naast onderhoud en registratie van de resultaten. Het artikel onderscheidt dit van periodieke keuringen van de elektrische installatie. Art. III.3-24 bepaalt de inhoud van het brandpreventiedossier.
 
-## 2. Soorten Noodverlichting
+| Te registreren | Fictief voorbeeld |
+| --- | --- |
+| Identificatie en plaats | B07, bordes eerste verdieping, aangeduid op het plan |
+| Functie, bron en vereiste duur | Routeverlichting, autonoom armatuur; duur uit het dossier |
+| Test, resultaat en opvolging | Omschakeling gezien; autonomie te testen bij de geplande proef, met verantwoordelijke en datum |
 
-### 2.1. Autonome Noodverlichting
-
-Deze apparaten werken op interne batterijen en worden automatisch geactiveerd bij stroomuitval:
-
-- **Eenvoudige Installatie**: Vereisen geen complexe bedrading, waardoor ze ideaal zijn voor ruimtes die minimale verlichting nodig hebben.
-- **Toepassing**: Geschikt voor kleine ruimtes of gebouwen met beperkte elektrische installatie.
-
-### 2.2. Noodverlichting Aangesloten op het Netwerk
-
-Deze verlichting is verbonden met de hoofdvoeding en heeft een geïntegreerd noodsysteem:
-
-- **Betrouwbaarheid**: Biedt een stabielere lichtbron, gebruikt in grote commerciële gebouwen.
-- **Bewakingssysteem**: Sommige modellen kunnen worden geïntegreerd in een gebouwbeheersysteem voor realtime monitoring.
-
-### 2.3. Signaleringsverlichting
-
-Deze verlichting geeft de richting aan die moet worden gevolgd in geval van nood met behulp van uitgangspictogrammen:
-
-- **Belangrijke Signalisatie**: Essentieel om de bewoners naar de uitgangen te leiden, vooral in complexe omgevingen zoals kantoren en winkelcentra.
-- **Permanente Zichtbaarheid**: De pictogrammen moeten verlicht of lichtgevend zijn om zichtbaar te blijven, zelfs bij stroomuitval.
-
-:::example 📘 Voorbeeld
-Noodverlichting met pictogrammen is vooral nuttig in grote commerciële ruimtes om de richting naar de uitgangen aan te geven.
+:::note Twee testen, twee vragen
+Een functietest controleert de omschakeling. Een autonomietest controleert of het systeem de vereiste duur haalt. Een laadindicator bewijst niet hoelang de lamp werkt of hoeveel licht de route ontvangt.
 :::
 
----
+## Conclusie {#conclusie}
 
-## 3. Installatie-eisen volgens het AREI
+Bewaar de toepasselijke voorschriften, plannen, resultaten en opvolging samen. Zie ook de [conformiteitschecklist](./introduction.md), het [elektrisch dossier](./dossier-electrique.md) en de [elektriciteitsbibliotheek](/bibliotheque-electricite).
 
-### 3.1. Plaatsing van Noodverlichting
-
-Het AREI vereist dat noodverlichting op strategische plaatsen wordt geïnstalleerd:
-
-- **Nooduitgangen (Artikel 104.3)**: Elke uitgang moet duidelijk worden verlicht door noodverlichting voor directe zichtbaarheid.
-- **Vluchtwegen (Artikel 104.5)**: Verlichting moet langs de vluchtwegen worden geplaatst om voldoende zichtbaarheid te garanderen.
-
-> **💼 Voor bedrijven**: Zorg ervoor dat alle vluchtwegen goed verlicht zijn, inclusief gangen, trappen en nooddeuren.
-
-### 3.2. Verlichtingsniveaus
-
-De verlichtingsniveaus van noodverlichting moeten voldoen aan de eisen van het AREI om de veiligheid te garanderen:
-
-- **Aantal Lumens (Artikel 104.6)**: De verlichting moet minimaal **1 lux op de vloer** bieden in de evacuatiezones voor voldoende zichtbaarheid.
-- **Zichtbaarheid van Nooduitgangen**: Elke persoon moet een verlichte nooduitgang kunnen zien vanaf elk punt in de ruimte.
-
-> **⚠️ Let op**: Onvoldoende verlichting langs de vluchtwegen kan leiden tot niet-conformiteit en verhoogde risico's tijdens een evacuatie.
-
-### 3.3. Uitgangspictogrammen
-
-Naast de noodverlichting moeten er pictogrammen worden geïnstalleerd die de uitgangen duidelijk aangeven en voldoen aan de AREI-normen:
-
-- **Verlichting (Artikel 104.7)**: De pictogrammen moeten verlicht of lichtgevend zijn om zichtbaar te blijven bij stroomuitval.
-- **Plaatsing**: Zorg ervoor dat de pictogrammen op ooghoogte worden geplaatst en bij elke kruising van gangen goed zichtbaar zijn.
+*Deze uitleg vervangt geen gebouwanalyse, ontwerpberekening of verplichte keuring.*
 
 ---
-
-## 4. Controle en Onderhoud van Noodverlichting
-
-Regelmatig onderhoud van noodverlichting is cruciaal om hun goede werking te garanderen:
-
-- **Functioneringstests (Artikel 106.2)**: Er moeten periodieke tests worden uitgevoerd om te controleren of de verlichting correct aangaat bij stroomuitval. Deze tests kunnen maandelijks of driemaandelijks worden uitgevoerd, afhankelijk van de aanbevelingen van de fabrikant.
-- **Vervanging van Batterijen**: De batterijen van autonome verlichting moeten worden vervangen volgens de richtlijnen van de fabrikant om optimale autonomie te garanderen.
-
-:::info 🛠️ Onderhoud
-Het AREI vereist dat noodverlichting regelmatig wordt getest om de betrouwbaarheid te waarborgen. Noteer de resultaten van elke test om de conformiteitscontroles te vergemakkelijken.
-:::
-
----
-
-## Conclusie
-
-Noodverlichting is essentieel voor het waarborgen van de **veiligheid van de bewoners** en de **conformiteit met de AREI-normen**. De installatie, het onderhoud, en de naleving van de wettelijke vereisten zijn cruciaal voor een veilige evacuatie in geval van nood.
-
-Nadat de noodverlichting is geïnstalleerd, is het ook belangrijk om de documentatie van alle machines en veiligheidsapparatuur bij te houden voor volledige conformiteit. Voor meer informatie, raadpleeg het volgende onderdeel van onze checklist over de [Documentatie van Machines](https://docs.bativolt.com/nl/docs/checklist/documentation-machines).
-
-> **📢 Veiligheidsherinnering**: Zorg ervoor dat alle noodverlichting en uitgangspictogrammen toegankelijk en zichtbaar zijn om een vlotte evacuatie in geval van nood te garanderen.
-
----
-
-[Lumen, lux en watt: begrijp het verschil](/lumens-lux-watts).
 
 **Juridische toelichting:**  
 De inhoud van deze site, docs.bativolt.com, wordt aangeboden door Bativolt, een erkend elektrotechnisch bedrijf. De informatie is bedoeld voor educatief gebruik en is gebaseerd op onze interpretatie en ervaring met het Algemeen Reglement op de Elektrische Installaties (AREI). Bativolt kan niet verantwoordelijk worden gesteld voor misbruik of onjuiste interpretatie van het AREI of onze documentatie.

@@ -1,121 +1,82 @@
 ---
-title: "Luminaires de Secours - Sécurité et Conformité RGIE"
+title: "Éclairage de sécurité en Belgique : quand le prévoir et comment le vérifier"
 sidebar_label: Luminaires de Secours
-description: "Guide complet sur les luminaires de secours pour la sécurité et la conformité RGIE en Belgique. Découvrez les exigences d'installation, d'entretien, et les types de luminaires pour assurer une évacuation sécurisée."
+description: "Éclairage de sécurité en Belgique : obligations selon le bâtiment et son usage, différence entre lux et lumens, blocs autonomes, essais et suivi."
 ---
 
-# Luminaires de Secours et Conformité RGIE
+# Éclairage de sécurité en Belgique : quand le prévoir et comment le vérifier
 
-Les luminaires de secours sont des dispositifs essentiels pour assurer la sécurité des occupants dans les bâtiments, notamment dans les entreprises et les espaces publics. Ils sont conçus pour s’allumer automatiquement en cas de panne de courant, permettant ainsi une évacuation sécurisée. Leur installation et entretien doivent respecter les normes du **Règlement Général sur les Installations Électriques (RGIE)**, notamment **l’Article 104** qui impose des exigences strictes pour les éclairages de sécurité.
+L’éclairage de sécurité aide les occupants à trouver et à utiliser les voies d’évacuation quand l’éclairage normal tombe en panne. En Belgique, **on commence par identifier les règles applicables au bâtiment et à son usage**. Le RGIE encadre ensuite la partie électrique des installations de sécurité. Il ne prescrit pas à lui seul un seuil de 1 lux pour tous les bâtiments.
 
----
+## 1. Quel texte s’applique ? {#1-importance-des-luminaires-de-secours}
 
-## 1. Importance des Luminaires de Secours
+### 1.1. Lieux de travail {#11-sécurité-des-occupants}
 
-### 1.1. Sécurité des Occupants
+Le [Code du bien-être au travail, livre III, titre 3, art. III.3-11, § 3](https://www.emploi.belgique.be/sites/default/files/content/documents/Bien-%C3%AAtre%20au%20travail/R%C3%A9glementation/Code%20livre%20III%20titre%203%20Pr%C3%A9vention%20de%20l%E2%80%99incendie%20sur%20les%20lieux%20de%20travail.pdf#page=5) impose un éclairage de sécurité et une signalisation appropriée pour les voies d’évacuation, les sorties et les sorties de secours. Dans un commerce avec du personnel, partez du plan d’évacuation et de l’analyse des risques incendie avec le conseiller en prévention. Un pictogramme visible n’éclaire pas à lui seul les marches.
 
-L’objectif principal des luminaires de secours est d’assurer la sécurité des personnes présentes en cas d’urgence :
+### 1.2. Bâtiments et permis {#12-conformité-légale}
 
-- **Éclairage d'Urgence** : Fournir un éclairage suffisant pour guider les occupants vers les sorties de secours, conformément à **l’Article 104.2** du RGIE, qui impose un niveau d’éclairage minimal dans les chemins d’évacuation.
-- **Visibilité des Issues** : Les luminaires de secours doivent être installés près des sorties et le long des chemins d’évacuation pour que ces zones restent visibles dans l'obscurité, comme spécifié dans **l’Article 104.4**.
+Les [normes de base incendie de l’arrêté royal du 7 juillet 1994](https://securitecivile.be/fr/reglementation/arrete-royal-du-7-juillet-1994-fixant-les-normes-de-base-en-matiere-de-prevention) s’appliquent en fonction de leur champ, de la catégorie du bâtiment et de la date de la demande de permis. Pour un bâtiment existant, vérifiez aussi les prescriptions locales ou sectorielles et les conditions du permis. L’âge du bâtiment ne suffit pas pour conclure.
 
-:::tip 💡 Astuce Sécurité
-Installez des luminaires de secours supplémentaires dans les zones complexes, comme les escaliers et les couloirs longs, pour garantir une visibilité optimale des issues de secours.
+| Situation | Premier document à regarder | Question à trancher |
+| --- | --- | --- |
+| Commerce avec du personnel | Plan d’évacuation et analyse des risques incendie | Quelles issues et voies doivent rester utilisables sans éclairage normal ? |
+| Immeuble à appartements | Permis, annexe applicable et dernier rapport incendie disponible | Quels escaliers, paliers ou circulations communes sont concernés ? |
+| Maison unifamiliale | Conditions liées au permis et à l’usage réel | S’agit-il d’une lampe de dépannage volontaire ou d’une exigence liée à l’usage ? |
+
+## 2. Batterie intégrée ou alimentation centralisée ? {#2-types-de-luminaires-de-secours}
+
+### 2.1. Bloc autonome {#21-luminaires-de-secours-autonomes}
+
+La source de secours est intégrée au luminaire. Il faut vérifier que le dispositif réagit à la perte de l’éclairage normal **dans la zone concernée**, pas seulement à une panne générale.
+
+### 2.2. Source de sécurité centralisée {#22-luminaires-de-secours-reliés-au-réseau}
+
+Une source distincte peut alimenter plusieurs appareils. Le [RGIE, livre 1, §§ 5.5.3 à 5.5.5](https://economie.fgov.be/fr/publications/reglement-general-sur-les) traite de l’identification des installations de sécurité, du maintien de leur fonction et de la perte de la source normale. Le choix de l’architecture ne dispense pas de vérifier les circuits, la commutation et la durée requise.
+
+### 2.3. Éclairage et signalisation {#23-luminaires-de-signalisation}
+
+Un bloc d’éclairage rend le chemin praticable. Un pictogramme indique où aller. Ce sont deux fonctions à vérifier, même lorsqu’un appareil combine les deux.
+
+## 3. Que vérifier sur le plan et sur place ? {#3-exigences-dinstallation-selon-le-rgie}
+
+### 3.1. Emplacements {#31-emplacement-des-luminaires}
+
+Repérez sur le plan la voie complète jusqu’au lieu sûr : escaliers, changements de niveau ou de direction, et sorties. Faites valider les zones à couvrir sur la base des prescriptions applicables au projet.
+
+### 3.2. Lux, lumens et autonomie {#32-niveaux-déclairement}
+
+:::tip Le chiffre sur la boîte n’est pas le chiffre au sol
+Les **lumens** indiquent le flux lumineux émis. Les **lux** indiquent l’éclairement reçu à un endroit précis. À flux égal, la hauteur, la distance et l’optique peuvent changer le résultat. Utilisez les données en mode secours et vérifiez les points de mesure prévus par le référentiel applicable. Voir [lumens, lux et watts](/lumens-lux-watts).
 :::
 
-### 1.2. Conformité Légale
+L’annexe applicable peut renvoyer à des normes techniques. Par exemple, l’annexe 3/1, § 6.5.4 des normes de base cite notamment EN 1838 et EN 50172. Vérifiez l’édition applicable au projet et les critères de mesure et d’autonomie avant de retenir une valeur. Les fiches [NBN EN 1838:2024](https://app.nbn.be/data/r/platform/frontend/detail?p40_id=2676494&p_lang=fr) et [NBN EN 50172:2024](https://app.nbn.be/data/r/platform/frontend/detail?p40_id=2627291&p_lang=fr) aident à identifier les normes ; elles ne remplacent pas leur texte.
 
-L’installation de luminaires de secours est souvent une obligation légale, et le **RGIE** impose des exigences strictes :
+### 3.3. Visibilité des sorties {#33-pictogrammes-de-sortie}
 
-- **Exigences du RGIE (Article 104.1)** : Tous les bâtiments publics et commerciaux doivent être équipés de luminaires de secours fonctionnels. Les propriétaires et gestionnaires sont responsables de leur conformité et de leur entretien.
-- **Inspection Régulière (Article 106)** : Des inspections périodiques sont nécessaires pour s'assurer que les luminaires de secours sont en bon état de fonctionnement et respectent les normes en vigueur.
+Sur le parcours réel, vérifiez que les signaux restent visibles depuis les points où l’occupant doit choisir sa direction. Une cloison ou un rayonnage ajouté peut masquer un panneau autrefois visible.
 
-> **🔍 À Savoir** : Selon le RGIE, les luminaires de secours doivent être vérifiés à des intervalles réguliers pour garantir leur efficacité en cas d'urgence.
+## 4. Essais et entretien : que consigner ? {#4-vérifications-et-entretien-des-luminaires-de-secours}
 
----
+Pour les lieux de travail, l’art. III.3-22 prévoit le contrôle des équipements de protection incendie au moins une fois par an à défaut de prescriptions plus strictes, ainsi que l’entretien et la conservation des résultats. Il distingue ces contrôles des contrôles périodiques de l’installation électrique. L’art. III.3-24 précise le contenu du dossier de prévention incendie.
 
-## 2. Types de Luminaires de Secours
+| À consigner | Exemple fictif |
+| --- | --- |
+| Identification et emplacement | B07, palier du premier étage, repéré sur le plan |
+| Fonction, source et durée requise | Éclairage du parcours, bloc autonome ; durée reprise du dossier |
+| Essai, résultat, suivi | Passage en mode secours observé ; autonomie à vérifier lors de l’essai prévu, action attribuée et datée |
 
-### 2.1. Luminaires de Secours Autonomes
-
-Ces dispositifs fonctionnent sur batteries internes et s’activent automatiquement en cas de coupure de courant :
-
-- **Installation Facile** : Ne nécessitent pas de câblage complexe, ce qui les rend parfaits pour les zones nécessitant un éclairage minimal.
-- **Applications** : Idéaux pour les petits espaces ou les bâtiments où l’installation électrique est limitée.
-
-### 2.2. Luminaires de Secours Reliés au Réseau
-
-Ces luminaires sont connectés à l’alimentation principale et possèdent un système de secours intégré :
-
-- **Fiabilité** : Offrent une source de lumière plus stable, utilisée dans les bâtiments commerciaux de grande taille.
-- **Système de Surveillance** : Certains modèles peuvent être intégrés à un système de gestion du bâtiment, permettant une surveillance en temps réel.
-
-### 2.3. Luminaires de Signalisation
-
-Ces luminaires indiquent la direction à suivre en cas d'urgence avec des pictogrammes de sortie :
-
-- **Signalisation Clé** : Essentiels pour guider les occupants vers les issues, surtout dans les environnements complexes comme les bureaux et centres commerciaux.
-- **Visibilité Permanente** : Les pictogrammes doivent être éclairés ou luminescents pour être visibles même en cas de coupure.
-
-:::example 📘 Exemple
-Les luminaires de secours avec pictogrammes sont particulièrement utiles dans les grands espaces commerciaux pour indiquer les directions vers les issues.
+:::note Deux essais, deux questions
+Un essai fonctionnel vérifie le passage en secours. Un essai d’autonomie vérifie si le système tient la durée requise. Un voyant de charge ne démontre ni l’autonomie réelle ni l’éclairement sur le parcours.
 :::
 
----
+## Conclusion {#conclusion}
 
-## 3. Exigences d'Installation selon le RGIE
+Gardez ensemble les prescriptions applicables, le plan, les résultats et le suivi des défauts. Voir la [checklist de conformité](./introduction.md), le [dossier électrique](./dossier-electrique.md) et la [bibliothèque électricité](/bibliotheque-electricite).
 
-### 3.1. Emplacement des Luminaires
-
-Le RGIE impose que les luminaires de secours soient placés à des emplacements stratégiques :
-
-- **Sorties de Secours (Article 104.3)** : Chaque sortie doit être clairement éclairée par un luminaire de secours, pour une visibilité immédiate.
-- **Chemins d’Évacuation (Article 104.5)** : Des luminaires doivent être disposés le long des chemins d’évacuation, garantissant une visibilité suffisante.
-
-> **💼 Pour les entreprises** : Assurez-vous que tous les chemins d'évacuation sont bien éclairés, y compris les couloirs, les escaliers, et les portes de sortie.
-
-### 3.2. Niveaux d'Éclairement
-
-Les niveaux d'éclairement fournis par les luminaires de secours doivent respecter les exigences du RGIE pour garantir la sécurité :
-
-- **Nombre de Lumens (Article 104.6)** : Les luminaires doivent fournir un minimum de **1 lux au sol** dans les zones d'évacuation, assurant une visibilité adéquate.
-- **Visibilité des Sorties de Secours** : Chaque occupant doit pouvoir repérer une issue de secours éclairée depuis n'importe quel point dans une pièce.
-
-> **⚠️ Attention** : Un éclairage inadéquat dans les chemins d’évacuation peut entraîner des non-conformités et des risques accrus en cas d'évacuation.
-
-### 3.3. Pictogrammes de Sortie
-
-En complément des luminaires, des pictogrammes indiquant les sorties doivent être installés de manière visible et conformes aux normes RGIE :
-
-- **Éclairage (Article 104.7)** : Les pictogrammes doivent être éclairés ou luminescents pour rester visibles en cas de coupure de courant.
-- **Positionnement** : Placez les pictogrammes de façon à ce qu'ils soient visibles à hauteur des yeux et à chaque intersection de couloirs.
+*Guide pédagogique : il ne remplace ni l’analyse du bâtiment, ni le dimensionnement, ni un contrôle requis.*
 
 ---
-
-## 4. Vérifications et Entretien des Luminaires de Secours
-
-L'entretien régulier des luminaires de secours est essentiel pour assurer leur bon fonctionnement :
-
-- **Tests de Fonctionnement (Article 106.2)** : Des tests doivent être effectués périodiquement pour vérifier que les luminaires s’allument correctement lors d’une coupure de courant. Ces tests peuvent inclure des vérifications mensuelles ou trimestrielles, selon les recommandations du fabricant.
-- **Remplacement des Batteries** : Les batteries des luminaires autonomes doivent être changées selon les directives du fabricant pour garantir une autonomie optimale.
-
-:::info 🛠️ Entretien
-Le RGIE impose que les luminaires de secours soient testés régulièrement pour assurer leur fiabilité. Consignez les résultats de chaque test pour faciliter les contrôles de conformité.
-:::
-
----
-
-## Conclusion
-
-Les luminaires de secours sont essentiels pour assurer la **sécurité** des occupants et la **conformité aux normes du RGIE**. Leur installation, leur entretien, et leur conformité aux exigences légales sont cruciaux pour garantir une évacuation sécurisée en cas d’urgence.
-
-Une fois l’installation des luminaires de secours en place, il est aussi important de documenter l’ensemble des machines et dispositifs de sécurité pour garantir une conformité totale. Pour plus d’informations, consultez la prochaine section de notre checklist sur la [Documentation des Machines](https://docs.bativolt.com/docs/checklist/documentation-machines).
-
-> **📢 Rappel Sécurité** : Assurez-vous que tous les luminaires de secours et les pictogrammes de sortie sont accessibles et visibles pour garantir une évacuation fluide en cas de besoin.
-
----
-
-[Lumens, lux et watts : comprendre la différence](/lumens-lux-watts).
 
 **Disclaimer :**  
 Les contenus de ce site, docs.bativolt.com, sont fournis par Bativolt, entreprise d'électricité agréée. Destinés à un usage éducatif, ils reposent sur notre interprétation et notre expérience avec le Règlement Général sur les Installations Électriques (RGIE). Bativolt ne peut être tenu responsable d'un mauvais usage ou d'une interprétation erronée du RGIE ou de notre documentation.
