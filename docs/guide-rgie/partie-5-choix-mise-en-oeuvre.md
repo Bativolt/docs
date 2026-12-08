@@ -1129,14 +1129,13 @@ Les **tableaux de répartition** sont les centres névralgiques des installation
 
 #### Sous-section 5.3.5.2. Socles de prise de courant et éclairage
 
-Les **socles de prise de courant** et les dispositifs d'éclairage sont indispensables dans toute installation et doivent être installés pour garantir la sécurité d'usage.
+Dans un logement, une prise ordinaire doit avoir un contact de terre relié au conducteur de protection du circuit. Le point b prévoit des exceptions pour certaines prises alimentées en très basse tension de sécurité ou par un transformateur individuel de séparation conforme au §4.2.3.3.c.
 
-- **Socles de prise de courant** : Ils doivent être installés à des hauteurs adaptées et, dans les lieux fréquentés par des enfants, munis d'obturateurs pour empêcher les contacts accidentels.
-- **Dispositifs d'éclairage** : Ils doivent être choisis en fonction de l’intensité lumineuse nécessaire et de leur efficacité énergétique, et placés dans des zones stratégiques pour éviter les zones d’ombre.
+La sous-section couvre aussi les circuits d’éclairage : pour un logement de plus de deux locaux ou emplacements, le point b prévoit au moins deux circuits distincts alimentant l’éclairage.
 
-   :::tip Bonne pratique 💡
-   Installez des prises de courant avec protection enfant et veillez à ne pas surcharger les socles de prise pour éviter les surchauffes.
-   :::
+**À distinguer :** une prise ancienne conçue sans contact de terre et une prise dont la broche est présente mais non reliée. Le second cas n’est pas couvert par la dérogation.
+
+[Comprendre la prise sans terre : deux exemples dans un même logement](/docs/infractions/absence-terre-sur-prises) · [Source officielle : Livre 1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf).
 
 ---
 

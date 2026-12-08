@@ -10,6 +10,8 @@ description: "An older socket with no earth contact or a socket with an unconnec
 
 ## What the Belgian rules say
 
+In BATIVOLT’s RGIE guide: [earth contact rule (§5.3.5.2.b)](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#subsection-5352-power-outlet-sockets-and-lighting) · [exception for legacy sockets (§8.2.1, 6.b)](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#section-821-existing-parts-of-older-domestic-electrical-installations).
+
 An ordinary domestic socket must have its earth contact connected to the protective conductor (Book 1, §5.3.5.2.b). The text provides exceptions, including for safety extra-low voltage and individual electrical separation.
 
 For a part installed **before 1 October 1981**, §8.2.1, item 6.b, allows an existing socket with no earth contact to **remain in service** under conditions: the wiring has no protective conductor and a high- or very-high-sensitivity residual current device protects the socket. The age of the house does not date each circuit. This is not permission to add an unearthed socket.

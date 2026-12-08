@@ -10,6 +10,8 @@ Insulation resistance indicates how strongly a circuit resists current along a p
 
 ## Read the RGIE table
 
+In BATIVOLT’s RGIE guide: [insulation resistance measurements (§6.4.5.1)](/docs/guide-rgie/partie-6-controles-installations#subsection-6451-insulation-resistance-measurements).
+
 | Circuit type | DC test voltage | Minimum per circuit |
 | --- | ---: | ---: |
 | Extra-low voltage supplied by a safety transformer, when measured | 250 V | 0.25 MΩ |

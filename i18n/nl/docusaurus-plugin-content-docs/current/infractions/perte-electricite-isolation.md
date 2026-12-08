@@ -10,6 +10,8 @@ De isolatieweerstand geeft aan hoe sterk de stroombaan stroom tegenhoudt langs e
 
 ## De tabel van het AREI lezen
 
+In de AREI-gids van BATIVOLT: [isolatiemetingen (§6.4.5.1)](/docs/guide-rgie/partie-6-controles-installations#subsectie-6451-isolatiemetingen).
+
 | Type stroombaan | Testspanning, gelijkspanning | Minimum per stroombaan |
 | --- | ---: | ---: |
 | Zeer lage spanning via een veiligheidstransformator, als er gemeten wordt | 250 V | 0,25 MΩ |

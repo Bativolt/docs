@@ -213,11 +213,11 @@ Les contrôles par mesures incluent la collecte de données précises pour éval
 
 #### Sous-section 6.4.5.1. Mesures d'isolement
 
-Les **mesures d'isolement** s’assurent qu’il n'y a pas de fuite de courant. Cela comprend :
+Une mesure de résistance d’isolement évalue l’isolement dans les conditions de l’essai. Elle ne démontre ni l’absence de toute fuite en service, ni la conformité du circuit entier. Pour un circuit de 230 V relevant de la ligne ordinaire du tableau 6.1, le minimum est **0,50 MΩ** lors d’un essai à 500 V.
 
-- **Mesure de la résistance d'isolement** : Vérifier l’efficacité des isolants pour prévenir les fuites.
-- **Vérification de la sécurité des conducteurs** : Évaluer la capacité des conducteurs à résister aux influences externes.
-- **Relevé des données** : Enregistrer toutes les valeurs et les comparer aux normes pour vérifier la conformité.
+**Exemple fictif :** une ligne du rapport indique 0,30 MΩ pour ce circuit. Elle est sous le minimum de cet essai, mais ne permet pas de localiser le défaut. Une valeur d’isolement générale n’est pas le résultat de chaque circuit.
+
+[Lire un résultat d’isolement : tableau et exemple](/docs/infractions/perte-electricite-isolation) · [Source officielle : Livre 1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=213).
 
 ---
 
