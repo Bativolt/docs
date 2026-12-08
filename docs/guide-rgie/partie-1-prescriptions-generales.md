@@ -79,38 +79,17 @@ Les installations électriques doivent suivre des **principes fondamentaux** pou
 
 Les installations doivent être conçues en tenant compte de la **tension nominale**, un paramètre clé qui définit les spécifications techniques et de sécurité de l’équipement.
 
-| Tension         | Description                                                                                           |
-|-----------------|-------------------------------------------------------------------------------------------------------|
-| **2x230V**      | Monophasé sans neutre, adapté aux installations domestiques simples (éclairage, petits appareils).   |
-| **3x230V**      | Triphasé sans neutre, utilisé dans des installations plus anciennes ou spécifiques.                    |
-| **1x400V+N**    | Monophasé avec neutre, pour les appareils domestiques standards (lumière, cuisine).                    |
-| **3x400V+N**    | Triphasé avec neutre, idéal pour répartir la charge et gérer des appareils à forte puissance.         |
+| Raccordement | Tension et neutre |
+| --- | --- |
+| **Monophasé 230 V** | 230 V entre les deux conducteurs d’alimentation. Selon le réseau, il peut s’agir de deux phases ou d’une phase et du neutre. |
+| **Triphasé 3 × 230 V** | 230 V entre phases, sans neutre distribué. |
+| **Triphasé 3 × 400 V + N** | 400 V entre phases et 230 V entre une phase et le neutre. |
 
 ### Différences, avantages et inconvénients des différentes tensions :
 
-- **2x230V** : 
-  - **Avantages** : Simple et adapté pour de petits appareils.
-  - **Inconvénients** : Limité pour des équipements modernes puissants.
-  - **Usage** : Parfait pour l'éclairage et les petits électroménagers.
+La tension ne suffit pas à déterminer la puissance disponible. Avant de choisir une borne, une pompe à chaleur ou un autre appareil puissant, vérifiez le type de raccordement, le calibre disponible et les raccordements admis par le fabricant. Le gestionnaire de réseau peut confirmer les possibilités à l’adresse concernée.
 
-- **3x230V** :
-  - **Avantages** : Permet une distribution triphasée sans neutre.
-  - **Inconvénients** : Moins compatible avec les appareils modernes nécessitant un neutre.
-  - **Usage** : Installations anciennes ou spécifiques.
-
-- **1x400V+N** :
-  - **Avantages** : Compatible avec des appareils domestiques standards.
-  - **Inconvénients** : Puissance limitée pour des équipements industriels.
-  - **Usage** : Idéal pour les installations résidentielles modernes.
-
-- **3x400V+N** :
-  - **Avantages** : Parfait pour répartir la consommation, compatible avec les équipements puissants.
-  - **Inconvénients** : Installation plus complexe et coûteuse.
-  - **Usage** : Recommandé pour les habitations modernes avec une consommation élevée.
-
-:::info Conseils Pratiques 💡
-Pour les nouvelles installations, privilégier le **3x400V+N** permet de mieux répartir la charge et d’optimiser la consommation des appareils modernes, notamment dans les maisons avec équipements énergivores comme les bornes de recharge pour véhicules électriques.
-:::
+**Source sur les raccordements :** [ORES, reconnaître les informations techniques de votre raccordement](https://www.ores.be/particulier/reconnaitre-informations-techniques/).
 
 #### Sous-section 1.4.1.2. Règles de l'art − Conformité aux normes
 
@@ -197,50 +176,29 @@ Les installations électriques ont des limites techniques, et il est essentiel d
 - **Installations industrielles** : Pour les équipements puissants, il est essentiel de vérifier régulièrement la capacité du circuit pour éviter des risques de surcharge.
 
 :::info Conseils Pratiques
-Avant de réaliser des modifications importantes dans une installation existante, consultez toujours un électricien agréé pour évaluer les limites de l’installation et garantir la sécurité.
+Avant de réaliser des modifications importantes dans une installation existante, faites évaluer les limites de l’installation par un professionnel qualifié. Le contrôle réglementaire, lorsqu’il est requis, relève d’un [organisme agréé](/agences-agreees).
 :::
 
 ---
 
-### Conclusie van Deel 1 - Algemene Voorschriften voor Elektrische Installaties en Materialen
+<span id="conclusie-van-deel-1---algemene-voorschriften-voor-elektrische-installaties-en-materialen" aria-hidden="true" />
 
-Deel 1 van het AREI legt de essentiële basis voor de veiligheid en conformiteit van elektrische installaties. Het beschrijft de vereisten voor de keuze van materialen, het ontwerp van installaties en de bescherming tegen elektrische risico's. Dit eerste deel is cruciaal voor elke installatie, omdat het de fundamentele aspecten behandelt die niet alleen de veiligheid van gebruikers garanderen, maar ook de duurzaamheid en prestaties van de elektrische apparatuur.
+### Conclusion de la partie 1 : les prescriptions générales {#conclusion-partie-1}
 
-De belangrijkste punten die aan bod komen zijn:
+La première partie du **Livre 1 du RGIE** aide à poser les bonnes questions : l’installation relève-t-elle de ce livre ? Le matériel convient-il à l’usage prévu et à son environnement ? Quelles limites faut-il vérifier avant un ajout ou une modification ?
 
-- **Keuze van Materialen**: Het is essentieel om materialen en apparatuur te selecteren die geschikt zijn voor de kenmerken van elke installatie, of het nu gaat om huishoudelijke, industriële of commerciële toepassingen. Deze keuze moet worden gemaakt in overeenstemming met de kwaliteits- en veiligheidsnormen, zodat een conforme en duurzame installatie wordt gegarandeerd.
-
-- **Bescherming tegen Risico’s**: De bescherming van personen en eigendommen is van het grootste belang. Dit omvat de installatie van beschermingsapparatuur tegen elektrische schokken, overbelasting en kortsluiting. Elk gebruikt materiaal moet voldoen aan de isolatie- en weerstandsnormen om optimale veiligheid te waarborgen.
-
-- **Aarding en Schema’s**: De aarding van apparatuur is een centraal punt in de elektrische veiligheid. Het helpt het risico op elektrocutie bij defecten te verminderen en moet worden uitgevoerd volgens de aanbevolen aardingsschema’s. De elektrische schema’s, zowel enkelvoudige lijnen als plaatsingsschema’s, moeten duidelijk en precies zijn om het begrip en het onderhoud van de installaties te vergemakkelijken.
-
-- **Documentatie en Opvolging**: Deel 1 benadrukt ook het belang van het bijhouden van volledige documentatie van de installaties, inclusief de schema’s, conformiteitsrapporten en kenmerken van de apparatuur. Deze documentatie is essentieel voor toekomstige aanpassingen of interventies en zorgt voor transparantie en traceerbaarheid van de installatie.
-
-Door deze algemene voorschriften na te leven, worden elektrische installaties veiliger, betrouwbaarder en voldoen ze aan de reglementaire vereisten. Ze vormen de basis voor een performante installatie, verminderen het risico op ongevallen en vergemakkelijken het onderhoud gedurende de hele levensduur van de installatie.
-
-:::tip Bonnes Pratiques - Résumé de la Partie 1 🎯
-
-- **Sélection de Matériel Conformément aux Normes** 📦 : Choisissez du matériel certifié et homologué pour garantir la sécurité et la conformité des installations électriques. Le respect des normes assure une fiabilité accrue et une protection optimale.
-
-- **Respect des Règles de l'Art** 🛠️ : Effectuez toutes les installations selon les règles de l’art, en utilisant des méthodes et des matériaux conformes aux standards en vigueur. Cela réduit les risques et améliore la durabilité des équipements.
-
-- **Protection Contre les Risques Électriques** ⚡ : Installez des dispositifs de protection appropriés contre les surcharges, les courts-circuits et les chocs électriques pour garantir la sécurité des utilisateurs et des biens.
-
-- **Mise à la Terre et Schémas** 🌍 : Assurez une mise à la terre correcte des installations selon les schémas recommandés. Cela minimise les risques d’électrocution et garantit un fonctionnement sûr de l'équipement.
-
-- **Documentation Complète et à Jour** 📄 : Maintenez une documentation exhaustive incluant les schémas, les rapports de conformité et les caractéristiques des équipements. Une bonne documentation facilite l’entretien et la conformité des installations.
-
-- **Vérifications et Entretien Réguliers** 🔍 : Effectuez des contrôles périodiques pour s’assurer que les installations restent conformes et sécurisées. Un entretien régulier prolonge la durée de vie des équipements et prévient les défaillances.
-
-En suivant ces bonnes pratiques issues de la Partie 1 du RGIE, vous établissez des bases solides pour des installations électriques sûres et conformes aux normes.
-
+:::tip[À retenir]
+- Pour comprendre les risques et les protections, lire la [partie 4 du guide](./partie-4-mesures-protection).
+- Pour le choix du matériel et sa mise en œuvre, poursuivre avec la [partie 5](./partie-5-choix-mise-en-oeuvre).
+- Pour préparer les documents ou vérifier la procédure applicable après des travaux, consulter le [dossier électrique illustré](/dossier-electrique-exemple) et la [partie 6 sur les contrôles](./partie-6-controles-installations).
 :::
+
 
 
 ---
 
-**Disclaimer :**  
-Les contenus de ce site, docs.bativolt.com, sont fournis par Bativolt, entreprise d'électricité agréée. Destinés à un usage éducatif, ils reposent sur notre interprétation et notre expérience avec le Règlement Général sur les Installations Électriques (RGIE). Bativolt ne peut être tenu responsable d'un mauvais usage ou d'une interprétation erronée du RGIE ou de notre documentation.
+**Mention d’usage :**
+Cette fiche pédagogique de BATIVOLT ne remplace ni le texte officiel du RGIE ni un contrôle par un organisme agréé. Voir les [mentions d’usage](/disclaimer).
 
 **Copyright © {new Date().getFullYear()} Bativolt. Tous droits réservés.**  
 La reproduction, même partielle, du contenu de ce site est interdite sans autorisation préalable.
