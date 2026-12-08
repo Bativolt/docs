@@ -103,6 +103,12 @@ The **document on external influences** assesses environmental factors (humidity
 Ensure that each area is equipped with devices designed to withstand the specific temperature, humidity, or chemical exposure of the environment.
 :::
 
+#### Recording public-access areas {#document-influences-externes-lieux-publics}
+
+The owner, manager or operator records where members of the public can enter without prior permission in the external influences document. Opening hours or general conditions of entry do not automatically exclude an area. If the installation has no public-access areas, the document should say so.
+
+For **non-domestic installations built before 1 March 2025** and covered by the Royal Decree of 3 October 2024, the transition period ends on **1 March 2027**. Another document that already identifies public-access areas, such as a position plan, can meet this documentation requirement. See the [worked example of a shop](/blog/lieux-accessibles-au-public-rgie-mars-2027).
+
 ---
 
 ### Section 9.1.7. Zoning Plans for High-Risk Areas 🔥

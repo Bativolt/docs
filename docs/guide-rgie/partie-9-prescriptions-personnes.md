@@ -103,6 +103,12 @@ Le **document des influences externes** évalue les facteurs environnementaux (h
 Assurez-vous que chaque zone est équipée de dispositifs conçus pour résister aux conditions de température, humidité ou exposition chimique propres à l’environnement.
 :::
 
+#### Lieux accessibles au public : une mention dans le dossier {#document-influences-externes-lieux-publics}
+
+Le propriétaire, le gestionnaire ou l’exploitant indique sur le document des influences externes les lieux que le public peut fréquenter sans autorisation préalable. Des conditions générales d’accès ou des horaires ne suffisent pas à exclure un lieu. Si l’installation n’en comporte aucun, il l’indique sur le document.
+
+Pour les installations **non domestiques réalisées avant le 1er mars 2025** et visées par l’arrêté royal du 3 octobre 2024, le délai transitoire va jusqu’au **1er mars 2027**. Un autre document qui indique déjà les lieux accessibles au public, par exemple un plan de position, peut satisfaire à cette obligation de documentation. Voir aussi le [cas pratique d’un magasin](/blog/lieux-accessibles-au-public-rgie-mars-2027).
+
 ---
 
 ### Section 9.1.7. Plans de zonage pour les zones à risque 🔥
