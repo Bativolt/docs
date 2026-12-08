@@ -1129,14 +1129,13 @@ Portable tools must be chosen and maintained carefully to ensure optimal safety.
 
 #### Subsection 5.3.5.2. Power Outlet Sockets and Lighting
 
-**Power outlet sockets** and lighting devices are essential in any installation and must be installed to ensure safe usage.
+An ordinary socket in a home must have an earth contact connected to the circuit’s protective conductor. Point b provides exceptions for certain safety extra-low-voltage sockets and for sockets supplied via an individual isolating transformer that meets §4.2.3.3.c.
 
-- **Power Outlet Sockets**: These should be installed at appropriate heights and, in areas frequented by children, equipped with shutters to prevent accidental contact.
-- **Lighting Devices**: Choose lighting devices based on the required light intensity and energy efficiency, and place them strategically to avoid shadowed areas.
+The subsection also covers lighting: for a dwelling with more than two rooms or locations, point b calls for at least two separate circuits supplying lighting.
 
-   :::tip Best Practice 💡
-   Install child-protected outlet sockets and avoid overloading outlets to prevent overheating.
-   :::
+**Keep these cases separate:** a legacy socket designed without an earth contact is not the same as a socket with an earth pin that is not connected. The second case is not covered by the derogation.
+
+[Unearthed sockets explained: two examples in one home](/docs/infractions/absence-terre-sur-prises) · [Official source: Book 1 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf).
 
 ---
 

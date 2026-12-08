@@ -210,11 +210,11 @@ De metingen tijdens controles omvatten het verzamelen van nauwkeurige gegevens o
 
 #### Subsectie 6.4.5.1. Isolatiemetingen
 
-De **isolatiemetingen** zorgen ervoor dat er geen lekstromen aanwezig zijn. Dit omvat:
+Een isolatieweerstandsmeting beoordeelt de isolatie onder de testomstandigheden. Ze bewijst niet dat er in bedrijf geen enkele lekstroom is of dat de hele kring conform is. Voor een kring van 230 V die onder de gewone rij van tabel 6.1 valt, is het minimum **0,50 MΩ** bij een proefspanning van 500 V.
 
-- **Meten van de isolatieweerstand**: Controleren van de effectiviteit van de isolatiematerialen om lekstromen te voorkomen.
-- **Controle van de veiligheid van de geleiders**: Beoordelen van het vermogen van de geleiders om bestand te zijn tegen externe invloeden.
-- **Gegevensregistratie**: Alle meetwaarden worden vastgelegd en vergeleken met de normen om de conformiteit te waarborgen.
+**Fictief voorbeeld:** voor die kring staat 0,30 MΩ in het keuringsverslag. Die waarde ligt onder het minimum van deze proef maar toont niet waar het gebrek zit. Een algemene isolatiewaarde is niet de meetwaarde van elke afzonderlijke kring.
+
+[Een isolatiewaarde lezen: tabel en voorbeeld](/docs/infractions/perte-electricite-isolation) · [Officiële bron: Boek 1](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
 
 ---
 

@@ -1124,16 +1124,16 @@ Handgereedschap moet zorgvuldig worden gekozen en onderhouden om optimale veilig
 
 #### Onderafdeling 5.3.5.2. Stopcontacten en Verlichtingsinstallaties
 
-**Stopcontacten** en verlichtingsinstallaties zijn essentieel in elke installatie en moeten zo worden geplaatst dat de veiligheid gewaarborgd is.
+In een woning moet een gewoon stopcontact een aardingscontact hebben dat is verbonden met de beschermingsgeleider van de kring. Punt b voorziet uitzonderingen voor bepaalde contactdozen op zeer lage veiligheidsspanning of achter een individuele scheidingstransformator die aan §4.2.3.3.c voldoet.
 
-- **Stopcontacten** : Moeten op een geschikte hoogte worden geïnstalleerd en in ruimtes waar kinderen aanwezig zijn, moeten deze voorzien zijn van kinderbeveiliging.
-- **Verlichtingsinstallaties** : Moeten worden gekozen op basis van de vereiste lichtintensiteit en energie-efficiëntie, en geplaatst op strategische locaties om schaduwzones te vermijden.
+Deze onderafdeling behandelt ook verlichting: voor een woning met meer dan twee lokalen of ruimten voorziet punt b minstens twee afzonderlijke kringen die verlichting voeden.
 
-   :::tip Goede Praktijk 💡
-   Installeer stopcontacten met kinderbeveiliging en vermijd overbelasting om oververhitting te voorkomen.
-   :::
+**Maak dit onderscheid:** een oud stopcontact dat zonder aardingscontact werd ontworpen, is iets anders dan een stopcontact met een aardingspen die niet is aangesloten. Dat tweede geval valt niet onder de afwijking.
+
+[Stopcontacten zonder aarding begrijpen: twee gevallen in één woning](/docs/infractions/absence-terre-sur-prises) · [Officiële bron: Boek 1](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
 
 ---
+
 #### Onderafdeling 5.3.5.3. Differentieelschakelaars (RCD)
 
 **Differentieelschakelaars** (RCD) detecteren lekstromen die elektrische schokken of brand kunnen veroorzaken. Bij detectie van een lekstroom onderbreekt de RCD automatisch de stroomtoevoer.

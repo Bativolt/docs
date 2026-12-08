@@ -10,6 +10,8 @@ description: "Oud stopcontact zonder aardingscontact of een niet-aangesloten aar
 
 ## Wat zegt het AREI?
 
+In de AREI-gids van BATIVOLT: [regel voor het aardingscontact (§5.3.5.2.b)](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#onderafdeling-5352-stopcontacten-en-verlichtingsinstallaties) · [afwijking voor oude stopcontacten (§8.2.1, 6.b)](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#afdeling-821-bestaande-onderdelen-van-oude-huishoudelijke-installaties).
+
 Bij een gewoon huishoudelijk stopcontact moet het aardingscontact aangesloten zijn op de beschermingsgeleider (Boek 1, §5.3.5.2.b). Er gelden onder meer uitzonderingen voor zeer lage veiligheidsspanning en individuele scheiding van stroombanen.
 
 Voor een deel dat **vóór 1 oktober 1981** is uitgevoerd, bepaalt §8.2.1, punt 6.b, wanneer een bestaand stopcontact zonder aardingscontact **in dienst mag blijven**: de leiding heeft geen beschermingsgeleider en het stopcontact wordt beschermd door een differentieelstroombeschermingsinrichting met hoge of zeer hoge gevoeligheid. Het bouwjaar zegt niet wanneer elke stroombaan is aangelegd. Dit is geen toestemming om een stopcontact zonder aarding bij te plaatsen.

@@ -212,11 +212,11 @@ Measurement inspections involve collecting precise data to evaluate the safety o
 
 #### Subsection 6.4.5.1. Insulation Resistance Measurements
 
-**Insulation resistance measurements** ensure that there is no current leakage. This includes:
+An insulation resistance reading assesses the insulation under the test conditions. It does not show that there is no leakage in service or that the whole circuit complies. For a 230 V circuit covered by the ordinary row of Table 6.1, the minimum is **0.50 MΩ** for a test at 500 V.
 
-- **Measurement of insulation resistance**: Assess the effectiveness of insulation to prevent current leaks.
-- **Conductor safety check**: Evaluate the conductors' ability to withstand external influences.
-- **Data recording**: Document all values and compare them against standards to verify compliance.
+**Fictional example:** a report gives 0.30 MΩ for that circuit. It falls below the threshold for that test, but does not locate the fault. An overall insulation reading is not a reading for every individual circuit.
+
+[Read an insulation result: table and example](/docs/infractions/perte-electricite-isolation) · [Official source: Book 1 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=213).
 
 ---
 

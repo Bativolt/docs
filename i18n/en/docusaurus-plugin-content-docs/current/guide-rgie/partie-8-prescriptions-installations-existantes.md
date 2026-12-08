@@ -38,10 +38,13 @@ Older domestic installations may benefit from specific derogations, allowing the
 
 ### Section 8.2.1. Existing Parts of Older Domestic Electrical Installations
 
-Some parts of older installations can be retained if they adhere to safety principles.
+For older domestic installations covered by this section, the age of the building is not enough: the relevant part must qualify under the pre-1 October 1981 rules. Point 6.b allows a socket without an earth contact to remain in service where the wiring has no protective conductor and a high- or very-high-sensitivity residual current device protects the socket.
 
-- **Wiring**: Well-maintained cables can be preserved.
-- **Protective Devices**: If they function correctly and pose no immediate danger, replacement is not mandatory.
+An earth pin without an effective connection to earth remains prohibited. This provision is about keeping an existing socket in service under the stated conditions, not installing a new unearthed socket.
+
+[Unearthed sockets explained: two examples in one home](/docs/infractions/absence-terre-sur-prises) · [Official source: Book 1 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=287).
+
+---
 
 ### Section 8.2.2. Existing Parts of Domestic Installations Under Old Regulations
 

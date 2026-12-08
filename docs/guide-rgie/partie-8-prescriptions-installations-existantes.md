@@ -38,10 +38,13 @@ Les installations domestiques anciennes bénéficient de certaines dérogations,
 
 ### Section 8.2.1. Parties existantes des anciennes installations électriques domestiques
 
-Certaines installations peuvent conserver leurs éléments d’origine, à condition de respecter les principes de sécurité. 
+Pour les parties d’une ancienne installation domestique visées par cette section, l’âge du bâtiment ne suffit pas : c’est la partie concernée qui doit relever du régime antérieur au 1er octobre 1981. Le point 6.b permet de conserver un socle sans contact de terre si sa canalisation ne comporte pas de conducteur de protection et si la prise est protégée par un différentiel de haute ou très haute sensibilité.
 
-- **Câblage** : Les câbles en bon état peuvent être maintenus.
-- **Dispositifs de Protection** : S'ils fonctionnent correctement et ne présentent pas de danger immédiat, leur remplacement n'est pas obligatoire.
+Une broche présente mais sans liaison effective à la terre reste interdite. La dérogation vise le maintien dans les conditions prévues, pas la pose d’une prise neuve sans terre.
+
+[Comprendre la prise sans terre : deux exemples dans un même logement](/docs/infractions/absence-terre-sur-prises) · [Source officielle : Livre 1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=287).
+
+---
 
 ### Section 8.2.2. Parties existantes des installations électriques domestiques ancien RGIE
 

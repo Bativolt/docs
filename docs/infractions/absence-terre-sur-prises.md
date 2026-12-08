@@ -10,6 +10,8 @@ description: "Ancienne prise sans terre ou broche non raccordée ? Les distingue
 
 ## Comprendre la règle
 
+Dans le guide RGIE BATIVOLT : [règle du contact de terre (§5.3.5.2.b)](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#sous-section-5352-socles-de-prise-de-courant-et-éclairage) · [dérogation pour une prise ancienne (§8.2.1, 6.b)](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#section-821-parties-existantes-des-anciennes-installations-électriques-domestiques).
+
 Pour une prise domestique ordinaire, le contact de terre doit être relié au conducteur de protection (Livre 1, §5.3.5.2.b). Le texte prévoit notamment des exceptions pour la très basse tension de sécurité et la séparation individuelle des circuits.
 
 Dans une partie exécutée **avant le 1er octobre 1981**, le §8.2.1, point 6.b, permet sous conditions de **laisser en service** une prise sans contact de terre lorsque la canalisation n’a pas de conducteur de protection et que la prise est protégée par un différentiel de haute ou très haute sensibilité. L’année de construction du logement ne suffit pas à dater chaque circuit. Ce n’est pas une autorisation d’ajouter une prise sans terre.

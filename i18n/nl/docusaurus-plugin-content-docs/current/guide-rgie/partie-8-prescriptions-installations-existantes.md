@@ -38,10 +38,13 @@ Oudere huishoudelijke installaties kunnen profiteren van enkele afwijkingen, waa
 
 ### Afdeling 8.2.1. Bestaande onderdelen van oude huishoudelijke installaties
 
-Bepaalde elementen van bestaande installaties kunnen behouden blijven, mits ze voldoen aan de veiligheidsprincipes.
+Voor de oude huishoudelijke installatiedelen waarop deze afdeling betrekking heeft, volstaat het bouwjaar niet: het betrokken deel moet onder de regeling van vóór 1 oktober 1981 vallen. Punt 6.b laat een stopcontact zonder aardingscontact in dienst als de leiding geen beschermingsgeleider bevat én het stopcontact beschermd is door een differentieel met grote of zeer grote gevoeligheid.
 
-- **Bekabeling**: Kabels in goede staat kunnen behouden blijven.
-- **Beveiligingsapparatuur**: Als deze correct functioneert en geen direct gevaar vormt, is vervanging niet verplicht.
+Een aanwezige aardingspen zonder effectieve aardverbinding blijft verboden. De afwijking gaat over het in dienst laten onder de beschreven voorwaarden, niet over het plaatsen van een nieuw ongeaard stopcontact.
+
+[Stopcontacten zonder aarding begrijpen: twee gevallen in één woning](/docs/infractions/absence-terre-sur-prises) · [Officiële bron: Boek 1](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
+
+---
 
 ### Afdeling 8.2.2. Bestaande onderdelen van huishoudelijke installaties volgens het oude AREI
 

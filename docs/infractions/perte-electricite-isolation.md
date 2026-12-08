@@ -10,6 +10,8 @@ Une mesure d’isolement indique dans quelle mesure un circuit s’oppose au pas
 
 ## Lire le tableau du RGIE
 
+Dans le guide RGIE BATIVOLT : [mesures d’isolement (§6.4.5.1)](/docs/guide-rgie/partie-6-controles-installations#sous-section-6451-mesures-disolement).
+
 | Type de circuit | Tension d’essai, en continu | Minimum par circuit |
 | --- | ---: | ---: |
 | Très basse tension alimentée par un transformateur de sécurité, si elle est mesurée | 250 V | 0,25 MΩ |
