@@ -98,146 +98,45 @@ Installations compliant with previous standards require adjustments to meet curr
 
 ## CHAPTER 8.4. INSPECTION VISITS FOR EXISTING ELECTRICAL INSTALLATIONS
 
-This chapter outlines the mandatory inspection visits for older electrical installations that have never been inspected under the old regulations, ensuring their safety and compliance.
+Chapter 8.4 concerns inspections of particular existing installations. To distinguish the procedures, identify how the installation is used, its inspection history and what prompted the visit.
 
 ### Section 8.4.1. Inspection for Power Increase ⚡
 
-Before any increase in connection power, an inspection is required to verify whether the installation can safely handle the new capacity.
-
-:::info Example Image 📸
-
-An illustrative photo will be added here. If you wish to contribute a relevant photo for this section, please send it to [docs@bativolt.com](mailto:docs@bativolt.com), and it will be included with a credit to your name.
-
-:::
-
-**Objective of the Inspection:**  
-💡 **Ensure** that the existing installation can manage the power increase without risks of overload or failure.
-
-**Elements to Inspect:**
-
-1. 🛠️ **Electrical Panel**: Check circuit breakers, fuses, and switches to ensure they are compliant and in good condition.
-2. 🔌 **Electrical Wiring**: Assess the condition and capacity of existing cables to prevent potential overheating or overload.
-
-**Inspection Report:**  
-📋 The report should indicate whether any modifications are necessary before proceeding with the higher power connection.
-
-:::tip **Best Practices** 🎯
-- Conduct regular inspections of your installations.
-- Plan updates as soon as signs of wear are detected.
-- Use temporary protections to ensure safety before a full upgrade.
-:::
-
----
+If a household requests an **increase in connection capacity** on the public network, ask the distribution network operator and a recognised inspection body which report is required. Section 8.4.1 deals with inspections of older installations within its scope. A meter replacement without a capacity increase is not automatically equivalent to that request.
 
 ### Section 8.4.2. Inspection Before Sale 🏡
 
-A pre-sale inspection is mandatory to ensure that the installation is safe for the future owner.
+#### Identify the inspection that applies on sale {#controle-vente-ancienne-installation}
+
+Section 8.4.2 concerns certain sales of a **dwelling with an older domestic installation**. It does not apply to every property sale or every old installation. It is separate from the duty to pass on the dossier under [section 9.1.2](/docs/guide-rgie/partie-9-prescriptions-personnes#transmettre-dossier-vente).
 
 #### Subsection 8.4.2.1. Scope of Application 📄
 
-Applies to all residential units with older electrical installations that have never been inspected. This inspection helps identify any deviations from current standards, ensuring the safety of future occupants.
+The scope covers installations built wholly or partly **before 1 October 1981** that have not been subject to a major alteration or extension since then, or installations that have been altered or extended but whose pre-1981 part has not been inspected. In co-owned buildings, check the private electrical scope. A cellar connected to the communal meter is not automatically part of the pre-sale inspection.
 
 #### Subsection 8.4.2.2. Inspection Procedures 🔍
 
-**Inspection Steps:**
-
-| 📝 Step of the Inspection     | Description                                                      |
-|------------------------------|------------------------------------------------------------------|
-| 👁️ Visual Inspection         | Examination of outlets, switches, wiring, and distribution panels. |
-| ⚙️ Functional Check          | Testing circuit breakers and fuses to verify their response to overloads. |
-| 🌍 Grounding Check           | Ensuring the continuity and effectiveness of the grounding system.  |
-
-:::example Practical Example 🔧
-Imagine selling a property with an older installation. The inspection will reveal whether the fuses and circuit breakers are suitable or need upgrading for the new occupant's safety.
-:::
+The seller arranges the inspection and gives the report to the buyer. The authentic deed records the report date and handover. In the case of agreed demolition or **complete renovation of the electrical installation**, Book 1 provides for an exception subject to particular statements in the deed and notification to the FPS. This is not the same as partial renovation. Check the conditions with the notary.
 
 #### Subsection 8.4.2.3. Report, Violations, and Future Inspections 📑
 
-**Content of the Report:**
+If this section 8.4.2 inspection is negative in the case set out by the FPS, the buyer has **18 months from the authentic deed** to correct the violations and have a reinspection performed by a recognised body of their choice. Other negative reports may have a different deadline and starting date. See [12 or 18 months, and the change to new extension requests on 1 December 2026](/blog/achat-rapport-electrique-negatif-delai-2026).
 
-- **Test Results**: Summary of tests indicating compliances and non-compliances.
-- **Noted Violations**: List of violations with a risk assessment and recommendations for compliance.
-- **Future Inspections**: Suggested frequency of inspections based on detected risks.
+[Sale: documents to hand over and a worked example](/vente-logement-dossier-electrique).
 
----
+### Section 8.4.3. Another necessary inspection of an older domestic installation {#section-843-preventive-inspection-for-non-compliant-installations-️}
 
-### Section 8.4.3. Preventive Inspection for Non-Compliant Installations 🛠️
+When an inspection of an older domestic installation is necessary outside sections 8.4.1 and 8.4.2, section 8.4.3 applies and a **recognised inspection body** carries it out. The report goes into the electrical dossier. This is neither an informal advisory visit nor the special inspection on sale.
 
-For residential installations that are not for sale and not undergoing power upgrades, a preventive inspection can be conducted to ensure overall safety.
+### Section 8.4.4. Older non-domestic installation without persons covered by the well-being at work law {#section-844-inspection-for-low-traffic-non-domestic-installations-}
 
-- **General Risk Assessment:**  
-  🛡️ Inspection of connections, protective devices, and wiring to identify potential weaknesses.
+The criterion is whether **persons covered by Article 2 of the law of 4 August 1996** are employed on the premises, not how often people enter them. Where a visit is necessary in the case covered, a recognised body checks the relevant requirements and the report goes into the dossier. Infrequent access alone does not justify a reduced inspection.
 
-- **Inspection Report:**  
-  📋 This report documents observations and provides recommendations for enhanced safety.
-
-:::warning Caution! ⚠️
-Even if your installation is not for sale, a preventive inspection can help avoid incidents by detecting weaknesses before they become major problems.
-:::
-
----
-
-### Section 8.4.4. Inspection for Low-Traffic Non-Domestic Installations 🏢
-
-This section applies to non-domestic installations, such as technical rooms or warehouses that are rarely used, where regular inspections are often minimal.
-
-1. **Basic Check:**  
-   🔍 Inspection of protective equipment, wiring, and grounding to ensure safety.
-
-2. **Compliance with Minimum Requirements:**  
-   🛡️ Installations must meet minimum safety requirements, including protection against short circuits and overloads.
-
-3. **Report and Recommendations:**  
-   📋 A report documents areas for improvement and provides recommendations, even for low-traffic locations.
-
-| 🛠️ Inspection Type               | Description                                                     |
-|----------------------------------|-----------------------------------------------------------------|
-| 🔍 Basic Check                   | Inspection of protective equipment and grounding system         |
-| 🛡️ Compliance with Minimum Requirements | Protection against short circuits and overloads             |
-| 📋 Report and Recommendations     | Documentation of necessary improvements                        |
-
-The inspections described here ensure continuous and progressive safety for older installations, even in low-traffic areas, to guarantee user protection.
-
-:::info Example Image 📸
-
-An illustrative photo for non-domestic installations will be added here. If you wish to contribute, please send a photo to [docs@bativolt.com](mailto:docs@bativolt.com), and it will be included with a credit to your name.
-
-:::
+**Official sources:** [Book 1, section 8.4.2 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=294) · [Book 1, sections 8.4.3 and 8.4.4 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=296).
 
 ## Conclusion of Part 8 - Inspections and Safety of Older Electrical Installations
 
-Part 8 of the Belgian Electrical Regulations focuses on control and safety measures for existing electrical installations, particularly those that have never been inspected or where compliance is only partial. This section emphasizes the importance of inspection visits to evaluate the safety and capacity of these installations to meet current demands, especially when subjected to changes like a power increase or during a property sale. Key points covered include:
-
-- **Purpose of Inspections**: Ensure that existing installations can handle current demands safely while identifying potential weaknesses. A thorough evaluation helps determine if modifications are necessary to enhance safety.
-
-- **Specific Inspections**: Each inspection visit includes specific steps, from visual inspections to checks of protective devices and grounding systems. These inspections help prevent risks of overload and short circuits.
-
-- **Compliance Reports and Recommendations**: At the end of each inspection, a report documents the results, highlights any violations, and offers recommendations for future visits, ensuring continuous safety improvements.
-
-- **Mandatory Inspections During Property Sale**: During the sale of a property, an inspection visit is required to ensure the installations are safe for the future owner.
-
-- **Preventive Checks for Non-Domestic Installations**: In low-traffic areas such as warehouses or technical rooms, basic inspections are conducted to ensure that minimal safety devices are in place, even if the installations do not comply with the latest standards.
-
-By following these guidelines, older installations can be secured and gradually updated, thus complying with the Belgian Electrical Regulations while minimizing risks for users and property owners.
-
----
-
-:::tip Best Practices - Summary of Part 8 🎯
-
-- **Inspection Objectives** 🔍: Ensure that the installation can handle new demands, such as a power increase, without risk of overload or failure.
-
-- **Essential Inspections** 🛠️: Conduct visual and functional checks to assess the condition of electrical panels, wiring, and protective devices.
-
-- **Compliance Report and Follow-Up** 📋: Provide a comprehensive report including test results, identified violations, and recommendations for future inspections.
-
-- **Pre-Sale Inspections** 🏠: Before any property sale, have the installation inspected to guarantee the safety of the new occupants.
-
-- **Preventive Checks for Low-Traffic Areas** 🏢: In rarely used non-domestic spaces, verify the protective equipment and ensure that minimum safety requirements are met.
-
-- **Regular Updates and Maintenance** 🔧: Plan for progressive updates and regular maintenance to ensure continuous safety in older installations.
-
-By applying these best practices, you ensure **enhanced safety** and **sustainable compliance** of your installations, in accordance with the Belgian Electrical Regulations for older infrastructures.
-:::
+Identify what was covered, the regulatory reference and the result. Prepare the [electrical dossier](/docs/checklist/dossier-electrique), keep successive reports and ask the [recognised inspection body](/agences-agreees) to confirm the scope if the installation has different parts or ages.
 
 ---
 

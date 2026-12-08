@@ -31,4 +31,6 @@ Le SPF excepte de la suppression les demandes de prolongation déjà introduites
 
 **Lire aussi :** [questions fréquentes sur le contrôle](/questions-controle-electrique), [liste officielle des organismes agréés](/agences-agreees) et [chronologie des changements](/dernieres-mises-a-jour).
 
+[Guide RGIE : identifier la visite de vente du §8.4.2](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#controle-vente-ancienne-installation) · [Vente d’un logement : les documents à remettre](/vente-logement-dossier-electrique).
+
 **Source officielle :** [SPF Économie, note E2-HTEIP-2026-001099, pages 1 à 3](https://economie.fgov.be/sites/default/files/Files/Energy/Note-Nota%20E2-HTEIP-2026-001099.pdf).

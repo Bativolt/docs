@@ -33,4 +33,6 @@ Pour le résidentiel domestique, le §6.5.2 fixe la périodicité ordinaire à 2
 
 [Constat sur les règles de l’art : comment le préciser](../infractions/installation-non-realisee-regles-art.md#exemple-boite-noircie).
 
+[Guide RGIE : identifier la visite de vente du §8.4.2](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#controle-vente-ancienne-installation) · [Vente d’un logement : les documents à remettre](/vente-logement-dossier-electrique).
+
 **Sources officielles :** [Livre 1, §§6.4.6.4, 6.5.2 et 6.5.7.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les).

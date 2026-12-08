@@ -27,17 +27,18 @@ Eigenaars en beheerders van niet-residentiële gebouwen, zoals bedrijven en indu
 
 ### Sectie 9.1.2. Verantwoordelijkheden voor residentiële installaties 🏠
 
-Voor residentiële installaties hebben eigenaars specifieke **verplichtingen** om de veiligheid van de bewoners te garanderen en vastgoedtransacties te faciliteren:
+De eigenaar, beheerder of uitbater bewaart het huishoudelijk dossier in tweevoud, zorgt voor onderhoud en geeft het dossier door aan de nieuwe eigenaar, beheerder of uitbater. Een eventuele huurder krijgt een exemplaar ter beschikking. Bewaar schema’s, verslagen en, naargelang de installatie, de veiligheidsinstructies en gegevens van het materieel. Bij een elektrisch ongeval met een persoon voorziet afdeling 9.1.2 dat de toezichthoudende ambtenaar bevoegd voor energie onmiddellijk wordt verwittigd.
 
-- **Conformiteitsevaluatie** 🧰: Voor elke verkoop of grote renovatie, **zorg ervoor dat de installatie voldoet aan de huidige normen**.
-- **Onderhoud** 🔧: Corrigeer overtredingen of storingen om elektrische risico's te minimaliseren en ongevallen te voorkomen.
-- **Documentatie** 📑: **Bewaar conformiteitsrapporten**, een pluspunt bij de verkoop van een woning om de veiligheid van de installatie aan te tonen.
+#### Het elektrisch dossier overdragen bij verkoop {#transmettre-dossier-vente}
 
-:::warning Belangrijke Opmerking voor Residentiële Eigenaars ⚠️
-Een **bewezen elektrische conformiteit** is essentieel voor de verkoop van een woning in België. Zorg ervoor dat uw installatie aan de normen voldoet om vertragingen in de transactie te voorkomen.
-:::
+De dossieroverdracht staat los van de bijzondere verkoopkeuring volgens [afdeling 8.4.2](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#controle-vente-ancienne-installation). Afdeling 9.1.2 **eist niet voor elke verkoop een positief verslag**. Is het dossier niet meer in orde of is het verslag negatief, vraag dan welke procedure voor de situatie geldt.
+
+[Verkoop: over te dragen documenten en een voorbeeld](/vente-logement-dossier-electrique).
+
+**Officiële bronnen:** [Boek 1, afdeling 9.1.2 (Frans)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=301).
 
 ---
+
 
 ### Sectie 9.1.3. Beheer van installaties met overtredingen ⚠️
 

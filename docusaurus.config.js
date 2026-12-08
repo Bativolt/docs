@@ -97,7 +97,16 @@ const config = {
       },
       items: [
         { to: '/docs/guide-rgie/introduction', label: 'Guide R.G.I.E.', position: 'left' },
-        { to: '/dossier-electrique-exemple', label: 'Dossier illustré', position: 'left' },
+        {
+          type: 'dropdown',
+          label: 'Ressources',
+          position: 'left',
+          items: [
+            { to: '/dossier-electrique-exemple', label: 'Dossier illustré' },
+            { to: '/bibliotheque-electricite', label: 'Bibliothèque de l’électricité' },
+            { to: '/dernieres-mises-a-jour', label: 'Chronologie des changements' },
+          ],
+        },
         { to: '/blog', label: 'Actualités', position: 'left' },
         {
           type: 'dropdown',
@@ -105,6 +114,7 @@ const config = {
           position: 'left',
           items: [
             { to: '/questions-controle-electrique', label: 'Questions fréquentes' },
+            { to: '/vente-logement-dossier-electrique', label: 'Vente d’un logement' },
             { to: '/docs/checklist/introduction', label: 'Checklist Conformité' },
             { to: '/docs/infractions/introduction', label: 'Infractions & Résolutions' },
             { to: '/agences-agreees', label: 'Organismes agréés' },
