@@ -38,6 +38,12 @@ Oudere huishoudelijke installaties kunnen profiteren van enkele afwijkingen, waa
 
 ### Afdeling 8.2.1. Bestaande onderdelen van oude huishoudelijke installaties
 
+<span id="bonding-existing-parts" />
+
+**Aardgeleider en hoofdequipotentiaalverbinding (punten 11 en 13).** Voor de betrokken oude huishoudelijke installatiedelen laten deze bepalingen onder meer toe een koperen aardgeleider van minstens **6 mm²** in dienst te laten en binnen de afwijking geen hoofdequipotentiaalverbinding te hebben. Ze bepalen niet de doorsnede van een nieuwe geleider en geven niet automatisch toestemming voor een wijziging.
+
+Zie de [geïllustreerde fiche over equipotentiaalverbindingen](/docs/infractions/liaisons-equipotentielles-non-realisees).
+
 Voor de oude huishoudelijke installatiedelen waarop deze afdeling betrekking heeft, volstaat het bouwjaar niet: het betrokken deel moet onder de regeling van vóór 1 oktober 1981 vallen. Punt 6.b laat een stopcontact zonder aardingscontact in dienst als de leiding geen beschermingsgeleider bevat én het stopcontact beschermd is door een differentieel met grote of zeer grote gevoeligheid.
 
 Een aanwezige aardingspen zonder effectieve aardverbinding blijft verboden. De afwijking gaat over het in dienst laten onder de beschreven voorwaarden, niet over het plaatsen van een nieuw ongeaard stopcontact.

@@ -128,6 +128,12 @@ La **protection contre les chocs indirects** vise à empêcher les contacts avec
 
 #### Sous-section 4.2.3.2. Installation de mise à la terre
 
+<span id="bonding-parts" />
+
+**Quels éléments prennent part à la liaison principale ?** Le § 4.2.3.2 vise notamment les conduites principales métalliques d’eau et de gaz, les colonnes principales métalliques de chauffage et de climatisation, et les éléments métalliques fixes et accessibles de structure ou d’autres canalisations qui entrent dans le champ de la règle. Il faut apprécier s’ils peuvent propager un potentiel ; le matériau seul ne suffit pas.
+
+Voir la [fiche illustrée sur les liaisons équipotentielles](/docs/infractions/liaisons-equipotentielles-non-realisees).
+
 L’installation de la **mise à la terre** est essentielle pour limiter les risques de contact indirect. Elle assure :
 
 1. **Réduction de la tension de contact** : En cas de défaut, la mise à la terre réduit la tension au niveau des parties conductrices accessibles.
@@ -155,6 +161,10 @@ Dans les environnements industriels, les dispositifs passifs sont souvent préf�
 ---
 
 #### Sous-section 4.2.3.4. Protection active en basse tension avec coupure automatique de l’alimentation ⚠️
+
+<span id="bonding-main-requirement" />
+
+**Liaison équipotentielle principale (§ 4.2.3.4.a.4).** Le Livre 1 prévoit une liaison principale dans chaque bâtiment. Pour identifier les éléments concernés, voir la [sous-section 4.2.3.2](/docs/guide-rgie/partie-4-mesures-protection#bonding-parts). La section du conducteur relève d’une règle distincte : [§ 5.4.4.1](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#bonding-main-sizing).
 
 La **protection active** repose sur des dispositifs de surveillance qui permettent de détecter les anomalies et de couper automatiquement l’alimentation en cas de défaillance, minimisant ainsi le risque de choc électrique. Cette méthode est particulièrement efficace dans les environnements à risques élevés, car elle réagit immédiatement en cas de défaut.
 

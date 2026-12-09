@@ -38,6 +38,12 @@ Les installations domestiques anciennes bénéficient de certaines dérogations,
 
 ### Section 8.2.1. Parties existantes des anciennes installations électriques domestiques
 
+<span id="bonding-existing-parts" />
+
+**Conducteur de terre et liaison principale (points 11 et 13).** Pour les parties domestiques anciennes visées, ces dispositions permettent notamment de maintenir un conducteur de terre en cuivre d’au moins **6 mm²** et admettent l’absence de liaison principale dans le cadre de la dérogation. Elles ne fixent pas la section d’un conducteur neuf et n’autorisent pas automatiquement une transformation.
+
+Voir la [fiche illustrée sur les liaisons équipotentielles](/docs/infractions/liaisons-equipotentielles-non-realisees).
+
 Pour les parties d’une ancienne installation domestique visées par cette section, l’âge du bâtiment ne suffit pas : c’est la partie concernée qui doit relever du régime antérieur au 1er octobre 1981. Le point 6.b permet de conserver un socle sans contact de terre si sa canalisation ne comporte pas de conducteur de protection et si la prise est protégée par un différentiel de haute ou très haute sensibilité.
 
 Une broche présente mais sans liaison effective à la terre reste interdite. La dérogation vise le maintien dans les conditions prévues, pas la pose d’une prise neuve sans terre.

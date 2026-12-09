@@ -38,6 +38,12 @@ Older domestic installations may benefit from specific derogations, allowing the
 
 ### Section 8.2.1. Existing Parts of Older Domestic Electrical Installations
 
+<span id="bonding-existing-parts" />
+
+**Earthing conductor and main bonding (points 11 and 13).** For qualifying older domestic installation parts, these provisions allow, among other things, retention of a copper earthing conductor of at least **6 mm²** and the absence of main bonding within the scope of the allowance. They do not specify the cross-section of a new conductor or automatically permit alterations.
+
+See the [illustrated equipotential bonding guide](/docs/infractions/liaisons-equipotentielles-non-realisees).
+
 For older domestic installations covered by this section, the age of the building is not enough: the relevant part must qualify under the pre-1 October 1981 rules. Point 6.b allows a socket without an earth contact to remain in service where the wiring has no protective conductor and a high- or very-high-sensitivity residual current device protects the socket.
 
 An earth pin without an effective connection to earth remains prohibited. This provision is about keeping an existing socket in service under the stated conditions, not installing a new unearthed socket.

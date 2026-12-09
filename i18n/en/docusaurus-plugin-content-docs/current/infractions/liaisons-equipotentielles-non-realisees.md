@@ -55,13 +55,13 @@ Check whether the report refers to **main bonding**, **local supplementary bondi
 
 ### 3.1. Belgian Electrical Regulations
 
-Book 1 requires main bonding in each building (§ 4.2.3.4.a.4) and defines the elements to consider in § 4.2.3.2. These include the building’s main metallic water and gas pipes, principal metallic heating and air-conditioning risers, and fixed, accessible metalwork in the building structure or principal metallic parts of other piping, where they can spread a potential and are regarded as exposed conductive parts. **Being made of metal does not by itself mean any particular pipe or object must be bonded.**
+Book 1 requires main bonding in each building ([§ 4.2.3.4.a.4](/docs/guide-rgie/partie-4-mesures-protection#bonding-main-requirement)) and defines the elements to consider in [§ 4.2.3.2](/docs/guide-rgie/partie-4-mesures-protection#bonding-parts). These include the building’s main metallic water and gas pipes, principal metallic heating and air-conditioning risers, and fixed, accessible metalwork in the building structure or principal metallic parts of other piping, where they can spread a potential and are regarded as exposed conductive parts. **Being made of metal does not by itself mean any particular pipe or object must be bonded.**
 
 Where supplementary bonding is required, what it covers depends on the location and applicable rule. See [the bathroom example, Chapter 7.1](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-equipment).
 
 ### 3.2. Exemptions for Older Installations
 
-For qualifying existing parts of domestic installations carried out on site **before 1 October 1981**, Book 1 allows a copper earthing conductor of at least **6 mm²** to remain in service and, in that specific context, allows the absence of main bonding (§ 8.2.1, points 11 and 13). The age of the building does not establish the age of every part of its wiring. These allowances are not sizing rules for new work and do not automatically apply to renovation work.
+For qualifying existing parts of domestic installations carried out on site **before 1 October 1981**, Book 1 allows a copper earthing conductor of at least **6 mm²** to remain in service and, in that specific context, allows the absence of main bonding ([§ 8.2.1](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#bonding-existing-parts), points 11 and 13). The age of the building does not establish the age of every part of its wiring. These allowances are not sizing rules for new work and do not automatically apply to renovation work.
 
 ### 3.3. Implementation Standards
 
@@ -72,8 +72,8 @@ Identify the **function** first, then read the conditions. These figures explain
 | **Foundation loop covered by the rule** (§ 5.4.2.1.b.1.3) | Geometric cross-section of at least **35 mm²** for the loop itself. This is not a universal rule for the earthing conductor or other electrode types. |
 | **Earthing conductor** (§ 5.4.2.2) | Size as a protective conductor, with minimums of **16 mm²** for copper with a corrosion-protective coating, **25 mm²** for copper in other cases, and **50 mm²** for aluminium or steel. Aluminium cannot be buried, including when insulated. |
 | **Main protective conductor and circuit PE** (§ 5.4.3.2) | Protective-conductor calculation or table 5.10 where its conditions are met. The table compares the live conductor and PE cross-sections and applies directly to the same metal. Outside the supply wiring system, the PE must also be at least **2.5 mm²** with mechanical protection or **4 mm²** without it. |
-| **Main bonding** (§ 5.4.4.1) | At least half the cross-section of the largest PE in the installation, **excluding the earthing conductor**, with at least **6 mm² in copper**. Required cross-section may be limited to **25 mm² in copper** or the electrically equivalent cross-section in a different metal. |
-| **Supplementary bonding** (§ 5.4.4.2) | Exposed to extraneous conductive part: at least half the PE of the exposed part, excluding the earthing conductor. Between two exposed conductive parts: at least the smaller of the affected PEs, with thermal stress checked when the sizes differ greatly. At least **2.5 mm²** with mechanical protection or **4 mm²** without it. |
+| **Main bonding** ([§ 5.4.4.1](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#bonding-main-sizing)) | At least half the cross-section of the largest PE in the installation, **excluding the earthing conductor**, with at least **6 mm² in copper**. Required cross-section may be limited to **25 mm² in copper** or the electrically equivalent cross-section in a different metal. |
+| **Supplementary bonding** ([§ 5.4.4.2](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#bonding-supplementary-sizing)) | Exposed to extraneous conductive part: at least half the PE of the exposed part, excluding the earthing conductor. Between two exposed conductive parts: at least the smaller of the affected PEs, with thermal stress checked when the sizes differ greatly. At least **2.5 mm²** with mechanical protection or **4 mm²** without it. |
 
 :::note[Corrosion protection and mechanical protection differ]
 A protective coating on an earthing conductor and protection from mechanical damage are not interchangeable. Insulation alone does not demonstrate either condition.

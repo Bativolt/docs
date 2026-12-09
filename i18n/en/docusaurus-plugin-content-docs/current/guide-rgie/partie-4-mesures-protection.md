@@ -128,6 +128,12 @@ Electrical cabinets and service areas require increased vigilance:
 
 #### Sub-section 4.2.3.2. Earthing Installation
 
+<span id="bonding-parts" />
+
+**Which parts are relevant to main bonding?** Subsection 4.2.3.2 refers, among other things, to main metallic water and gas pipes, principal metallic heating and air-conditioning risers, and fixed, accessible metalwork in the building structure or principal metallic parts of other piping within its scope. Consider whether a part can spread an electric potential; being made of metal is not enough.
+
+See the [illustrated equipotential bonding guide](/docs/infractions/liaisons-equipotentielles-non-realisees).
+
 The installation of **earthing** is essential to reduce the risks of indirect contact. It ensures:
 
 1. **Reduction of Contact Voltage**: In case of a fault, earthing lowers the voltage of accessible conductive parts.
@@ -155,6 +161,10 @@ In industrial environments, passive devices are often preferred to limit product
 ---
 
 #### Sub-section 4.2.3.4. Active Protection in Low Voltage with Automatic Power Shutdown ⚠️
+
+<span id="bonding-main-requirement" />
+
+**Main equipotential bonding (§ 4.2.3.4.a.4).** Book 1 requires main bonding in each building. See [subsection 4.2.3.2](/docs/guide-rgie/partie-4-mesures-protection#bonding-parts) for the parts concerned. The conductor cross-section is covered separately in [§ 5.4.4.1](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#bonding-main-sizing).
 
 **Active protection** relies on monitoring devices that detect anomalies and automatically cut off the power in case of a fault, thus minimizing the risk of electric shock. This method is particularly effective in high-risk environments as it responds immediately to faults.
 
