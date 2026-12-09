@@ -45,6 +45,9 @@ A socket near a washbasin, a new induction hob, or a confusing inspection report
 
 ## Solar and EV charging
 
+- [Solar PV mini-course: from cell to panel](/formation-photovoltaique): see how panels produce electricity and learn to read a datasheet.
+- [Solar PV compliance in Belgium](/parcours-conformite-photovoltaique): prepare your records, arrange the inspection and notify the grid operator.
+- [EV charging points: a practical guide for Belgium](/bornes-recharge-belgique): understand protection, inspection and the questions to ask your network operator.
 - [Which documents should be in a solar PV file?](/dossier-photovoltaique-rescert-controle) Distinguish installer certification, the electrical inspection report and grid registration.
 - [Can I charge my EV on 3×230 V without neutral?](https://www.bativolt.com/en/post/ev-charging-3x230-v-without-neutral-belgium) The practical article distinguishes the supply, charging station and onboard charger. [Charging-point requirements: RGIE chapter 7.22](/docs/guide-rgie/partie-7-regles-installations-emplacements#chapter-722-power-supply-for-electric-road-vehicles).
 

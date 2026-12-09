@@ -45,6 +45,9 @@ Une prise près d’un lavabo, une taque à raccorder ou un rapport de contrôle
 
 ## Solaire et recharge
 
+- [Mini-formation photovoltaïque : de la cellule au panneau](/formation-photovoltaique) : comprendre la production et lire une fiche technique, sans prérequis.
+- [Conformité d’une installation photovoltaïque en Belgique](/parcours-conformite-photovoltaique) : préparer le dossier, le contrôle et la déclaration réseau.
+- [Bornes de recharge : le parcours pratique en Belgique](/bornes-recharge-belgique) : identifier les protections, le contrôle et les questions à poser au gestionnaire.
 - [Que doit contenir le dossier d’une installation solaire ?](/dossier-photovoltaique-rescert-controle) Séparer le certificat de l’installateur, le rapport de contrôle et la déclaration réseau.
 - [Puis-je recharger ma voiture sur du 3×230 V sans neutre ?](https://www.bativolt.com/post/recharger-voiture-electrique-3x230-v-sans-neutre-belgique) L’exemple pratique sur le blog distingue le réseau, la borne et le chargeur embarqué. [Règles pour les bornes : chapitre 7.22 du RGIE](/docs/guide-rgie/partie-7-regles-installations-emplacements#chapitre-722-alimentation-des-v%C3%A9hicules-%C3%A9lectriques-routiers).
 

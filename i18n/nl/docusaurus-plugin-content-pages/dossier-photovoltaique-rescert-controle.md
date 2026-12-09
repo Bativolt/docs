@@ -39,6 +39,11 @@ De AREI-keuring en de certificering voor groenestroomcertificaten zijn verschill
 
 De dienstverlener kiezen: [BCE/KBO, RESCert en controleorganisme controleren](https://www.bativolt.com/nl/post/erkend-elektricien-belgie-rescert-controleren).
 
+## Leer verder met de praktijkgidsen
+
+- [Minicursus fotovoltaïsche energie: van cel tot paneel](/formation-photovoltaique): begrijp de productie en leer een technische fiche lezen.
+- [Conformiteit van een PV-installatie in België](/parcours-conformite-photovoltaique): bereid het dossier, de keuring en de netaanmelding voor.
+
 ## Bronnen
 
 - [RESCert: organisatie, categorieën en procedure](https://www.rescert.be/nl).

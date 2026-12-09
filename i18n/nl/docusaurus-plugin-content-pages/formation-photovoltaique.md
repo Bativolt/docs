@@ -18,3 +18,5 @@ Elke module bevat uitleg, een voorbeeld en een controlevraag met antwoord. Lees 
 :::
 
 Bereid je een Belgische installatie voor? Raadpleeg apart [het fotovoltaïsche dossier, RESCert en de keuring](/dossier-photovoltaique-rescert-controle). Dit is educatief materiaal, geen certificerende of erkende RESCert-opleiding. Het bevat geen aansluitinstructies en vervangt geen plaatsstudie of de geldende regels.
+
+Voor het regelgevende traject, lees [de PV-keuring en netaanmelding](/parcours-conformite-photovoltaique).

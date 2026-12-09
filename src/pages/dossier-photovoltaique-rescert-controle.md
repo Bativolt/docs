@@ -39,6 +39,11 @@ Le contrôle RGIE et la certification verte sont deux démarches différentes. P
 
 Vérifier le prestataire : [BCE, certificat RESCert et organisme de contrôle](https://www.bativolt.com/post/verifier-electricien-agree-belgique-rescert).
 
+## Parcours et mise en pratique
+
+- [Mini-formation photovoltaïque : de la cellule au panneau](/formation-photovoltaique) : comprendre la production et lire une fiche technique, sans prérequis.
+- [Conformité d’une installation photovoltaïque en Belgique](/parcours-conformite-photovoltaique) : préparer le dossier, le contrôle et la déclaration réseau.
+
 ## Sources de vérification
 
 - [RESCert : organisme, catégories et procédure](https://www.rescert.be/fr).

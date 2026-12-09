@@ -18,3 +18,5 @@ Each module explains the terms, works through an example and includes a short se
 :::
 
 Already preparing an installation in Belgium? The [solar PV file, RESCert and inspection guide](/dossier-photovoltaique-rescert-controle) covers the documents and administrative process separately. This learning path is educational and non-certifying. It is not accredited RESCert training, a wiring guide or a substitute for a site assessment or applicable requirements.
+
+For the regulatory steps, see [solar PV inspection and grid registration](/parcours-conformite-photovoltaique).

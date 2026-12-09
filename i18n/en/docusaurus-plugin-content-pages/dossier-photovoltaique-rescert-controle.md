@@ -39,6 +39,11 @@ An RGIE inspection and green certification are separate steps. These certificate
 
 Choosing an installer: [checking the business register, RESCert and the inspection body](https://www.bativolt.com/en/post/check-electrician-belgium-rescert).
 
+## Continue with the practical guides
+
+- [Solar PV mini-course: from cell to panel](/formation-photovoltaique): see how panels produce electricity and learn to read a datasheet.
+- [Solar PV compliance in Belgium](/parcours-conformite-photovoltaique): prepare your records, arrange the inspection and notify the grid operator.
+
 ## Sources
 
 - [RESCert: organisation, categories and procedure](https://www.rescert.be/fr).
