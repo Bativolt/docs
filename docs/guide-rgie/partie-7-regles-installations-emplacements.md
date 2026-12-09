@@ -10,143 +10,89 @@ Les installations électriques dans des **environnements spéciaux**, comme les 
 
 ## CHAPITRE 7.1. LIEUX CONTENANT UNE BAIGNOIRE OU UNE DOUCHE
 
-### Section 7.1.1. Domaine d'application
+<span id="section-711-domaine-dapplication" aria-hidden="true"></span>
 
-Les règles présentées ici s'appliquent aux **salles de bains, salles de douches**, et tout espace contenant une baignoire ou une douche. Elles visent à prévenir les risques électriques dans des zones où la combinaison d'eau et d'électricité représente un danger accru.
+### Lieu et transition (§ 7.1.1) {#bath-scope}
 
-:::info Objectif Principal 📌
-Protéger les utilisateurs en limitant les installations électriques dans des zones spécifiques autour des sources d’eau.
-:::
+Le RGIE distingue **le lieu contenant une baignoire ou une douche** et les **volumes à l’intérieur de ce lieu**. Pour délimiter le lieu, le § 7.1.1.1 prend notamment en compte le sol fini, un plafond au plus à 3 m, les 4 m à partir des arrivées d’eau fixes et certaines parois. Les 4 m ne sont pas une distance minimale à imposer à chaque prise. Un lavabo ou un évier, à lui seul, ne crée pas les volumes de la baignoire ou de la douche.
 
-### Section 7.1.2. Termes et définitions
+La révision par l’arrêté royal du 3 octobre 2024 est applicable depuis le **1er mars 2025**. Pour les travaux déjà entamés sur place avant cette date ou certaines installations existantes, vérifiez les conditions des [dispositions transitoires](/blog/salle-de-bains-rgie-transition-2025) et des parties 6 et 8. Un ancien contrôle favorable ne suffit pas à qualifier de nouveaux travaux.
 
-Quelques termes clés pour bien comprendre les exigences de cette section :
+<span id="section-712-termes-et-définitions" aria-hidden="true"></span>
 
-| Terme                   | Définition                                                                                      |
-|-------------------------|-------------------------------------------------------------------------------------------------|
-| **Volume 0**            | Zone à l'intérieur de la baignoire ou du receveur de douche.                                    |
-| **Volume 1**            | Zone au-dessus de la baignoire jusqu'à 2,25 m de hauteur.                                       |
-| **Volume 2**            | Zone entourant le Volume 1, s'étendant jusqu'à 0,6 m autour de celui-ci.                        |
-| **Liaisons équipotentielles** | Connexions métalliques qui réduisent le potentiel de différence électrique entre les éléments. |
+### Termes à distinguer (§ 7.1.2) {#bath-terms}
 
-### Section 7.1.3. Détermination des caractéristiques générales − Classification des volumes
+Une baignoire retient l’eau ; la douche lave par jet d’eau, avec ou sans receveur. Le point de référence n’est pas automatiquement la pomme de douche mobile : lorsqu’un flexible est utilisé, le § 7.1.1.1 vise la sortie fixe sur laquelle il est raccordé. Un rideau n’est pas une paroi fixe.
 
-#### Sous-section 7.1.3.1. Volumes
+<span id="section-713-détermination-des-caractéristiques-générales--classification-des-volumes" aria-hidden="true"></span>
 
-Les **volumes de sécurité** définissent les limites dans lesquelles certains équipements peuvent être installés. Ces volumes sont essentiels pour déterminer les niveaux de protection requis :
+<span id="sous-section-7131-volumes" aria-hidden="true"></span>
 
-- **Volume 0** : Se limite à l'intérieur de la baignoire ou du receveur de douche. Aucune installation électrique n'est permise, sauf certains dispositifs de très basse tension.
-- **Volume 1** : Au-dessus du Volume 0, jusqu’à 2,25 m de hauteur. Seuls les équipements spécialement conçus pour ce volume sont autorisés.
-- **Volume 2** : Entoure le Volume 1 sur une distance de 0,6 m, permettant un choix d'appareils plus large mais avec des restrictions.
+### Comment lire les volumes (§ 7.1.3) {#bath-volumes}
 
-#### Sous-section 7.1.3.2. Dimensions des volumes − Vue en plan
+Le tableau résume deux configurations simples, pas un plan de pose. Une douche située dans le volume 1 d’une baignoire suit les volumes de la baignoire (§ 7.1.3.1).
 
-Les dimensions des volumes en **vue en plan** définissent la portée latérale de chaque volume autour de la baignoire ou de la douche. En fonction de la distance et de la zone :
+| Volume | Baignoire | Douche seule |
+| --- | --- | --- |
+| 0 | L’intérieur de la baignoire. | Près du sol ou dans le receveur : sa profondeur et les parois jouent un rôle. |
+| 1 | À l’aplomb du bord extérieur, avec l’espace sous la baignoire et les limites en hauteur du texte. | En principe 1,20 m depuis le centre des arrivées d’eau fixes ; le receveur, les parois et la hauteur peuvent modifier la délimitation. |
+| 2 | Jusqu’à 0,60 m au-delà de la limite du volume 1 selon le § 7.1.3.2. | Le chapitre actuel ne définit pas de volume 2 pour une douche seule. |
 
-1. **Volume 0** : limité à l’intérieur de la baignoire ou du receveur de douche.
-2. **Volume 1** : s’étend verticalement à partir de la baignoire.
-3. **Volume 2** : s’étend latéralement, assurant que toute prise ou interrupteur se trouve à une distance sécurisée.
+<span id="sous-section-7132-dimensions-des-volumes--vue-en-plan" aria-hidden="true"></span>
 
-#### Sous-section 7.1.3.3. Dimensions des volumes − Vue en élévation
+### Vue en plan (§ 7.1.3.3) {#bath-plan}
 
-En **vue en élévation**, chaque volume est évalué en hauteur pour garantir la sécurité des installations par rapport aux sources d’eau. Les dispositifs électriques doivent respecter des hauteurs minimales dans les zones 1 et 2.
+Une paroi permanente ne raccourcit pas automatiquement un volume : le § 7.1.3.1 distingue limite du lieu, contournement de la paroi et cas des portes. Si la douche a plusieurs arrivées fixes, la combinaison la plus sévère est retenue.
 
-### Section 7.1.4. Protection contre les chocs électriques
+<span id="sous-section-7133-dimensions-des-volumes--vue-en-élévation" aria-hidden="true"></span>
 
-#### Sous-section 7.1.4.1. Protection des installations dans les salles de bains et salles de douches
+### Vue en élévation (§ 7.1.3.4) {#bath-elevation}
 
-Les installations doivent protéger les utilisateurs des **chocs électriques** par :
+La hauteur de référence de 2,25 m du volume 1 ne se lit pas toujours depuis le même sol. Le point d’eau le plus haut ou un niveau sur lequel on peut se tenir peuvent changer le résultat. Utilisez les figures réglementaires pour le cas concret.
 
-- **Déclenchement automatique** des disjoncteurs différentiels en cas de défaut de courant.
-- **Matériel avec indice de protection** adapté (IPX4 minimum pour certains volumes).
+<span id="section-714-protection-contre-les-chocs-électriques" aria-hidden="true"></span>
 
-#### Sous-section 7.1.4.2. Protection contre les contacts indirects par l'utilisation de la très basse tension de sécurité
+<span id="sous-section-7141-protection-des-installations-dans-les-salles-de-bains-et-salles-de-douches" aria-hidden="true"></span>
 
-La **très basse tension de sécurité (TBTS)** est souvent recommandée dans les zones humides pour éviter les contacts indirects. Elle réduit les risques en utilisant une tension inférieure à 50V AC, rendant les chocs moins dangereux.
+<span id="sous-section-7142-protection-contre-les-contacts-indirects-par-lutilisation-de-la-très-basse-tension-de-sécurité" aria-hidden="true"></span>
 
-#### Sous-section 7.1.4.3. Protection contre les contacts directs − Degré de protection du matériel électrique
+<span id="sous-section-7143-protection-contre-les-contacts-directs--degré-de-protection-du-matériel-électrique" aria-hidden="true"></span>
 
-Les appareils installés doivent posséder un degré de **protection IP adapté**, empêchant toute pénétration d'eau. Par exemple :
+<span id="sous-section-7144-liaisons-équipotentielles-supplémentaires" aria-hidden="true"></span>
 
-| Volume         | Degré de Protection Minimum |
-|----------------|-----------------------------|
-| **Volume 0**   | IPX7 (immersion)            |
-| **Volume 1**   | IPX4 (projection d'eau)     |
-| **Volume 2**   | IPX4 ou supérieur           |
+<span id="sous-section-7145-éléments-de-chauffage-incorporés-dans-les-sols" aria-hidden="true"></span>
 
-#### Sous-section 7.1.4.4. Liaisons équipotentielles supplémentaires
+### Protection électrique, différentiels et équipotentialité (§ 7.1.4) {#bath-protection}
 
-Les liaisons équipotentielles supplémentaires sont nécessaires pour créer un équilibre de potentiel entre les éléments métalliques. Elles réduisent le risque de choc en cas de différence de potentiel :
+Les protections contre l’accès direct (§ 7.1.4.1) et contre un défaut d’isolement (§§ 7.1.4.2 et 7.1.4.3) ne jouent pas le même rôle. La TBTS (très basse tension de sécurité) dépend du volume, du type de courant et de la protection employée ; les tableaux réglementaires 7.1 et 7.2 précisent les limites. Il n’y a pas de seuil unique applicable à tous les matériels.
 
-- **Application** : Doit être installée entre les éléments métalliques tels que les tuyaux, robinets, et les équipements connectés à la terre.
+Sous réserve des exceptions prévues, les circuits du lieu sont protégés par un différentiel de haute ou très haute sensibilité. Le § 7.1.4.4 traite des éléments conducteurs et masses simultanément accessibles ainsi que de ses exceptions. Le chauffage électrique incorporé dans les parois fixes relève de conditions spécifiques du § 7.1.4.5 : un simple thermostat ne suffit pas à les vérifier.
 
-#### Sous-section 7.1.4.5. Éléments de chauffage incorporés dans les sols
+<span id="section-715-choix-et-mise-en-œuvre-des-matériels-électriques" aria-hidden="true"></span>
 
-Les systèmes de chauffage au sol dans les salles de bains doivent inclure des protections thermiques pour éviter les risques de surchauffe. En fonction du type de chauffage :
+<span id="sous-section-7151-influences-externes" aria-hidden="true"></span>
 
-- **Éléments chauffants électriques** : Nécessitent une protection contre les surcharges et une isolation parfaite pour prévenir les chocs.
+### Indice IP et influences externes (§ 7.1.5.1) {#bath-ip}
 
-### Section 7.1.5. Choix et mise en œuvre des matériels électriques
+Le tableau 7.3 distingue la présence d’eau, l’état du corps humain et le contact avec la terre. **L’indice IP ne dit pas, à lui seul, si un appareil ou une prise est autorisé.** L’indice du matériel admissible et les influences du site se vérifient séparément ; le tableau contient des dispositions propres à certaines prises. Si un équipement chevauche deux endroits, les exigences les plus contraignantes s’appliquent.
 
-Le choix des équipements dépend de **l’exposition aux influences externes** comme l’humidité et la vapeur. 
+<span id="sous-section-7152-canalisations-électriques" aria-hidden="true"></span>
 
-:::warning Attention aux Risques de Chocs Électriques ⚠️
-Dans les salles de bains, l’installation des équipements doit respecter les zones de sécurité et les indices de protection IP pour éviter tout risque de choc électrique.
-:::
+<span id="sous-section-7153-matériel-électrique" aria-hidden="true"></span>
 
-:::tip Conseil Pratique 💡
-Pour renforcer la sécurité dans les salles de bains, privilégiez des dispositifs de protection TBTS et des équipements avec indice de protection élevé.
-:::
+### Appareils et prises selon le volume (§ 7.1.5.2) {#bath-equipment}
 
----
+Le volume 0 n’admet que des appareils fixes spécifiquement adaptés et alimentés en TBTS selon les conditions du texte ; pas de socle ordinaire. En volume 1, un appareil fixe basse tension n’est admis que s’il convient à ce volume selon sa notice et s’il est raccordé à demeure. Un appareil courant à fiche n’y est pas autorisé pour cette seule raison. En volume 2 d’une baignoire, les appareils fixes et les prises basse tension répondent à des conditions différentes. Le point d prévoit notamment, pour le socle basse tension, une protection différentielle de très haute sensibilité ou une séparation individuelle par transformateur de 100 W maximum. Cette dernière option ne convient pas à l’alimentation d’un lave-linge. Le point e traite séparément des canalisations et de leur domaine, pas d’un indice IPX3 universel.
 
-#### Sous-section 7.1.5.1. Influences externes
+<span id="section-716-règles-spécifiques-pour-les-salles-de-bains-et-salles-de-douches-dans-les-installations-non-domestiques" aria-hidden="true"></span>
 
-Pour chaque **type de volume** :
+### Cas pratique : un lave-linge à côté de la baignoire ? {#bath-washing-machine}
 
-1. **Volume 0** : Utilisation strictement limitée aux appareils étanches de très basse tension.
-2. **Volume 1** : Autorisation de certains appareils spécifiques avec protection IPX4 ou plus.
-3. **Volume 2** : Large éventail d'appareils, mais tous doivent être adaptés à une exposition possible à l'humidité.
+**Non pour un lave-linge ordinaire à fiche si l’appareil doit se trouver en volume 1.** En volume 2, ne concluez pas à partir de la distance seule : il faut vérifier si l’appareil relève du matériel admis, sa notice et sa protection, ainsi que l’emplacement exact et la protection du socle. Une rallonge vers une prise plus loin ne règle pas l’emplacement de l’appareil.
 
-Les influences externes, telles que la température et l’humidité, doivent être considérées pour assurer une installation durable et sécurisée. Cela garantit que chaque élément installé résistera aux conditions d’usage dans des lieux contenant de l’eau.
+Même en dehors des volumes, on peut être encore dans le lieu contenant la baignoire ou la douche : vérifier le circuit, les protections et l’environnement. Un sèche-linge ou un appareil combiné se vérifie lui aussi selon son modèle. Dans une petite pièce, faites relever l’emplacement réel de l’appareil et de la prise avant achat ou déplacement. En non-domestique, ne transposez pas sans examen les influences propres à l’habitation (voir tableau 7.3).
 
-> :::info 💧 **Bon à savoir :** Les salles de bains sont soumises à des niveaux élevés d'humidité et de vapeur. Les matériaux et équipements installés doivent être choisis en fonction de leur résistance aux influences extérieures pour garantir une longue durée de vie et une sécurité continue.
-
----
-
-#### Sous-section 7.1.5.2. Canalisations électriques
-
-Les **canalisations électriques** dans les salles de bains et les douches doivent respecter des règles strictes de protection contre l'humidité et les éclaboussures. Les canalisations sont souvent installées dans les murs ou au plafond pour minimiser les risques de contact direct avec l'eau. Il est essentiel que les conduits, gaines ou canalisations soient adaptés aux zones dans lesquelles ils sont installés :
-
-1. **Volume 1** : Canalisations nécessitant une protection élevée contre l'eau (IPX4).
-2. **Volume 2** : Canalisations peuvent être exposées à l’humidité et doivent répondre à un minimum de IPX3.
-
-De plus, les conduits sont idéalement fabriqués en matériaux résistant à la corrosion pour assurer la longévité de l’installation.
-
-> :::caution ⚠️ **Attention aux matériaux :** Les conduits utilisés pour les canalisations doivent être fabriqués en matériaux anti-corrosion pour prévenir la dégradation à long terme dans un environnement humide.
-
----
-
-#### Sous-section 7.1.5.3. Matériel électrique
-
-Le **matériel électrique** utilisé dans les salles de bains et douches doit être conçu pour résister aux conditions spécifiques de l'environnement. Cela inclut des dispositifs comme :
-
-- **Interrupteurs et prises** : Doivent être installés en dehors des zones 0 et 1. Si absolument nécessaires dans les zones proches, seuls les dispositifs à très basse tension de sécurité (TBTS) sont autorisés.
-- **Dispositifs d'éclairage** : Doivent répondre aux normes de protection IP, en particulier pour les luminaires situés dans les volumes 1 et 2 (minimum IPX4).
-
-> :::example 💡 **Exemple Pratique :** Dans une salle de bain, les luminaires installés près de la douche doivent avoir un indice de protection IP44 au minimum, garantissant une résistance contre les éclaboussures et la vapeur.
-
----
-
-### Section 7.1.6. Règles spécifiques pour les salles de bains et salles de douches dans les installations non-domestiques
-
-Les salles de bains dans les **environnements non-domestiques** (hôtels, établissements sportifs, etc.) nécessitent des règles plus strictes en raison de leur usage intensif. Pour ces installations :
-
-- **Surveillance accrue** : Une vérification régulière de la conformité des installations est nécessaire.
-- **Équipements spécifiques** : Les équipements doivent avoir des indices de protection plus élevés (souvent IPX5 pour les lieux non domestiques à haute fréquentation).
-- **Liaisons équipotentielles** : Un soin particulier est apporté aux liaisons équipotentielles supplémentaires pour prévenir tout risque de choc.
-
-> :::tip 🔍 **Bonnes pratiques :** Dans les hôtels, des contrôles réguliers des équipements électriques dans les salles de bains permettent de maintenir la sécurité et la conformité aux normes, tout en réduisant le risque d'incidents.
+**Source :** [SPF Économie, Livre 1, chapitre 7.1, pp. 215–235](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=227). Cette fiche n’est pas une validation de projet ni une notice de pose.
 
 ---
 

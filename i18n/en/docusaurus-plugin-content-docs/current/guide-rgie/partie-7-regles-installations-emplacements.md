@@ -10,143 +10,89 @@ Electrical installations in **special environments**, such as bathrooms, require
 
 ## CHAPTER 7.1. LOCATIONS CONTAINING A BATHTUB OR SHOWER
 
-### Section 7.1.1. Scope of Application
+<span id="section-711-scope-of-application" aria-hidden="true"></span>
 
-The rules presented here apply to **bathrooms, shower rooms**, and any space containing a bathtub or shower. They aim to prevent electrical risks in areas where the combination of water and electricity poses a heightened danger.
+### The location and transitional rules (§ 7.1.1) {#bath-scope}
 
-:::info Main Objective 📌
-Protect users by limiting electrical installations in specific areas around water sources.
-:::
+The RGIE distinguishes **the location containing a bath or shower** from **the volumes inside that location**. The location boundary takes account of the finished floor, a plane up to 3 m high, a distance of 4 m from fixed water outlets and certain partitions. The 4 m figure is not a minimum distance for every socket. A washbasin or kitchen sink does not by itself create bath or shower volumes.
 
-### Section 7.1.2. Terms and Definitions
+The Royal Decree of 3 October 2024 introduced the revision from **1 March 2025**. For works already started on site before that date or some existing installations, check the [transitional rules](/blog/salle-de-bains-rgie-transition-2025) and Parts 6 and 8. An old favourable report does not establish that new works comply.
 
-Key terms to understand the requirements of this section:
+<span id="section-712-terms-and-definitions" aria-hidden="true"></span>
 
-| Term                   | Definition                                                                                      |
-|------------------------|-------------------------------------------------------------------------------------------------|
-| **Volume 0**           | Area inside the bathtub or shower tray.                                                         |
-| **Volume 1**           | Area above the bathtub up to 2.25 m in height.                                                  |
-| **Volume 2**           | Area surrounding Volume 1, extending up to 0.6 m around it.                                     |
-| **Equipotential Bonding** | Metallic connections that reduce the electrical potential difference between elements.         |
+### Key terms (§ 7.1.2) {#bath-terms}
 
-### Section 7.1.3. Determining General Characteristics − Volume Classification
+A bathtub holds water; a shower uses a jet, with or without a tray. When a flexible hose is used, § 7.1.1.1 refers to the fixed outlet the hose connects to, not the movable shower head. A curtain is not a fixed partition.
 
-#### Subsection 7.1.3.1. Volumes
+<span id="section-713-determining-general-characteristics--volume-classification" aria-hidden="true"></span>
 
-**Safety volumes** define the boundaries within which certain equipment can be installed. These volumes are crucial for determining the required levels of protection:
+<span id="subsection-7131-volumes" aria-hidden="true"></span>
 
-- **Volume 0**: Limited to the inside of the bathtub or shower tray. No electrical installation is permitted, except for specific extra-low voltage devices.
-- **Volume 1**: Above Volume 0, up to a height of 2.25 m. Only equipment specifically designed for this volume is allowed.
-- **Volume 2**: Surrounds Volume 1 for a distance of 0.6 m, allowing a wider choice of devices but with restrictions.
+### Reading the volumes (§ 7.1.3) {#bath-volumes}
 
-#### Subsection 7.1.3.2. Dimensions of Volumes − Plan View
+This table summarises two simple configurations, not an installation plan. If a shower is in volume 1 of a bathtub, the bathtub volumes apply (§ 7.1.3.1).
 
-The dimensions of the volumes in **plan view** define the lateral extent of each volume around the bathtub or shower. Depending on the distance and the area:
+| Volume | Bathtub | Separate shower |
+| --- | --- | --- |
+| 0 | The interior of the bath. | Close to the floor or in the tray, depending on depth and partitions. |
+| 1 | Within the outer rim, including the space below the bath and subject to the specified height limits. | Generally 1.20 m from the centre of fixed water outlets; tray, partitions and height may affect the boundary. |
+| 2 | Up to 0.60 m beyond the boundary of volume 1, as specified by § 7.1.3.2. | The current chapter does not define volume 2 for a separate shower. |
 
-1. **Volume 0**: Limited to the interior of the bathtub or shower tray.
-2. **Volume 1**: Extends vertically from the bathtub.
-3. **Volume 2**: Extends laterally, ensuring that any socket or switch is at a safe distance.
+<span id="subsection-7132-dimensions-of-volumes--plan-view" aria-hidden="true"></span>
 
-#### Subsection 7.1.3.3. Dimensions of Volumes − Elevation View
+### Plan view (§ 7.1.3.3) {#bath-plan}
 
-In **elevation view**, each volume is assessed in height to ensure the safety of installations in relation to water sources. Electrical devices must adhere to minimum height requirements in Zones 1 and 2.
+A permanent partition does not automatically shorten a volume. § 7.1.3.1 distinguishes the boundary of the location, reach around a partition and special cases for doors. Where there are multiple fixed outlets, the most restrictive combination applies.
 
-### Section 7.1.4. Protection Against Electric Shocks
+<span id="subsection-7133-dimensions-of-volumes--elevation-view" aria-hidden="true"></span>
 
-#### Subsection 7.1.4.1. Protection of Installations in Bathrooms and Shower Rooms
+### Elevation view (§ 7.1.3.4) {#bath-elevation}
 
-Installations must protect users from **electric shocks** by:
+The 2.25 m reference height for volume 1 is not always measured from the same floor level. A higher fixed outlet or a surface someone can stand on can change the result. Use the regulatory figures to assess the actual layout.
 
-- **Automatic tripping** of residual current devices (RCDs) in case of current faults.
-- **Equipment with appropriate protection rating** (minimum IPX4 for certain volumes).
+<span id="section-714-protection-against-electric-shocks" aria-hidden="true"></span>
 
-#### Subsection 7.1.4.2. Protection Against Indirect Contacts Using Extra-Low Voltage
+<span id="subsection-7141-protection-of-installations-in-bathrooms-and-shower-rooms" aria-hidden="true"></span>
 
-**Extra-low voltage (ELV)** is often recommended in wet areas to prevent indirect contact. It reduces risks by using a voltage below 50V AC, making shocks less dangerous.
+<span id="subsection-7142-protection-against-indirect-contacts-using-extra-low-voltage" aria-hidden="true"></span>
 
-#### Subsection 7.1.4.3. Protection Against Direct Contacts − Equipment Protection Rating
+<span id="subsection-7143-protection-against-direct-contacts--equipment-protection-rating" aria-hidden="true"></span>
 
-Installed devices must have an adequate **IP protection rating** to prevent water ingress. For example:
+<span id="subsection-7144-additional-equipotential-bonding" aria-hidden="true"></span>
 
-| Volume         | Minimum Protection Rating |
-|----------------|---------------------------|
-| **Volume 0**   | IPX7 (immersion)          |
-| **Volume 1**   | IPX4 (water splashes)     |
-| **Volume 2**   | IPX4 or higher            |
+<span id="subsection-7145-embedded-heating-elements-in-floors" aria-hidden="true"></span>
 
-#### Subsection 7.1.4.4. Additional Equipotential Bonding
+### Electrical protection, RCDs and bonding (§ 7.1.4) {#bath-protection}
 
-Additional equipotential bonding is required to create a potential balance between metallic elements. It reduces the risk of shocks in case of a potential difference:
+Protection against direct contact (§ 7.1.4.1) differs from fault protection (§§ 7.1.4.2 and 7.1.4.3). For safety extra-low voltage (SELV), limits depend on volume, type of current and protective measure, as shown in Tables 7.1 and 7.2. There is no single voltage threshold for all equipment.
 
-- **Application**: Must be installed between metallic elements such as pipes, faucets, and equipment connected to the grounding system.
+Subject to the stated exceptions, circuits serving the location need high- or very-high-sensitivity residual-current protection. § 7.1.4.4 covers simultaneously accessible conductive parts, exposed conductive parts of equipment and exceptions. Heating elements embedded in fixed partitions have their own conditions under § 7.1.4.5; a thermostat alone does not establish these.
 
-#### Subsection 7.1.4.5. Embedded Heating Elements in Floors
+<span id="section-715-selection-and-installation-of-electrical-equipment" aria-hidden="true"></span>
 
-Underfloor heating systems in bathrooms must include thermal protections to prevent overheating risks. Depending on the type of heating:
+<span id="subsection-7151-external-influences" aria-hidden="true"></span>
 
-- **Electrical heating elements**: Require overload protection and perfect insulation to prevent shocks.
+### IP ratings and external influences (§ 7.1.5.1) {#bath-ip}
 
-### Section 7.1.5. Selection and Installation of Electrical Equipment
+Table 7.3 distinguishes presence of water, condition of the human body and contact with earth potential. **An IP rating alone does not determine whether a device or socket is permitted.** Check the relevant external influences and the requirements for permitted equipment separately; the table includes specific provisions for certain sockets. Equipment extending across different areas is subject to the most restrictive provisions.
 
-The selection of equipment depends on its **exposure to external influences**, such as humidity and steam.
+<span id="subsection-7152-electrical-conduits" aria-hidden="true"></span>
 
-:::warning Beware of Electric Shock Risks ⚠️
-In bathrooms, the installation of equipment must comply with safety zones and IP protection ratings to avoid electric shock risks.
-:::
+<span id="subsection-7153-electrical-equipment" aria-hidden="true"></span>
 
-:::tip Practical Advice 💡
-To enhance safety in bathrooms, prioritize the use of ELV protection devices and equipment with high protection ratings.
-:::
+### Equipment and socket outlets by volume (§ 7.1.5.2) {#bath-equipment}
 
----
+Volume 0 only admits specifically suitable fixed SELV equipment under the stated conditions; no ordinary socket. In volume 1, fixed low-voltage equipment may be allowed only if its instructions say it suits that volume and it is connected permanently. An ordinary plug-in appliance is not allowed in volume 1 on that basis. In a bath’s volume 2, fixed equipment and low-voltage socket outlets have different conditions. For a low-voltage socket, point d provides for very-high-sensitivity residual-current protection or individual separation using a transformer of at most 100 W. The latter is not a way to supply a washing machine. Point e has separate wiring requirements, not a general IPX3 rule.
 
-#### Subsection 7.1.5.1. External Influences
+<span id="section-716-specific-rules-for-bathrooms-and-shower-rooms-in-non-domestic-installations" aria-hidden="true"></span>
 
-For each **type of volume**:
+### Example: can a washing machine go next to the bath? {#bath-washing-machine}
 
-1. **Volume 0**: Strictly limited to sealed, extra-low voltage devices.
-2. **Volume 1**: Allows certain specific devices with IPX4 protection or higher.
-3. **Volume 2**: A wider range of devices is permitted, but all must be suitable for possible exposure to moisture.
+**Not for an ordinary plug-in washing machine that would sit in volume 1.** In volume 2 the distance alone does not decide the issue. Check whether the equipment is permitted, its instructions and protection, and the exact location and protection of the socket. An extension lead to a more distant outlet does not change the appliance’s location.
 
-External influences, such as temperature and humidity, must be considered to ensure a durable and safe installation. This ensures that every installed element can withstand the conditions of use in areas containing water.
+Outside the volumes, an appliance can still be within the location containing the bath or shower. The circuit, protection and external influences still matter. A tumble dryer or washer-dryer also depends on the model. In a small bathroom, have the actual appliance and socket locations assessed before buying or moving either. In non-domestic locations, do not assume the same external influences as in a dwelling (Table 7.3).
 
-> :::info 💧 **Good to Know:** Bathrooms are subject to high levels of humidity and steam. The materials and equipment installed should be chosen based on their resistance to external influences to guarantee long life and continuous safety.
-
----
-
-#### Subsection 7.1.5.2. Electrical Conduits
-
-**Electrical conduits** in bathrooms and shower areas must follow strict rules for protection against moisture and splashing. Conduits are often installed in walls or ceilings to minimize the risk of direct water contact. It is essential that ducts, pipes, or conduits are suitable for the zones in which they are installed:
-
-1. **Volume 1**: Conduits require high water protection (IPX4).
-2. **Volume 2**: Conduits may be exposed to moisture and must meet a minimum of IPX3.
-
-Additionally, the conduits should ideally be made of corrosion-resistant materials to ensure the longevity of the installation.
-
-> :::caution ⚠️ **Material Warning:** The conduits used must be made of anti-corrosion materials to prevent long-term degradation in a humid environment.
-
----
-
-#### Subsection 7.1.5.3. Electrical Equipment
-
-The **electrical equipment** used in bathrooms and showers must be designed to withstand the specific conditions of the environment. This includes devices such as:
-
-- **Switches and sockets**: Must be installed outside Zones 0 and 1. If absolutely necessary in close areas, only extra-low voltage safety (ELV) devices are permitted.
-- **Lighting devices**: Must comply with IP protection standards, particularly for luminaires located in Volumes 1 and 2 (minimum IPX4).
-
-> :::example 💡 **Practical Example:** In a bathroom, luminaires installed near the shower must have an IP44 rating at minimum, ensuring resistance against splashes and steam.
-
----
-
-### Section 7.1.6. Specific Rules for Bathrooms and Shower Rooms in Non-Domestic Installations
-
-Bathrooms in **non-domestic environments** (hotels, sports facilities, etc.) require stricter rules due to intensive usage. For these installations:
-
-- **Increased monitoring**: Regular checks of installation compliance are necessary.
-- **Specific equipment**: Devices must have higher protection ratings (often IPX5 for high-traffic non-domestic locations).
-- **Additional equipotential bonding**: Special attention is given to additional equipotential bonding to prevent shock risks.
-
-> :::tip 🔍 **Best Practices:** In hotels, regular checks of electrical equipment in bathrooms help maintain safety and compliance with regulations while reducing the risk of incidents.
+**Source:** [Belgian FPS Economy, RGIE Book 1, Chapter 7.1, pp. 215–235 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=227). This is a guide, not an approval or a wiring instruction.
 
 ---
 
