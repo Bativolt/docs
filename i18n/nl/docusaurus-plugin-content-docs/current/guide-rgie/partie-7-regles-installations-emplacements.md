@@ -10,146 +10,89 @@ Elektrische installaties in **bijzondere ruimten**, zoals badkamers, vereisen st
 
 ## HOOFDSTUK 7.1. RUIMTEN MET EEN BAD OF DOUCHE
 
-### Afdeling 7.1.1. Toepassingsgebied
+<span id="afdeling-711-toepassingsgebied" aria-hidden="true"></span>
 
-De hier gepresenteerde regels zijn van toepassing op **badkamers, doucheruimten**, en elke ruimte met een bad of douche. Ze zijn bedoeld om elektrische risico’s te voorkomen in zones waar de combinatie van water en elektriciteit een verhoogd gevaar vormt.
+### Ruimte en overgangsbepalingen (§ 7.1.1) {#bath-scope}
 
-:::info Hoofd Doel 📌
-Bescherming van gebruikers door beperkingen op te leggen aan elektrische installaties in specifieke zones rond waterbronnen.
-:::
+Het AREI maakt onderscheid tussen **de plaats met bad of douche** en de **volumes in die plaats**. Voor de grens van de plaats spelen onder meer de afgewerkte vloer, het plafondvlak tot 3 m, de afstand van 4 m vanaf de vaste watertoevoer en bepaalde vaste wanden mee. Die 4 m is geen minimumafstand tot elk stopcontact. Een wastafel of keukenspoelbak op zichzelf creëert geen bad- of douchevolume.
 
-### Afdeling 7.1.2. Definities en Termen
+De wijziging door het koninklijk besluit van 3 oktober 2024 geldt sinds **1 maart 2025**. Raadpleeg de [overgangsbepalingen](/blog/salle-de-bains-rgie-transition-2025) en Delen 6 en 8 voor reeds ter plaatse gestarte werken of bepaalde bestaande installaties. Een oud gunstig verslag is geen bewijs dat nieuwe werken voldoen.
 
-Enkele belangrijke termen om de vereisten in deze sectie beter te begrijpen:
+<span id="afdeling-712-definities-en-termen" aria-hidden="true"></span>
 
-| Term                    | Definitie                                                                                      |
-|-------------------------|------------------------------------------------------------------------------------------------|
-| **Volume 0**            | Zone binnen in het bad of de douchebak.                                                        |
-| **Volume 1**            | Zone boven het bad tot een hoogte van 2,25 m.                                                  |
-| **Volume 2**            | Zone rondom Volume 1, zich uitstrekkend tot 0,6 m rond dit volume.                             |
-| **Equipotentiale Verbindingen** | Metalen verbindingen die het spanningsverschil tussen elementen verminderen.            |
+### Begrippen (§ 7.1.2) {#bath-terms}
 
-### Afdeling 7.1.3. Bepaling van de Algemene Kenmerken − Indeling van Volumes
+Een bad houdt water vast; een douche werkt met een waterstraal, met of zonder douchebak. Bij een flexibele slang is het vaste aansluitpunt volgens § 7.1.1.1 niet de losse douchekop, maar de uitgang waarop de slang is aangesloten. Een douchegordijn is geen vaste wand.
 
-#### Onderafdeling 7.1.3.1. Volumes
+<span id="afdeling-713-bepaling-van-de-algemene-kenmerken--indeling-van-volumes" aria-hidden="true"></span>
 
-De **veiligheidsvolumes** definiëren de grenzen waarbinnen bepaalde apparatuur mag worden geïnstalleerd. Deze volumes zijn essentieel voor het bepalen van de vereiste beschermingsniveaus:
+<span id="onderafdeling-7131-volumes" aria-hidden="true"></span>
 
-- **Volume 0**: Beperkt tot het interieur van het bad of de douchebak. Geen elektrische installatie toegestaan, behalve laagspanningsapparatuur.
-- **Volume 1**: Boven Volume 0, tot een hoogte van 2,25 m. Alleen apparatuur specifiek ontworpen voor dit volume is toegestaan.
-- **Volume 2**: Omringt Volume 1 tot een afstand van 0,6 m, met beperkingen voor de keuze van apparatuur.
+### De volumes lezen (§ 7.1.3) {#bath-volumes}
 
-#### Onderafdeling 7.1.3.2. Afmetingen van Volumes − Bovenaanzicht
+De tabel geeft twee eenvoudige gevallen, geen installatieplan. Ligt een douche in volume 1 van een bad, dan gelden de volumes van het bad (§ 7.1.3.1).
 
-De afmetingen van de volumes in **bovenaanzicht** definiëren de horizontale omvang van elk volume rond het bad of de douche. Afhankelijk van de afstand en de zone:
+| Volume | Bad | Afzonderlijke douche |
+| --- | --- | --- |
+| 0 | De binnenkant van het bad. | Bij de vloer of in de douchebak, afhankelijk van diepte en wanden. |
+| 1 | Volgens de buitenrand, met de ruimte onder het bad en de hoogtegrenzen uit de tekst. | In beginsel 1,20 m vanaf het midden van de vaste watertoevoer; bak, wanden en hoogte kunnen de grens beïnvloeden. |
+| 2 | Tot 0,60 m voorbij de grens van volume 1 volgens § 7.1.3.2. | Het huidige hoofdstuk bepaalt geen volume 2 voor een afzonderlijke douche. |
 
-1. **Volume 0**: Beperkt tot binnenin het bad of de douchebak.
-2. **Volume 1**: Verticaal oplopend vanaf het bad.
-3. **Volume 2**: Horizontaal uitstrekkend, zodat alle stopcontacten of schakelaars zich op een veilige afstand bevinden.
+<span id="onderafdeling-7132-afmetingen-van-volumes--bovenaanzicht" aria-hidden="true"></span>
 
-#### Onderafdeling 7.1.3.3. Afmetingen van Volumes − Zijaanzicht
+### Bovenaanzicht (§ 7.1.3.3) {#bath-plan}
 
-In **zijaanzicht** wordt elk volume in hoogte beoordeeld om de veiligheid van de installaties ten opzichte van waterbronnen te waarborgen. De elektrische apparaten moeten minimale hoogtes respecteren in de zones 1 en 2.
+Een permanente wand verkleint een volume niet automatisch. § 7.1.3.1 onderscheidt de grens van de plaats, het bereik rond een wand en bijzondere regels voor deuren. Bij verschillende vaste toevoerpunten geldt de strengste combinatie.
 
-### Afdeling 7.1.4. Bescherming tegen Elektrische Schokken
+<span id="onderafdeling-7133-afmetingen-van-volumes--zijaanzicht" aria-hidden="true"></span>
 
-#### Onderafdeling 7.1.4.1. Bescherming van Installaties in Badkamers en Doucheruimten
+### Zijaanzicht (§ 7.1.3.4) {#bath-elevation}
 
-De installaties moeten de gebruikers beschermen tegen **elektrische schokken** door:
+De referentiehoogte van 2,25 m voor volume 1 wordt niet altijd vanaf dezelfde vloer gemeten. Een hogere vaste watertoevoer of een niveau waarop iemand kan staan, kan het resultaat veranderen. Raadpleeg de officiële figuren voor de werkelijke indeling.
 
-- **Automatische uitschakeling** van aardlekschakelaars bij een stroomfout.
-- **Apparatuur met geschikte beschermingsgraad** (minimaal IPX4 in bepaalde volumes).
+<span id="afdeling-714-bescherming-tegen-elektrische-schokken" aria-hidden="true"></span>
 
-#### Onderafdeling 7.1.4.2. Bescherming tegen Indirect Contact door Gebruik van Veiligheidslaagspanning
+<span id="onderafdeling-7141-bescherming-van-installaties-in-badkamers-en-doucheruimten" aria-hidden="true"></span>
 
-De **veiligheidslaagspanning (SELV)** wordt vaak aanbevolen in vochtige ruimtes om indirect contact te voorkomen. Het verlaagt het risico door gebruik te maken van een spanning lager dan 50V AC, wat elektrische schokken minder gevaarlijk maakt.
+<span id="onderafdeling-7142-bescherming-tegen-indirect-contact-door-gebruik-van-veiligheidslaagspanning" aria-hidden="true"></span>
 
-#### Onderafdeling 7.1.4.3. Bescherming tegen Direct Contact − Beschermingsgraad van Elektrische Apparatuur
+<span id="onderafdeling-7143-bescherming-tegen-direct-contact--beschermingsgraad-van-elektrische-apparatuur" aria-hidden="true"></span>
 
-De geïnstalleerde apparaten moeten een geschikte **beschermingsgraad (IP)** hebben om te voorkomen dat water binnendringt. Bijvoorbeeld:
+<span id="onderafdeling-7144-aanvullende-equipotentiale-verbindingen" aria-hidden="true"></span>
 
-| Volume         | Minimale Beschermingsgraad |
-|----------------|----------------------------|
-| **Volume 0**   | IPX7 (onderdompeling)      |
-| **Volume 1**   | IPX4 (waterstralen)        |
-| **Volume 2**   | IPX4 of hoger              |
+<span id="onderafdeling-7145-verwarmingselementen-in-de-vloer" aria-hidden="true"></span>
 
-#### Onderafdeling 7.1.4.4. Aanvullende Equipotentiale Verbindingen
+### Bescherming, differentieel en equipotentiale verbinding (§ 7.1.4) {#bath-protection}
 
-Aanvullende equipotentiale verbindingen zijn nodig om spanningsverschillen tussen metalen elementen te neutraliseren. Ze verlagen het risico op elektrische schokken:
+Beveiliging tegen directe aanraking (§ 7.1.4.1) verschilt van beveiliging bij een isolatiefout (§§ 7.1.4.2 en 7.1.4.3). Bij zeer lage veiligheidsspanning (ZLVS) hangen de grenzen af van het volume, de stroomsoort en de beschermingsmaatregel, zoals aangegeven in tabellen 7.1 en 7.2. Er is geen enkele grenswaarde die op alle toestellen van toepassing is.
 
-- **Toepassing**: Moet worden aangebracht tussen metalen elementen zoals leidingen, kranen en apparatuur die verbonden zijn met de aarde.
+Behalve de genoemde uitzonderingen moeten de stroombanen van die plaats met een differentieel van hoge of zeer hoge gevoeligheid worden beschermd. § 7.1.4.4 regelt gelijktijdig aanraakbare geleidende delen, massa’s en uitzonderingen. In vaste wanden ingebouwde elektrische verwarming valt onder de eigen voorwaarden van § 7.1.4.5; een thermostaat volstaat daarvoor niet.
 
-#### Onderafdeling 7.1.4.5. Verwarmingselementen in de Vloer
+<span id="afdeling-715-keuze-en-installatie-van-elektrische-apparatuur" aria-hidden="true"></span>
 
-Vloerverwarmingssystemen in badkamers moeten thermische beveiligingen bevatten om oververhitting te voorkomen. Afhankelijk van het type verwarming:
+<span id="onderafdeling-7151-externe-invloeden" aria-hidden="true"></span>
 
-- **Elektrische verwarmingselementen**: Vereisen bescherming tegen overbelasting en perfecte isolatie om schokken te voorkomen.
+### IP-code en uitwendige invloeden (§ 7.1.5.1) {#bath-ip}
 
-### Afdeling 7.1.5. Keuze en Installatie van Elektrische Apparatuur
+Tabel 7.3 maakt onderscheid tussen aanwezigheid van water, toestand van het lichaam en contact met aardpotentiaal. **Een IP-code op zich zegt niet of het toestel of stopcontact daar is toegestaan.** Controleer afzonderlijk de uitwendige invloeden en de eisen voor het toegelaten materieel; voor bepaalde contactdozen staan er specifieke bepalingen. Als een toestel verschillende plaatsen overlapt, gelden de strengste bepalingen.
 
-De keuze van de apparatuur hangt af van **blootstelling aan externe invloeden** zoals vocht en stoom.
+<span id="onderafdeling-7152-elektrische-leidingen" aria-hidden="true"></span>
 
-:::warning Let op Risico’s van Elektrische Schokken ⚠️
-In badkamers moet de installatie van apparatuur voldoen aan de veiligheidszones en beschermingsklassen (IP) om elektrische schokken te voorkomen.
-:::
+<span id="onderafdeling-7153-elektrisch-materiaal" aria-hidden="true"></span>
 
-:::tip Praktisch Advies 💡
-Verhoog de veiligheid in badkamers door SELV-apparaten en apparatuur met hoge beschermingsklassen te kiezen.
-:::
+### Toestellen en stopcontacten per volume (§ 7.1.5.2) {#bath-equipment}
 
----
-#### Onderafdeling 7.1.5.1. Externe invloeden
+In volume 0 kan alleen specifiek geschikt vast materieel onder de ZLVS-voorwaarden van het voorschrift worden toegelaten; geen gewoon stopcontact. In volume 1 is vast laagspanningsmaterieel alleen toegestaan als het volgens de handleiding voor dat volume geschikt is én permanent is aangesloten. Een gewoon toestel met stekker is daardoor niet toegestaan in volume 1. In volume 2 van een bad gelden verschillende voorwaarden voor vaste toestellen en laagspanningscontactdozen. Punt d voorziet voor zo’n stopcontact onder meer een differentieel met zeer hoge gevoeligheid of individuele scheiding via een transformator van maximaal 100 W. Dat laatste is geen optie voor de voeding van een wasmachine. Punt e bevat aparte regels voor leidingen, geen algemene IPX3-eis.
 
-Voor elk **type volume**:
+<span id="afdeling-716-specifieke-regels-voor-badkamers-en-doucheruimtes-in-niet-huishoudelijke-installaties" aria-hidden="true"></span>
 
-1. **Volume 0** : Beperkt tot het gebruik van volledig waterdichte apparaten met zeer lage veiligheidsspanning (ZLS).
-2. **Volume 1** : Toegelaten zijn specifieke apparaten met een beschermingsgraad van minimaal IPX4.
-3. **Volume 2** : Breder scala aan apparaten toegestaan, mits ze geschikt zijn voor blootstelling aan vocht.
+### Praktijkgeval: een wasmachine naast het bad? {#bath-washing-machine}
 
-De externe invloeden, zoals temperatuur en vochtigheid, moeten in aanmerking worden genomen om een duurzame en veilige installatie te garanderen. Dit zorgt ervoor dat elk geïnstalleerd element bestand is tegen de gebruiksomstandigheden in ruimtes met water.
+**Niet voor een gewone wasmachine met stekker als het toestel in volume 1 komt.** In volume 2 geeft de afstand alleen geen antwoord. Controleer of het toestel tot het toegelaten materieel behoort, inclusief handleiding, bescherming en exacte plaats en bescherming van het stopcontact. Een verlengsnoer naar een verder stopcontact verandert de plaats van het toestel niet.
 
-> :::info 💧 **Goed om te weten:** Badkamers zijn onderhevig aan hoge vocht- en stoomniveaus. De gekozen materialen en apparatuur moeten bestand zijn tegen externe invloeden om een lange levensduur en continue veiligheid te garanderen.
-:::
+Ook buiten de volumes kan het toestel nog in de plaats met bad of douche staan. Controleer stroombaan, beveiliging en uitwendige invloeden. Een droogkast of combitoestel beoordeel je ook volgens het model. Laat in een kleine ruimte de echte positie van toestel en stopcontact vóór aankoop of verplaatsing beoordelen. Voor niet-huishoudelijke installaties mogen uitwendige invloeden voor woningen niet zomaar worden overgenomen (tabel 7.3).
 
----
-
-#### Onderafdeling 7.1.5.2. Elektrische leidingen
-
-De **elektrische leidingen** in badkamers en doucheruimtes moeten voldoen aan strikte beschermingsregels tegen vocht en spatwater. Leidingen worden vaak in muren of plafonds geplaatst om direct contact met water te minimaliseren. Het is essentieel dat de leidingen, kokers of kabelgoten zijn aangepast aan de zones waarin ze worden geïnstalleerd:
-
-1. **Volume 1** : Leidingen moeten een hoge bescherming bieden tegen water (minimaal IPX4).
-2. **Volume 2** : Leidingen kunnen worden blootgesteld aan vocht en moeten minimaal voldoen aan IPX3.
-
-Bovendien zijn de leidingen bij voorkeur vervaardigd van corrosiebestendige materialen om de levensduur van de installatie te waarborgen.
-
-> :::caution ⚠️ **Let op materialen:** De gebruikte leidingen moeten vervaardigd zijn van corrosiebestendige materialen om degradatie op lange termijn in een vochtige omgeving te voorkomen.
-:::
-
----
-
-#### Onderafdeling 7.1.5.3. Elektrisch Materiaal
-
-Het **elektrisch materiaal** dat wordt gebruikt in badkamers en doucheruimtes moet zijn ontworpen om bestand te zijn tegen de specifieke omgevingscondities. Dit omvat apparaten zoals:
-
-- **Schakelaars en stopcontacten** : Moeten buiten volumes 0 en 1 worden geïnstalleerd. Indien noodzakelijk in nabijgelegen zones, mogen alleen apparaten met zeer lage veiligheidsspanning (ZLS) worden gebruikt.
-- **Verlichtingsapparaten** : Moeten voldoen aan de IP-beschermingsnormen, vooral voor armaturen die zich in volumes 1 en 2 bevinden (minimaal IPX4).
-
-> :::example 💡 **Praktisch Voorbeeld:** In een badkamer moeten verlichtingsarmaturen die dicht bij de douche worden geplaatst, een beschermingsgraad van minimaal IP44 hebben, wat weerstand biedt tegen spatwater en damp.
-:::
-
----
-
-### Afdeling 7.1.6. Specifieke Regels voor Badkamers en Doucheruimtes in Niet-Huishoudelijke Installaties
-
-Badkamers in **niet-huishoudelijke omgevingen** (hotels, sportfaciliteiten, enz.) vereisen strengere regels vanwege hun intensief gebruik. Voor deze installaties:
-
-- **Verhoogde monitoring** : Regelmatige controle van de naleving van de installatievoorschriften is noodzakelijk.
-- **Specifieke apparatuur** : Apparaten moeten hogere beschermingsgraden hebben (vaak IPX5 voor niet-huishoudelijke ruimtes met hoge bezetting).
-- **Equipotentiale verbindingen** : Er wordt bijzondere aandacht besteed aan extra equipotentiale verbindingen om het risico op schokken te voorkomen.
-
-> :::tip 🔍 **Beste Praktijken:** In hotels verminderen regelmatige controles van elektrische apparatuur in badkamers het risico op incidenten en zorgen voor naleving van de normen.
-:::
+**Bron:** [FOD Economie, Boek 1, hoofdstuk 7.1, pp. 215–235 (Frans)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=227). Deze uitleg is geen goedkeuring van het ontwerp of montagehandleiding.
 
 ---
 
