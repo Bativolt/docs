@@ -1,252 +1,112 @@
 ---
 title: "Schémas Électriques Absents ou Non Conformes - Sécurité et Conformité Électrique"
 sidebar_label: Schémas Électriques
-description: "Découvrez l'importance des schémas électriques pour garantir la sécurité et la conformité des installations. Apprenez les exigences réglementaires, les conséquences d'absence de schémas, et comment éviter les infractions."
+description: "Schémas électriques perdus en Belgique ? Identifiez la pièce manquante, demandez un duplicata ou préparez le bon dossier selon la vente ou les travaux."
 ---
 
 # Schémas Électriques Absents ou Non Conformes
 
-## Introduction
+<span id="1-pourquoi-les-schémas-électriques-sont-ils-nécessaires-" aria-hidden="true"></span>
 
-Les schémas électriques sont des documents cruciaux pour garantir la sécurité, la conformité et la gestion efficace des installations électriques. Ils servent de guide visuel pour comprendre la configuration d'une installation, facilitant ainsi les interventions et les réparations.
+<span id="11-outil-de-référence-essentiel" aria-hidden="true"></span>
 
-> **Avertissement :** L'absence de schémas ou leur inexactitude peut entraîner des conséquences graves tant pour les professionnels que pour les utilisateurs.
+<span id="12-garantie-de-la-sécurité" aria-hidden="true"></span>
 
-Cet article examine l'importance de ces schémas, les implications de leur absence, et les exigences réglementaires qui les entourent.
+<span id="13-obligation-réglementaire" aria-hidden="true"></span>
 
-## 1. Pourquoi les Schémas Électriques sont-ils Nécessaires ?
+<span id="4-types-de-schémas-électriques" aria-hidden="true"></span>
 
-### 1.1. Outil de Référence Essentiel
+<span id="41-schémas-unifilaires" aria-hidden="true"></span>
 
-Les schémas électriques sont des **outils de référence** essentiels. Ils fournissent une représentation détaillée de l'installation, montrant comment les composants comme les disjoncteurs, les prises et les appareils sont interconnectés.
+<span id="42-plans-de-position" aria-hidden="true"></span>
 
-:::tip
-**Conseil :** Utiliser des schémas à jour permet de faciliter les interventions, qu'il s'agisse de réparations ou de nouvelles installations.
+## Introduction {#introduction}
+
+**Avant de faire redessiner votre installation, identifiez ce qui manque : le schéma unifilaire, le plan de position ou le rapport.** Un rapport favorable ne remplace pas les plans. Un croquis sommaire remis lors de certaines ventes ne les remplace pas non plus.
+
+Si les plans sont présents mais ne correspondent plus aux locaux ou au tableau, comparez les versions et les repères avant de commander un nouveau dossier. Les deux pièces à distinguer sont expliquées dans [la checklist des schémas](/docs/checklist/plans-schemas-electriques#deux-documents).
+
+<span id="14-facilitation-des-contrôles-de-conformité" aria-hidden="true"></span>
+
+<span id="21-absence-totale-de-schémas" aria-hidden="true"></span>
+
+<span id="22-schémas-incomplets-ou-non-conformes" aria-hidden="true"></span>
+
+## 1. Un contrôle a déjà eu lieu {#retrouver-documents}
+
+Demandez d’abord à l’ancien propriétaire ou au responsable du chantier la version remise avec le rapport. Avec la date, l’adresse et le numéro du rapport, demandez ensuite à l’organisme agréé qui a fait le contrôle ce qu’il peut vous fournir. Vérifiez le type de contrôle, et si le plan concerne bien le tableau et les circuits que vous avez aujourd’hui.
+
+Dans le cas décrit au §3.1.2.1(a), après un contrôle de conformité favorable avant mise en usage, l’organisme conserve cinq ans une copie du rapport et des deux pièces signées. Durant ce délai, le propriétaire, le gestionnaire ou l’exploitant peut lui demander un duplicata. Cette règle précise ne signifie pas que tout ancien rapport a des plans en annexe. Un duplicata peut être payant.
+
+:::tip[Exemple : le rapport de 2024 est là, les plans non]
+Relevez son numéro et demandez à l’organisme s’il dispose des deux pièces signées. Si vous avez ajouté des circuits depuis, faites d’abord vérifier à quel état de l’installation correspond le dossier retrouvé.
 :::
 
-### 1.2. Garantie de la Sécurité
+<span id="2-conséquences-de-labsence-de-schémas" aria-hidden="true"></span>
 
-La sécurité est primordiale dans toute installation électrique. Les schémas aident à s'assurer que les circuits sont correctement configurés et protégés.
+<span id="23-impact-sur-lacheteur" aria-hidden="true"></span>
 
-> **Note :** En cas de défaillance, un schéma clair permet d'identifier rapidement la source du problème, réduisant les risques d'accidents électriques.
+<span id="25-risques-légaux-et-responsabilités" aria-hidden="true"></span>
 
-### 1.3. Obligation Réglementaire
+<span id="7-utilité-lors-du-contrôle-de-conformité" aria-hidden="true"></span>
 
-Conformément aux exigences du **Règlement Général sur les Installations Électriques (RGIE)**, il est impératif que les installations soient accompagnées de schémas précis.
+<span id="71-évaluation-précise-de-la-conformité" aria-hidden="true"></span>
 
-:::warning
-**Règlement :** Les articles **3.1.2** et **6.4.6** stipulent que ces documents doivent être mis à jour et présentés lors des contrôles de conformité.
-:::
+<span id="72-identification-rapide-des-infractions" aria-hidden="true"></span>
 
-### 1.4. Facilitation des Contrôles de Conformité
+<span id="73-gestion-des-risques" aria-hidden="true"></span>
 
-Lors des inspections, les agents de conformité se basent sur les schémas pour évaluer la conformité d'une installation. 
+<span id="74-responsabilité-professionnelle" aria-hidden="true"></span>
 
-> **Astuce :** La présence de documents bien rédigés facilite le processus d'inspection et réduit le temps nécessaire pour effectuer des vérifications. 
+<span id="75-prise-de-décision-informée" aria-hidden="true"></span>
 
-En accédant rapidement aux schémas, les inspecteurs peuvent identifier plus facilement les infractions potentielles et évaluer la conformité globale de l'installation.
+## 2. Les plans manquent lors d’un contrôle de vente {#vente-sans-plans}
 
+Pour une visite relevant du régime de vente prévu au §8.4.2, le représentant de l’organisme agréé décrit sommairement les tableaux et réalise un croquis de position lorsque les documents nécessaires ne sont pas disponibles. Le demandeur de la visite et le représentant signent ces annexes au rapport. Elles retracent les parties contrôlées : **elles ne remplacent ni l’unifilaire ni le plan de position réglementaire**. Le rapport doit mentionner l’absence des pièces réglementaires comme infraction.
 
-## 2. Conséquences de l'Absence de Schémas
+N’en concluez pas que le contrôle se réduit à une visite visuelle. Pour savoir si ce régime s’applique et ce qui doit vous être transmis, lisez [Vente d’un logement : quel dossier remettre ?](/vente-logement-dossier-electrique).
 
-### 2.1. Absence Totale de Schémas
+<span id="26-erreurs-dans-les-interventions" aria-hidden="true"></span>
 
-L'absence de schémas électriques signifie qu'aucune documentation n'est disponible pour guider les inspecteurs ou les électriciens. Dans ce cas, l'agent contrôleur n'a d'autre choix que de se fier à une inspection visuelle, ce qui limite considérablement sa capacité à identifier des problèmes potentiels.
+<span id="3-exigences-réglementaires" aria-hidden="true"></span>
 
-:::caution
-**Avertissement :** Sans schémas, il est impossible de garantir que l'installation respecte les normes de sécurité. Cela peut avoir de graves répercussions.
-:::
+<span id="32-signature-des-parties-responsables" aria-hidden="true"></span>
 
-### 2.2. Schémas Incomplets ou Non Conformes
+<span id="6-qui-peut-réaliser-des-schémas-" aria-hidden="true"></span>
 
-Les schémas peuvent être incomplets ou ne pas refléter la réalité de l'installation. Par exemple, un schéma qui omet des circuits critiques ou des dispositifs de sécurité peut induire l'agent en erreur.
+## 3. L’installation est neuve ou a été fortement modifiée {#plans-apres-travaux}
 
-:::tip
-**Note :** En l'absence d'informations précises, il devient difficile de déterminer l'état réel de l'installation, augmentant les risques d'infractions majeures.
-:::
+Le responsable de l’exécution établit l’unifilaire et le plan de position pour une installation domestique neuve, une modification importante ou une extension importante. Si le contrôle de conformité est favorable, **ce responsable et l’organisme agréé** signent et datent ces pièces. Elles sont remises avec le rapport au propriétaire, au gestionnaire ou à l’exploitant selon le cas. Le propriétaire ne signe pas automatiquement du seul fait qu’il reçoit le dossier.
 
-### 2.3. Impact sur l'Acheteur
+Pour une modification ou extension non importante, un nouvel unifilaire complet n’est pas obligatoire : le responsable établit une description succincte, datée et signée, et toute modification ou extension figure sur le plan de position. Voir [quand un contrôle est nécessaire](/docs/guide-rgie/partie-6-controles-installations#controle-modification-extension).
 
-Les conséquences de l'absence ou de l'inexactitude des schémas ne se limitent pas aux inspections. En effet, **90% des ventes immobilières se réalisent avec une attestation de non-conformité**, ce qui signifie que la grande majorité des installations électriques vendues présentent des schémas incomplets ou inexistants. Dans ces cas, le contrôleur ne peut effectuer qu'une vérification visuelle, ce qui limite la portée de son inspection.
+<span id="coûts-de-remise-en-conformité" aria-hidden="true"></span>
 
-> **Note Importante :** Lors du contrôle initial, les agents ajoutent souvent une mention précisant qu’il n’est pas exclu que d’autres infractions soient découvertes si des schémas complets sont fournis lors de la mise en conformité.
+<span id="24-limitations-dans-lévaluation-des-coûts" aria-hidden="true"></span>
 
-Cela signifie que l'acheteur ne dispose pas d’une vision complète de l’état réel de l'installation et peut se retrouver confronté à des infractions supplémentaires et des coûts imprévus lors du contrôle de suivi. **Cette incertitude peut poser un risque important pour l'acheteur**, car sans schémas complets, il est impossible de savoir exactement quels problèmes subsistent dans l’installation.
+<span id="31-format-des-schémas" aria-hidden="true"></span>
 
-#### Coûts de Remise en Conformité
+<span id="33-règles-de-conservation" aria-hidden="true"></span>
 
-Dans la majorité des cas, la mise en conformité des installations, incluant la création ou la mise à jour des schémas électriques, revient en moyenne entre **1500 et 2000 €**. Ce montant comprend généralement :
-- **Le remplacement du tableau électrique** pour le mettre aux normes actuelles,
-- **La main-d'œuvre**,
-- **La réalisation et l’adaptation des plans électriques**,
-- **Les démarches administratives** pour obtenir les attestations,
-- **La visite de contrôle** pour vérifier la conformité.
+<span id="5-coûts-associés" aria-hidden="true"></span>
 
-> **Astuce :** Il est souvent recommandé aux acheteurs d’inclure une inspection supplémentaire de l’installation lors de la transaction immobilière, afin d’éviter des dépenses imprévues liées à la mise en conformité.
+## Quel format garder et quand demander un devis ? {#format-conservation}
 
-Cependant, il est essentiel de noter que, dans certains cas, une rénovation complète peut s'avérer nécessaire, en particulier pour les habitations datant d'avant 1950-1970, typiques des grandes villes. Ces bâtiments peuvent nécessiter une refonte totale des systèmes électriques pour répondre aux normes actuelles, ce qui peut augmenter considérablement les coûts de mise en conformité.
+Conservez les schémas, le plan et le rapport qui correspondent à la même installation, dans le [dossier électrique](/docs/checklist/dossier-electrique). Un PDF lisible est une sauvegarde pratique, pas une obligation générale de numériser puis d’imprimer chaque plan papier. Conservez les pièces datées et signées et ne présentez pas un document redessiné comme un original visé.
 
-:::info
-**Conseil pour les Acheteurs :** Avant d’acheter un bien immobilier avec une attestation non conforme, il est prudent de consulter un électricien professionnel pour estimer les coûts potentiels de remise aux normes, surtout si le bâtiment est ancien.
-:::
+Si le dossier est introuvable ou dépassé, demandez à un professionnel de distinguer dans son devis le relevé de l’installation, la production des documents, les éventuels travaux et le contrôle indépendant. Leur coût dépend du périmètre : un plan manquant ne prouve pas qu’il faut remplacer le tableau.
 
-### 2.4. Limitations dans l'Évaluation des Coûts
+<span id="conclusion" aria-hidden="true"></span>
 
-Sans schémas précis, un électricien ne peut pas établir un devis correct. Cela complique l'évaluation des coûts de remise en conformité et peut entraîner des surprises financières pour le propriétaire.
+## Et maintenant ? {#suite}
 
-:::warning
-**Attention :** Les coûts peuvent rapidement augmenter si des problèmes non détectés apparaissent, causant des tensions entre le client et le professionnel.
-:::
+[Voir l’exemple de dossier annoté](/dossier-electrique-exemple) · [Vérifier le dossier à la fin de travaux](/docs/checklist/fin-travaux-electriques) · [Lire un rapport de contrôle](/docs/checklist/rapport-conformite).
 
-### 2.5. Risques Légaux et Responsabilités
+## Sources officielles {#sources}
 
-En cas d'accident, l'absence de schémas conformes peut exposer les propriétaires et les installateurs à des responsabilités légales.
+- [Livre 1 du RGIE : documents domestiques, §§ 3.1.2.1 à 3.1.2.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73)
+- [Livre 1 du RGIE : contrôle de vente, § 8.4.2.2 d](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=295)
+- [Livre 1 du RGIE : dossier de l’installation, § 9.1.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=301)
+- [Fiche SPF Économie : modifications et extensions d’une installation, p. 8](https://economie.fgov.be/fr/file/378267/download?token=Be3tOFTh#page=8)
 
-:::caution
-**Avertissement :** Les documents doivent être maintenus à jour et accessibles pour garantir la sécurité et la conformité. Si une installation ne respecte pas les normes, cela peut entraîner des sanctions financières et juridiques.
-:::
-
-### 2.6. Erreurs dans les Interventions
-
-Lors des interventions, l'absence de schémas adéquats peut conduire à des erreurs. Un électricien, manquant d'informations précises, peut faire des hypothèses incorrectes.
-
-:::tip
-**Astuce :** Disposer de schémas fiables pour toute intervention est crucial pour éviter des problèmes de sécurité et garantir l'efficacité des réparations.
-:::
-
-
-## 3. Exigences Réglementaires
-
-### 3.1. Format des Schémas
-
-Depuis la mise à jour des réglementations, les schémas doivent être fournis au **format numérique** pour garantir leur lisibilité et leur accessibilité à long terme. Cela signifie que même les schémas réalisés initialement sur papier doivent être numérisés et imprimés pour rester conformes. 
-
-:::info
-**Note :** Les documents doivent être disponibles pour toutes les parties concernées, y compris les inspecteurs, les propriétaires actuels, et les futurs propriétaires en cas de vente.
-:::
-
-### 3.2. Signature des Parties Responsables
-
-Les schémas doivent être signés par trois parties distinctes, établissant ainsi une chaîne de responsabilité partagée :
-- **Installateur** : Assure la création et l'exactitude des schémas.
-- **Agence de Conformité** : Valide la conformité des installations.
-- **Client** : Conserve une copie des schémas pour des consultations futures. 
-
-Ce système de signatures permet à chaque partie d’être consciente de ses obligations et garantit que les documents sont vérifiés et accessibles en cas de besoin.
-
-### 3.3. Règles de Conservation
-
-Les parties concernées doivent veiller à l’archivage adéquat des schémas et à leur accessibilité. En cas de modification des installations, il est impératif de mettre à jour les schémas en conséquence. Un système de gestion documentaire est recommandé pour garantir que tous les documents sont à jour et respectent les normes en vigueur.
-
-- **Propriétaire** : Doit garder les schémas accessibles et les inclure dans le dernier rapport de conformité électrique.
-- **Électricien** : Conserve les schémas pour référence future. La durée de conservation peut varier.
-- **Agence de Conformité** : Est tenue de garder une copie des schémas pendant au moins cinq ans.
-
-:::caution
-**Attention :** Avec la numérisation croissante des documents, certaines complications peuvent apparaître, comme la cessation d’activité de l’entreprise ou des systèmes de gestion trop complexes, qui pourraient limiter l’accès aux copies des plans. Il est donc essentiel de veiller à une gestion rigoureuse pour éviter des problèmes lors des contrôles futurs.
-:::
-
-## 4. Types de Schémas Électriques
-
-### 4.1. Schémas Unifilaires
-
-Les schémas unifilaires offrent une vue simplifiée de l'installation électrique, illustrant les connexions entre les différents composants. Ces schémas sont essentiels pour saisir la structure de base de l’installation et assurer la protection des circuits. Ils permettent aux techniciens de visualiser facilement les connexions électriques, d'identifier les disjoncteurs, et de comprendre le fonctionnement global de l'installation.
-
-![Exemple de Schéma Unifilaire](../../static/img/bativolt-exemple-schema-unifilaire.png)
-
-:::tip
-**Conseil :** Un schéma unifilaire bien détaillé permet d’avoir une vue d'ensemble complète de l’installation, ce qui facilite la maintenance et réduit les erreurs lors des interventions. Il sert également de référence unique pour toute adaptation ou extension future, garantissant ainsi une cohérence dans la configuration de l’installation.
-:::
-
-### 4.2. Plans de Position
-
-Les plans de position montrent l'emplacement précis de chaque élément de l'installation, facilitant ainsi les interventions et les réparations. Ce type de schéma aide les électriciens à travailler de manière plus efficace et en toute sécurité, en fournissant une référence claire de chaque composant.
-
-![Exemple de Schéma de Position](../../static/img/bativolt-exemple-schema-de-position.png)
-
-> **Astuce :** Les schémas de position sont particulièrement utiles lors de rénovations ou de modifications d’installation, car ils indiquent où chaque élément est physiquement situé dans l’espace.
-
-
-## 5. Coûts Associés
-
-Les coûts de création de schémas électriques peuvent varier considérablement. Ils commencent généralement à partir de **350 € HTVA** et peuvent atteindre plusieurs milliers d'euros en fonction de la complexité de l'installation. Voici les principaux facteurs influençant les coûts :
-
-- **Logiciels Utilisés** : Les outils de conception peuvent varier en prix, influençant le coût total de la création des schémas. Certains logiciels professionnels sont coûteux mais permettent de produire des plans très détaillés.
-- **Temps et Main-d'œuvre** : L'expertise nécessaire pour élaborer des plans précis est essentielle et peut nécessiter un investissement considérable. Plus le schéma est complexe, plus le temps de réalisation est important.
-- **Technicité et Taille de l'Installation** : Des installations plus complexes nécessitent des schémas plus détaillés et un temps de travail plus important, ce qui impacte le coût final.
-
-:::info
-**Conseil :** Pour réduire les coûts, demandez un devis précis incluant le niveau de détail nécessaire. Si votre installation est complexe, il peut être avantageux de prévoir un budget plus élevé afin d’obtenir des schémas détaillés et complets.
-:::
-
-## 6. Qui Peut Réaliser des Schémas ?
-
-Les schémas électriques peuvent être réalisés par différentes personnes, y compris les propriétaires eux-mêmes. Cependant, pour garantir la conformité et la précision des documents, il est fortement recommandé de confier cette tâche à des **professionnels qualifiés** :
-
-- **Professionnels Qualifiés** : Des électriciens agréés ou des ingénieurs spécialisés en électricité possèdent l'expertise nécessaire pour créer des schémas conformes aux normes en vigueur, répondant ainsi aux critères de sécurité et de conformité requis pour passer les inspections.
-
-- **Responsabilité Légale du Signataire** : La personne qui signe en tant qu’installateur engage sa responsabilité légale sur la conformité et la sécurité de l’installation. En cas de problème, le signataire pourrait être tenu responsable des erreurs ou des non-conformités découvertes. Si aucun installateur professionnel n’est impliqué, **c'est le propriétaire qui assume cette responsabilité** en signant les schémas.
-
-:::caution
-**Attention :** En l'absence d’un installateur professionnel, le propriétaire qui signe le schéma doit être conscient des implications légales et des connaissances techniques nécessaires. Un schéma incorrect peut entraîner des frais supplémentaires pour la mise en conformité, voire des risques pour la sécurité.
-:::
-
-
-## 7. Utilité lors du Contrôle de Conformité
-
-Les schémas électriques jouent un rôle crucial lors des contrôles de conformité effectués par des agents de conformité ou des inspecteurs. Ils apportent des informations clés qui permettent d'évaluer la sécurité et la conformité des installations. Voici pourquoi ils sont essentiels :
-
-### 7.1. Évaluation Précise de la Conformité
-
-Lors d'un contrôle, les inspecteurs utilisent les schémas pour s'assurer que l'installation respecte les normes en vigueur, comme celles du RGIE. Les schémas permettent de vérifier rapidement les connexions, les dispositifs de protection, et de s’assurer que toutes les normes de sécurité sont suivies. 
-
-:::info
-**Bon à savoir :** Des schémas bien tenus accélèrent le contrôle de conformité, aidant les inspecteurs à identifier les infractions éventuelles sans avoir à fouiller physiquement dans l’installation. Un gain de temps précieux pour tous ! ⏱️
-:::
-
-### 7.2. Identification Rapide des Infractions
-
-Les schémas rendent l'identification des infractions beaucoup plus simple. Par exemple, si un circuit doit être protégé par un disjoncteur différentiel de 30mA, un schéma permet de vérifier rapidement sa présence. Sans schéma, le contrôle devient fastidieux, et des éléments critiques peuvent facilement être manqués. 
-
-:::caution
-**Attention :** Sans schéma précis, un inspecteur pourrait passer à côté de composants essentiels. Une infraction manquée pourrait coûter cher en termes de sécurité et de conformité !
-:::
-
-### 7.3. Gestion des Risques
-
-Les schémas sont aussi un outil essentiel pour gérer les risques. En cas de panne ou de défaillance, ils permettent aux électriciens d'identifier les problèmes rapidement, d’évaluer l’impact et de planifier des interventions adaptées. 
-
-:::tip
-**Conseil Pratique :** Gardez vos schémas à jour pour une réponse rapide en cas d'urgence ! Cela minimise les temps d’arrêt et garantit la sécurité des utilisateurs. ⚡
-:::
-
-### 7.4. Responsabilité Professionnelle
-
-Pour les électriciens, avoir des schémas clairs et précis est essentiel pour garantir un travail conforme et sécurisé. Un électricien travaillant sans schéma s’expose à des risques de responsabilité si des problèmes surviennent plus tard. Cela souligne l'importance d'une documentation précise pour la sécurité et la fiabilité.
-
-> **Note :** Travailler sans schéma peut exposer l’électricien à des responsabilités en cas de problème. Une documentation conforme est un gage de sécurité pour le client, mais aussi pour le professionnel.
-
-### 7.5. Prise de Décision Informée
-
-Les schémas donnent aux électriciens une vue d’ensemble de l’installation, facilitant des décisions éclairées pour d’éventuelles modifications ou mises à jour. Avec une vue claire des circuits, les électriciens peuvent évaluer l’impact de leurs interventions et anticiper les besoins futurs.
-
-:::info
-**Astuce :** En disposant de schémas à jour, vous facilitez les modifications d'installation et garantissez une maintenance conforme.
-:::
-
-## Conclusion
-
-Les schémas électriques sont bien plus qu’une simple représentation technique ; ce sont des éléments fondamentaux pour la sécurité et la conformité des installations. Leur absence ou leur inexactitude peut entraîner des conséquences financières, juridiques, et de sécurité significatives. **Avoir des schémas précis et à jour pour chaque installation électrique est essentiel** pour protéger les utilisateurs ainsi que les professionnels contre des responsabilités éventuelles.
-
-En résumé, un bon schéma électrique est un outil indispensable qui garantit la sécurité, la conformité et la gestion efficace des installations. En cas de doute sur la création ou la mise à jour de schémas, il est fortement recommandé de faire appel à un professionnel qualifié pour éviter des complications futures.
-
-
----
-
-**Disclaimer :**  
-Les contenus de ce site, docs.bativolt.com, sont fournis par Bativolt, entreprise d'électricité agréée. Destinés à un usage éducatif, ils reposent sur notre interprétation et notre expérience avec le Règlement Général sur les Installations Électriques (RGIE). Bativolt ne peut être tenu responsable d'un mauvais usage ou d'une interprétation erronée du RGIE ou de notre documentation.
-
-**Copyright © {new Date().getFullYear()} Bativolt. Tous droits réservés.**  
-La reproduction, même partielle, du contenu de ce site est interdite sans autorisation préalable.
-
----
+*Ce guide est informatif. Il ne remplace ni le texte réglementaire ni l’avis d’un professionnel ou d’un organisme agréé sur votre installation.*

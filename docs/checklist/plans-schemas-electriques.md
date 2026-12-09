@@ -1,115 +1,71 @@
 ---
 title: "Schémas Électriques et Conformité RGIE - Guide pour Particuliers et Entreprises"
 sidebar_label: Schémas Électriques
-description: "Découvrez l'importance des schémas électriques pour la conformité RGIE et la sécurité des installations en Belgique. Guide complet avec exemples pratiques et exigences réglementaires."
+description: "Schéma unifilaire ou plan de position ? Retrouvez une prise C2, vérifiez les repères et sachez quelles pièces demander après des travaux électriques."
 ---
 
 # Schémas Électriques et Conformité RGIE
 
-Les schémas électriques sont essentiels pour la documentation et la conformité des installations. Ils servent de **référence technique** pour les électriciens, les contrôleurs et les propriétaires, et sont requis pour passer les contrôles de conformité selon le **Règlement Général sur les Installations Électriques (RGIE)**. Ce guide explore leur importance, les types de schémas requis, les éléments obligatoires, et les spécificités pour les entreprises.
+<span id="1-importance-des-schémas-électriques" aria-hidden="true"></span>
 
----
+<span id="11-outil-de-communication-visuelle" aria-hidden="true"></span>
 
-## 1. Importance des Schémas Électriques
+<span id="12-obligation-légale-selon-le-rgie" aria-hidden="true"></span>
 
-### 1.1. Outil de Communication Visuelle
+<span id="2-exigences-selon-le-rgie" aria-hidden="true"></span>
 
-Les schémas électriques facilitent la compréhension rapide de la configuration d'une installation pour tous les intervenants (électriciens, contrôleurs, propriétaires) :
+<span id="21-types-de-schémas-à-fournir" aria-hidden="true"></span>
 
-- **Clarté** : Ils permettent de visualiser les circuits, les points de connexion, les dispositifs de protection et la répartition des charges de manière claire et structurée.
-- **Réduction des Erreurs** : Des schémas bien conçus minimisent les risques d'erreurs humaines, permettant aux électriciens de suivre les instructions visuelles avec précision.
+## L’unifilaire et le plan de position n’ont pas le même rôle {#deux-documents}
 
-:::tip 🔍 À Savoir
-La présence d'un schéma électrique complet permet de faciliter les interventions ultérieures et d'éviter des erreurs coûteuses. En cas d'absence de schémas, consultez notre page sur les [Infractions pour Schémas Électriques Absents](https://docs.bativolt.com/docs/infractions/schema-electriques-absents).
-:::
+**L’unifilaire répond à « de quel circuit s’agit-il ? » Le plan de position à « où se trouve ce point ? »** Vérifiez d’abord que vous avez les deux, que l’adresse est la bonne et que le document se rapporte bien à votre installation.
 
-### 1.2. Obligation Légale selon le RGIE
+| Document | Ce qu’on y cherche |
+| --- | --- |
+| Schéma unifilaire | Les circuits, leurs protections et les caractéristiques indiquées pour l’installation. |
+| Plan de position | Où se trouvent les prises, points lumineux, commandes et tableaux représentés. |
 
-Le **RGIE** impose que les schémas soient fournis lors des contrôles de conformité, avec des exigences strictes pour garantir la sécurité de l'installation :
+Pour le dossier domestique ordinaire, le §3.1.2 prévoit notamment des repères communs entre les deux documents. Le Livre 1 prévoit aussi des cas particuliers, par exemple pour certains schémas simplifiés d’installations existantes. N’utilisez pas un plan standard s’il ne décrit pas votre logement.
 
-- **Accessibilité** : Les schémas doivent être conservés près du tableau principal et être facilement accessibles pour les contrôleurs et électriciens, en conformité avec l'**Article 206.8 du RGIE**.
-- **Mise à Jour** : Toute modification apportée à l’installation doit être reflétée dans les schémas pour maintenir une documentation exacte et utile.
+<span id="22-contenu-obligatoire-des-schémas" aria-hidden="true"></span>
 
-:::tip 💡 Astuce Pratique
-Mettez à jour vos schémas immédiatement après toute modification pour éviter des non-conformités lors des inspections.
-:::
+## Exercice : retrouvez la prise C2 {#exercice-repere}
 
----
+1. Ouvrez [le dossier illustré et son exercice](/dossier-electrique-exemple). Sur le plan de position, **C2** se trouve dans le bureau, à l’étage.
+2. Sur l’unifilaire, repérez le circuit **C**. Il alimente aussi **C1**, une prise du séjour au rez-de-chaussée.
+3. **C** identifie le circuit et **2** le repère du point, pas l’étage. Deux prises sur deux niveaux peuvent donc se retrouver sur un même circuit.
 
-## 2. Exigences selon le RGIE
+Cet exercice est fictif et se fait sur documents. Il ne vous demande ni d’ouvrir le tableau, ni de tester ou modifier un circuit.
 
-### 2.1. Types de Schémas à Fournir
+## Après les travaux, quels documents demander ? {#documents-apres-travaux}
 
-Le RGIE spécifie différents types de schémas à fournir, chacun ayant un rôle unique pour décrire l'installation :
+| Cas | Pièces à vérifier |
+| --- | --- |
+| Installation neuve, modification importante ou extension importante | L’unifilaire et le plan de position établis par le responsable de l’exécution, puis datés et signés par lui et l’organisme agréé si le contrôle de conformité est favorable. Classez-les avec le rapport. |
+| Modification ou extension non importante | Un nouvel unifilaire complet n’est pas obligatoire. Demandez la description succincte datée et signée par le responsable et la mise à jour du plan de position. |
+| Un plan manque ou ne correspond plus | Identifiez la pièce et le dernier rapport avant de décider s’il faut récupérer une copie ou refaire le relevé. |
 
-- **Schémas Unifilaires** : Représentent la disposition des circuits sous une forme simplifiée avec des symboles standards. Ils montrent les circuits principaux, les sous-tableaux et les connexions d'appareils, facilitant la compréhension générale de l'installation.
-  
-- **Schémas de Position** : Indiquent la position physique des prises, interrupteurs, luminaires et autres éléments dans le bâtiment. Ils sont particulièrement utiles pour visualiser les points de raccordement dans les espaces de vie et de travail.
+Au moment de la remise, comparez adresse, version et dates et faites noter le point concret si quelque chose ne correspond pas. Voir [la checklist de fin de travaux](/docs/checklist/fin-travaux-electriques) et [la règle sur les modifications et extensions](/docs/guide-rgie/partie-6-controles-installations#controle-modification-extension).
 
-- **Plans de Répartition** : Nécessaires pour les installations plus complexes, comme dans l'industrie et le commerce. Ils montrent comment l'énergie est distribuée à travers l'installation, en identifiant les circuits et dispositifs de protection de manière détaillée.
+<span id="3-obligations-pour-les-entreprises" aria-hidden="true"></span>
 
-:::example 📋 Exemples de Schémas
-- **Schéma Unifilaire** : Indique la répartition des circuits principaux et leur protection (ex. salon, cuisine, chambres).
-- **Schéma de Position** : Affiche l'emplacement des prises et interrupteurs dans une cuisine, facilitant les modifications futures.
-- **Plan de Répartition** : Montre la distribution de l’énergie dans une installation industrielle.
-:::
+<span id="31-exigences-spécifiques-pour-les-environnements-commerciaux-et-industriels" aria-hidden="true"></span>
 
-### 2.2. Contenu Obligatoire des Schémas
+<span id="32-analyse-des-risques" aria-hidden="true"></span>
 
-Pour être conformes, les schémas doivent inclure les éléments suivants :
+## Ce guide porte sur les logements {#autres-installations}
 
-| **Élément**              | **Description**                                                                                         |
-|--------------------------|---------------------------------------------------------------------------------------------------------|
-| **Identifications Claires** | Les circuits, prises, interrupteurs et appareils doivent être étiquetés avec des symboles IEC standard. |
-| **Données Techniques**   | La section des câbles, le type de protection et la puissance des appareils doivent être spécifiés.       |
-| **Numéros de Circuits**  | Chaque circuit doit être numéroté pour faciliter l'identification lors des inspections.                   |
-| **Références Associées** | Les schémas doivent inclure des références aux rapports de conformité et autres documents pertinents.    |
+Pour les installations non domestiques, la composition du dossier dépend du type d’installation et des circonstances, notamment pour certains communs et lieux de travail. Ne réutilisez pas la liste domestique comme règle générale : consultez [le dossier électrique](/docs/checklist/dossier-electrique) et [la checklist pour les communs](/docs/checklist/controle-parties-communes).
 
-:::caution ⚠️ Attention
-Des schémas incomplets ou erronés peuvent entraîner une non-conformité, entraînant des délais et des coûts supplémentaires pour les corrections.
-:::
+<span id="4-conclusion" aria-hidden="true"></span>
 
----
+## Si une pièce manque {#suite}
 
-## 3. Obligations pour les Entreprises
+[Retrouver les plans ou faire corriger le dossier](/docs/infractions/schema-electriques-absents) · [Lire le rapport de contrôle](/docs/checklist/rapport-conformite).
 
-### 3.1. Exigences Spécifiques pour les Environnements Commerciaux et Industriels
+## Sources officielles {#sources}
 
-Les entreprises et espaces publics doivent se conformer à des règles spécifiques en raison de la complexité de leurs installations :
+- [Livre 1 du RGIE : documents domestiques, §§ 3.1.2.1 à 3.1.2.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73)
+- [Fiche SPF Économie : modifications et extensions d’une installation, p. 8](https://economie.fgov.be/fr/file/378267/download?token=Be3tOFTh#page=8)
 
-- **Planification Rigoureuse** : Les installations dans ces environnements doivent être soigneusement planifiées et respecter les normes de sécurité plus strictes, car elles sont soumises à des inspections régulières.
-  
-- **Inspection Fréquente** : Les installations doivent être vérifiées régulièrement pour détecter toute non-conformité et garantir la sécurité des utilisateurs.
-
-### 3.2. Analyse des Risques
-
-Les entreprises doivent également réaliser une **analyse des risques** pour identifier et prévenir les dangers potentiels :
-
-- **Identification des Dangers** : L'analyse doit inclure une évaluation des risques liés à l'installation électrique et la prise de mesures correctives.
-- **Documentation des Mesures Préventives** : Les actions de prévention doivent être documentées pour assurer la conformité continue de l'installation.
-
-:::info 💼 Pour les Entreprises
-Une documentation soignée, incluant schémas et analyses de risques, facilite les inspections RGIE et assure la sécurité des employés et du public.
-:::
-
----
-
-## 4. Conclusion
-
-Les schémas électriques sont indispensables pour assurer la **conformité et la sécurité** des installations électriques. Ils servent de référence pour les contrôleurs et facilitent la gestion des installations en cas de modifications. Pour les particuliers, un schéma complet est essentiel pour passer les contrôles de conformité, tandis que pour les entreprises, une documentation exhaustive est nécessaire pour respecter les exigences de sécurité plus strictes.
-
-Pour plus d'informations sur les schémas requis par le RGIE, consultez également notre page sur les [Infractions pour Schémas Électriques Absents](https://docs.bativolt.com/docs/infractions/schema-electriques-absents).
-
-:::note 📘 Conseil Final
-Conservez les schémas à proximité du tableau principal pour permettre un accès rapide lors des contrôles. Assurez-vous que vos schémas sont à jour et conformes pour garantir la sécurité de vos installations électriques.
-:::
-
----
-
-**Disclaimer :**  
-Les contenus de ce site, docs.bativolt.com, sont fournis par Bativolt, entreprise d'électricité agréée. Destinés à un usage éducatif, ils reposent sur notre interprétation et notre expérience avec le Règlement Général sur les Installations Électriques (RGIE). Bativolt ne peut être tenu responsable d'un mauvais usage ou d'une interprétation erronée du RGIE ou de notre documentation.
-
-**Copyright © {new Date().getFullYear()} Bativolt. Tous droits réservés.**  
-La reproduction, même partielle, du contenu de ce site est interdite sans autorisation préalable.
-
----
+*Ce guide est informatif. Il ne remplace ni le texte réglementaire ni l’avis d’un professionnel ou d’un organisme agréé sur votre installation.*
