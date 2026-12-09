@@ -23,6 +23,8 @@ Le Livre 1, §9.1.2, prévoit que le propriétaire, le gestionnaire ou l’explo
 
 Pour les installations domestiques visées au chapitre 7.112, le dossier comprend aussi les notices d’utilisation et de maintenance, les consignes de sécurité et les caractéristiques du matériel installé.
 
+[Dossier photovoltaïque : distinguer RESCert, rapport RGIE et déclaration au réseau](/dossier-photovoltaique-rescert-controle).
+
 :::tip[Exemple : un plan de l’étage manque]
 Une extension est reprise sur le schéma mais le plan envoyé ne montre que le rez-de-chaussée. Il faut retrouver la bonne version du plan ou la faire actualiser. Conserver un rapport antérieur reste utile, mais il ne prouve pas qu’il couvre les travaux récents.
 :::
