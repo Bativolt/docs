@@ -20,4 +20,6 @@ Het schema toont de nominale netspanning en het typeplaatje toont een toegekende
 
 Begin bij de [afbakeningsvragen voor de installatie](/docs/guide-rgie-livre2/partie-1-prescriptions-generales) als het onderzochte deel niet duidelijk is. Voor de basisbegrippen kun je ook terecht bij [Boek 1](/docs/guide-rgie/introduction).
 
+Lees daarna [welke kenmerken en documenten in het hoogspanningsdossier horen](./partie-3-determination-caracteristiques.md).
+
 **Bron:** [AREI Boek 2, afdeling 2.2.2 en hoofdstuk 2.3, FOD Economie](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-2-installaties-op-hoogspanning-2026.pdf). De voorbeelden vervangen de officiële voorschriften of de documentatie van de fabrikant niet.
