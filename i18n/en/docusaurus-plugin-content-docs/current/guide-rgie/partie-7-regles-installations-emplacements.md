@@ -698,6 +698,8 @@ Neither the charging station nor its adjoining parking spaces may be located in 
 
 **Source:** [Belgian FPS Economy, RGIE Book 1, Chapter 7.22 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=261).
 
+Related article: [11 or 22 kW and the capacity tariff in Flanders](https://www.bativolt.com/en/post/11-or-22-kw-ev-charging-flanders-2027-capacity-tariff).
+
 ---
 
 ## CHAPTER 7.100. FOUNTAINS AND OTHER WATER FEATURES

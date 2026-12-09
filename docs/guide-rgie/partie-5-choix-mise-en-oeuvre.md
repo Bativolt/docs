@@ -1129,13 +1129,21 @@ Les **tableaux de répartition** sont les centres névralgiques des installation
 
 #### Sous-section 5.3.5.2. Socles de prise de courant et éclairage
 
+##### Protection contre l’accès aux parties actives (point a) {#prises-ipxx-d}
+
+Pour les socles de prise de courant **à basse tension en courant alternatif**, le § 5.3.5.2.a fixe un minimum général **IPXX-B**. Pour un socle de **16 A au plus et 250 V au plus**, le minimum est **IPXX-D**. Cette règle ne se limite pas aux lieux où se trouvent des enfants. Le texte prévoit des exceptions ciblées aux exigences qui suivent le minimum général, notamment pour certains usages spécifiques et matériels en tableau. Des dispositions transitoires ou dérogatoires peuvent aussi s’appliquer aux installations existantes : ne pas conclure sur une prise ancienne uniquement d’après sa façade.
+
+**Obturateur, cache amovible et terre : trois choses différentes.** Les obturateurs font partie de certains socles et limitent l’accès aux ouvertures. IPXX-D est une exigence de protection contre l’accès aux parties dangereuses, pas le nom d’un mécanisme. Un cache ajouté ne prouve pas l’indice du socle ; une broche de terre ne renseigne pas sur ses obturateurs. Vérifier la référence et sa fiche technique, sans introduire d’objet dans les alvéoles.
+
+##### Terre et éclairage dans un logement (point b)
+
 Dans un logement, une prise ordinaire doit avoir un contact de terre relié au conducteur de protection du circuit. Le point b prévoit des exceptions pour certaines prises alimentées en très basse tension de sécurité ou par un transformateur individuel de séparation conforme au §4.2.3.3.c.
 
 La sous-section couvre aussi les circuits d’éclairage : pour un logement de plus de deux locaux ou emplacements, le point b prévoit au moins deux circuits distincts alimentant l’éclairage.
 
 **À distinguer :** une prise ancienne conçue sans contact de terre et une prise dont la broche est présente mais non reliée. Le second cas n’est pas couvert par la dérogation.
 
-[Comprendre la prise sans terre : deux exemples dans un même logement](/docs/infractions/absence-terre-sur-prises) · [Source officielle : Livre 1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf).
+[Comprendre la prise sans terre : deux exemples dans un même logement](../infractions/absence-terre-sur-prises.md) · [Source officielle : Livre 1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=179).
 
 ---
 
