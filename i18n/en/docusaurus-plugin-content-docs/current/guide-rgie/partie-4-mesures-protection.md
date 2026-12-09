@@ -333,7 +333,7 @@ To ensure optimal protection, PELV circuits must comply with several requirement
 
 ---
 
-# CHAPTER 4.3. PROTECTION AGAINST THERMAL EFFECTS 🔥
+## CHAPTER 4.3. PROTECTION AGAINST THERMAL EFFECTS 🔥
 
 **Thermal effects** in electrical installations can pose serious risks, including overheating, fires, and even severe damage to equipment. The **Belgian Electrical Regulations** enforce protection measures to prevent these effects, ensuring the safety of installations and the durability of electrical components.
 
@@ -467,126 +467,43 @@ Proper **installation** and **regular maintenance** of electrical equipment help
 
 ---
 
-# CHAPTER 4.3. FIRE PROTECTION 🔥
-
-**Fire protection** is crucial for any electrical installation, as electricity can easily trigger fires in case of short circuits, overloads, or faulty installations. To ensure the safety of people and property, the **Belgian Electrical Regulations** mandate preventive measures and detection and extinguishing systems to control any potential fire outbreak.
-
----
-
 ### Section 4.3.3. Fire Protection 🔥
 
-Fire protection measures aim to prevent incidents by ensuring that installations are designed and maintained according to standards. The main aspects include **prevention**, **detection**, **extinguishing**, and **evacuation**.
+Section 4.3.3 sits within the chapter on thermal effects. It covers precautions in the electrical installation that limit how a fire can start or spread. The section alone does not require detectors, sprinklers or a common maintenance schedule in every building.
+
+:::info Two different checks
+An electrical inspection under the RGIE/AREI does not replace a review of the building’s fire-safety obligations. In a workplace, for example, the Belgian Code on Well-being at Work uses a fire-risk assessment to determine the prevention measures needed. See the [guide to emergency lighting](/en/docs/checklist/luminaires-de-secours).
+:::
 
 #### Sub-section 4.3.3.1. General Overview
 
-1. **Prevention**: It is essential to **minimize fire risks** from the design phase. This includes selecting flame-retardant materials, correctly sizing cables, and strictly adhering to safety standards.
-
-2. **Detection** 🔍: Early detection is crucial. Install smoke and fire detectors in strategic areas to allow for a quick response.
-
-3. **Extinguishing** 💧: Provide extinguishing devices such as fire extinguishers, sprinklers, and automatic fire suppression systems in high-risk areas to limit fire spread.
-
-4. **Evacuation** 🚪: Installations must include clear and accessible evacuation routes to ensure safe exit in case of emergency.
-
-   :::info Safety Tip 🔥
-   Ensure that smoke and fire detectors are checked every six months to verify their proper operation.
-   :::
-
----
+This subsection introduces the electrical fire precautions. Read it alongside the provisions on external influences, equipment and cables. Detection, firefighting and evacuation also need to be assessed under the rules applicable to the building and its use.
 
 #### Sub-section 4.3.3.2. Key Definitions
 
-To understand fire protection measures, it is useful to know some key terms:
-
-- **Ignition Source**: Any element capable of starting a fire, such as a spark, hot surface, or open flame.
-- **Combustible Material**: Any substance that can burn, like wood, flammable liquids, or certain gases.
-- **Fire Zone**: An area where conditions are favorable for fire ignition and spread.
-- **Fire Protection System**: A set of devices and procedures to prevent, detect, and extinguish fires.
-
-   :::tip Best Practices 🔍
-   Keep ignition sources away from combustible materials to reduce fire risks.
-   :::
-
----
+Two concepts help here. A **fire compartment** is intended to limit spread between parts of a structure for a defined time. An **evacuation route** is the path to a place of safety. A cable crossing a compartment boundary and one following an evacuation route therefore raise different questions.
 
 #### Sub-section 4.3.3.3. Fire Hazard Classification in a Location
 
-**Fire hazard classification** helps assess fire risks and determine appropriate protection measures. Here are the main categories:
-
-| Classification              | Description                                                                               | Recommended Measures                       |
-|-----------------------------|-------------------------------------------------------------------------------------------|--------------------------------------------|
-| **Low-Risk Zone**           | Areas without ignition sources or significant combustible materials.                      | Basic fire safety measures.                |
-| **Moderate-Risk Zone**      | Areas with ignition sources and combustibles, but with safety precautions in place.       | Detection systems, fire extinguishers.     |
-| **High-Risk Zone**          | Areas with combustible materials and conditions conducive to fire ignition.               | Automatic extinguishers, enhanced monitoring.|
-
-   :::warning Caution! ⚠️
-   In high-risk zones, conduct regular inspections and install continuous monitoring systems to detect signs of heat or smoke.
-   :::
-
----
+The regulation does not use a generic low/medium/high scale here. It distinguishes normal and increased fire hazard based on **external influences**, including the materials handled or stored (BE), construction materials (CA) and structure (CB). The label on a room plan is not enough to classify a location.
 
 #### Sub-section 4.3.3.4. Classification of Insulated Conductors and Cables
 
-The **classification of cables** is essential to minimize fire risks by choosing materials suitable for hazardous environments.
-
-1. **Flame-Retardant Cables** 🔥: Designed to prevent flame propagation along their length, ideal for high fire-risk areas.
-
-2. **Low Smoke Emission Cables** 💨: These cables produce minimal toxic smoke when burned, enhancing occupant safety during a fire.
-
-3. **Fire-Resistant Cables** 💥: Built to withstand high temperatures and exposure to flames, these cables reduce the risk of fire spread.
-
-   :::tip Best Practices 🔧
-   In public buildings, prioritize low smoke emission cables to reduce the risk of smoke inhalation during a fire.
-   :::
-
----
+Reaction to fire and continued electrical operation during a fire are different properties. The former describes behaviour such as flame spread or smoke production in the relevant classification. Continued operation concerns a circuit’s ability to keep a service running in fire conditions and can depend on the cable, supports and fixings together. A sales label such as “fire resistant” does not establish both properties.
 
 #### Sub-section 4.3.3.5. General Fire Protection Measures
 
-**Fire protection measures** must be integrated from the design phase:
-
-1. **Material Selection**: Use non-flammable or fire-resistant materials for electrical installations.
-
-2. **Circuit Separation** 🔌: To prevent fire spread, install electrical circuits in a way that minimizes interference and cross-ignition risks.
-
-3. **Safety Equipment** ⚙️: Use residual current devices (RCDs) to cut power in case of overload and add heat detectors in sensitive areas.
-
-4. **Emergency Plan** 🚨: Develop an evacuation plan and train employees to respond effectively in case of fire.
-
-   :::warning Safety Reminder ⚠️
-   A well-established and regularly practiced emergency plan saves lives during a fire. Conduct drills annually.
-   :::
-
----
+General precautions cover equipment selection, the environment around the equipment and cable installation. Equipment on combustible material or equipment that concentrates heat calls for particular review. In circuit protection, a residual-current device detects leakage; a device without integral overcurrent protection does not replace overload and short-circuit protection.
 
 #### Sub-section 4.3.3.6. Additional Protection Measures in High-Risk Areas
 
-Locations with a high fire risk require **additional protection measures**:
-
-1. **Automatic Extinguishing Systems** 💧: Install automatic systems such as sprinklers or water mist to quickly extinguish initial fire outbreaks.
-
-2. **Continuous Monitoring** 📡: Use monitoring systems to detect heat and smoke. These devices enable a rapid response in case of an incident.
-
-3. **Regular Inspections** 🛠️: Schedule inspections to ensure that all fire protection systems are in optimal working condition.
-
-   :::info Practical Note 🔍
-   In industrial environments, check the availability of extinguishing systems monthly to ensure reliability.
-   :::
-
----
+Where fire hazard is increased, the additional electrical precautions depend on the external influences identified. That can mean checking what equipment is suitable or how cables may pass through the area without serving it. The classification by itself does not prescribe sprinklers or permanent monitoring.
 
 #### Sub-section 4.3.3.7. Specific Protection Measures
 
-Certain locations may require specific measures based on their use and the risks present:
+Point a addresses **smoke production in fire**: Table 4.10 identifies the locations concerned and the text sets out exceptions based on the installation method. For a cable in a stairwell, for example, check whether it follows a covered evacuation route and how it is installed. A “halogen-free” label does not answer those questions.
 
-1. **High-Risk Areas** 🔥: In hazardous material storage zones, use containment systems to limit the spread of flammable substances in case of fire.
-
-2. **Specialized Training** 🎓: Employees working in high-risk environments should receive specialized training on fire risks and the use of safety equipment.
-
-3. **Specific Equipment** 🧯: Provide fire extinguishers suited to the types of fire present in the installation (e.g., CO₂ extinguishers for electrical fires, powder for flammable liquid fires).
-
-   :::tip Best Practices 👷
-   Ensure every employee knows how to use a fire extinguisher and is familiar with evacuation meeting points.
-   :::
+**Sources:** [RGIE Book 1, §4.3.3, Belgian FPS Economy (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=121) and [fire prevention at work, Belgian FPS Employment (French)](https://emploi.belgique.be/fr/themes/bien-etre-au-travail/lieux-de-travail/prevention-incendie-sur-le-lieu-de-travail). This is educational guidance, not a finding of compliance.
 
 ---
 

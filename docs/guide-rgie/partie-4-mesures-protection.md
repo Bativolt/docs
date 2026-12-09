@@ -333,7 +333,7 @@ Les **circuits TBTS** nécessitent également des précautions pour assurer une 
 
 ---
 
-# CHAPITRE 4.3. PROTECTION CONTRE LES EFFETS THERMIQUES 🔥
+## CHAPITRE 4.3. PROTECTION CONTRE LES EFFETS THERMIQUES 🔥
 
 Les **effets thermiques** dans les installations électriques peuvent poser des risques sérieux, allant des surchauffes jusqu'aux incendies, et même endommager gravement les équipements. Le **RGIE** impose des mesures de protection pour prévenir ces effets, garantissant la sécurité des installations et la durabilité des composants électriques.
 
@@ -469,126 +469,43 @@ Une **installation correcte** et une **maintenance régulière** du matériel é
 
 ---
 
-# CHAPITRE 4.3. PROTECTION CONTRE L’INCENDIE 🔥
-
-La **protection contre l'incendie** est cruciale pour toute installation électrique, car l’électricité peut facilement provoquer des incendies en cas de courts-circuits, de surcharges, ou d’installations défectueuses. Pour garantir la sécurité des personnes et des biens, le **RGIE** impose des mesures préventives et des systèmes de détection et d’extinction pour contrôler tout départ de feu.
-
----
-
 ### Section 4.3.3. Protection contre l’incendie 🔥
 
-Les mesures de protection contre l’incendie visent à prévenir les incidents en s'assurant que les installations sont conçues et entretenues dans le respect des normes. Les principaux aspects incluent la **prévention**, la **détection**, l’**extinction**, et l’**évacuation**.
+La section 4.3.3 fait partie du chapitre sur les effets thermiques. Elle porte sur les précautions à prendre dans l’installation électrique pour limiter le départ ou la propagation d’un incendie. Elle n’impose pas à elle seule des détecteurs, des sprinklers ou une fréquence d’entretien identique dans tous les bâtiments.
+
+:::info Deux vérifications distinctes
+Un contrôle RGIE ne remplace pas l’examen des obligations incendie du bâtiment. Sur un lieu de travail, par exemple, les mesures prévues par le Code du bien-être au travail reposent notamment sur une analyse du risque d’incendie. Voir aussi la [fiche sur l’éclairage de sécurité](/docs/checklist/luminaires-de-secours).
+:::
 
 #### Sous-section 4.3.3.1. Généralités
 
-1. **Prévention** : Il est essentiel de **minimiser les risques d’incendie** dès la conception. Cela inclut le choix de matériaux ignifugés, le dimensionnement correct des câbles, et le respect strict des normes de sécurité.
-
-2. **Détection** 🔍 : Une détection précoce est cruciale. Installez des détecteurs de fumée et d’incendie dans les zones stratégiques pour permettre une intervention rapide.
-
-3. **Extinction** 💧 : Prévoyez des dispositifs d'extinction, comme des extincteurs, des sprinklers, et des systèmes d'extinction automatiques dans les locaux à risque pour limiter la propagation de l’incendie.
-
-4. **Évacuation** 🚪 : Les installations doivent inclure des voies d'évacuation claires et accessibles pour permettre une évacuation en toute sécurité. 
-
-   :::info Conseil de sécurité 🔥
-   Assurez-vous que les détecteurs de fumée et d’incendie sont vérifiés tous les six mois pour garantir leur bon fonctionnement.
-   :::
-
----
+Cette sous-section précise le champ des mesures électriques contre l’incendie. Elle se lit avec les sous-sections sur les influences externes, le matériel et les câbles. Les exigences relatives à la détection, à l’extinction et à l’évacuation s’examinent aussi au regard des règles propres au bâtiment et à son usage.
 
 #### Sous-section 4.3.3.2. Définitions spécifiques
 
-Pour bien comprendre les mesures de protection contre l’incendie, il est utile de connaître certains termes :
-
-- **Source d'inflammation** : Tout élément pouvant déclencher un incendie, tel qu’une étincelle, une surface chaude, ou une flamme nue.
-- **Combustible** : Toute substance susceptible de brûler, comme le bois, les liquides inflammables, ou certains gaz.
-- **Zone d'incendie** : Espace où les conditions sont propices au départ et à la propagation du feu.
-- **Système de protection contre l’incendie** : Ensemble de dispositifs et de procédures pour prévenir, détecter, et éteindre les incendies.
-
-   :::tip Bonnes pratiques 🔍
-   Placez des sources d’inflammation à l’écart des combustibles pour réduire les risques d’incendie.
-   :::
-
----
+Deux termes aident à lire les prescriptions. Un **compartiment** vise à contenir la propagation d’un feu entre des parties d’un ouvrage pendant un temps donné. Une **voie d’évacuation** est le trajet qui permet de rejoindre un lieu sûr. Un câble qui traverse une séparation entre compartiments et un câble qui longe un trajet d’évacuation soulèvent donc des questions différentes.
 
 #### Sous-section 4.3.3.3. Classification du danger d’incendie dans un lieu
 
-La **classification du danger d’incendie** aide à évaluer les risques d’incendie et à choisir les mesures de protection adéquates. Voici les principales catégories :
-
-| Classification         | Description                                                                                      | Mesures recommandées                        |
-|------------------------|--------------------------------------------------------------------------------------------------|---------------------------------------------|
-| **Zone à risque faible**    | Espaces sans sources d'inflammation ni combustibles significatifs.                         | Mesures de base pour la sécurité incendie.  |
-| **Zone à risque modéré**    | Espaces contenant des sources d'inflammation et des combustibles, mais avec précautions.  | Systèmes de détection, extincteurs.         |
-| **Zone à risque élevé**     | Espaces avec des combustibles et des conditions propices à l’incendie.                    | Extincteurs automatiques, surveillance accrue.|
-
-   :::warning Attention ! ⚠️
-   Dans les zones à risque élevé, effectuez des contrôles réguliers et installez des systèmes de surveillance continue pour détecter les signes de chaleur ou de fumée.
-   :::
-
----
+Le RGIE ne classe pas les locaux selon une grille « faible / moyen / fort ». Il distingue un danger normal ou accru d’après des **influences externes**, notamment les matières présentes (BE), les matériaux de construction (CA) et la structure (CB). Le nom du local ne suffit pas pour déterminer sa classe.
 
 #### Sous-section 4.3.3.4. Classification des conducteurs isolés et des câbles
 
-La **classification des câbles** est essentielle pour minimiser les risques d’incendie en choisissant des matériaux adaptés aux environnements à risque.
-
-1. **Câbles non propagateurs de flammes** 🔥 : Conçus pour ne pas propager les flammes le long de leur longueur, ils sont idéaux pour les zones à haut risque d’incendie.
-
-2. **Câbles à faible émission de fumée** 💨 : En cas de combustion, ces câbles produisent peu de fumée toxique, ce qui améliore la sécurité des occupants lors d’un incendie.
-
-3. **Câbles ignifugés** 💥 : Fabriqués pour résister aux températures élevées et aux expositions aux flammes, ces câbles limitent les risques de propagation du feu.
-
-   :::tip Bonnes pratiques 🔧
-   Dans les bâtiments publics, privilégiez les câbles à faible émission de fumée pour réduire les risques d’intoxication en cas d’incendie.
-   :::
-
----
+La réaction d’un câble au feu et le maintien de la fonction électrique sont deux choses différentes. La première décrit son comportement face au feu, dont la propagation des flammes ou la production de fumée selon la classification. Le maintien de fonction concerne la continuité d’un service pendant l’incendie, avec des exigences qui peuvent viser l’ensemble câble, support et fixations. Une mention commerciale « résistant au feu » ne suffit pas pour identifier ces performances.
 
 #### Sous-section 4.3.3.5. Mesures de protection générales contre l’incendie
 
-Les **mesures de protection contre l’incendie** doivent être intégrées dès la phase de conception :
-
-1. **Choix des matériaux** : Privilégiez des matériaux ininflammables ou résistants au feu pour les installations électriques.
-
-2. **Séparation des circuits** 🔌 : Pour éviter la propagation du feu, installez les circuits électriques de façon à minimiser les interférences et les risques d’inflammation croisée.
-
-3. **Équipements de sécurité** ⚙️ : Utilisez des disjoncteurs différentiels pour couper l’alimentation en cas de surcharge, et ajoutez des détecteurs de chaleur dans les zones sensibles.
-
-4. **Plan d’urgence** 🚨 : Préparez un plan d'évacuation et formez les employés à réagir efficacement en cas de départ de feu.
-
-   :::warning Rappel sécurité ⚠️
-   Un plan d'urgence bien établi et régulièrement pratiqué sauve des vies en cas d'incendie. Organisez des exercices tous les ans.
-   :::
-
----
+Ces mesures concernent notamment le choix du matériel, son environnement et la pose des canalisations. Du matériel monté sur un support combustible ou susceptible de concentrer de la chaleur demande une vérification particulière. Côté protections, un différentiel seul détecte un courant de fuite ; il ne remplace pas la protection contre les surcharges et les courts-circuits.
 
 #### Sous-section 4.3.3.6. Mesures de protection complémentaires dans les lieux à risque accru
 
-Les lieux présentant un risque élevé d’incendie nécessitent des **mesures de protection complémentaires** :
-
-1. **Systèmes d'extinction automatiques** 💧 : Installez des systèmes automatiques tels que des sprinklers ou des brouillards d'eau pour éteindre rapidement les débuts d’incendie.
-
-2. **Surveillance continue** 📡 : Utilisez des systèmes de surveillance pour détecter la chaleur et la fumée. Ces dispositifs permettent d’intervenir rapidement en cas d’incident.
-
-3. **Contrôles réguliers** 🛠️ : Planifiez des inspections pour vérifier que tous les systèmes de protection incendie sont en état de fonctionnement optimal.
-
-   :::info Note pratique 🔍
-   En milieu industriel, vérifiez la disponibilité des systèmes d’extinction tous les mois pour assurer leur fiabilité.
-   :::
-
----
+Pour un lieu où le danger est accru, les prescriptions complémentaires dépendent des influences externes retenues. Il peut notamment falloir examiner le matériel admis dans la zone ou le passage de câbles qui traversent la zone sans l’alimenter. Ce classement n’est pas à lui seul une prescription de sprinklers ou de surveillance permanente.
 
 #### Sous-section 4.3.3.7. Mesures de protection particulières
 
-Certains lieux peuvent nécessiter des mesures spécifiques en fonction de leur utilisation et des risques présents :
+Le point a vise notamment la **production de fumée en cas d’incendie** : le tableau 4.10 identifie les lieux concernés et le texte prévoit des exceptions selon la pose. Avant de choisir un câble pour une cage d’escalier, par exemple, il faut vérifier si le trajet fait partie d’une voie d’évacuation visée et comment le câble est posé. Cela ne se déduit pas d’une simple étiquette « sans halogène ».
 
-1. **Zones à haut risque** 🔥 : Dans les zones de stockage de matériaux dangereux, adoptez des systèmes de confinement pour limiter la propagation de substances inflammables en cas d’incendie.
-
-2. **Formation spécialisée** 🎓 : Les employés travaillant dans des environnements à haut risque doivent recevoir une formation spécialisée pour leur apprendre à gérer les risques d’incendie et à utiliser les équipements de sécurité.
-
-3. **Équipements spécifiques** 🧯 : Fournissez des extincteurs adaptés aux classes de feu présentes dans les installations (ex. : extincteurs CO₂ pour les feux électriques, poudres pour feux de liquides inflammables).
-
-   :::tip Bonnes pratiques 👷
-   Assurez-vous que chaque employé sait utiliser un extincteur et connaît les points de rassemblement en cas d'évacuation.
-   :::
+**Sources :** [RGIE Livre 1, §4.3.3, SPF Économie](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=121) et [prévention de l’incendie sur les lieux de travail, SPF Emploi](https://emploi.belgique.be/fr/themes/bien-etre-au-travail/lieux-de-travail/prevention-incendie-sur-le-lieu-de-travail). Explication pédagogique, pas une validation de la conformité d’un chantier.
 
 ---
 
