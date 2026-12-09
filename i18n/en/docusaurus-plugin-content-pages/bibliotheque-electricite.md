@@ -1,10 +1,23 @@
 ---
 title: "Electrical library: lighting, standards and inspections"
-description: "Learn lighting quantities and the roles of the Belgian electrical regulations, NBN, BELAC and control bodies."
+description: "Find Belgian electrical rules and practical BATIVOLT examples on sockets, kitchens, bathrooms, earthing, solar and inspections."
 ---
 # Electrical library
 
-Learn to read specifications, find the relevant inspection question and understand who sets the rules. These explanations are a companion to, not a replacement for, the regulations.
+A socket near a washbasin, a new induction hob, or a confusing inspection report? Start from the situation and open the technical explanation or the related example. The library is a companion to the regulatory guide.
+
+## Where should I start?
+
+[Kitchens and bathrooms](#choisir-cuisine-salle-de-bains) · [Lighting](#choisir-eclairage) · [Earthing and sockets](#choisir-terre-prises) · [Solar and EV charging](#choisir-solaire-recharge) · [Inspections](#choisir-controles)
+
+<span id="choisir-cuisine-salle-de-bains" className="library-jump-target" />
+
+## Kitchens and bathrooms
+
+- [A socket near a washbasin: which zones matter?](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-volumes) Chapter 7.1 explained with reference to the bath or shower. [Read the practical case: washbasin or kitchen sink](https://www.bativolt.com/en/post/socket-near-washbasin-kitchen-sink-belgium-rgie).
+- [Does my hob or oven need a dedicated circuit?](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#circuits-dedies-appareils) The list of appliances and the threshold in subsection 5.2.1.2. [Read the practical case: induction and power limiting](https://www.bativolt.com/en/post/induction-hob-standard-socket-power-limit-dedicated-circuit-belgium).
+
+<span id="choisir-eclairage" className="library-jump-target" />
 
 ## Lighting
 
@@ -14,11 +27,30 @@ Learn to read specifications, find the relevant inspection question and understa
 - [How to measure illuminance in lux](/mesurer-eclairement-lux). Place the meter, take nine readings and calculate average lux and uniformity.
 - [Emergency lighting: checks to consider](/docs/checklist/luminaires-de-secours). A distinct topic from ordinary lighting.
 
-## Sockets and connections
+<span id="choisir-terre-prises" className="library-jump-target" />
+
+## Earthing and sockets
+
+- [My report says more than 30 Ω: how should I read it?](/docs/infractions/resistance-terre-non-conforme) Understand the thresholds and the role of the residual-current device without confusing resistance and continuity.
+- [Are earthing and equipotential bonding the same thing?](/docs/infractions/liaisons-equipotentielles-non-realisees) Distinguish the protective conductor, the earthing conductor, main bonding and supplementary bonding.
+- [A socket has no earth: what do the Belgian rules say?](/docs/infractions/absence-terre-sur-prises) The difference between a socket without an earth pin and a pin that is not connected. [Read the practical case: safety shutters](https://www.bativolt.com/en/post/child-resistant-sockets-safety-shutters).
+
+### Sockets and connections
 
 - [Belgian Type E sockets: the earth pin explained](/prise-belge-type-e). A plug that fits does not prove that the earth connection works.
 
+<span id="choisir-solaire-recharge" className="library-jump-target" />
+
+## Solar and EV charging
+
+- [Which documents should be in a solar PV file?](/dossier-photovoltaique-rescert-controle) Distinguish installer certification, the electrical inspection report and grid registration.
+- [Can I charge my EV on 3×230 V without neutral?](https://www.bativolt.com/en/post/ev-charging-3x230-v-without-neutral-belgium) The practical article distinguishes the supply, charging station and onboard charger. [Charging-point requirements: RGIE chapter 7.22](/docs/guide-rgie/partie-7-regles-installations-emplacements#chapter-722-power-supply-for-electric-road-vehicles).
+
+<span id="choisir-controles" className="library-jump-target" />
+
 ## Standards, accreditation and inspection
+
+- [Who inspects a building’s common areas?](/docs/checklist/controle-parties-communes) A checklist and useful points to review before inspection.
 
 - [NBN, BELAC and recognised control bodies: who does what?](/nbn-belac-agrement). Distinguish a standard from official recognition to carry out an inspection.
 - [Common electrical inspection questions](/questions-controle-electrique). Start from what the report says and find the detailed guide.

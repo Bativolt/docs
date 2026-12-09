@@ -1,10 +1,23 @@
 ---
 title: "Elektriciteitsbibliotheek: verlichting, normen en keuring"
-description: "Begrijp lichtmetingen en de rol van AREI, NBN, BELAC en controleorganismen in België."
+description: "Vind AREI-uitleg en BATIVOLT-voorbeelden over stopcontacten, keuken, badkamer, aarding, zonnepanelen en keuring."
 ---
 # Elektriciteitsbibliotheek
 
-Leer een technische fiche lezen, het juiste controlepunt vinden en begrijpen wie welke regels opstelt. Deze uitleg is bedoeld als aanvulling op de regelgeving.
+Een stopcontact bij een wastafel, een kookplaat aansluiten of een keuringsverslag begrijpen? Vertrek van de situatie en open de technische uitleg of het bijbehorende voorbeeld. Deze bibliotheek vult de reglementaire gids aan.
+
+## Waar begin je?
+
+[Keuken en badkamer](#choisir-cuisine-salle-de-bains) · [Verlichting](#choisir-eclairage) · [Aarding en stopcontacten](#choisir-terre-prises) · [Zonnepanelen en laden](#choisir-solaire-recharge) · [Keuring](#choisir-controles)
+
+<span id="choisir-cuisine-salle-de-bains" className="library-jump-target" />
+
+## Keuken en badkamer
+
+- [Een stopcontact bij de wastafel: welke volumes gelden?](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-volumes) Hoofdstuk 7.1 uitgelegd vanaf het bad of de douche. [Lees het praktijkvoorbeeld: wastafel of spoelbak](https://www.bativolt.com/nl/post/stopcontact-bij-wastafel-spoelbak-afstand-arei-belgie).
+- [Heeft mijn kookplaat of oven een aparte stroombaan nodig?](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#circuits-dedies-appareils) De toestellenlijst en de drempel van onderafdeling 5.2.1.2. [Lees het praktijkvoorbeeld: inductie en vermogensbegrenzing](https://www.bativolt.com/nl/post/inductiekookplaat-stopcontact-vermogensbegrenzing-aparte-kring-belgie).
+
+<span id="choisir-eclairage" className="library-jump-target" />
 
 ## Verlichting
 
@@ -14,11 +27,30 @@ Leer een technische fiche lezen, het juiste controlepunt vinden en begrijpen wie
 - [Verlichtingssterkte in lux meten](/mesurer-eclairement-lux). Plaats de luxmeter, meet op negen punten en bereken gemiddelde en gelijkmatigheid.
 - [Noodverlichting: controlepunten in de gids](/docs/checklist/luminaires-de-secours). Een ander onderwerp dan de gewone verlichting.
 
-## Stopcontacten en aansluitingen
+<span id="choisir-terre-prises" className="library-jump-target" />
+
+## Aarding en stopcontacten
+
+- [Mijn verslag vermeldt meer dan 30 Ω: hoe lees ik dat?](/docs/infractions/resistance-terre-non-conforme) Begrijp de drempels en de rol van de differentieel, zonder weerstand en continuïteit te verwarren.
+- [Aarding en equipotentiaalverbinding: is dat hetzelfde?](/docs/infractions/liaisons-equipotentielles-non-realisees) Onderscheid de beschermingsgeleider, de aardgeleider en hoofd- en bijkomende verbindingen.
+- [Geen aarding aan een stopcontact: wat zegt het AREI?](/docs/infractions/absence-terre-sur-prises) Het verschil tussen een stopcontact zonder aardingspen en een niet-aangesloten aardingspen. [Lees het praktijkvoorbeeld: afschermklepjes](https://www.bativolt.com/nl/post/stopcontact-kinderbeveiliging-afschermklepjes).
+
+### Stopcontacten en aansluitingen
 
 - [Belgisch type E-stopcontact: de rol van de aardingspen](/prise-belge-type-e). Dat een stekker past bewijst geen werkende aarding.
 
+<span id="choisir-solaire-recharge" className="library-jump-target" />
+
+## Zonnepanelen en laden
+
+- [Welke documenten horen in een PV-dossier?](/dossier-photovoltaique-rescert-controle) Onderscheid het installateurscertificaat, het keuringsverslag en de netaanmelding.
+- [Kan ik mijn wagen laden op 3×230 V zonder nulleider?](https://www.bativolt.com/nl/post/elektrische-auto-laden-3x230-v-zonder-nulleider-belgie) Het praktijkartikel maakt onderscheid tussen het net, de laadpaal en de ingebouwde lader. [Regels voor laadpunten: AREI-hoofdstuk 7.22](/docs/guide-rgie/partie-7-regles-installations-emplacements#hoofdstuk-722-voeding-van-elektrische-voertuigen).
+
+<span id="choisir-controles" className="library-jump-target" />
+
 ## Normen, accreditatie en keuring
+
+- [Wie keurt de gemeenschappelijke delen van een gebouw?](/docs/checklist/controle-parties-communes) Checklist en aandachtspunten vóór de keuring.
 
 - [NBN, BELAC en erkende controleorganismen: wie doet wat?](/nbn-belac-agrement). Het verschil tussen een norm en een erkenning om te keuren.
 - [Veelgestelde vragen over elektrische keuring](/questions-controle-electrique). Van de vaststelling in het verslag naar de juiste uitleg.

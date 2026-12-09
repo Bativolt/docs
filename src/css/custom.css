@@ -299,7 +299,8 @@ main article pre {
 }
 
 /* Keep the start of a linked RGIE explanation below the fixed navbar. */
-.markdown span[id^="bonding-"] {
+.markdown span[id^="bonding-"],
+main .library-jump-target {
   display: block;
   height: 0;
   scroll-margin-top: calc(var(--ifm-navbar-height, 60px) + 1rem);
