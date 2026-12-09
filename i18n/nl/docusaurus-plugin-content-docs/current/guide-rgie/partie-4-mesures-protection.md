@@ -140,6 +140,16 @@ De **aardingsinstallatie** is essentieel om de risico's van indirect contact te 
 2. **Afvoer van foutstromen**: De foutstroom wordt naar de aarde geleid, waardoor de risico's worden beperkt.
 3. **Naleving van RGIE-normen**: Voldoet aan de vereiste veiligheidsnormen.
 
+##### Spreidingsweerstand: 30 Ω is niet de algemene bovengrens {#dispersion-terre-limites-rgie}
+
+Volgens § 4.2.3.2 moet de spreidingsweerstand **zo laag mogelijk** zijn. Voor een huishoudelijke installatie of de gemeenschappelijke delen van een residentieel geheel moet ze **strikt lager dan 100 Ω** zijn. Ook **precies 100 Ω** voldoet dus niet aan dit criterium.
+
+- **30 Ω of lager**: een praktisch streefdoel voor een woning. De maatregelen die voortvloeien uit een overschrijding gelden dan niet. Het cijfer is geen conformiteitsverklaring.
+- **Meer dan 30 Ω en minder dan 100 Ω**: kijk naar [de toepasselijke differentieelbeveiliging](/docs/guide-rgie/partie-4-mesures-protection#bativolt-rcd-protection) en de geschiedenis van de installatie voor u een besluit trekt.
+- **Gemeenschappelijke aardverbinding volgens § 5.4.2.1 c**: hier is het maximum **30 Ω**, niet 100 Ω. Een aardverbinding die meerdere installaties delen, is iets anders dan de installatie die de gemeenschappelijke trap of kelders voedt. Lees [wanneer de aardverbinding gemeenschappelijk is](/docs/infractions/resistance-terre-non-conforme#prise-de-terre-commune).
+
+**Officiële tekst:** [AREI Boek 1, § 4.2.3.2 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=96).
+
 ---
 
 #### Ondersectie 4.2.3.3. Passieve bescherming bij laagspanning zonder automatische uitschakeling
@@ -233,23 +243,19 @@ De omgevingsomstandigheden kunnen van invloed zijn op de beschermingssystemen, e
 
 <span id="bativolt-rcd-protection" className="library-jump-target" />
 
-Huishoudelijke installaties vereisen extra bescherming om de veiligheid van de bewoners te waarborgen. Het **AREI** beveelt een aanpak aan met verschillende preventieve maatregelen:
+**30 Ω is een spreidingsweerstand. 30 mA is de differentiële aanspreekstroom van een beveiliging.** De waarden zijn niet uitwisselbaar: een differentieel vervangt geen aarding.
 
-- **Beschermingsapparaten**: De installatie van **differentieelschakelaars (DDR)** is essentieel. Deze apparaten detecteren lekstromen en schakelen automatisch de stroom uit bij een fout, waardoor het risico op ongelukken wordt geminimaliseerd.
+In de referentieconfiguratie van **§ 4.2.4.3 b** staat aan het begin minstens één differentieel van **maximaal 300 mA**. Stopcontacten die niet bestemd zijn voor vaste of vast opgestelde toestellen, verlichting, kringen van ruimten met bad of douche en wasmachine, droogkast en vaatwasser worden stroomafwaarts beveiligd door één of meer differentieelschakelaars met grote of zeer grote gevoeligheid (**maximaal 30 mA** voor huishoudelijke wisselstroom). Per betrokken differentieel zijn hoogstens **acht eindstroombanen** toegestaan.
 
-   :::tip Praktische tip 💡
-   Kies 30 mA DDR’s voor optimale bescherming in huishoudelijke omgevingen, vooral in vochtige zones (keuken, badkamer).
-   :::
+Boven **30 Ω** moet die groep over **minstens twee** van deze differentieelschakelaars verdeeld zijn. De grens van **zestien enkelvoudige, meervoudige of gelijkgestelde contactdozen per betrokken differentieel** geldt naast de grens van acht kringen: deze aantallen meten iets anders. Voor bepaalde andere kringen gelden de aparte voorwaarden rond **maximaal 100 mA** per kring of groep. Lees [wat boven 30 Ω wordt nagegaan](/docs/infractions/resistance-terre-non-conforme#plus-de-30-ohms).
 
-- **Aarding van apparaten**: Alle elektrische apparaten moeten geaard zijn om ervoor te zorgen dat foutstromen naar de grond worden geleid, waardoor voorkomen wordt dat ze door het menselijk lichaam gaan.
+:::tip[Voorbeeld: 46 Ω op het keuringsverslag]
+Bij een woning met een eigen aardverbinding volstaat **46 Ω** niet om de installatie af te keuren, en ook niet om ze goed te keuren. De vakman kijkt naar de beveiligingen en de toepasselijke regeling. Op een gemeenschappelijke aardverbinding waarvoor 30 Ω het maximum is, overschrijdt dezelfde meting wel het maximum. Dit voorbeeld helpt bij het lezen van een verslag, niet bij werken in het bord.
+:::
 
-- **Bewustmaking en educatie**: Het informeren van de bewoners over goede praktijken, zoals het niet overbelasten van stopcontacten, vermijden van beschadigde apparaten en geen elektrische apparaten aanraken met natte handen, is cruciaal om ongelukken te voorkomen.
+**Controleer de situatie.** Voor bepaalde bestaande installaties, wijzigingen of uitbreidingen gelden bijzondere regels, onder meer in § 6.5.8.1. Volgens § 4.2.4.4 e geldt de bescherming tegen onrechtstreekse aanraking van § 4.2.4.3 ook voor gemeenschappelijke delen van een residentieel geheel, met een uitzondering op de differentieelbeveiliging aan het begin voor bepaalde veiligheids- of kritische kringen. De gewone periodieke controle voor een huishoudelijke installatie gebeurt om de **25 jaar vanaf de gelijkvormigheidscontrole**, niet om de vijf jaar. Verwar dat niet met [termijnen na werken of andere controles](/docs/guide-rgie/partie-6-controles-installations#sectie-652-frequentie-van-controlebezoeken).
 
-- **Regelmatige controles** 🔍: Elektrische installaties moeten regelmatig door gekwalificeerde professionals worden geïnspecteerd om hun naleving van de normen te garanderen en storingen te voorkomen.
-
-   :::info Aanbeveling 📆
-   Het wordt aanbevolen om de installaties elke 5 jaar te laten inspecteren om te garanderen dat ze conform en veilig blijven.
-   :::
+**Officiële tekst:** [AREI Boek 1, § 4.2.4.3 b (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=113).
 
 ---
 

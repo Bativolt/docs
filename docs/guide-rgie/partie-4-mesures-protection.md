@@ -140,6 +140,16 @@ L’installation de la **mise à la terre** est essentielle pour limiter les ris
 2. **Évacuation des courants** : Le courant de défaut est dirigé vers la terre, limitant ainsi les risques.
 3. **Respect des normes RGIE** : Conformité avec les exigences de sécurité.
 
+##### Résistance de dispersion : 30 Ω n’est pas le plafond général {#dispersion-terre-limites-rgie}
+
+Le § 4.2.3.2 demande une résistance de dispersion **aussi faible que possible**. Pour une installation domestique ou les parties communes d’un ensemble résidentiel, elle doit rester **strictement inférieure à 100 Ω**. Une valeur de **100 Ω exactement** ne satisfait pas ce critère.
+
+- **30 Ω ou moins** : objectif pratique pour un logement et seuil en dessous duquel les mesures liées au dépassement ne s’appliquent pas. Ce chiffre ne vaut pas avis de conformité.
+- **Plus de 30 Ω et moins de 100 Ω** : le seuil de dispersion ne suffit pas à conclure. Il faut apprécier [les protections différentielles applicables](/docs/guide-rgie/partie-4-mesures-protection#bativolt-rcd-protection) et l’historique de l’installation.
+- **Prise de terre commune visée au § 5.4.2.1 c** : le maximum est **30 Ω**, et non 100 Ω. Une prise commune à plusieurs installations n’est pas la même chose que l’installation électrique qui dessert l’escalier ou les caves. Voir [le cas de la terre commune](/docs/infractions/resistance-terre-non-conforme#prise-de-terre-commune).
+
+**Texte de référence :** [Livre 1, § 4.2.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=96).
+
 ---
 
 #### Sous-section 4.2.3.3. Protection passive en basse tension sans coupure automatique de l’alimentation
@@ -233,23 +243,19 @@ Les conditions environnementales peuvent affecter les systèmes de protection, e
 
 <span id="bativolt-rcd-protection" className="library-jump-target" />
 
-Les installations domestiques nécessitent une protection accrue pour assurer la sécurité des habitants. Le **RGIE** recommande une approche combinant plusieurs mesures préventives :
+**30 Ω mesure la résistance de dispersion de la prise de terre. 30 mA désigne le courant différentiel de fonctionnement d’un dispositif.** Le nombre commun ne signifie pas que ces grandeurs se compensent ni que le différentiel dispense de la terre.
 
-- **Dispositifs de protection** : L’installation de **disjoncteurs différentiels (DDR)** est essentielle. Ces dispositifs surveillent les fuites de courant et coupent automatiquement l’alimentation en cas de défaut, minimisant ainsi les risques d’accidents.
+Dans la configuration de référence du **§ 4.2.4.3 b**, il y a au moins un différentiel de **maximum 300 mA à l’origine**. Les prises non destinées à alimenter des appareils fixes ou à poste fixe, l’éclairage, les circuits des lieux contenant une baignoire ou une douche, et le lave-linge, le sèche-linge et le lave-vaisselle entrent dans le groupe à protéger en aval par un ou plusieurs différentiels de haute ou très haute sensibilité (**30 mA au maximum** dans le cadre domestique en courant alternatif). Le plafond est de **huit circuits terminaux par différentiel concerné**.
 
-   :::tip Astuce pratique 💡
-   Choisissez des DDR de 30 mA pour une protection optimale dans les environnements domestiques, en particulier dans les zones humides (cuisine, salle de bain).
-   :::
+Au-dessus de **30 Ω**, ce groupe doit être couvert par **au moins deux** de ces différentiels. La limite de **seize socles simples, multiples ou assimilés par différentiel concerné** s’ajoute à celle des huit circuits ; ce sont deux comptages différents. Pour certains autres circuits visés par le texte, la règle de **maximum 100 mA** par circuit ou groupe est distincte. Voir [le détail des protections au-dessus de 30 Ω](/docs/infractions/resistance-terre-non-conforme#plus-de-30-ohms).
 
-- **Mise à la terre des appareils** : Tous les appareils électriques doivent être connectés à la terre pour garantir que les courants de défaut soient dirigés vers le sol, empêchant ainsi leur passage à travers le corps humain.
+:::tip[Exemple : une mesure de 46 Ω sur un rapport]
+Dans une maison avec sa propre prise de terre, **46 Ω** ne suffit pas à prononcer un refus, et ne suffit pas non plus à déclarer l’installation conforme. Le professionnel vérifie les protections et le régime applicable. Si ce même résultat concerne une prise de terre commune soumise au maximum de 30 Ω, ce maximum est dépassé. Cet exemple aide à lire un rapport, pas à intervenir au tableau.
+:::
 
-- **Sensibilisation et éducation** : Informer les occupants sur les bonnes pratiques, telles que ne pas surcharger les prises, éviter les appareils endommagés, et ne jamais manipuler les équipements électriques avec les mains mouillées, est crucial pour prévenir les accidents.
+**Vérifier le périmètre.** Certaines installations existantes, modifications ou extensions sont soumises à des dispositions particulières, notamment au § 6.5.8.1. Le § 4.2.4.4 e applique aussi la protection contre les contacts indirects du § 4.2.4.3 aux parties communes d’un ensemble résidentiel, avec une dérogation à la protection différentielle à l’origine pour certains circuits de sécurité ou critiques. Le contrôle périodique ordinaire d’une installation domestique est de **25 ans à partir du contrôle de conformité**, pas cinq ans. Il ne faut pas le confondre avec [les échéances après des travaux ou une autre visite](/docs/guide-rgie/partie-6-controles-installations#section-652-périodicité-des-visites-de-contrôle).
 
-- **Contrôles réguliers** 🔍 : Les installations électriques doivent être inspectées régulièrement par des professionnels qualifiés pour garantir leur conformité aux normes et prévenir tout dysfonctionnement.
-
-   :::info Recommandation 📆
-   Il est recommandé de faire inspecter les installations tous les 5 ans pour s’assurer qu’elles restent conformes et sécurisées.
-   :::
+**Texte de référence :** [Livre 1, § 4.2.4.3 b et configurations non limitatives](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=113).
 
 ---
 
