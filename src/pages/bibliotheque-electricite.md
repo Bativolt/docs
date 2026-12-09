@@ -8,6 +8,8 @@ Une prise près d’un lavabo, une taque à raccorder ou un rapport de contrôle
 
 ## Par où commencer ?
 
+Vous ne connaissez pas le terme technique ? [Choisissez un parcours selon votre situation](/parcours-electricite) : débuter, lire un rapport, vendre ou louer, préparer des travaux, produire ou recharger, trouver une règle.
+
 [Cuisine et salle de bains](#choisir-cuisine-salle-de-bains) · [Éclairage](#choisir-eclairage) · [Terre et prises](#choisir-terre-prises) · [Solaire et recharge](#choisir-solaire-recharge) · [Contrôles](#choisir-controles)
 
 <span id="choisir-cuisine-salle-de-bains" className="library-jump-target" />

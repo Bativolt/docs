@@ -8,6 +8,8 @@ A socket near a washbasin, a new induction hob, or a confusing inspection report
 
 ## Where should I start?
 
+Not sure what the technical term is? [Choose a route by situation](/parcours-electricite): basics, inspection reports, property, electrical work, PV and charging, or finding the rule.
+
 [Kitchens and bathrooms](#choisir-cuisine-salle-de-bains) · [Lighting](#choisir-eclairage) · [Earthing and sockets](#choisir-terre-prises) · [Solar and EV charging](#choisir-solaire-recharge) · [Inspections](#choisir-controles)
 
 <span id="choisir-cuisine-salle-de-bains" className="library-jump-target" />
