@@ -24,6 +24,21 @@ Dans une partie exécutée **avant le 1er octobre 1981**, le §8.2.1, point 6.b,
 Un différentiel peut couper l’alimentation lorsqu’il détecte un déséquilibre. Il ne crée pas de liaison à la terre. Ne démontez pas de prise et ne vous fiez pas uniquement à sa forme ou à un testeur grand public. Faites vérifier le raccordement avant d’utiliser un appareil qui exige une terre.
 :::
 
+## Frigo dans le couloir : peut-on le brancher sur une prise sans terre ? {#frigo-couloir-sans-terre}
+
+**Non si ce frigo est de classe I.** Même hors de la cuisine, un réfrigérateur posé au sol et déplacé à l’occasion pour le nettoyage relève de la catégorie [« appareil mobile à poste fixe » (§2.8.2)](/docs/guide-rgie/partie-2-termes-definitions#section-282-possibilités-de-déplacement). Vérifiez la classe et les exigences de branchement du modèle dans sa notice ; le fait que sa fiche entre dans la prise ne suffit pas.
+
+- **La prise :** le §8.2.1, point 6.b, peut permettre de conserver une ancienne prise sans contact de terre, sous les conditions ci-dessus.
+- **L’usage :** le point 12 exclut de la dérogation les canalisations sans conducteur de protection destinées à alimenter un appareil fixe ou mobile à poste fixe de classe I. Un différentiel, même de 30 mA, ne change pas cette obligation.
+
+**Le contrôleur peut-il relever une infraction ?** Oui, s’il constate qu’un réfrigérateur de classe I est alimenté sans la protection requise. Lors d’une visite domestique, le §6.5.7.2 b.4 f prévoit la vérification de la continuité des conducteurs de protection concernés ; une ancienne prise tolérée ne vaut pas autorisation pour cet usage. Si la prise est dans les communs, identifiez d’abord de quel tableau elle dépend : ne transposez pas automatiquement les dispositions du logement.
+
+Faites vérifier la prise et le modèle par un électricien avant d’y brancher le frigo. Une reprise complète n’est pas forcément nécessaire : le point 12 permet, dans le régime visé, un conducteur de protection distinct lorsqu’il ne peut pas être placé dans les conduits existants. Un professionnel peut déterminer si cette solution est applicable.
+
+[Ce que le bouton T d’un différentiel ne vérifie pas](/docs/infractions/disjoncteur-differentiel-non-fonctionnel#bativolt-rcd-button) · [Visite de contrôle et continuité du conducteur de protection](/docs/guide-rgie/partie-6-controles-installations#bativolt-rcd-inspection).
+
+**Sources officielles :** Livre 1, [§2.8.2 (classification du réfrigérateur)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=51), [§8.2.1, point 6.b (prise)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=287), [point 12 (conducteur de protection)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=288) et [§6.5.7.2 b.4 f (visite domestique)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=218).
+
 ## Relire le rapport
 
 Repérez la pièce, le circuit et la phrase exacte du constat. Une **absence de continuité** n’est pas une **résistance de prise de terre trop élevée**. Demandez un diagnostic avant de commander un remplacement de prises.
