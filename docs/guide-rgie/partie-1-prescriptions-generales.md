@@ -79,15 +79,20 @@ Les installations électriques doivent suivre des **principes fondamentaux** pou
 
 Les installations doivent être conçues en tenant compte de la **tension nominale**, un paramètre clé qui définit les spécifications techniques et de sécurité de l’équipement.
 
+<span id="raccordements-belges" className="library-jump-target" />
+
 | Raccordement | Tension et neutre |
 | --- | --- |
-| **Monophasé 230 V** | 230 V entre les deux conducteurs d’alimentation. Selon le réseau, il peut s’agir de deux phases ou d’une phase et du neutre. |
+| **Monophasé 230 V phase–neutre** | 230 V entre une phase et le neutre, qui est distribué. |
+| **Monophasé 230 V phase–phase** | 230 V entre deux phases, sans neutre distribué à l’abonné ; il s’agit bien d’un raccordement monophasé. |
 | **Triphasé 3 × 230 V** | 230 V entre phases, sans neutre distribué. |
 | **Triphasé 3 × 400 V + N** | 400 V entre phases et 230 V entre une phase et le neutre. |
 
 ### Différences, avantages et inconvénients des différentes tensions :
 
 La tension ne suffit pas à déterminer la puissance disponible. Avant de choisir une borne, une pompe à chaleur ou un autre appareil puissant, vérifiez le type de raccordement, le calibre disponible et les raccordements admis par le fabricant. Le gestionnaire de réseau peut confirmer les possibilités à l’adresse concernée.
+
+Pour comparer les avantages, les limites et la puissance à calibre égal, consultez le [dossier des raccordements belges : mono, 3 × 230 V et 3 × 400 V + N](/types-raccordement-electrique-belgique).
 
 **Source sur les raccordements :** [ORES, reconnaître les informations techniques de votre raccordement](https://www.ores.be/particulier/reconnaitre-informations-techniques/).
 

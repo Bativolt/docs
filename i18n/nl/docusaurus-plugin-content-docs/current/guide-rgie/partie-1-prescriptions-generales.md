@@ -79,15 +79,20 @@ Elektrische installaties moeten voldoen aan **fundamentele principes** om veilig
 
 De installaties moeten worden ontworpen met inachtneming van de **nominale spanning**, een belangrijke parameter die de technische en veiligheidsvereisten van de apparatuur bepaalt.
 
+<span id="raccordements-belges" className="library-jump-target" />
+
 | Aansluiting | Spanning en nulgeleider |
 | --- | --- |
-| **Eenfasig 230 V** | 230 V tussen de twee voedingsgeleiders. Afhankelijk van het net zijn dat twee fasen of een fase en de nulgeleider. |
+| **Eenfasig 230 V fase–nul** | 230 V tussen een fase en de geleverde nulgeleider. |
+| **Eenfasig 230 V fase–fase** | 230 V tussen twee fasen, zonder geleverde nulgeleider; dit is een eenfasige aansluiting. |
 | **Driefasig 3 × 230 V** | 230 V tussen de fasen, zonder verdeelde nulgeleider. |
 | **Driefasig 3 × 400 V + N** | 400 V tussen de fasen en 230 V tussen een fase en de nulgeleider. |
 
 ### Verschillen, voordelen en nadelen van de verschillende spanningen:
 
 De spanning alleen bepaalt het beschikbare vermogen niet. Controleer vóór de keuze van een laadpunt, warmtepomp of ander toestel met een groot vermogen het aansluitingstype, de beschikbare stroomsterkte en de aansluitmogelijkheden volgens de fabrikant. De netbeheerder kan de mogelijkheden op het betrokken adres bevestigen.
+
+Vergelijk toepassingen, beperkingen en vermogen bij dezelfde aansluitstroom in het [dossier over Belgische aansluitingen: eenfasig, 3 × 230 V en 3 × 400 V + N](/types-raccordement-electrique-belgique).
 
 **Bron over aansluitingen:** [ORES, technische informatie herkennen](https://www.ores.be/particulieren/technische-informatie-herkennen).
 

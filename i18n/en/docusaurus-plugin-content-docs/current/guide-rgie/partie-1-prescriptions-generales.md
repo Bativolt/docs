@@ -79,15 +79,20 @@ Electrical installations must adhere to **fundamental principles** to ensure saf
 
 Electrical installations must be designed based on the **nominal voltage**, a critical parameter that determines the technical and safety specifications of the equipment.
 
+<span id="raccordements-belges" className="library-jump-target" />
+
 | Connection | Voltage and neutral |
 | --- | --- |
-| **Single-phase 230 V** | 230 V between the two supply conductors. Depending on the network, these can be two phases or one phase and neutral. |
+| **230 V single-phase, phase–neutral** | 230 V across a phase and the supplied neutral. |
+| **230 V single-phase, phase–phase** | 230 V across two phases, with no supplied neutral; this is a single-phase connection. |
 | **Three-phase 3 × 230 V** | 230 V between phases, with no distributed neutral. |
 | **Three-phase 3 × 400 V + N** | 400 V between phases and 230 V between one phase and neutral. |
 
 #### Comparison of Voltage Types
 
 Voltage alone does not determine the available capacity. Before choosing an EV charger, heat pump or other high-load appliance, check the connection type, available current and the manufacturer's supported supply configurations. The distribution network operator can confirm what is available at the site.
+
+For typical uses, limitations and capacity at the same current rating, see the [Belgian supplies guide: single-phase, 3 × 230 V and 3 × 400 V + N](/types-raccordement-electrique-belgique).
 
 **Connection reference (French):** [ORES, how to identify your connection specifications](https://www.ores.be/particulier/reconnaitre-informations-techniques/).
 
