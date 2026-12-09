@@ -712,203 +712,77 @@ Het laadstation en de bijbehorende parkeerplaatsen mogen zich niet bevinden in e
 
 ---
 
+<span id="hoofdstuk-7100-fonteinen-en-andere-waterbassins-1" aria-hidden="true"></span>
+
 ## HOOFDSTUK 7.100. FONTEINEN EN ANDERE WATERBASSINS
+
+**Kort samengevat:** hoofdstuk 7.100 gaat over fonteinen en waterbassins die op een veilige en passende manier ontoegankelijk zijn gemaakt. Het onderscheidt volumes 0 en 1. Voor een toegankelijk bassin verwijst Boek 1 naar de voorschriften voor zwembaden (§ 7.2).
+
+<span id="afdeling-71001-toepassingsgebied-1" aria-hidden="true"></span>
 
 ### Afdeling 7.100.1. Toepassingsgebied
 
-Deze afdeling behandelt de **elektrische installaties voor fonteinen en andere waterbassins**, inclusief openbare, privé en decoratieve waterpartijen. Het doel is om veiligheidsnormen vast te stellen die de risico’s op elektrocutie en brand minimaliseren. Dit geldt zowel voor onderwaterverlichting als voor pompen en andere apparatuur die in of nabij het water zijn geïnstalleerd.
+De werkelijke toegang is belangrijker dan de naam van de installatie. Hoofdstuk 7.100 vult de algemene regels van Boek 1 aan voor bassins die ontoegankelijk zijn gemaakt en de zones eromheen. Kan iemand in het water of tussen de fonteinsproeiers lopen? Dan geldt het [hoofdstuk over zwembaden](#hoofdstuk-72-zwembaden), ook als de fontein niet bedoeld is om in te zwemmen.
 
----
+<span id="afdeling-71002-bepaling-van-algemene-kenmerken--indeling-van-volumes-1" aria-hidden="true"></span>
 
 ### Afdeling 7.100.2. Bepaling van algemene kenmerken − Indeling van volumes
 
-De **volumes** in waterinstallaties zoals fonteinen worden ingedeeld in zones, elk met specifieke eisen voor elektrische bescherming:
+| Volume | Betekenis |
+| --- | --- |
+| 0 | De binnenkant van het bassin, de openingen en het inwendige van watervallen of fonteinen. |
+| 1 | De omliggende zone volgens § 7.100.2. Platforms waarop personen kunnen staan en bepaalde vaste wanden beïnvloeden de afbakening. |
+| 2 | Bestaat niet onder § 7.100.2. |
 
-1. **Volume 0** : Bevat het binnenste van het bassin of de fontein, waar alle elektrische apparatuur speciaal ontworpen moet zijn voor onderdompeling.
-2. **Volume 1** : Het gebied net boven het wateroppervlak. De apparatuur moet voldoen aan hoge beschermingsnormen tegen water.
-3. **Volume 2** : Het gebied rond het bassin, vaak toegankelijk voor het publiek, waar extra beschermingsmaatregelen vereist zijn om elektrische schokken te voorkomen.
+**Voorbeeld:** een sierbassin achter een afsluiting die toegang werkelijk voorkomt en een betreedbare fontein op een plein vallen niet onder dezelfde regels. Kijk naar het plan en naar de plaatsen waar personen het water kunnen bereiken.
 
-:::info Informatie ℹ️
-Deze indeling helpt bij het kiezen van geschikte apparatuur en zorgt voor de veiligheid van gebruikers en onderhoudspersoneel.
-:::
-
----
+<span id="afdeling-71003-bescherming-tegen-elektrische-schokken-1" aria-hidden="true"></span>
 
 ### Afdeling 7.100.3. Bescherming tegen elektrische schokken
 
+<span id="onderafdeling-710031-bescherming-tegen-indirect-contact-met-behulp-van-zeer-lage-veiligheidsspanning-zlvs-1" aria-hidden="true"></span>
+
 #### Onderafdeling 7.100.3.1. Bescherming tegen indirect contact met behulp van zeer lage veiligheidsspanning (ZLVS)
 
-Het gebruik van **zeer lage veiligheidsspanning (ZLVS)** is essentieel voor indirect contact in waterinstallaties, omdat het de risico's op elektrocutie aanzienlijk vermindert:
+Zeer lage veiligheidsspanning (ZLVS) is één beschermingsmaatregel, geen garantie op zich. Wordt ZLVS gebruikt tegen indirect contact, dan hangen de grenswaarden van § 7.100.3.1 af van de stroomsoort. Pas de grenswaarden voor ontoegankelijke bassins niet automatisch toe op toegankelijke bassins, of omgekeerd.
 
-- **Aanbevolen gebruik** : ZLVS-circuits worden speciaal aanbevolen voor apparatuur die direct in contact staat met water (bijv. onderwaterverlichting) en voor apparaten dichtbij het wateroppervlak.
-- **Spanningseisen** : De gebruikte spanning moet lager zijn dan 12 V in het water, om zo de gevaren van elektrische lekken te beperken.
-
-:::warning Waarschuwing ⚠️
-Zorg ervoor dat alle apparatuur voldoet aan de ZLVS-eisen voor maximale veiligheid in wateromgevingen.
-:::
-
----
+<span id="onderafdeling-710032-bescherming-tegen-direct-contact--beschermingsgraad-van-elektrische-apparatuur-1" aria-hidden="true"></span>
 
 #### Onderafdeling 7.100.3.2. Bescherming tegen direct contact − Beschermingsgraad van elektrische apparatuur
 
-Direct contact met elektrische apparatuur kan gevaarlijk zijn, vooral in wateromgevingen. De volgende maatregelen helpen om dit risico te beperken:
+Isolatie, hindernissen of omhulsels beschermen tegen direct contact. Boek 1 noemt IPX7/IPX8 voor volume 0 en IPX5 voor volume 1. De IP-code zegt onder meer iets over waterbescherming, maar bewijst op zich niet dat het toestel of de installatie geschikt is.
 
-- **Beschermingsgraad (IP)** : Apparatuur moet minimaal IP68 zijn, wat volledige **waterdichtheid** garandeert.
-- **Geïsoleerde verbindingen** : Kabels en aansluitingen moeten volledig geïsoleerd zijn om accidenteel contact met onder spanning staande delen te voorkomen.
-
-:::tip Tip 💡
-Controleer regelmatig of alle apparatuur in wateromgevingen voldoet aan de IP-normen voor optimale veiligheid.
-:::
-
----
+<span id="onderafdeling-710033-veiligheidsisolatie-van-circuits-1" aria-hidden="true"></span>
 
 #### Onderafdeling 7.100.3.3. Veiligheidsisolatie van circuits
 
-**Veiligheidsisolatie** van elektrische circuits is van cruciaal belang om de risico’s van storingen tussen verschillende apparatuur in fonteinen en bassins te verminderen:
+Wanneer veiligheidsscheiding wordt gebruikt, beperkt § 7.100.3.3 het aantal toestellen tot één per scheidingstransformator. Deze elektrische beschermingsmaatregel is iets anders dan twee toestellen fysiek uit elkaar plaatsen.
 
-- **Fysieke scheiding van circuits** : Circuits die onderwaterapparatuur voeden, moeten geïsoleerd zijn van circuits die droge zones voeden om kettingstoringen te voorkomen.
-- **Beveiligingsapparatuur** : Elk circuit moet zijn uitgerust met zekeringen en aardlekschakelaars van geschikte capaciteit.
-
-:::example Praktische voorbeelden 📌
-- Zorg ervoor dat onderwatercircuits gescheiden zijn van circuits die droge apparatuur voeden.
-- Test regelmatig de aardlekschakelaars om hun effectiviteit te waarborgen.
-:::
+<span id="onderafdeling-710034-extra-potentiaalvereffening-1" aria-hidden="true"></span>
 
 #### Onderafdeling 7.100.3.4. Extra potentiaalvereffening
 
-Fonteinen en waterbassins vereisen een **extra potentiaalvereffening** voor optimale veiligheid:
+§ 7.100.3.4 behandelt vreemde geleidende delen en de massa’s van materieel in volumes 0 en 1 die gelijktijdig aanraakbaar zijn. Het voorschrift voorziet een uitzondering voor de massa’s van materieel op ZLVS.
 
-- **Aansluiting van metalen delen** : Alle metalen delen in het bassin of de fontein (bijv. ladders, pompen) moeten onderling worden verbonden om elektrische potentiaalverschillen te voorkomen en elektrische schokken te vermijden.
-- **Aardingsmateriaal** : Gebruik beschermende geleiders die voldoen aan de norm om deze metalen delen aan de aarde te verbinden.
-
-| Beschermingsmaatregel                  | Beschrijving                                                                |
-|----------------------------------------|-----------------------------------------------------------------------------|
-| Gebruik van ZLVS                       | Vermindert risico's op elektrocutie voor circuits die in contact staan met water. |
-| Beschermingsgraad IP68                | Volledige waterdichtheid voor ondergedompelde apparatuur.                   |
-| Extra potentiaalvereffening           | Egaliseert potentiaal om schokken te voorkomen.                             |
-
-:::warning Waarschuwing ⚠️
-Controleer en onderhoud regelmatig de potentiaalvereffening om de werking ervan te waarborgen.
-:::
-
----
+<span id="afdeling-71004-keuze-en-installatie-van-elektrische-apparatuur" aria-hidden="true"></span>
 
 ### Afdeling 7.100.4. Keuze en Installatie van Elektrisch Materiaal
 
-#### Onderafdeling 7.100.4.1. Elektrische leidingen
-
-De **elektrische leidingen** in fonteinen moeten bestand zijn tegen vocht en temperatuurschommelingen:
-
-- **Mechanische bescherming** : Kabels moeten worden beschermd tegen slijtage, stoten en chemische stoffen in het water. Gebruik bij voorkeur harde PVC-buizen of roestvrijstalen leidingen om fysieke schade en corrosie te minimaliseren.
-- **Isolerende materialen** : Gebruik kabels met isolatiemateriaal dat bestand is tegen vochtige omgevingen en UV-straling voor buiteninstallaties. Rubber- of siliconenkabels zijn aan te bevelen vanwege hun duurzaamheid.
-
-:::tip
-💡 **Praktisch advies**: Kies voor leidingen van PVC of roestvrij staal voor een langere levensduur in wateromstandigheden. Deze materialen bieden uitstekende bescherming tegen corrosie en weersinvloeden. 📌
-:::
-
----
-
-## HOOFDSTUK 7.100. FONTEINEN EN ANDERE WATERBASSINS
-
-### Afdeling 7.100.1. Toepassingsgebied
-
-Deze afdeling heeft betrekking op de **elektrische installaties voor fonteinen en andere waterbassins**, inclusief openbare, privé en decoratieve waterpartijen. Het doel is om veiligheidsnormen vast te stellen die de risico's op elektrocutie en brand minimaliseren. Dit omvat zowel onderwaterverlichting als pompen en andere apparatuur die in of nabij het water zijn geïnstalleerd.
-
----
-
-### Afdeling 7.100.2. Bepaling van algemene kenmerken − Indeling van volumes
-
-De **volumes** in waterinstallaties, zoals fonteinen, worden ingedeeld in zones met specifieke eisen voor elektrische bescherming:
-
-1. **Volume 0**: Binnenin het bassin of de fontein, waar alle elektrische apparatuur speciaal ontworpen moet zijn voor onderdompeling.
-2. **Volume 1**: Zone direct boven het wateroppervlak. Apparatuur moet voldoen aan strenge eisen voor waterbestendigheid.
-3. **Volume 2**: Zone rondom het bassin, toegankelijk voor het publiek, waar extra bescherming vereist is om elektrische schokken te voorkomen.
-
-:::info Informatie ℹ️
-Deze indeling helpt bij het kiezen van de juiste apparatuur en waarborgt de veiligheid van gebruikers en onderhoudspersoneel.
-:::
-
----
-
-### Afdeling 7.100.3. Bescherming tegen elektrische schokken
-
-#### Onderafdeling 7.100.3.1. Bescherming tegen indirect contact met behulp van zeer lage veiligheidsspanning (ZLVS)
-
-Het gebruik van **zeer lage veiligheidsspanning (ZLVS)** is essentieel om het risico op elektrocutie in wateromgevingen te verminderen:
-
-- **Aanbevolen gebruik**: ZLVS-circuits zijn speciaal aanbevolen voor onderwaterapparatuur, zoals verlichting, en voor apparaten dichtbij het wateroppervlak.
-- **Spanningseisen**: De spanning moet lager zijn dan 12 V in water, wat de gevaren van elektrische lekken minimaliseert.
-
-:::warning Waarschuwing ⚠️
-Zorg ervoor dat alle apparatuur voldoet aan de ZLVS-normen om maximale veiligheid in wateromgevingen te garanderen.
-:::
-
----
-
-#### Onderafdeling 7.100.3.2. Bescherming tegen direct contact − Beschermingsgraad van elektrische apparatuur
-
-Direct contact met elektrische apparatuur kan gevaarlijk zijn, vooral in wateromgevingen. De volgende maatregelen worden aanbevolen:
-
-- **Beschermingsgraad (IP)**: Apparatuur moet minimaal IP68 zijn, wat volledige waterdichtheid garandeert.
-- **Geïsoleerde kabels**: Alle kabels en verbindingen moeten volledig geïsoleerd zijn om accidenteel contact met onder spanning staande delen te voorkomen.
-
-:::tip Tip 💡
-Controleer regelmatig de apparatuur om te verzekeren dat ze voldoen aan de IP-normen voor optimale veiligheid.
-:::
-
----
-
-#### Onderafdeling 7.100.3.3. Veiligheidsisolatie van circuits
-
-**Veiligheidsisolatie** van elektrische circuits is cruciaal om storingen tussen apparatuur in fonteinen en bassins te voorkomen:
-
-- **Fysieke scheiding van circuits**: Onderwatercircuits moeten worden geïsoleerd van circuits die droge zones voeden.
-- **Beveiligingsapparatuur**: Elk circuit moet zijn uitgerust met zekeringen en aardlekschakelaars van geschikte capaciteit.
-
-:::example Praktische voorbeelden 📌
-- Zorg voor gescheiden circuits voor onderwaterapparatuur en droge apparatuur.
-- Test regelmatig de aardlekschakelaars om hun werking te garanderen.
-:::
-
-#### Onderafdeling 7.100.3.4. Extra potentiaalvereffening
-
-Een **extra potentiaalvereffening** is vereist in fonteinen om veiligheidsrisico’s te verminderen:
-
-- **Aansluiting van metalen delen**: Alle metalen onderdelen in het bassin (bijv. ladders, pompen) moeten onderling verbonden zijn om elektrische potentiaalverschillen te voorkomen.
-- **Gebruik van aardingsmateriaal**: Zorg ervoor dat alle metalen delen correct zijn geaard met beschermende geleiders.
-
-| Beschermingsmaatregel                  | Beschrijving                                                                |
-|----------------------------------------|-----------------------------------------------------------------------------|
-| Gebruik van ZLVS                       | Vermindert risico's op elektrocutie in watercontactcircuits.               |
-| Beschermingsgraad IP68                | Volledige waterdichtheid voor onderwaterapparatuur.                        |
-| Extra potentiaalvereffening           | Egaliseert potentiaal om elektrische schokken te voorkomen.                |
-
-:::warning Waarschuwing ⚠️
-Zorg ervoor dat de potentiaalvereffening regelmatig wordt gecontroleerd om de effectiviteit te behouden.
-:::
-
----
-
-### Afdeling 7.100.4. Keuze en installatie van elektrische apparatuur
+<span id="onderafdeling-710041-elektrische-leidingen-1" aria-hidden="true"></span>
 
 #### Onderafdeling 7.100.4.1. Elektrische leidingen
 
-De **elektrische leidingen** moeten bestand zijn tegen vocht en temperatuurschommelingen:
-
-- **Mechanische bescherming**: Gebruik harde PVC-buizen of roestvrijstalen leidingen om schade door slijtage en corrosie te minimaliseren.
-- **Isolerende materialen**: Gebruik kabels met rubber- of siliconenisolatie voor duurzaamheid in vochtige omgevingen.
+Beperk volgens het voorschrift de leidingen in volumes 0 en 1 tot wat het aanwezige materieel nodig heeft. Er gelden ook beperkingen voor verbindingsdozen en stopcontacten, met een uitzondering in volume 1 voor ZLVS-stroombanen volgens § 7.100.4.1.
 
 #### Onderafdeling 7.100.4.2. Elektrische apparatuur
 
-De **elektrische apparatuur** voor fonteinen moet geschikt zijn voor wateromgevingen:
+§ 7.100.4.2 behandelt onder meer verlichting en pompen. Elektrische beveiliging, mechanische bescherming van armaturen en voorwaarden voor de technische ruimte zijn afzonderlijke aandachtspunten. Een als waterdicht verkochte tuinlamp is niet automatisch geschikt voor het betrokken volume.
 
-- **Onderwaterverlichting**: Lampen moeten gecertificeerd zijn voor onderwatergebruik en minimaal IP68 hebben.
-- **Pompen en motoren**: Kies modellen die waterdicht zijn en beschermd tegen overbelasting. Pompen met IP68 zijn ideaal.
+Deze uitleg vervangt noch het ontwerp, noch de controle door een erkend organisme.
 
-:::example 🌊 **Praktisch voorbeeld**: Gebruik IP68-gecertificeerde pompen voor veilige werking in wateromstandigheden.
-:::
+**Bron:** [FOD Economie, AREI Boek 1, hoofdstuk 7.100 via de officiële publicatiepagina](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
 
-Deze aanpak waarborgt duurzaamheid en veiligheid van waterinstallaties, zowel in openbare als privéruimten.
+---
 
 ## HOOFDSTUK 7.102. BESCHERMING TEGEN EXPLOSIERISICO'S IN EEN EXPLOSIEVE ATMOSFEER
 
