@@ -632,184 +632,71 @@ It is crucial to regularly test the protection devices to ensure proper function
 
 ## CHAPTER 7.22. POWER SUPPLY FOR ELECTRIC ROAD VEHICLES
 
+**In brief:** Chapter 7.22 covers fixed charging stations for electric road vehicles. Start with where the station is installed and which electrical installation supplies it. A private parking space is not necessarily served by the electrical installation of a dwelling.
+
 ### Section 7.22.1. Scope of Application
 
-This section covers **electrical installations for supplying power to electric vehicles** in residential areas, public spaces, and commercial locations. It aims to define installation rules, required equipment, and safety standards for electric vehicle charging stations.
-
----
+The chapter covers fixed conductive charging stations, which physically connect to the vehicle, and their circuits up to the connection point. It covers supplying the vehicle and, where supported, feeding electricity back from it. The start date of installation or replacement matters: check the transitional rules in § 7.22.1 for work or projects begun before the chapter came into force. Charging without a dedicated fixed charging station falls under the general rules in Book 1; it does not make every socket suitable.
 
 ### Section 7.22.2. Terms and Definitions
 
-Certain specific terms are essential for understanding electric vehicle charging installations, such as:
+The **connection point** is the charging station interface through which energy passes to or from the vehicle. A station can have one or more connection points. Some duties apply to the station; others apply to each point.
 
-- **Charging station**: A device that provides the electrical connection between the distribution network and the vehicle.
-- **Emergency cut-off**: A rapid disconnection mechanism to interrupt the power supply in case of danger.
-- **Decentralized low-voltage production unit**: A decentralized energy source, such as a solar panel, capable of directly powering an electric vehicle.
-
-:::info Information ℹ️
-These definitions help clarify the safety requirements and standard equipment used in charging stations.
-:::
-
----
+<span id="section-7223-determining-general-characteristics--installation-division-1" aria-hidden="true"></span>
 
 ### Section 7.22.3. Determining General Characteristics – Installation Division
 
-The **division of installations** is necessary to adapt charging and safety requirements for each location:
+A fixed station is permanently connected rather than plugged into a socket of the fixed installation. The RGIE requires a dedicated circuit for each connection point. The location and coordination of protective devices depend on the station and installation design.
 
-- **Residential charging stations**: Typically intended for private use, these stations have limited power and are designed for simple and safe installation in domestic spaces.
-- **Public and commercial charging stations**: Often equipped with payment systems and must meet higher safety standards, including automatic disconnection devices and surge protection.
-
-> _It is essential that each installation is configured according to the specific location and intended use to ensure optimal compatibility and safety._
-
-:::caution Warning ⚠️
-Ensure that all installations comply with current standards to avoid risks of electrical accidents.
-:::
-
----
+<span id="section-7224-protection-measures-1" aria-hidden="true"></span>
 
 ### Section 7.22.4. Protection Measures
 
-#### Subsection 7.22.4.1. Protection Against Indirect Contact
-
-**Indirect contact** refers to situations where a person touches a conductive part without directly contacting a live part. To prevent these risks:
-
-- **Residual current devices (RCDs)**: These devices cut off the power supply in case of current leakage, protecting against indirect contacts.
-- **Grounding systems**: Properly grounded wiring directs fault currents away from users.
-
-:::tip Practical Tip 💡
-Regularly check the integrity of grounding systems to ensure their effectiveness.
-:::
-
-#### Subsection 7.22.4.2. Protection Against Overcurrent
-
-Protection against **overcurrent** ensures that circuits are not exposed to excessive currents that could damage equipment or cause fires:
-
-- **Appropriate circuit breakers**: The circuit breakers used must handle the load peaks inherent to electric vehicle charging.
-- **Overload control**: Each installation should include devices to prevent prolonged overloads.
-
-| Protection Measure       | Function                                                      |
-|--------------------------|---------------------------------------------------------------|
-| Residual current device  | Cuts off power in case of current leakage.                    |
-| Circuit breakers         | Protect against overloads and overcurrent.                    |
-
-:::warning Caution ⚠️
-It is crucial to choose circuit breakers that match the power rating of the charging stations to prevent any risk of failure.
-:::
-
----
-
-### Section 7.22.5. Selection and Installation of Electrical Equipment
-
-#### Subsection 7.22.5.1. External Influences
-
-Charging stations must be adapted to the environmental conditions in which they are installed. For example:
-
-- **Protection against rain and humidity**: A high protection rating (IP65 or higher) is recommended for outdoor installations.
-- **Temperature resilience**: Charging stations must operate reliably across a wide temperature range, from -20°C to +40°C.
-
-#### Subsection 7.22.5.2. Emergency Power Cut-Off
-
-The **emergency power cut-off** is an essential device for charging stations. It allows:
-
-- Quick disconnection in case of an accident or failure.
-- Easy access for users, with emergency buttons located in visible and accessible places.
-
-:::example Practical Examples 📌
-- Install emergency cut-off buttons in strategic locations to facilitate access when needed.
-- Educate users on the location and operation of emergency cut-off devices.
-:::
-
----
-
-### Section 7.22.3. Determining General Characteristics – Installation Division
-
-The **division of installations** is necessary to adapt charging and safety requirements for each location:
-
-- **Residential charging stations**: Typically intended for private use, these stations have limited power and are designed for simple and safe installation in domestic spaces.
-- **Public and commercial charging stations**: Often equipped with payment systems and must meet the highest safety standards, including automatic disconnection devices and surge protection.
-
-> _It is essential that each installation is configured according to the specific location and intended use to ensure optimal compatibility and safety._
-
-:::caution Warning ⚠️
-Ensure that all installations comply with current standards to prevent the risk of electrical accidents.
-:::
-
----
-
-### Section 7.22.4. Protection Measures
+<span id="subsection-72241-protection-against-indirect-contact-1" aria-hidden="true"></span>
 
 #### Subsection 7.22.4.1. Protection Against Indirect Contact
 
-**Indirect contact** refers to situations where a person touches a conductive part without directly contacting a live part. To prevent these risks:
+§ 7.22.4.1 distinguishes protective separation from protection by automatic disconnection. Where automatic disconnection is used, possible DC components of a fault and the earthing arrangement must be considered. A residual-current device in the distribution board does not on its own establish adequate protection at the connection point.
 
-- **Residual current devices (RCDs)**: These devices cut off the power supply in case of current leakage, protecting against indirect contact.
-- **Grounding systems**: Properly grounded wiring directs fault currents away from users.
-
-:::tip Practical Tip 💡
-Regularly check the integrity of grounding systems to ensure their effectiveness.
-:::
+<span id="subsection-72242-protection-against-overcurrent-1" aria-hidden="true"></span>
 
 #### Subsection 7.22.4.2. Protection Against Overcurrent
 
-Protection against **overcurrent** ensures that circuits are not exposed to excessive currents that could damage equipment or cause fires:
+Protection must account for both overload and short circuit. § 7.22.4.2 allows a limited exception for multiple connection points on one station that are not used simultaneously, subject to conditions. It is not a blanket exemption from circuit protection.
 
-- **Appropriate circuit breakers**: Circuit breakers used must handle the load peaks inherent to electric vehicle charging.
-- **Overload control**: Each installation should include devices to prevent prolonged overloads.
-
-| Protection Measure       | Function                                                      |
-|--------------------------|---------------------------------------------------------------|
-| Residual current device  | Cuts off power in case of current leakage.                    |
-| Circuit breakers         | Protect against overloads and overcurrent.                    |
-
-:::warning Caution ⚠️
-It is crucial to choose circuit breakers that match the power rating of the charging stations to avoid any risk of failure.
-:::
-
----
+<span id="section-7225-selection-and-installation-of-electrical-equipment-1" aria-hidden="true"></span>
 
 ### Section 7.22.5. Selection and Installation of Electrical Equipment
 
+<span id="subsection-72251-external-influences-1" aria-hidden="true"></span>
+
 #### Subsection 7.22.5.1. External Influences
 
-Charging stations must be adapted to the environmental conditions in which they are installed. For example:
+**For equipment in the open air, § 7.22.5.1 sets IP44 as the minimum.** Foreseeable external conditions may require more. Protection against reasonably foreseeable vehicle collisions must also be considered; an IP rating does not cover that risk.
 
-- **Protection against rain and humidity**: A high protection rating (IP65 or higher) is recommended for outdoor installations.
-- **Temperature resilience**: Charging stations must operate reliably across a wide temperature range, from -20°C to +40°C.
+<span id="subsection-72252-emergency-power-cut-off-1" aria-hidden="true"></span>
 
 #### Subsection 7.22.5.2. Emergency Power Cut-Off
 
-The **emergency power cut-off** is an essential device for charging stations. It allows:
-
-- Quick disconnection in case of an accident or failure.
-- Easy access for users, with emergency buttons located in visible and accessible places.
-
-:::example Practical Examples 📌
-- Install emergency cut-off buttons in strategic locations to facilitate access when needed.
-- Educate users on the location and operation of emergency cut-off devices.
-:::
-
----
+§ 7.22.5.2 requires emergency isolation for stations installed in a building, but it does not apply to stations that form part of a **dwelling unit’s electrical installation**. An indoor shared car park is a separate case: the controls must, among other things, be visible, clearly marked and accessible. The rule provides for a control at each vehicle-accessible entrance to the shared car park, unless another location has been agreed with the fire service before design and installation and its advice is retained in the electrical file.
 
 #### Subsection 7.22.5.3. Connection Point
 
-The **connection point** must be designed for easy and secure plugging:
-
-- **Safety standards**: The connection point must comply with IEC standards to prevent accidental contact with live parts.
-- **Cabling**: Cables must be rated for high currents and withstand outdoor conditions.
-
-| Aspect                   | Requirement                                                |
-|--------------------------|------------------------------------------------------------|
-| Weather resistance       | IP65 or higher for outdoor installations.                  |
-| Cabling                  | Must withstand overloads and wear.                         |
+The connection point is located as close as possible to the parking space it serves. Only one vehicle may be electrically connected to a given point at a time.
 
 #### Subsection 7.22.5.4. Decentralized Low-Voltage Production Units
 
-**Decentralized production units** (such as solar panels) can supply energy to charging stations and provide continuous power even during outages. They:
+This subsection is about **feeding power back from the vehicle into the upstream fixed electrical installation**, not simply charging from surplus solar generation. The requirements and markings for decentralised generation apply to feed-back. Solar panels alone do not guarantee EV charging during a mains outage.
 
-- **Reduce dependence on the grid**: Allow partial charging during power failures.
-- **Promote greener energy**: By integrating a renewable energy source for vehicle charging.
+#### Subsection 7.22.5.5. Location of charging stations and adjoining parking spaces
 
-These units must comply with decentralized production standards to ensure proper operation and user safety.
+Neither the charging station nor its adjoining parking spaces may be located in an area classified **BE3** (explosion risk). This is an area classification, not a feature that an IP rating can change.
+
+**Two examples.** For a station on an open driveway, IP44 is the minimum and potential vehicle impacts still need to be considered. In a shared residential garage, a charger supplied from the common electrical installation is not covered by the dwelling-unit exception. Check the installation design and diagrams, not the parking-space number.
+
+**Related reading:** [common areas and private installations](../checklist/controle-parties-communes.md). This guide does not replace the regulation or inspection by an approved inspection body.
+
+**Source:** [Belgian FPS Economy, RGIE Book 1, Chapter 7.22 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=261).
 
 ---
 
