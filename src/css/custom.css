@@ -61,11 +61,6 @@
 
 /* Comportement responsive pour la navbar */
 @media (max-width: 1300px) {
-  .navbar {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
   .navbarToggle {
     display: block; /* Affiche le bouton hamburger */
   }
@@ -84,6 +79,45 @@
   }
 }
 
+
+/* Keep documentation categories on one desktop row; links live in their panels. */
+@media (min-width: 997px) {
+  .navbar__link.bativolt-doc-nav {
+    white-space: nowrap;
+  }
+
+  .bativolt-doc-nav + .dropdown__menu {
+    max-height: calc(100dvh - var(--ifm-navbar-height) - 1rem);
+    max-width: min(26rem, calc(100vw - 2rem));
+    overflow-y: auto;
+  }
+
+  .bativolt-doc-nav + .dropdown__menu .dropdown__link {
+    white-space: normal;
+    line-height: 1.4;
+    padding-block: 0.4rem;
+  }
+}
+
+/* Small laptop: retain a labelled search control, using only its icon in the bar. */
+@media (min-width: 997px) and (max-width: 1199px) {
+  .navbar__items > .navbar__item,
+  .navbar__items > .navbar__item > .navbar__link {
+    padding-inline: 0.45rem;
+  }
+
+  .navbar .DocSearch-Button {
+    justify-content: center;
+    width: 44px;
+    min-width: 44px;
+    padding-inline: 0;
+  }
+
+  .navbar .DocSearch-Button-Placeholder,
+  .navbar .DocSearch-Button-Keys {
+    display: none;
+  }
+}
 
 /* Footer */
 .footer {
