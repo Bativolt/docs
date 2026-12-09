@@ -20,6 +20,7 @@ const sidebars = {
         { type: 'doc', id: 'checklist/luminaires-de-secours', label: 'Luminaires de Secours' },
         { type: 'doc', id: 'checklist/documentation-machines', label: 'Doc Machines' },
         { type: 'doc', id: 'checklist/dossier-electrique', label: 'Dossier Électrique' },
+        { type: 'doc', id: 'checklist/fin-travaux-electriques' },
         { type: 'doc', id: 'checklist/controle-parties-communes' },
       ],
     },

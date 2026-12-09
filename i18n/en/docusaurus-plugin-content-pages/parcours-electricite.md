@@ -51,6 +51,8 @@ Begin with the need rather than the equipment. In a kitchen or bathroom, conside
 
 Use these guides to prepare your questions, not as wiring instructions.
 
+**Have the works just finished?** Use the [homeowner’s checklist](/docs/checklist/fin-travaux-electriques) with the electrician: function checks, plans, the inspection report and outstanding items.
+
 ## Generate electricity or charge a car {#solaire-recharge}
 
 Separate what the equipment can do from what the grid connection and the rules allow at your site.
