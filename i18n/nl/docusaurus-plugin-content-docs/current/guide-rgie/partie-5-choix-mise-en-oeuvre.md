@@ -158,58 +158,39 @@ Toegankelijkheid is essentieel voor een effectieve onderhoudsplanning.
 
 De toegankelijkheid en robuustheid van elektrische leidingen dragen bij aan de veiligheid en duurzaamheid van installaties en vergemakkelijken interventies indien nodig.
 
-### Sectie 5.1.6. Identificatie van Apparatuur ⚙️
+<span id="sectie-516-identificatie-van-apparatuur-️" aria-hidden="true"></span>
 
-De **identificatie van elektrische installaties** is essentieel voor snelle en veilige interventies, en maakt het onderhoud en het beheer van apparatuur eenvoudiger. Een duidelijk en gestructureerd identificatiesysteem zorgt niet alleen voor een beter begrip van de installatieconfiguratie, maar helpt ook fouten tijdens werkzaamheden te voorkomen, waardoor de algehele veiligheid wordt verbeterd.
+### Sectie 5.1.6. Identificatie van materieel en geleiders {#reperage-equipements-conducteurs}
 
-   :::tip Waarom Identificatie Essentieel is 📌
-   Een goede identificatie stelt technici in staat om snel problemen te diagnosticeren en elk kritisch onderdeel in één oogopslag te lokaliseren. Het vermindert ook de kans op fouten doordat elk apparaat onmiddellijk herkenbaar is.
-   :::
+Maak onderscheid tussen **aanduidingen van het materieel** en **kleuren van de isolatie van geleiders**.
 
----
+<span id="onderafdeling-5161-identificatie-van-elektrisch-materieel-️" aria-hidden="true"></span>
 
-#### Onderafdeling 5.1.6.1. Identificatie van Elektrisch Materieel 🏷️
+#### Onderafdeling 5.1.6.1. Identificatie van elektrisch materieel {#identification-materiel-electrique}
 
-Elk onderdeel van de installatie moet **duidelijk geïdentificeerd** zijn voor een snel begrip van de functie en om interventies te vergemakkelijken.
+Vaste machines en toestellen en laagspanningsschakel- en verdeelinrichtingen moeten individueel, duidelijk, zichtbaar en onuitwisbaar aangeduid zijn als verwarring mogelijk is. Het AREI legt geen rood op voor automaten, geel voor differentieelschakelaars of groen voor stopcontacten. Een leesbare aanduiding sluit aan bij de [identificatie van kringen en verdeelborden, § 3.1.3](/docs/guide-rgie/partie-3-determination-caracteristiques#reperage-et-indications).
 
-- **Zichtbare labels**: Elk verdeelbord, elke stroomonderbreker en schakelaar moet voorzien zijn van een duidelijk label met de functie, circuitnummer en relevante veiligheidswaarschuwingen.
-- **Referentiedocumenten**: Plaats schema's en handleidingen in de buurt van de belangrijkste apparatuur. Deze documenten moeten gedetailleerde uitleg bevatten over elk onderdeel om reparaties en troubleshooting te vergemakkelijken.
-- **Codering**: Gebruik kleurcodes of alfanumerieke systemen voor een nog eenvoudigere identificatie. Bijvoorbeeld, stroomonderbrekers kunnen rood worden gemarkeerd voor overbelastingsbeveiliging, en aardlekschakelaars geel voor aardfoutbeveiliging.
+### Praktisch Voorbeeld 💡
 
-| Apparatuur                 | Kleurcode          | Beschrijving                                   |
-|----------------------------|--------------------|------------------------------------------------|
-| **Stroomonderbreker**      | Rood               | Bescherming tegen overbelasting                |
-| **Aardlekschakelaar**      | Geel               | Bescherming tegen aardlekstromen               |
-| **Stopcontacten**          | Groen              | Beveiligde voedingspunten                      |
+Voor C2 hoeft u niet op een kleur af te gaan: volg de aanduiding [in het voorbeelddossier](/dossier-electrique-exemple).
 
-   :::info Praktische Tip 🛠️
-   Gebruik duurzame, weerbestendige labels om ervoor te zorgen dat ze leesbaar blijven onder verschillende omgevingsomstandigheden (vocht, hitte).
-   :::
+<span id="onderafdeling-5162-kleurcode-van-geïsoleerde-geleiders-" aria-hidden="true"></span>
 
-   ### Praktisch Voorbeeld 💡
-   Bij het installeren van een verdeelbord in een grote installatie, label elke stroomonderbreker met een beschrijving van het bediende gebied (bijv.: "Keuken", "Kantoor 1"). Voeg een overzichtsschema toe aan de binnenkant van de deur van het verdeelbord om gebruikers en technici te helpen.
+#### Onderafdeling 5.1.6.2. Kleurcode van geïsoleerde geleiders {#couleurs-conducteurs-isoles}
 
----
+| Isolatie | Wat staat in § 5.1.6.2? |
+| --- | --- |
+| Groen-geel | De kleurencombinatie over de hele lengte is binnen deze bepaling voorbehouden voor de beschermingsgeleider (PE), een equipotentiale geleider of een geaarde actieve geleider (PEN, PEM, PEL). |
+| Blauw, als de kring een nulgeleider heeft | Blauw is voorbehouden voor de nulgeleider. |
+| Blauw, als de kring geen nulgeleider heeft | In een meeraderige kabel mag de blauwe ader een andere functie hebben, behalve als beschermingsgeleider of equipotentiale geleider. |
 
-#### Onderafdeling 5.1.6.2. Kleurcode van Geïsoleerde Geleiders 🎨
+Voor groen en geel afzonderlijk of in andere kleurencombinaties legt de tekst aparte voorwaarden vast. Aan de kleur alleen kunt u in een bestaande installatie de functie van een geleider niet met zekerheid vaststellen.
 
-De **kleurcode** van geïsoleerde geleiders is een essentiële standaard voor veiligheid in elektrische installaties. Onjuiste bedrading kan leiden tot kortsluiting of elektrocutiegevaar. Door deze kleurcode te volgen, kunnen elektriciens onmiddellijk de functie van elke geleider identificeren.
+### Praktisch Voorbeeld 💡
 
-| **Kleur**             | **Functie**                                 |
-|-----------------------|---------------------------------------------|
-| Bruin                 | Fase                                        |
-| Blauw                 | Nulgeleider                                 |
-| Groen/Geel            | Aardgeleider                                |
-| Grijs                 | Fase (voor driefasige circuits)             |
-| Zwart                 | Fase (voor driefasige circuits)             |
-| Rood                  | Fase (historisch, vermijden voor nieuwe installaties) |
+Op een foto van oude bedrading bewijst blauwe isolatie niet dat het om een nulgeleider gaat en nooit dat er geen spanning aanwezig is. Laat bij twijfel de geleider door een vakman identificeren.
 
-   :::warning Veiligheidswaarschuwing ⚠️
-   Het naleven van de kleurcode is cruciaal om bedradingsfouten te voorkomen en de veiligheid van iedereen die aan de installatie werkt te waarborgen. Elke afwijking moet gedocumenteerd en duidelijk gemarkeerd zijn.
-   :::
-
-   ### Praktisch Voorbeeld 💡
-   Bij een industriële installatie met driefasige circuits, zorg ervoor dat de gestandaardiseerde kleurcode voor elke fase wordt toegepast. Dit systeem vereenvoudigt interventies en zorgt voor continuïteit in de identificatie tussen installaties, waardoor verwarring wordt voorkomen.
+**Officiële bron:** [AREI Boek 1, § 5.1.6 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=140).
 
 ---
 

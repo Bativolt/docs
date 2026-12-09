@@ -76,57 +76,41 @@ Als zonering van toepassing is, documenteren deze stukken onder meer de relevant
 
 ---
 
-### Sectie 3.1.3. Identificatie en Aanduidingen voor Laag- en Zeer Laagspanning
+<span id="sectie-313-identificatie-en-aanduidingen-voor-laag--en-zeer-laagspanning" aria-hidden="true"></span>
 
-Precieze identificatie en aanduidingen in elektrische installaties zijn essentieel voor het waarborgen van de veiligheid, het vergemakkelijken van onderhoud en het mogelijk maken van snelle interventies bij problemen. Deze sectie behandelt de identificatie van circuits, elektrisch materieel, evenals verdeel- en schakelkasten.
+### Sectie 3.1.3. Identificatie en aanduidingen {#reperage-et-indications}
 
-#### Subsectie 3.1.3.1. Identificatie van Circuits
+Met een **kringaanduiding** vindt u hetzelfde onderdeel terug in de kast, op het schema en in de installatie. Een kleur die gekozen is om een tekening leesbaar te maken, volstaat niet als aanduiding en bewijst niet welke functie een draad heeft.
 
-Een strikte identificatie van circuits maakt het mogelijk om elk circuit van een installatie te lokaliseren en te herkennen. Belangrijke praktijken zijn:
+<span id="subsectie-3131-identificatie-van-circuits" aria-hidden="true"></span>
 
-1. **Duidelijke Identificatie** : Elk circuit moet een unieke aanduiding hebben op de schema’s en in de verdeelkasten. Gebruik etiketten of unieke nummers om de circuits te identificeren (bijv. verlichting, stopcontacten, specifieke apparaten).
+#### Subsectie 3.1.3.1. Identificatie van kringen {#reperage-circuits}
 
-2. **Kleurcodes** : Gebruik kleurcodes om verschillende soorten circuits te onderscheiden (rood voor voeding, blauw voor verlichting), wat de herkenning vereenvoudigt.
+Bedienings-, beveiligings- en scheidingstoestellen moeten identificeerbaar zijn. Het AREI vraagt duidelijke, zichtbare en onuitwisbare individuele aanduidingen, tenzij verwarring uitgesloten is. Duid aan wanneer een kring vóór de hoofdschakelaar van het bord is aangesloten. Waar nodig voor de identificatie worden aanduidingen langs elektrische leidingen herhaald.
 
-3. **Documentatie van Circuits** : Houd de bijbehorende documenten (bedradingsschema’s, positieschema’s) up-to-date om wijzigingen weer te geven, inclusief toegevoegde circuits.
-
-4. **Onderhoudsgemak** : Een goede identificatie maakt het mogelijk om circuits snel te lokaliseren voor onderhoud of reparaties, waardoor onderbrekingen worden geminimaliseerd.
-
-:::tip Tip
-Voor complexe installaties kan een legenda met kleurcodes en circuitnummers direct in de verdeelkast technici helpen tijdens interventies.
+:::tip[Voorbeeld: kring C terugvinden]
+In het [elektrisch voorbeeld­dossier](/dossier-electrique-exemple) is **C** de kring en **C2** een punt op die kring. U kunt C op het schema markeren. Rood of blauw vertelt u niet of het om een verlichtingskring gaat. Open het bord niet om een ontbrekende aanduiding te controleren.
 :::
 
-#### Subsectie 3.1.3.2. Identificatie van Elektrisch Materieel
+<span id="subsectie-3132-identificatie-van-elektrisch-materieel" aria-hidden="true"></span>
 
-Het identificeren van elektrisch materieel is cruciaal voor een direct begrip van de installatie en efficiënt onderhoud.
+#### Subsectie 3.1.3.2. Identificatie van elektrisch materieel {#reperage-materiel}
 
-1. **Apparaatherkenning** : Elk elektrisch apparaat, zoals een motor, verlichting of stopcontact, moet duidelijk worden gemarkeerd met etiketten of andere specifieke aanduidingen.
+Vaste machines en toestellen en laagspanningsschakel- en verdeelinrichtingen krijgen een leesbare, duurzame individuele aanduiding als er verwarring mogelijk is. Een stopcontact, schakelaar of lichtpunt hoeft niet fysiek gelabeld te zijn als de oorsprong van zijn voedingskring identificeerbaar is. Dat staat los van de [aanduidingen op de documenten](/docs/guide-rgie/partie-3-determination-caracteristiques#schemas-plans-documents).
 
-2. **Verdeelkasten** : Deze moeten nauwkeurig worden geïdentificeerd, met vermelding van de circuits die ze bedienen, om verwarring tijdens schakelwerkzaamheden te voorkomen.
+<span id="subsectie-3133-identificatie-van-verdeel--en-schakelkasten" aria-hidden="true"></span>
 
-3. **Beveiligingsapparaten** : Zorg ervoor dat alle beveiligingsapparaten (aardlekschakelaars, zekeringen) worden geïdentificeerd met hun capaciteit en functie voor passend onderhoud.
+#### Subsectie 3.1.3.3. Identificatie van verdeel- en schakelborden {#reperage-tableaux}
 
-4. **Veiligheidsimpact** : Een goede identificatie vermindert de kans op menselijke fouten, wat de veiligheid tijdens interventies verhoogt.
+| Situatie | Wat moet op het bord staan? |
+| --- | --- |
+| Huishoudelijk | De voedingsspanning zichtbaar op elk bord; een individuele aanduiding tenzij verwarring uitgesloten is. |
+| Niet-huishoudelijk | Een individuele aanduiding met nummer, voedingsspanning, aardingsschema, maximale te verwachten kortsluitstroom en, waar van toepassing, aanduiding van de back-upbeveiliging (cascadering). |
+| Gemeenschappelijke delen van een residentieel geheel | § 3.1.3.3 c laat huishoudelijke aanduidingen toe, zonder de rest van de installatie als huishoudelijk te herkwalificeren. |
 
-:::info Voorbeeldafbeelding 📸
-Een illustratieve foto wordt hier binnenkort toegevoegd. Stuur uw foto naar [docs@bativolt.com](mailto:docs@bativolt.com) om bij te dragen!
-:::
+**Onderscheid:** [isolatiekleuren van geleiders, § 5.1.6.2](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#couleurs-conducteurs-isoles) · [stukken van het elektrisch dossier](/docs/checklist/dossier-electrique).
 
-#### Subsectie 3.1.3.3. Identificatie van Verdeel- en Schakelkasten
-
-Het identificeren van verdeel- en schakelkasten is essentieel voor onderhouds- en storingswerkzaamheden.
-
-1. **Zichtbaarheid en Toegankelijkheid** : Plaats verdeelkasten op goed verlichte en gemakkelijk toegankelijke locaties, met duidelijke identificatie van de circuits die ze bedienen.
-
-2. **Circuitetiketten** : Binnenin de kast moet elk circuit worden geëtiketteerd, met vermelding van de functie (bijv. "verlichting gang" of "stopcontacten woonkamer").
-
-3. **Onderhoudsplan** : Stel een onderhoudsplan op voor elke kast, inclusief procedures voor preventief onderhoud en aanbevolen inspectie-intervallen.
-
-4. **Belang bij Noodgevallen** : Een goede identificatie van de kasten stelt technici in staat om snel de juiste apparaten te bedienen in geval van nood.
-
-:::warning Veiligheidswaarschuwing
-Zorg ervoor dat alle uitschakelapparaten correct zijn geïdentificeerd om snelle interventies in noodgevallen mogelijk te maken.
-:::
+**Officiële bron:** [AREI Boek 1, § 3.1.3 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=77).
 
 ---
 
