@@ -99,6 +99,26 @@
   }
 }
 
+/* Small laptop: retain a labelled search control, using only its icon in the bar. */
+@media (min-width: 997px) and (max-width: 1199px) {
+  .navbar__items > .navbar__item,
+  .navbar__items > .navbar__item > .navbar__link {
+    padding-inline: 0.45rem;
+  }
+
+  .navbar .DocSearch-Button {
+    justify-content: center;
+    width: 44px;
+    min-width: 44px;
+    padding-inline: 0;
+  }
+
+  .navbar .DocSearch-Button-Placeholder,
+  .navbar .DocSearch-Button-Keys {
+    display: none;
+  }
+}
+
 /* Footer */
 .footer {
   display: flex;
