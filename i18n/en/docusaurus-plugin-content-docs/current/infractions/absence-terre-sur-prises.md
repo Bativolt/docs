@@ -24,6 +24,21 @@ For a part installed **before 1 October 1981**, §8.2.1, item 6.b, allows an exi
 An RCD can disconnect supply when it detects an imbalance. It does not provide earthing. Do not dismantle a socket or rely solely on appearance or a consumer socket tester. Have the connection assessed before using an appliance that requires earthing.
 :::
 
+## Can I plug a fridge in the hallway into an unearthed socket? {#frigo-couloir-sans-terre}
+
+**Not if the fridge is Class I.** A freestanding fridge that is occasionally moved for cleaning is classified as [a movable appliance with a fixed location (§2.8.2)](/docs/guide-rgie/partie-2-termes-definitions#section-282-mobility-options), even outside the kitchen. Check the manual for the model’s class and connection requirements. A plug fitting the socket does not make the connection safe.
+
+- **The socket:** §8.2.1, item 6.b, can allow an old socket without an earth contact to remain in service under the conditions above.
+- **The use:** item 12 excludes wiring without a protective conductor from the exception when the wiring is intended to supply a Class I fixed appliance or a Class I movable appliance with a fixed location. Even a 30 mA RCD does not change this requirement.
+
+**Can the inspector record a violation?** Yes, if they find a Class I fridge supplied without the protection required. A domestic inspection visit includes checking the continuity of the relevant protective conductors under §6.5.7.2 b.4 f. Permission to keep the old socket does not allow this use. If the socket is in a communal hallway, first establish which distribution board supplies it: do not automatically apply the rules for the dwelling.
+
+Have an electrician assess the socket and the appliance before plugging the fridge in there. A complete rewire is not necessarily required: item 12 permits a separate protective conductor under the applicable legacy rules when it cannot be placed in existing conduits. A professional can determine whether that option is suitable.
+
+[What an RCD’s test button does not check](/docs/infractions/disjoncteur-differentiel-non-fonctionnel#bativolt-rcd-button) · [Inspection visits and protective conductor continuity](/docs/guide-rgie/partie-6-controles-installations#bativolt-rcd-inspection).
+
+**Official sources (French):** Book 1, [§2.8.2 (fridge classification)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=51), [§8.2.1, item 6.b (socket)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=287), [item 12 (protective conductor)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=288) and [§6.5.7.2 b.4 f (domestic inspection)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=218).
+
 ## Read the inspection report
 
 Note the room, circuit and exact finding. **Missing continuity** is not the same as **excessive earth electrode resistance**. Get a diagnosis before ordering replacement sockets.
