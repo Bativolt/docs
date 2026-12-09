@@ -32,6 +32,7 @@ Een stopcontact bij een wastafel, een kookplaat aansluiten of een keuringsversla
 ## Aarding en stopcontacten
 
 - [Mijn verslag vermeldt meer dan 30 Ω: hoe lees ik dat?](/docs/infractions/resistance-terre-non-conforme) Begrijp de drempels en de rol van de differentieel, zonder weerstand en continuïteit te verwarren.
+- [Wat controleert de T-knop van de differentieel?](/docs/infractions/disjoncteur-differentiel-non-fonctionnel#bativolt-rcd-button) Onderscheid de ingebouwde test van de controles in het keuringsverslag.
 - [Aarding en equipotentiaalverbinding: is dat hetzelfde?](/docs/infractions/liaisons-equipotentielles-non-realisees) Onderscheid de beschermingsgeleider, de aardgeleider en hoofd- en bijkomende verbindingen.
 - [Geen aarding aan een stopcontact: wat zegt het AREI?](/docs/infractions/absence-terre-sur-prises) Het verschil tussen een stopcontact zonder aardingspen en een niet-aangesloten aardingspen. [Lees het praktijkvoorbeeld: afschermklepjes](https://www.bativolt.com/nl/post/stopcontact-kinderbeveiliging-afschermklepjes).
 

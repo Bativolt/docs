@@ -32,6 +32,7 @@ A socket near a washbasin, a new induction hob, or a confusing inspection report
 ## Earthing and sockets
 
 - [My report says more than 30 Ω: how should I read it?](/docs/infractions/resistance-terre-non-conforme) Understand the thresholds and the role of the residual-current device without confusing resistance and continuity.
+- [What does an RCD’s test button check?](/docs/infractions/disjoncteur-differentiel-non-fonctionnel#bativolt-rcd-button) Distinguish the built-in test from the checks listed in an inspection report.
 - [Are earthing and equipotential bonding the same thing?](/docs/infractions/liaisons-equipotentielles-non-realisees) Distinguish the protective conductor, the earthing conductor, main bonding and supplementary bonding.
 - [A socket has no earth: what do the Belgian rules say?](/docs/infractions/absence-terre-sur-prises) The difference between a socket without an earth pin and a pin that is not connected. [Read the practical case: safety shutters](https://www.bativolt.com/en/post/child-resistant-sockets-safety-shutters).
 

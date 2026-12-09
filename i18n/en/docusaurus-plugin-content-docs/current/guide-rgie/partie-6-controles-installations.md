@@ -464,6 +464,10 @@ Inspection reports must include:
 
 #### Subsection 6.5.7.2. Content of Inspection Reports for Residential Installations
 
+<span id="bativolt-rcd-inspection" className="library-jump-target" />
+
+Points d to f of § 6.5.7.2(b.4) distinguish three checks: tripping with the built-in button; fault loops and correct RCD connection using a test current; and continuity of the relevant protective conductors and equipotential bonding. [See what the test button cannot establish](/docs/infractions/disjoncteur-differentiel-non-fonctionnel#bativolt-rcd-button).
+
 For residential installations, the report should be concise yet comprehensive, including:
 
 1. **Status of Safety Devices** 🔒: Verification of circuit breakers, earth electrodes, and RCDs.

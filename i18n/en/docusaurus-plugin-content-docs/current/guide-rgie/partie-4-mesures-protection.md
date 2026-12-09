@@ -231,6 +231,8 @@ Environmental conditions can affect protection systems, and the **Belgian Electr
 
 #### Sub-section 4.2.4.3. Protection Against Electric Shocks by Indirect Contact in Domestic Installations 🏡
 
+<span id="bativolt-rcd-protection" className="library-jump-target" />
+
 Domestic installations require enhanced protection to ensure the safety of occupants. The **Belgian Electrical Regulations** recommend a combined approach using multiple preventive measures:
 
 - **Protection Devices**: The installation of **Residual Current Devices (RCDs)** is essential. These devices monitor current leaks and automatically cut off power in case of a fault, minimizing accident risks.

@@ -456,6 +456,10 @@ De rapporten van inspectiebezoeken moeten het volgende bevatten:
 
 #### Subsectie 6.5.7.2. Inhoud van het rapport van inspectiebezoek voor huishoudelijke installaties
 
+<span id="bativolt-rcd-inspection" className="library-jump-target" />
+
+De punten d tot en met f van § 6.5.7.2(b.4) onderscheiden drie controles: uitschakeling via de ingebouwde testknop; foutlussen en aansluiting van de differentieel met teststroom; en continuïteit van de bedoelde beschermingsgeleiders en equipotentiale verbindingen. [Lees wat de T-knop niet controleert](/docs/infractions/disjoncteur-differentiel-non-fonctionnel#bativolt-rcd-button).
+
 Voor huishoudelijke installaties moet het rapport bondig maar volledig zijn en omvatten:
 
 1. **Status van beveiligingsapparatuur** 🔒: Controle van aardlekschakelaars, aardingsinstallaties en differentiële beveiligingen.
