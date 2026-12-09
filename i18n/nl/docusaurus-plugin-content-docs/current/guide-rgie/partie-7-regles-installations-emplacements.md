@@ -636,205 +636,79 @@ Het is cruciaal om ervoor te zorgen dat de beveiligingsapparaten regelmatig word
 
 ---
 
+<span id="hoofdstuk-722-voeding-van-elektrische-voertuigen-1" aria-hidden="true"></span>
+
 ## HOOFDSTUK 7.22. VOEDING VAN ELEKTRISCHE VOERTUIGEN
+
+**Kort samengevat:** hoofdstuk 7.22 gaat over vaste laadpunten voor elektrische wegvoertuigen. Kijk eerst waar het laadstation staat en van welke elektrische installatie het deel uitmaakt. Een privéparkeerplaats is niet noodzakelijk onderdeel van de elektrische installatie van een woning.
+
+<span id="afdeling-7221-toepassingsgebied-1" aria-hidden="true"></span>
 
 ### Afdeling 7.22.1. Toepassingsgebied
 
-Dit hoofdstuk behandelt de **elektrische installaties voor het voeden van elektrische voertuigen** in residentiële gebieden, openbare ruimtes en commerciële locaties. Het doel is om de installatieregels, vereiste apparatuur en veiligheidsnormen voor laadpalen voor elektrische voertuigen vast te leggen.
+Het hoofdstuk geldt voor vaste laadstations die via een fysieke verbinding laden, en voor hun stroombanen tot aan het aansluitpunt. Het betreft energie leveren aan het voertuig en, indien voorzien, terugvoeden vanuit het voertuig. Bij een ouder project of oudere werkzaamheden is de startdatum van de uitvoering of vervanging van belang: raadpleeg de overgangsbepalingen van § 7.22.1. Laden zonder specifiek vast laadstation valt onder de algemene voorschriften van Boek 1; dat betekent niet dat elk stopcontact geschikt is.
 
----
-
-### Afdeling 7.22.2. Termen en Definities
-
-Enkele essentiële termen om de laadinstallaties voor elektrische voertuigen te begrijpen:
-
-- **Laadstation** : Apparaat dat de elektrische verbinding tot stand brengt tussen het distributienetwerk en het voertuig.
-- **Nooduitschakeling** : Een snelkoppelingmechanisme dat de stroomtoevoer onmiddellijk onderbreekt in geval van gevaar.
-- **Gedecentraliseerde laagspanningsproductie-eenheid** : Een decentrale energiebron, zoals een zonnepaneel, die rechtstreeks een elektrisch voertuig kan voeden.
-
-:::info Informatie ℹ️
-Deze definities helpen bij het begrijpen van de veiligheidsvereisten en de standaardapparatuur die wordt gebruikt in laadstations.
-:::
-
----
-
-### Afdeling 7.22.3. Algemene Kenmerken – Indeling van de Installaties
-
-De **indeling van de installaties** is nodig om de laadcapaciteit en de veiligheid aan te passen aan elke locatie:
-
-- **Residentiële laadstations** : Deze zijn meestal bedoeld voor privégebruik, hebben een beperkt vermogen en zijn ontworpen voor een eenvoudige en veilige installatie in huiselijke omgevingen.
-- **Openbare en commerciële laadstations** : Deze zijn vaak uitgerust met betaalsystemen en moeten voldoen aan strenge veiligheidsnormen, inclusief automatische uitschakeling en overspanningsbeveiliging.
-
-> _Het is essentieel dat elke installatie wordt geconfigureerd volgens de specifieke kenmerken van de locatie en het beoogde gebruik om optimale compatibiliteit en veiligheid te garanderen._
-
-:::caution Waarschuwing ⚠️
-Zorg ervoor dat alle installaties voldoen aan de geldende normen om risico’s op elektrische ongevallen te vermijden.
-:::
-
----
-
-### Afdeling 7.22.4. Beschermingsmaatregelen
-
-#### Onderafdeling 7.22.4.1. Bescherming tegen indirecte contacten
-
-**Indirecte contacten** zijn situaties waarbij een persoon een geleidende deel aanraakt zonder direct contact te maken met een actief deel. Om deze risico's te voorkomen:
-
-- **Aardlekschakelaars** : Deze apparaten schakelen de stroom uit bij een lekstroom, waardoor bescherming wordt geboden tegen indirecte contacten.
-- **Aardingssystemen** : Een geaard bekabelingssysteem leidt foutstromen weg van de gebruikers.
-
-:::tip Tip 💡
-Controleer regelmatig de staat van de aardingssystemen om hun doeltreffendheid te waarborgen.
-:::
-
-#### Onderafdeling 7.22.4.2. Bescherming tegen overstroom
-
-De bescherming tegen **overstroom** zorgt ervoor dat de circuits niet worden blootgesteld aan hoge stroomsterkten die schade aan apparatuur kunnen veroorzaken of brand kunnen veroorzaken:
-
-- **Geschikte stroomonderbrekers** : De gebruikte stroomonderbrekers moeten piekbelastingen bij het opladen van elektrische voertuigen kunnen opvangen.
-- **Overbelastingscontrole** : Elke installatie moet voorzien zijn van systemen om langdurige overbelasting te voorkomen.
-
-| Beschermingsmaatregel | Functie                                                    |
-|-----------------------|-------------------------------------------------------------|
-| Aardlekschakelaar     | Schakelt de stroom uit bij een lekstroom.                  |
-| Stroomonderbrekers    | Beschermen tegen overbelasting en overstroom.              |
-
-:::warning Waarschuwing ⚠️
-Het is cruciaal om stroomonderbrekers te kiezen die passen bij het vermogen van de laadstations om storingen te voorkomen.
-:::
-
----
-
-### Afdeling 7.22.5. Keuze en Installatie van Elektrisch Materiaal
-
-#### Onderafdeling 7.22.5.1. Externe Invloeden
-
-De laadstations moeten geschikt zijn voor de omgevingsomstandigheden waarin ze worden geïnstalleerd:
-
-- **Bescherming tegen regen en vocht** : Een hoge beschermingsgraad (IP65 of hoger) wordt aanbevolen voor buiteninstallaties.
-- **Weerstand tegen temperatuurwisselingen** : De laadstations moeten betrouwbaar functioneren bij temperaturen van -20°C tot +40°C.
-
-#### Onderafdeling 7.22.5.2. Nooduitschakeling
-
-De **nooduitschakeling** is een essentieel onderdeel van laadstations. Het biedt:
-
-- Een snelle ontkoppeling bij ongevallen of storingen.
-- Gemakkelijk toegankelijke noodknoppen voor gebruikers, op zichtbare en toegankelijke locaties.
-
-:::example Praktische Voorbeelden 📌
-- Installeer noodstops op strategische locaties om snel te kunnen handelen in noodgevallen.
-- Informeer gebruikers over de locatie en werking van de noodknoppen.
-:::
-
----
-## HOOFDSTUK 7.22. VOEDING VAN ELEKTRISCHE VOERTUIGEN
-
-### Afdeling 7.22.1. Toepassingsgebied
-
-Dit hoofdstuk behandelt de **elektrische installaties voor het voeden van elektrische voertuigen** in residentiële gebieden, openbare ruimtes en commerciële locaties. Het doel is om de installatieregels, vereiste apparatuur en veiligheidsnormen voor laadpalen vast te leggen.
-
----
+<span id="afdeling-7222-termen-en-definities-1" aria-hidden="true"></span>
 
 ### Afdeling 7.22.2. Termen en Definities
 
-Enkele essentiële termen om de laadinstallaties voor elektrische voertuigen te begrijpen:
+Het **aansluitpunt** is de interface waarlangs energie naar of vanuit het voertuig gaat. Eén laadstation kan meerdere aansluitpunten hebben. Sommige eisen gelden voor het station, andere voor elk aansluitpunt.
 
-- **Laadstation** : Apparaat dat de elektrische verbinding tot stand brengt tussen het distributienetwerk en het voertuig.
-- **Nooduitschakeling** : Een snelkoppelingmechanisme dat de stroomtoevoer onmiddellijk onderbreekt in geval van gevaar.
-- **Gedecentraliseerde laagspanningsproductie-eenheid** : Een decentrale energiebron, zoals een zonnepaneel, die rechtstreeks een elektrisch voertuig kan voeden.
-
-:::info Informatie ℹ️
-Deze definities helpen bij het begrijpen van de veiligheidsvereisten en standaardapparatuur die wordt gebruikt in laadstations.
-:::
-
----
+<span id="afdeling-7223-algemene-kenmerken--indeling-van-de-installaties-1" aria-hidden="true"></span>
 
 ### Afdeling 7.22.3. Algemene Kenmerken – Indeling van de Installaties
 
-De **indeling van de installaties** is nodig om de laadcapaciteit en veiligheid aan te passen aan elke locatie:
+Een vast laadstation wordt permanent aangesloten, niet via een stopcontact van de vaste installatie. Het AREI voorziet per aansluitpunt een toegekende stroombaan. De plaats en onderlinge afstemming van de beveiligingen hangen af van het project en het laadstation.
 
-- **Residentiële laadstations** : Ontworpen voor privégebruik, met een beperkt vermogen en eenvoudige installatie in huiselijke omgevingen.
-- **Openbare en commerciële laadstations** : Uitgerust met betaalsystemen en voldoen aan strikte veiligheidsnormen, inclusief automatische uitschakeling en overspanningsbeveiliging.
-
-> _Het is essentieel dat elke installatie wordt geconfigureerd volgens de locatie en het beoogde gebruik om optimale compatibiliteit en veiligheid te waarborgen._
-
-:::caution Waarschuwing ⚠️
-Zorg ervoor dat alle installaties voldoen aan de geldende normen om risico’s op elektrische ongevallen te vermijden.
-:::
-
----
+<span id="afdeling-7224-beschermingsmaatregelen-1" aria-hidden="true"></span>
 
 ### Afdeling 7.22.4. Beschermingsmaatregelen
 
+<span id="onderafdeling-72241-bescherming-tegen-indirecte-contacten-1" aria-hidden="true"></span>
+
 #### Onderafdeling 7.22.4.1. Bescherming tegen indirecte contacten
 
-**Indirecte contacten** verwijzen naar situaties waarbij een persoon een geleidende deel aanraakt zonder direct contact met een actief deel. Om deze risico's te voorkomen:
+§ 7.22.4.1 onderscheidt veiligheidsscheiding en bescherming door automatische uitschakeling. Bij die laatste moet rekening worden gehouden met mogelijke gelijkstroomcomponenten bij een fout en met het aardingsstelsel. Een differentieelschakelaar in de verdeelkast is op zichzelf geen bewijs dat het aansluitpunt passend beschermd is.
 
-- **Aardlekschakelaars** : Deze schakelaars onderbreken de stroomtoevoer bij een lekstroom, waardoor bescherming wordt geboden tegen indirecte contacten.
-- **Aardingssystemen** : Een geaard systeem leidt foutstromen weg van gebruikers.
-
-:::tip Tip 💡
-Controleer regelmatig de staat van de aardingssystemen om hun effectiviteit te waarborgen.
-:::
+<span id="onderafdeling-72242-bescherming-tegen-overstroom-1" aria-hidden="true"></span>
 
 #### Onderafdeling 7.22.4.2. Bescherming tegen overstroom
 
-De bescherming tegen **overstroom** voorkomt dat circuits worden blootgesteld aan hoge stroomsterkten die schade kunnen veroorzaken:
+De beveiliging moet rekening houden met overbelasting en kortsluiting. § 7.22.4.2 voorziet een uitzondering onder voorwaarden voor meerdere aansluitpunten van één laadstation die niet gelijktijdig worden gebruikt. Dat is geen algemene vrijstelling van beveiliging per stroombaan.
 
-- **Geschikte stroomonderbrekers** : Moeten piekbelastingen van elektrische voertuigen kunnen opvangen.
-- **Overbelastingscontrole** : Elke installatie moet voorzien zijn van mechanismen om langdurige overbelasting te voorkomen.
-
-| Beschermingsmaatregel | Functie                                                    |
-|-----------------------|-------------------------------------------------------------|
-| Aardlekschakelaar     | Onderbreekt de stroom bij een lekstroom.                   |
-| Stroomonderbrekers    | Beschermen tegen overbelasting en overstroom.              |
-
-:::warning Waarschuwing ⚠️
-Kies stroomonderbrekers die passen bij het vermogen van de laadstations om storingen te voorkomen.
-:::
-
----
+<span id="afdeling-7225-keuze-en-installatie-van-elektrisch-materiaal-1" aria-hidden="true"></span>
 
 ### Afdeling 7.22.5. Keuze en Installatie van Elektrisch Materiaal
 
+<span id="onderafdeling-72251-externe-invloeden-1" aria-hidden="true"></span>
+
 #### Onderafdeling 7.22.5.1. Externe Invloeden
 
-Laadstations moeten bestand zijn tegen de omgevingsomstandigheden waarin ze worden geïnstalleerd:
+**In de openlucht is IP44 de minimumgraad voor het materieel volgens § 7.22.5.1.** Afhankelijk van de te verwachten uitwendige invloeden kan meer nodig zijn. Ook een redelijkerwijs voorzienbare aanrijding moet worden meegenomen; een IP-code dekt dat risico niet af.
 
-- **Bescherming tegen regen en vocht** : Een hoge beschermingsgraad (IP65 of hoger) is vereist voor buiteninstallaties.
-- **Temperatuurbestendigheid** : Laadstations moeten betrouwbaar functioneren bij temperaturen van -20°C tot +40°C.
+<span id="onderafdeling-72252-nooduitschakeling-1" aria-hidden="true"></span>
 
 #### Onderafdeling 7.22.5.2. Nooduitschakeling
 
-De **nooduitschakeling** is essentieel voor laadstations en biedt:
-
-- Een snelle ontkoppeling bij storingen of ongelukken.
-- Toegankelijke noodknoppen op zichtbare plaatsen voor gebruikers.
-
-:::example Praktische Voorbeelden 📌
-- Plaats noodstops op strategische locaties om snel te kunnen handelen in noodgevallen.
-- Informeer gebruikers over de locatie en werking van de noodknoppen.
-:::
+§ 7.22.5.2 voorziet een elektrische noodonderbreking voor laadstations in een gebouw. Die onderafdeling geldt niet voor laadstations die deel uitmaken van de elektrische installatie van een **wooneenheid**. Een gemeenschappelijke parking in een gebouw is een ander geval: de bediening moet onder meer zichtbaar, aangeduid en bereikbaar zijn. Het voorschrift voorziet bediening aan elke voertuigingang van de gemeenschappelijke parking, tenzij vóór ontwerp en uitvoering in overleg met de brandweer een andere plaats wordt bepaald en het advies in het dossier wordt bewaard.
 
 #### Onderafdeling 7.22.5.3. Aansluitpunt
 
-Het **aansluitpunt** moet veilig en eenvoudig te gebruiken zijn:
-
-- **Veiligheidsnormen** : Het aansluitpunt moet voldoen aan de IEC-normen om contact met onder spanning staande delen te vermijden.
-- **Bekabeling** : De kabels moeten bestand zijn tegen hoge stroomsterkten en de weersomstandigheden.
-
-| Kenmerk               | Vereiste                                            |
-|-----------------------|-----------------------------------------------------|
-| Weerbestendigheid     | IP65 of hoger voor buiteninstallaties.              |
-| Bekabeling            | Bestand tegen overbelasting en slijtage.            |
+Het aansluitpunt bevindt zich zo dicht mogelijk bij de parkeerplaats. Er kan op een aansluitpunt telkens slechts één voertuig elektrisch aangesloten zijn.
 
 #### Onderafdeling 7.22.5.4. Gedecentraliseerde Laagspanningsproductie-eenheden
 
-**Gedecentraliseerde productiesystemen** (zoals zonnepanelen) kunnen energie leveren aan laadstations en een continue voeding bieden, zelfs bij stroomuitval:
+Dit onderdeel betreft **terugvoeding vanuit het voertuig naar de vaste elektrische installatie stroomopwaarts**, niet gewoon laden met zonnestroom. Voor terugvoeding gelden de voorschriften en aanduidingen voor decentrale productie. Zonnepanelen alleen garanderen niet dat laden bij netuitval mogelijk is.
 
-- **Vermindert afhankelijkheid van het netwerk** : Mogelijkheid tot gedeeltelijk opladen tijdens storingen.
-- **Draagt bij aan duurzame energie** : Door gebruik te maken van hernieuwbare bronnen voor de voeding van voertuigen.
+#### Onderafdeling 7.22.5.5. Plaats van laadstations en bijbehorende parkeerplaatsen
 
-Deze eenheden moeten voldoen aan de normen voor gedecentraliseerde productie om hun werking en veiligheid te garanderen.
+Het laadstation en de bijbehorende parkeerplaatsen mogen zich niet bevinden in een zone met uitwendige invloed **BE3** (ontploffingsgevaar). De classificatie van de locatie telt; de IP-code van het laadstation verandert die niet.
+
+**Twee voorbeelden.** Op een open oprit is IP44 het minimum en blijft aanrijdingsgevaar een afzonderlijk aandachtspunt. In de gemeenschappelijke garage van een appartementsgebouw valt een laadstation op de gemeenschappelijke installatie niet onder de uitzondering voor de installatie van een woning. Het type installatie blijkt uit het ontwerp en de schema’s, niet uit het nummer van de parkeerplaats.
+
+**Lees ook:** [gemeenschappelijke en private installaties onderscheiden](../checklist/controle-parties-communes.md). Deze toelichting vervangt het reglement en de controle door een erkend organisme niet.
+
+**Bron:** [FOD Economie, AREI Boek 1, hoofdstuk 7.22 via de officiële publicatiepagina](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
 
 ---
 

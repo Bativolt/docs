@@ -632,208 +632,79 @@ Il est crucial d'assurer que les dispositifs de protection soient régulièremen
 
 ---
 
-## CHAPITRE 7.22. ALIMENTATION DES VÉHICULES ÉLECTRIQUES ROUTIERS
-
-### Section 7.22.1. Domaine d'application
-
-Cette section couvre les **installations électriques destinées à alimenter les véhicules électriques** dans les zones résidentielles, les espaces publics et commerciaux. Elle vise à définir les règles d'installation, les équipements requis, et les normes de sécurité pour les bornes de recharge des véhicules électriques.
-
----
-
-### Section 7.22.2. Termes et définitions
-
-Certains termes spécifiques sont essentiels pour comprendre les installations de recharge pour véhicules électriques, comme :
-
-- **Borne de recharge** : Dispositif qui assure la liaison électrique entre le réseau de distribution et le véhicule.
-- **Coupure d'urgence** : Mécanisme de déconnexion rapide, permettant d’interrompre l’alimentation en cas de danger.
-- **Unité de production décentralisée basse tension** : Source d'énergie décentralisée, telle qu'un panneau solaire, capable d'alimenter directement un véhicule électrique.
-
-:::info Information ℹ️
-Ces définitions facilitent la compréhension des exigences de sécurité et des équipements standards utilisés dans les bornes de recharge.
-:::
-
----
-
-### Section 7.22.3. Détermination des caractéristiques générales – Division des installations
-
-La **division des installations** est nécessaire pour adapter la charge et la sécurité à chaque emplacement :
-
-- **Bornes résidentielles** : Généralement destinées à un usage privé, ces bornes ont une puissance limitée et sont conçues pour une installation simple et sécurisée dans des espaces domestiques.
-- **Bornes publiques et commerciales** : Elles sont souvent équipées de systèmes de paiement et doivent répondre aux normes de sécurité les plus élevées, incluant des dispositifs de coupure automatique et une protection contre les surtensions.
-
-> _Il est essentiel que chaque installation soit configurée selon les spécificités de l’emplacement et l'usage prévu pour assurer une compatibilité et une sécurité optimales._
-
-:::caution Avertissement ⚠️
-Assurez-vous que toutes les installations sont conformes aux normes en vigueur pour éviter les risques d'accidents électriques.
-:::
-
----
-
-### Section 7.22.4. Mesures de protection
-
-#### Sous-section 7.22.4.1. Protection contre les contacts indirects
-
-Les **contacts indirects** sont les situations où une personne touche une partie conductrice sans être directement en contact avec une partie active. Pour prévenir ces risques :
-
-- **Dispositifs différentiels** : Ces dispositifs coupent l’alimentation en cas de fuite de courant, protégeant ainsi contre les contacts indirects.
-- **Systèmes de mise à la terre** : Un câblage mis à la terre permet d'orienter les courants de défaut loin des utilisateurs.
-
-:::tip Astuce 💡
-Vérifiez régulièrement l'intégrité des systèmes de mise à la terre pour garantir leur efficacité.
-:::
-
-#### Sous-section 7.22.4.2. Protection contre les surintensités
-
-La protection contre les **surintensités** garantit que les circuits ne sont pas exposés à des courants excessifs qui pourraient endommager le matériel ou provoquer des incendies :
-
-- **Disjoncteurs adaptés à l’usage** : Les disjoncteurs utilisés doivent être capables de gérer les pics de charge inhérents à la recharge des véhicules électriques.
-- **Contrôle des surcharges** : Chaque installation doit inclure des dispositifs de contrôle pour prévenir les surcharges prolongées.
-
-| Mesure de Protection | Fonction                                                      |
-|----------------------|---------------------------------------------------------------|
-| Dispositif différentiel | Coupe l'alimentation en cas de fuite de courant.           |
-| Disjoncteurs          | Protègent contre les surcharges et les surintensités.        |
-
-:::warning Attention ⚠️
-Il est crucial de choisir des disjoncteurs adaptés à la puissance des bornes de recharge pour éviter tout risque de défaillance.
-:::
-
----
-
-### Section 7.22.5. Choix et mise en œuvre des matériels électriques
-
-#### Sous-section 7.22.5.1. Influences externes
-
-Les bornes de recharge doivent être adaptées aux conditions environnementales dans lesquelles elles seront installées. Par exemple :
-
-- **Protection contre la pluie et l'humidité** : Un indice de protection IP élevé (IP65 ou plus) est recommandé pour les installations extérieures.
-- **Résistance aux températures** : Les bornes doivent fonctionner de manière fiable dans une large gamme de températures, de -20°C à +40°C.
-
-#### Sous-section 7.22.5.2. Coupure électrique d’urgence
-
-La **coupure d’urgence** est un dispositif essentiel pour les bornes de recharge. Elle permet :
-
-- Une déconnexion rapide en cas d'accident ou de défaillance.
-- Un accès facile pour les utilisateurs, avec des boutons de coupure situés à des endroits visibles et accessibles.
-
-:::example Exemples pratiques 📌
-- Installez des boutons de coupure d'urgence à des emplacements stratégiques pour faciliter l'accès en cas de besoin.
-- Formez les utilisateurs sur l'emplacement des dispositifs de coupure d'urgence et leur fonctionnement.
-:::
-
----
+<span id="chapitre-722-alimentation-des-véhicules-électriques-routiers-1" aria-hidden="true"></span>
 
 ## CHAPITRE 7.22. ALIMENTATION DES VÉHICULES ÉLECTRIQUES ROUTIERS
 
+**En bref :** le chapitre 7.22 traite des bornes fixes pour véhicules électriques routiers. Pour comprendre les règles qui s’appliquent, regarde d’abord où se trouve la borne et de quelle installation électrique elle fait partie. Le fait qu’une place soit privée ne suffit pas à répondre à cette dernière question.
+
+<span id="section-7221-domaine-dapplication-1" aria-hidden="true"></span>
+
 ### Section 7.22.1. Domaine d'application
 
-Cette section couvre les **installations électriques destinées à alimenter les véhicules électriques** dans les zones résidentielles, les espaces publics et commerciaux. Elle vise à définir les règles d'installation, les équipements requis, et les normes de sécurité pour les bornes de recharge des véhicules électriques.
+Le chapitre vise les bornes fixes à recharge conductive, c’est-à-dire reliées au véhicule par une liaison physique, ainsi que leurs circuits jusqu’au point de connexion. Il couvre la fourniture au véhicule et, si la borne le permet, la réinjection depuis le véhicule. La date de début de réalisation ou de remplacement compte : pour les projets ou travaux commencés avant l’entrée en vigueur, lire les dispositions transitoires du § 7.22.1. La recharge sans borne fixe spécifique relève des prescriptions générales du Livre 1 ; ce n’est pas une autorisation d’utiliser n’importe quelle prise.
 
----
+<span id="section-7222-termes-et-définitions-1" aria-hidden="true"></span>
 
 ### Section 7.22.2. Termes et définitions
 
-Certains termes spécifiques sont essentiels pour comprendre les installations de recharge pour véhicules électriques, comme :
+Le **point de connexion** est l’interface de la borne par laquelle l’énergie passe vers ou depuis le véhicule. Une même borne peut comporter plusieurs points de connexion. Les obligations visent parfois la borne, parfois chaque point : ce ne sont pas des termes interchangeables.
 
-- **Borne de recharge** : Dispositif qui assure la liaison électrique entre le réseau de distribution et le véhicule.
-- **Coupure d'urgence** : Mécanisme de déconnexion rapide, permettant d’interrompre l’alimentation en cas de danger.
-- **Unité de production décentralisée basse tension** : Source d'énergie décentralisée, telle qu'un panneau solaire, capable d'alimenter directement un véhicule électrique.
-
-:::info Information ℹ️
-Ces définitions facilitent la compréhension des exigences de sécurité et des équipements standards utilisés dans les bornes de recharge.
-:::
-
----
+<span id="section-7223-détermination-des-caractéristiques-générales--division-des-installations-1" aria-hidden="true"></span>
 
 ### Section 7.22.3. Détermination des caractéristiques générales – Division des installations
 
-La **division des installations** est nécessaire pour adapter la charge et la sécurité à chaque emplacement :
+Une borne fixe est raccordée à demeure et non branchée sur une prise de l’installation fixe. Le RGIE prévoit un circuit dédié par point de connexion. Où se trouvent les protections et comment elles sont coordonnées dépend du projet et de la borne.
 
-- **Bornes résidentielles** : Généralement destinées à un usage privé, ces bornes ont une puissance limitée et sont conçues pour une installation simple et sécurisée dans des espaces domestiques.
-- **Bornes publiques et commerciales** : Elles sont souvent équipées de systèmes de paiement et doivent répondre aux normes de sécurité les plus élevées, incluant des dispositifs de coupure automatique et une protection contre les surtensions.
-
-> _Il est essentiel que chaque installation soit configurée selon les spécificités de l’emplacement et l'usage prévu pour assurer une compatibilité et une sécurité optimales._
-
-:::caution Avertissement ⚠️
-Assurez-vous que toutes les installations sont conformes aux normes en vigueur pour éviter les risques d'accidents électriques.
-:::
-
----
+<span id="section-7224-mesures-de-protection-1" aria-hidden="true"></span>
 
 ### Section 7.22.4. Mesures de protection
 
+<span id="sous-section-72241-protection-contre-les-contacts-indirects-1" aria-hidden="true"></span>
+
 #### Sous-section 7.22.4.1. Protection contre les contacts indirects
 
-Les **contacts indirects** sont les situations où une personne touche une partie conductrice sans être directement en contact avec une partie active. Pour prévenir ces risques :
+Le § 7.22.4.1 distingue la séparation de sécurité et la protection par coupure automatique. Dans ce dernier cadre, il faut notamment tenir compte des composants continus d’un défaut et des règles propres au schéma de mise à la terre. La présence d’un différentiel dans le tableau ne démontre pas à elle seule que la protection du point de connexion est adéquate.
 
-- **Dispositifs différentiels** : Ces dispositifs coupent l’alimentation en cas de fuite de courant, protégeant ainsi contre les contacts indirects.
-- **Systèmes de mise à la terre** : Un câblage mis à la terre permet d'orienter les courants de défaut loin des utilisateurs.
-
-:::tip Astuce 💡
-Vérifiez régulièrement l'intégrité des systèmes de mise à la terre pour garantir leur efficacité.
-:::
+<span id="sous-section-72242-protection-contre-les-surintensités-1" aria-hidden="true"></span>
 
 #### Sous-section 7.22.4.2. Protection contre les surintensités
 
-La protection contre les **surintensités** garantit que les circuits ne sont pas exposés à des courants excessifs qui pourraient endommager le matériel ou provoquer des incendies :
+La protection doit tenir compte des surcharges et des courts-circuits. Le § 7.22.4.2 prévoit une dérogation encadrée pour une borne à plusieurs points qui ne peuvent pas être utilisés simultanément. Ce n’est pas une dispense générale de protection par circuit.
 
-- **Disjoncteurs adaptés à l’usage** : Les disjoncteurs utilisés doivent être capables de gérer les pics de charge inhérents à la recharge des véhicules électriques.
-- **Contrôle des surcharges** : Chaque installation doit inclure des dispositifs de contrôle pour prévenir les surcharges prolongées.
-
-| Mesure de Protection | Fonction                                                      |
-|----------------------|---------------------------------------------------------------|
-| Dispositif différentiel | Coupe l'alimentation en cas de fuite de courant.           |
-| Disjoncteurs          | Protègent contre les surcharges et les surintensités.        |
-
-:::warning Attention ⚠️
-Il est crucial de choisir des disjoncteurs adaptés à la puissance des bornes de recharge pour éviter tout risque de défaillance.
-:::
-
----
+<span id="section-7225-choix-et-mise-en-œuvre-des-matériels-électriques-1" aria-hidden="true"></span>
 
 ### Section 7.22.5. Choix et mise en œuvre des matériels électriques
 
+<span id="sous-section-72251-influences-externes-1" aria-hidden="true"></span>
+
 #### Sous-section 7.22.5.1. Influences externes
 
-Les bornes de recharge doivent être adaptées aux conditions environnementales dans lesquelles elles seront installées. Par exemple :
+**À ciel ouvert, IP44 est le minimum prévu pour le matériel par le § 7.22.5.1.** Cela ne suffit pas forcément sur chaque site : les influences externes prévisibles et le risque de collision doivent aussi être pris en compte. Un indice IP ne couvre pas à lui seul ces risques.
 
-- **Protection contre la pluie et l'humidité** : Un indice de protection IP élevé (IP65 ou plus) est recommandé pour les installations extérieures.
-- **Résistance aux températures** : Les bornes doivent fonctionner de manière fiable dans une large gamme de températures, de -20°C à +40°C.
+<span id="sous-section-72252-coupure-électrique-durgence-1" aria-hidden="true"></span>
 
 #### Sous-section 7.22.5.2. Coupure électrique d’urgence
 
-La **coupure d’urgence** est un dispositif essentiel pour les bornes de recharge. Elle permet :
-
-- Une déconnexion rapide en cas d'accident ou de défaillance.
-- Un accès facile pour les utilisateurs, avec des boutons de coupure situés à des endroits visibles et accessibles.
-
-:::example Exemples pratiques 📌
-- Installez des boutons de coupure d'urgence à des emplacements stratégiques pour faciliter l'accès en cas de besoin.
-- Formez les utilisateurs sur l'emplacement des dispositifs de coupure d'urgence et leur fonctionnement.
-:::
-
----
+Le § 7.22.5.2 prévoit une coupure d’urgence pour les bornes installées dans un bâtiment, mais exclut de cette sous-section les bornes qui font partie de l’installation électrique d’une **unité d’habitation**. Un parking commun dans un bâtiment est un cas distinct : la commande doit notamment être visible, signalée et accessible. Le texte prévoit une commande à chaque entrée accessible aux véhicules vers le parking commun, sauf autre emplacement convenu avec les pompiers avant la conception et la réalisation, avec avis conservé au dossier.
 
 #### Sous-section 7.22.5.3. Point de connexion
 
-Le **point de connexion** doit être conçu pour un branchement facile et sécurisé :
-
-- **Normes de sécurité** : Le point de connexion doit respecter les normes IEC pour éviter tout contact accidentel avec les parties sous tension.
-- **Câblage** : Les câbles doivent être adaptés pour des courants élevés et résister aux conditions extérieures.
-
-| Aspect                   | Exigence                                         |
-|--------------------------|--------------------------------------------------|
-| Résistance aux intempéries | IP65 ou plus pour les installations extérieures. |
-| Câblage                  | Doit résister aux surcharges et à l’usure.        |
+Le point de connexion se trouve aussi près que possible de la place à desservir. Il ne peut être raccordé électriquement qu’à un véhicule à la fois.
 
 #### Sous-section 7.22.5.4. Unités de production décentralisées basse tension
 
-Les **unités de production décentralisées** (telles que les panneaux solaires) peuvent fournir de l’énergie aux bornes de recharge et offrir une alimentation continue même en cas de coupure de courant. Elles :
+Cette sous-section traite de la **réinjection du véhicule vers l’installation électrique fixe en amont**, et non du simple fait de recharger sur surplus solaire. La réinjection est soumise aux prescriptions et au repérage applicables à la production décentralisée. Des panneaux photovoltaïques ne garantissent pas la recharge pendant une coupure de réseau.
 
-- **Réduisent la dépendance au réseau** : En permettant une recharge partielle en cas de panne.
-- **Favorisent une énergie plus écologique** : En intégrant une source renouvelable pour alimenter les véhicules.
+#### Sous-section 7.22.5.5. Emplacement des bornes et places attenantes
 
-Ces unités doivent être conformes aux normes de production décentralisée pour garantir leur bon fonctionnement et la sécurité des utilisateurs.
+Ni la borne ni les places de stationnement qui lui sont attenantes ne peuvent être situées dans un lieu classé **BE3** (risque d’explosion). Cela dépend de la classification du lieu, pas de l’indice IP de la borne.
+
+**Deux cas pour comprendre.** Sur l’allée à ciel ouvert d’une maison, IP44 est le minimum et le risque de choc par un véhicule reste à examiner. Dans le garage commun d’un immeuble, une borne alimentée par l’installation commune n’entre pas dans l’exclusion réservée aux bornes de l’installation d’un logement. La vérification se fait sur le projet et les schémas, pas sur le numéro de la place.
+
+**À lire aussi :** [comment distinguer parties communes et installations privatives](../checklist/controle-parties-communes.md). Cette synthèse pédagogique ne remplace ni le texte réglementaire ni le contrôle par un organisme agréé.
+
+**Source :** [SPF Économie, Livre 1 du RGIE, chapitre 7.22](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=261).
 
 ---
 
