@@ -702,112 +702,53 @@ Neither the charging station nor its adjoining parking spaces may be located in 
 
 ## CHAPTER 7.100. FOUNTAINS AND OTHER WATER FEATURES
 
+**In brief:** Chapter 7.100 covers fountains and water basins made safely inaccessible to people. It distinguishes volumes 0 and 1. For a basin people can enter, Book 1 points to the swimming-pool rules in Chapter 7.2.
+
 ### Section 7.100.1. Scope of Application
 
-This section covers electrical installations for **fountains and other water features**, including public, private, and decorative water bodies. It defines safety standards to minimize risks of electrocution and fire. It applies to both submersible lighting systems and pumps, as well as other equipment installed in or near the water.
+Actual access matters more than what the feature is called. Chapter 7.100 supplements the general Book 1 rules for inaccessible basins and their surroundings. If people can step into the water or walk between the jets, the [swimming-pool chapter](#chapter-72-swimming-pools) applies, even if the feature is not intended for swimming.
 
 ### Section 7.100.2. Determining General Characteristics – Volume Classification
 
-The **volumes** in aquatic installations, such as fountains, are classified into zones, each with specific requirements for electrical protection:
+| Volume | Meaning |
+| --- | --- |
+| 0 | The interior of the basin, its openings and the interior of fountains or waterfalls. |
+| 1 | The surroundings as defined in § 7.100.2. Platforms where people can stand and certain fixed walls affect the boundaries. |
+| 2 | There is no volume 2 under § 7.100.2. |
 
-1. **Volume 0**: Includes the interior of the basin or fountain, where all electrical equipment must be specially designed for immersion.
-2. **Volume 1**: The area located at a certain height above the water. Equipment must meet high protection requirements against water ingress.
-3. **Volume 2**: The area surrounding the basin, generally accessible to the public, where additional protections are required to prevent electric shocks.
-
-:::info Information ℹ️
-These classifications help define the appropriate equipment and ensure the safety of users and maintenance personnel.
-:::
-
----
+**Example:** an ornamental basin safely separated from the public by a barrier and a walk-through plaza fountain fall under different rules. Use the site plan and the actual routes by which people might reach the water.
 
 ### Section 7.100.3. Protection Against Electric Shocks
 
 #### Subsection 7.100.3.1. Protection Against Indirect Contact Using Extra-Low Voltage (ELV)
 
-The use of **extra-low voltage (ELV)** is essential for preventing indirect contacts in aquatic installations, as it significantly reduces the risk of electrocution:
-
-- **Recommended usage**: ELV circuits are specifically recommended for devices in direct contact with water (e.g., submersible lighting) and for equipment near the surface.
-- **Voltage requirements**: The voltage used should be below 12 V in water, thus limiting any dangers related to electrical leaks.
-
-:::warning Caution ⚠️
-Ensure that all installed equipment meets ELV requirements to provide maximum safety in aquatic environments.
-:::
-
----
+Safety extra-low voltage (SELV) is one protective measure, not a guarantee by itself. When used as protection against indirect contact, the limits in § 7.100.3.1 depend on the type of current. Do not transfer the limits from an inaccessible basin to an accessible one or vice versa.
 
 #### Subsection 7.100.3.2. Protection Against Direct Contact – Equipment Protection Rating
 
-**Direct contact** with electrical equipment can be hazardous, particularly in aquatic environments. To mitigate these risks:
-
-- **Protection Rating (IP)**: Equipment must have an IP68 rating, ensuring **total waterproofing**.
-- **Insulated assemblies**: All wiring and connections must be fully insulated to prevent accidental contact with live parts.
-
-:::tip Practical Tip 💡
-Regularly inspect all equipment installed in aquatic environments to ensure compliance with IP protection standards.
-:::
-
----
+Insulation, obstacles or enclosures can protect against direct contact. Book 1 specifies IPX7/IPX8 for volume 0 and IPX5 for volume 1. An IP code describes protection including against water; it does not establish that the overall product or installation is suitable.
 
 #### Subsection 7.100.3.3. Safety Separation of Circuits
 
-The **safety separation** of electrical circuits is crucial to minimize interference between electrical devices in fountains and water features:
-
-- **Physical separation of circuits**: Circuits powering submerged equipment must be isolated from those supplying dry areas to prevent chain failures.
-- **Safety devices**: Each circuit should be equipped with circuit breakers and residual current devices (RCDs).
-
-:::example Practical Examples 📌
-- Ensure that electrical circuits supplying submerged devices are well separated from those powering dry-area equipment.
-- Regularly test the circuit breakers to ensure their effectiveness.
-:::
+When protective electrical separation is used, § 7.100.3.3 limits each separating transformer to one item of equipment. This is different from merely placing appliances physically apart.
 
 #### Subsection 7.100.3.4. Additional Equipotential Bonding
 
-Fountains and water features require **additional equipotential bonding** to ensure optimal safety:
-
-- **Connecting metallic elements**: All metallic parts in the basin or fountain (e.g., ladders, pumps) must be interconnected to equalize electrical potentials and prevent electric shocks.
-- **Grounding equipment**: Use compliant protective conductors to connect these elements to the ground.
-
-| Protection Measure                  | Description                                                                 |
-|------------------------------------|-----------------------------------------------------------------------------|
-| Use of ELV                         | Reduces the risk of electrocution for circuits in contact with water.       |
-| IP68 Protection Rating             | Ensures total waterproofing for submerged equipment.                       |
-| Additional Equipotential Bonding   | Equalizes potentials to prevent electric shocks.                           |
-
-:::warning Caution ⚠️
-Ensure that all equipotential bonds are regularly inspected and maintained for maximum effectiveness.
-:::
-
----
+§ 7.100.3.4 addresses simultaneously accessible extraneous conductive parts and exposed conductive parts of equipment in volumes 0 and 1. The regulation makes an exception for exposed conductive parts of SELV equipment.
 
 ### Section 7.100.4. Selection and Installation of Electrical Equipment
 
 #### Subsection 7.100.4.1. Electrical Conduits
 
-**Electrical conduits** in fountain installations must withstand humidity and temperature variations:
-
-- **Mechanical protection**: Cables must be protected against abrasion, impacts, and chemicals in the water. For example, using rigid PVC conduits or stainless steel pipes can help minimize physical damage while offering good corrosion resistance.
-- **Insulating materials**: Use cables with insulation resistant to damp environments and UV exposure for outdoor installations. Rubber or silicone cables are recommended for their excellent durability.
-
-:::tip Practical Advice 💡
-Choose PVC or stainless steel conduits for better durability in aquatic conditions. These materials are particularly effective against corrosion and weathering.
-:::
-
----
+Wiring in volumes 0 and 1 is limited to that serving equipment in those volumes. The rule also restricts junction boxes and socket outlets, with a limited SELV-circuit exception in volume 1 under § 7.100.4.1.
 
 #### Subsection 7.100.4.2. Electrical Equipment
 
-The **electrical equipment** used in fountains must be specifically designed for aquatic environments:
+§ 7.100.4.2 covers equipment including luminaires and pumps. Electrical protection, mechanical protection for luminaires and conditions in technical spaces are separate considerations. A garden light sold as waterproof is not automatically suitable for a particular volume.
 
-- **Submersible lighting**: Lamps and projectors must be certified for underwater use, with reinforced insulation. Ensure that lights have a protection rating of at least IP68 for guaranteed safety.
-- **Pumps and motors**: Choose waterproof models with overload protection, capable of operating safely in humid environments. For instance, pumps with an IP68 protection rating are ideal for these installations.
+This guide does not replace project design or inspection by an approved inspection body.
 
-> _Note: Electrical components for fountains and water features must comply with IEC standards for underwater installations, ensuring reliability and increased safety for users and maintenance personnel._ 🔍
-
-:::example Practical Example 🌊
-Use pumps certified with an IP68 rating to ensure safe operation in aquatic conditions. This helps prevent failures and ensures equipment longevity.
-:::
-
-This approach ensures the durability and safety of aquatic installations while meeting safety requirements for public and private spaces.
+**Source:** [Belgian FPS Economy, RGIE Book 1, Chapter 7.100, pp. 253–254 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=265).
 
 ---
 

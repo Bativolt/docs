@@ -710,110 +710,53 @@ Ni la borne ni les places de stationnement qui lui sont attenantes ne peuvent ê
 
 ## CHAPITRE 7.100. FONTAINES ET AUTRES BASSINS D'EAUX
 
+**En bref :** le chapitre 7.100 traite des fontaines et bassins dont l’accès aux personnes est empêché de manière sûre et adéquate. Il distingue deux volumes, 0 et 1. Pour un bassin accessible, le Livre 1 renvoie aux règles des piscines (§ 7.2).
+
 ### Section 7.100.1. Domaine d'application
 
-Cette section concerne l’installation électrique pour les **fontaines et autres bassins d’eaux**, incluant les plans d’eau publics, privés, et décoratifs. Elle définit les normes de sécurité pour garantir que les risques d’électrocution et d’incendie soient minimisés. Elle s’applique tant aux systèmes d’éclairage submersibles qu’aux pompes et autres équipements installés dans ou à proximité de l’eau.
+L’usage prévu et l’accès réel comptent plus que le nom de l’équipement. Le chapitre 7.100 complète les prescriptions générales du Livre 1 pour les bassins rendus inaccessibles ainsi que leurs abords. Une fontaine que les gens peuvent traverser ou dans laquelle ils peuvent entrer relève du [chapitre sur les piscines](#chapitre-72-piscines), même si elle n’est pas destinée à la baignade.
 
 ### Section 7.100.2. Détermination des caractéristiques générales − Classification des volumes
 
-Les **volumes** dans les installations aquatiques, comme les fontaines, sont classifiés en zones, chacune ayant des exigences spécifiques pour la protection électrique :
+| Volume | Ce qu’il représente |
+| --- | --- |
+| 0 | L’intérieur du bassin, ses ouvertures et l’intérieur des cascades ou fontaines. |
+| 1 | Les abords délimités selon le § 7.100.2. Les plateformes où l’on peut se tenir et certaines parois fixes influencent le tracé. |
+| 2 | Il n’existe pas sous le § 7.100.2. |
 
-1. **Volume 0** : Comprend l’intérieur du bassin ou de la fontaine, où tout équipement électrique doit être spécialement conçu pour l’immersion.
-2. **Volume 1** : Zone située à une certaine distance au-dessus de l’eau. Les équipements doivent répondre aux exigences de protection élevée contre l’eau.
-3. **Volume 2** : Zone autour du bassin, généralement accessible au public, où des protections supplémentaires sont exigées pour empêcher les chocs électriques.
-
-:::info Information ℹ️
-Ces classifications permettent de définir les équipements appropriés et d’assurer la sécurité des usagers et du personnel d’entretien.
-:::
-
----
+**Exemple :** un bassin ornemental derrière une barrière empêchant réellement l’accès et des jets traversables sur une place publique n’entrent pas dans le même cas. Le plan du site et la manière dont on peut accéder à l’eau permettent de faire la distinction.
 
 ### Section 7.100.3. Protection contre les chocs électriques
 
 #### Sous-section 7.100.3.1. Protection contre les contacts indirects par l'utilisation de la très basse tension de sécurité
 
-L’utilisation de la **très basse tension de sécurité (TBTS)** est essentielle pour les contacts indirects dans les installations aquatiques, car elle réduit significativement les risques d'électrocution :
-
-- **Utilisation recommandée** : Les circuits TBTS sont spécifiquement recommandés pour les dispositifs en contact direct avec l’eau (ex. : éclairage submersible) et pour les appareils proches de la surface.
-- **Exigences de tension** : La tension utilisée doit être inférieure à 12 V dans l’eau, limitant ainsi tout danger lié aux fuites électriques.
-
-:::warning Attention ⚠️
-Veillez à installer des équipements conformes aux exigences de TBTS pour assurer une sécurité maximale dans les environnements aquatiques.
-:::
----
+La très basse tension de sécurité (TBTS) est l’une des mesures traitées, pas une garantie autonome. Lorsqu’elle est utilisée comme protection contre les contacts indirects, les limites du § 7.100.3.1 dépendent de la nature du courant. Elles ne s’extrapolent pas d’un bassin accessible à un bassin inaccessible, ni inversement.
 
 #### Sous-section 7.100.3.2. Protection contre les contacts directs - Degré de protection du matériel électrique
 
-Les **contacts directs** avec les équipements électriques peuvent être dangereux, particulièrement dans des environnements aquatiques. Pour y remédier :
-
-- **Indice de Protection (IP)** : Les équipements doivent présenter un indice IP68, garantissant une **étanchéité** totale contre l'eau.
-- **Ensembles isolés** : Les câblages et connexions doivent être entièrement isolés pour éviter tout contact accidentel avec des parties sous tension.
-
-:::tip Astuce 💡
-Assurez-vous que tous les équipements installés dans des environnements aquatiques sont régulièrement vérifiés pour garantir leur conformité aux normes IP.
-:::
-
----
+La protection contre le contact direct peut reposer sur l’isolation, les obstacles ou les enveloppes. Le Livre 1 indique IPX7/IPX8 pour le volume 0 et IPX5 pour le volume 1. Un indice IP décrit notamment la protection contre l’eau ; il ne valide pas à lui seul un appareil ou une installation.
 
 #### Sous-section 7.100.3.3. Séparation de sécurité des circuits
 
-La **séparation de sécurité** des circuits électriques est essentielle pour minimiser les risques d’interférences entre les équipements électriques dans les fontaines et bassins :
-
-- **Séparation physique des circuits** : Les circuits alimentant des équipements sous l’eau doivent être isolés des circuits alimentant les zones sèches pour prévenir tout risque de défaillance en chaîne.
-- **Dispositifs de sécurité** : Chaque circuit doit être équipé de disjoncteurs et de dispositifs de protection différentielle adaptés.
-
-:::example Exemples pratiques 📌
-- Assurez-vous que les circuits électriques alimentant les dispositifs immergés sont bien séparés de ceux alimentant les dispositifs à sec.
-- Testez régulièrement les disjoncteurs pour garantir leur efficacité.
-:::
+Si la séparation de sécurité est la mesure retenue, le § 7.100.3.3 limite à un seul appareil par transformateur de séparation. Ne pas confondre cette mesure de protection avec une simple séparation physique des équipements.
 
 #### Sous-section 7.100.3.4. Liaison équipotentielle supplémentaire
 
-Les fontaines et bassins nécessitent une **liaison équipotentielle supplémentaire** pour assurer une sécurité optimale :
-
-- **Connexion des éléments métalliques** : Tous les éléments métalliques dans le bassin ou la fontaine (ex. : échelles, pompes) doivent être interconnectés pour égaliser les potentiels électriques et prévenir les chocs électriques.
-- **Matériel de mise à la terre** : Utiliser des conducteurs de protection conformes pour relier ces éléments à la terre.
-
-| Mesure de Protection                  | Description                                                                 |
-|---------------------------------------|-----------------------------------------------------------------------------|
-| Utilisation de la TBTS                | Réduction des risques d'électrocution pour les circuits en contact avec l’eau. |
-| Degré de protection IP68              | Étanchéité totale pour les équipements immergés.                            |
-| Liaison équipotentielle supplémentaire | Égalisation des potentiels pour éviter les chocs.                           |
-
-:::warning Attention ⚠️
-Veillez à ce que toutes les liaisons équipotentielles soient vérifiées et maintenues pour garantir leur efficacité.
-:::
-
----
+Le § 7.100.3.4 vise les éléments conducteurs étrangers et les masses du matériel que l’on peut toucher en même temps dans les volumes 0 et 1. Le texte prévoit une exception pour les masses du matériel à TBTS.
 
 ### Section 7.100.4. Choix et mise en œuvre des matériels électriques
 
 #### Sous-section 7.100.4.1. Canalisations électriques
 
-Les **canalisations électriques** dans les installations de fontaines doivent être résistantes à l’humidité et aux variations de température :
-
-- **Protection mécanique** : Les câbles doivent être protégés contre les frottements, les chocs et les produits chimiques présents dans l'eau. Par exemple, l'utilisation de gaines en PVC rigide ou de tuyaux en acier inoxydable peut aider à minimiser les dommages physiques tout en offrant une bonne résistance à la corrosion.
-- **Matériaux isolants** : Utiliser des câbles dotés d’isolants résistants aux milieux humides et aux UV pour les installations extérieures. Les câbles en caoutchouc ou en silicone sont recommandés, car ils offrent une excellente durabilité.
-
-:::tip
-💡 **Conseil Pratique**: Choisissez des canalisations en PVC ou en acier inoxydable pour une meilleure durabilité face aux conditions aquatiques. Ces matériaux sont particulièrement efficaces contre la corrosion et les intempéries. 📌
-:::
-
----
+Dans les volumes 0 et 1, seules les canalisations nécessaires au matériel qui s’y trouve sont prévues. Le règlement restreint aussi les boîtes de connexion et les prises, avec une exception limitée au volume 1 pour les circuits à TBTS, selon le § 7.100.4.1.
 
 #### Sous-section 7.100.4.2. Matériel électrique
 
-Le **matériel électrique** utilisé dans les fontaines doit être spécialement conçu pour les environnements aquatiques :
+Le § 7.100.4.2 encadre notamment les luminaires et les pompes : la protection électrique, la tenue mécanique des luminaires et les conditions du local technique doivent être considérées séparément. Un luminaire vendu comme « étanche » ou destiné au jardin n’est pas automatiquement adapté au volume envisagé.
 
-- **Éclairage submersible** : Les lampes et projecteurs doivent être certifiés pour un usage sous-marin, avec une isolation renforcée. Assurez-vous que les lampes aient un indice de protection d'au moins IP68 pour garantir leur sécurité.
-- **Pompes et moteurs** : Choisir des modèles étanches et protégés contre les surcharges, capables de fonctionner dans des environnements humides sans compromettre la sécurité. Par exemple, les pompes avec un indice de protection IP68 sont idéales pour ces installations.
+Cette synthèse ne remplace ni l’étude du projet ni le contrôle par un organisme agréé.
 
-> _Remarque : Les composants électriques pour les fontaines et bassins doivent être conformes aux normes IEC pour les installations subaquatiques, garantissant ainsi une fiabilité et une sécurité accrues pour les usagers et le personnel de maintenance._ 🔍
-
-:::example 🌊 **Exemple Pratique**: Utiliser des modèles de pompes certifiés IP68 pour garantir un fonctionnement sûr dans des conditions aquatiques. Cela permet non seulement de prévenir les défaillances, mais aussi d'assurer la longévité de l'équipement.
-:::
-
-Cette approche assure la durabilité et la sécurité des installations aquatiques, tout en respectant les exigences de sécurité pour les lieux publics et privés.
+**Source :** [SPF Économie, RGIE Livre 1, chapitre 7.100, pp. 253–254](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=265).
 
 ---
 
