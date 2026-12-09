@@ -74,31 +74,23 @@ Niet-huishoudelijke installaties in gebruik kunnen ook profiteren van afwijkinge
 
 ### Afdeling 8.3.1. Oude niet-huishoudelijke elektrische installaties
 
-Niet-huishoudelijke installaties moeten voldoen aan bepaalde veiligheidsvoorschriften zonder onmiddellijke wijzigingen.
+Voor **bestaande delen** van oude niet-huishoudelijke installaties telt niet hoeveel uur een lokaal bezet is. De vraag is of daar personen bedoeld in artikel 2 van de welzijnswet van 4 augustus 1996 tewerkgesteld zijn.
 
-#### Onderafdeling 8.3.1.1. Installaties zonder permanente bezetting
+#### Onderafdeling 8.3.1.1. Plaatsen zonder de bedoelde werknemers {#onderafdeling-8311-installaties-zonder-permanente-bezetting}
 
-In niet-permanente omgevingen:
+De afwijkingen van [afdeling 8.2.1](#afdeling-821-bestaande-onderdelen-van-oude-huishoudelijke-installaties) kunnen volgens de voorwaarden van onderafdeling 8.3.1.1 gelden voor de bestaande delen. De beschermingsmaatregelen uit deze onderafdeling blijven gelden.
 
-- **Passieve bescherming**: Beperkt risico's bij een defect.
-- **Periodieke controles**: Regelmatige inspecties om de staat van de installatie te monitoren.
+#### Onderafdeling 8.3.1.2. Plaatsen met de bedoelde werknemers {#onderafdeling-8312-installaties-in-werkplekken}
 
-#### Onderafdeling 8.3.1.2. Installaties in werkplekken
-
-Op werkplekken zijn aanvullende beveiligingen vereist:
-
-- **Extra beveiligingsapparatuur**: Toevoegingen om risico's te verminderen.
-- **Regelmatige opvolging**: Vroegtijdige detectie van defecten voordat ze gevaarlijk worden.
+Voor deze bestaande delen verwijst onderafdeling 8.3.1.2 naar boek III, titel 2, van de Codex over het welzijn op het werk. Een lokaal dat maar enkele uren bezet is, geldt daarom niet automatisch als een plaats zonder de bedoelde werknemers.
 
 ### Afdeling 8.3.2. Niet-huishoudelijke installaties volgens het oude AREI
 
-Installaties die voldoen aan oude normen moeten worden aangepast om aan de huidige eisen te voldoen.
+Deze regeling gaat over niet-huishoudelijke installaties die aan het oude AREI voldeden. Bij een afwijking van het huidige Boek 1 voorziet afdeling 8.3.2 onder meer in aanpassing, een uitdrukkelijk toegelaten afwijking of veiligheidsmaatregelen die door een risicoanalyse worden verantwoord. In dat laatste geval maakt de risicoanalyse deel uit van het dossier en is ze beschikbaar voor het erkende keuringsorganisme.
 
-| Evaluatiecriteria            | Vereisten                                                 |
-|------------------------------|-----------------------------------------------------------|
-| Staat van de apparatuur      | Visuele en functionele inspectie                          |
-| Veiligheidsniveau van apparaten | Toevoeging van apparaten als het risiconiveau hoog is  |
-| Controlefrequentie           | Jaarlijkse of tweejaarlijkse controles, afhankelijk van de staat van de installatie |
+**Wanneer volgt een controlebezoek?** Afdeling 8.3.2 legt geen jaarlijks of tweejaarlijks interval vast. In [afdeling 6.5.2](/docs/guide-rgie/partie-6-controles-installations#sectie-652-frequentie-van-controlebezoeken) geldt normaal **vijf jaar** voor de overige installaties onder Boek 1; voor bepaalde categorieën is het jaarlijks, onder meer voor tijdelijke installaties zoals Boek 1 die omschrijft en installaties in explosiegevaarlijke zones. Kijk in het laatste verslag en ga na welke regeling geldt. Zie voor de gemeenschappelijke delen de [checklist en overgangsregeling](/docs/checklist/controle-parties-communes).
+
+Bron: [AREI Boek 1, afdelingen 8.3.1 en 8.3.2 (Frans)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=291).
 
 ---
 
