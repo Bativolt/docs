@@ -1,20 +1,4 @@
 {
-  "item.label.Questions fréquentes": {
-    "message": "Veelgestelde vragen",
-    "description": "Navbar item with label Questions fréquentes"
-  },
-  "item.label.Contrôles": {
-    "message": "Keuringen",
-    "description": "Navbar item with label Contrôles"
-  },
-  "item.label.Actualités": {
-    "message": "Nieuws",
-    "description": "Navbar item with label Actualités"
-  },
-  "item.label.Dossier illustré": {
-    "message": "Voorbeelddossier",
-    "description": "Navbar item with label Dossier illustré"
-  },
   "title": {
     "message": "docs.bativolt",
     "description": "The title in the navbar"
@@ -23,41 +7,85 @@
     "message": "Bativolt Logo",
     "description": "The alt text of navbar logo"
   },
-  "item.label.Guide R.G.I.E.": {
-    "message": "AREI-Gids",
-    "description": "Navbar item with label Guide R.G.I.E."
-  },
-  "item.label.Checklist Conformité": {
-    "message": "Checklist voor Elektrische Keuring",
-    "description": "Navbar item with label Checklist Conformité"
-  },
-  "item.label.Infractions & Résolutions": {
-    "message": "Inbreuken & Oplossingen",
-    "description": "Navbar item with label Infractions & Résolutions"
-  },
-  "item.label.Trouver un Électricien": {
-    "message": "Vind een Elektricien",
-    "description": "Navbar item with label Trouver un Électricien"
-  },
-  "item.label.Organismes agréés": {
-    "message": "Erkende controleorganismen",
-    "description": "Navbar item with label Organismes agréés"
-  },
   "item.label.Bativolt.com": {
     "message": "Bativolt.com",
     "description": "Navbar item with label Bativolt.com"
   },
-  "item.label.Ressources": {
-    "message": "Hulpmiddelen",
-    "description": "Navbar item with label Ressources"
+  "item.label.Guide RGIE": {
+    "message": "AREI-gids",
+    "description": "Navbar item with label Guide RGIE"
+  },
+  "item.label.Livre 1 · Basse et très basse tension": {
+    "message": "Boek 1 · Lage en zeer lage spanning",
+    "description": "Navbar item with label Livre 1 · Basse et très basse tension"
+  },
+  "item.label.Livre 2 · Haute tension": {
+    "message": "Boek 2 · Hoogspanning",
+    "description": "Navbar item with label Livre 2 · Haute tension"
+  },
+  "item.label.Livre 3 · Transport et distribution": {
+    "message": "Boek 3 · Transmissie en distributie",
+    "description": "Navbar item with label Livre 3 · Transport et distribution"
+  },
+  "item.label.Guides pratiques": {
+    "message": "Praktische gidsen",
+    "description": "Navbar item with label Guides pratiques"
+  },
+  "item.label.Par où commencer ?": {
+    "message": "Waar begin ik?",
+    "description": "Navbar item with label Par où commencer ?"
+  },
+  "item.label.Bibliothèque de l’électricité": {
+    "message": "Elektriciteitsbibliotheek",
+    "description": "Navbar item with label Bibliothèque de l’électricité"
+  },
+  "item.label.Formation photovoltaïque": {
+    "message": "Opleiding zonnepanelen",
+    "description": "Navbar item with label Formation photovoltaïque"
+  },
+  "item.label.Bornes de recharge": {
+    "message": "Laadpunten",
+    "description": "Navbar item with label Bornes de recharge"
+  },
+  "item.label.Contrôles": {
+    "message": "Keuringen",
+    "description": "Navbar item with label Contrôles"
+  },
+  "item.label.Questions fréquentes": {
+    "message": "Veelgestelde vragen",
+    "description": "Navbar item with label Questions fréquentes"
+  },
+  "item.label.Checklist de conformité": {
+    "message": "Checklist voor keuring",
+    "description": "Navbar item with label Checklist de conformité"
+  },
+  "item.label.Infractions et solutions": {
+    "message": "Inbreuken en oplossingen",
+    "description": "Navbar item with label Infractions et solutions"
+  },
+  "item.label.Dossier électrique illustré": {
+    "message": "Elektrisch voorbeelddossier",
+    "description": "Navbar item with label Dossier électrique illustré"
   },
   "item.label.Vente d’un logement": {
     "message": "Een woning verkopen",
     "description": "Navbar item with label Vente d’un logement"
   },
-  "item.label.Bibliothèque de l’électricité": {
-    "message": "Elektriciteitsbibliotheek",
-    "description": "Navbar item with label Bibliothèque de l’électricité"
+  "item.label.Organismes agréés": {
+    "message": "Erkende keuringsorganismen",
+    "description": "Navbar item with label Organismes agréés"
+  },
+  "item.label.Trouver un électricien": {
+    "message": "Vind een elektricien",
+    "description": "Navbar item with label Trouver un électricien"
+  },
+  "item.label.Actualités": {
+    "message": "Nieuws",
+    "description": "Navbar item with label Actualités"
+  },
+  "item.label.Articles et décryptages": {
+    "message": "Artikels en duiding",
+    "description": "Navbar item with label Articles et décryptages"
   },
   "item.label.Chronologie des changements": {
     "message": "Tijdlijn van wijzigingen",

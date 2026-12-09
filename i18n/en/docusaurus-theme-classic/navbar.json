@@ -1,20 +1,4 @@
 {
-  "item.label.Questions fréquentes": {
-    "message": "Common questions",
-    "description": "Navbar item with label Questions fréquentes"
-  },
-  "item.label.Contrôles": {
-    "message": "Inspections",
-    "description": "Navbar item with label Contrôles"
-  },
-  "item.label.Actualités": {
-    "message": "News",
-    "description": "Navbar item with label Actualités"
-  },
-  "item.label.Dossier illustré": {
-    "message": "Sample dossier",
-    "description": "Navbar item with label Dossier illustré"
-  },
   "title": {
     "message": "docs.bativolt",
     "description": "The title in the navbar"
@@ -23,41 +7,85 @@
     "message": "Bativolt Logo",
     "description": "The alt text of navbar logo"
   },
-  "item.label.Guide R.G.I.E.": {
-    "message": "Electrical Regulations Guide",
-    "description": "Navbar item with label Guide R.G.I.E."
-  },
-  "item.label.Checklist Conformité": {
-    "message": "Compliance Checklist",
-    "description": "Navbar item with label Checklist Conformité"
-  },
-  "item.label.Infractions & Résolutions": {
-    "message": "Violations & Resolutions",
-    "description": "Navbar item with label Infractions & Résolutions"
-  },
-  "item.label.Trouver un Électricien": {
-    "message": "Find an Electrician",
-    "description": "Navbar item with label Trouver un Électricien"
-  },
-  "item.label.Organismes agréés": {
-    "message": "Recognised control bodies",
-    "description": "Navbar item with label Organismes agréés"
-  },
   "item.label.Bativolt.com": {
     "message": "Bativolt.com",
     "description": "Navbar item with label Bativolt.com"
   },
-  "item.label.Ressources": {
-    "message": "Resources",
-    "description": "Navbar item with label Ressources"
+  "item.label.Guide RGIE": {
+    "message": "RGIE guide",
+    "description": "Navbar item with label Guide RGIE"
+  },
+  "item.label.Livre 1 · Basse et très basse tension": {
+    "message": "Book 1 · Low and extra-low voltage",
+    "description": "Navbar item with label Livre 1 · Basse et très basse tension"
+  },
+  "item.label.Livre 2 · Haute tension": {
+    "message": "Book 2 · High voltage",
+    "description": "Navbar item with label Livre 2 · Haute tension"
+  },
+  "item.label.Livre 3 · Transport et distribution": {
+    "message": "Book 3 · Transmission and distribution",
+    "description": "Navbar item with label Livre 3 · Transport et distribution"
+  },
+  "item.label.Guides pratiques": {
+    "message": "Practical guides",
+    "description": "Navbar item with label Guides pratiques"
+  },
+  "item.label.Par où commencer ?": {
+    "message": "Where should I start?",
+    "description": "Navbar item with label Par où commencer ?"
+  },
+  "item.label.Bibliothèque de l’électricité": {
+    "message": "Electrical library",
+    "description": "Navbar item with label Bibliothèque de l’électricité"
+  },
+  "item.label.Formation photovoltaïque": {
+    "message": "Solar PV course",
+    "description": "Navbar item with label Formation photovoltaïque"
+  },
+  "item.label.Bornes de recharge": {
+    "message": "EV charging",
+    "description": "Navbar item with label Bornes de recharge"
+  },
+  "item.label.Contrôles": {
+    "message": "Inspections",
+    "description": "Navbar item with label Contrôles"
+  },
+  "item.label.Questions fréquentes": {
+    "message": "Common questions",
+    "description": "Navbar item with label Questions fréquentes"
+  },
+  "item.label.Checklist de conformité": {
+    "message": "Compliance checklist",
+    "description": "Navbar item with label Checklist de conformité"
+  },
+  "item.label.Infractions et solutions": {
+    "message": "Violations and solutions",
+    "description": "Navbar item with label Infractions et solutions"
+  },
+  "item.label.Dossier électrique illustré": {
+    "message": "Illustrated electrical file",
+    "description": "Navbar item with label Dossier électrique illustré"
   },
   "item.label.Vente d’un logement": {
     "message": "Selling a home",
     "description": "Navbar item with label Vente d’un logement"
   },
-  "item.label.Bibliothèque de l’électricité": {
-    "message": "Electrical library",
-    "description": "Navbar item with label Bibliothèque de l’électricité"
+  "item.label.Organismes agréés": {
+    "message": "Approved inspection bodies",
+    "description": "Navbar item with label Organismes agréés"
+  },
+  "item.label.Trouver un électricien": {
+    "message": "Find an electrician",
+    "description": "Navbar item with label Trouver un électricien"
+  },
+  "item.label.Actualités": {
+    "message": "News",
+    "description": "Navbar item with label Actualités"
+  },
+  "item.label.Articles et décryptages": {
+    "message": "Articles and explainers",
+    "description": "Navbar item with label Articles et décryptages"
   },
   "item.label.Chronologie des changements": {
     "message": "Timeline of changes",
