@@ -20,4 +20,6 @@ The diagram identifies the nominal network voltage, while the plate gives a rate
 
 If the relevant section is unclear, begin by [defining installation boundaries](/docs/guide-rgie-livre2/partie-1-prescriptions-generales). For the shared basics, see the [introduction to Book 1](/docs/guide-rgie/introduction).
 
+Next, see [the characteristics and documents in a high-voltage installation file](./partie-3-determination-caracteristiques.md).
+
 **Source (FR):** [RGIE Book 2, section 2.2.2 and chapter 2.3, FPS Economy](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf). The examples do not replace the official rules or the manufacturer’s documents.

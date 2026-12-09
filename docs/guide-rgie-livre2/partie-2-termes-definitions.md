@@ -20,4 +20,6 @@ Le schéma indique la tension nominale du réseau, tandis que la plaque renseign
 
 Pour identifier la partie étudiée, repartez de la [délimitation de l’installation](/docs/guide-rgie-livre2/partie-1-prescriptions-generales). Pour les bases communes, voir la [présentation du Livre 1](/docs/guide-rgie/introduction).
 
+Pour poursuivre, voir [les caractéristiques et les documents du dossier haute tension](./partie-3-determination-caracteristiques.md).
+
 **Source :** [RGIE Livre 2, section 2.2.2 et chapitre 2.3, SPF Économie](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf). Les exemples sont pédagogiques et ne remplacent ni les règles officielles ni les documents du constructeur.
