@@ -1342,22 +1342,19 @@ Les **liaisons équipotentielles** créent une connexion entre les éléments m�
 
 #### Sous-section 5.4.4.1. Liaisons équipotentielles principales
 
-Les liaisons équipotentielles principales assurent une connexion entre les conducteurs de protection et les éléments conducteurs de l’installation, tels que la tuyauterie et les armatures métalliques, pour uniformiser le potentiel de l'installation.
+<span id="bonding-main-sizing" />
 
-> **Exemple d'application :** Dans une salle de bains, relier les tuyaux métalliques à la terre permet d'éviter les chocs en cas de défaut électrique.
+La liaison principale rapproche les potentiels des éléments concernés. Pour sa section, le § 5.4.4.1 part de la moitié de la section du plus gros conducteur de protection de l’installation, hors conducteur de terre, avec un minimum de **6 mm² en cuivre**. La section peut être limitée à 25 mm² en cuivre ou à l’équivalent électrique pour un autre métal.
+
+Voir la [fiche illustrée sur les liaisons équipotentielles](/docs/infractions/liaisons-equipotentielles-non-realisees).
 
 #### Sous-section 5.4.4.2. Liaisons équipotentielles supplémentaires
 
-Les liaisons équipotentielles supplémentaires sont spécifiquement installées dans des pièces à risque, comme les salles de bains ou les cuisines, pour assurer une sécurité accrue en égalisant le potentiel entre les éléments métalliques.
+<span id="bonding-supplementary-sizing" />
 
-| **Lieu**             | **Éléments connectés**                                 |
-|----------------------|--------------------------------------------------------|
-| **Salle de bains**   | Robinets, tuyaux, baignoires, sol chauffant           |
-| **Locaux techniques**| Armoires métalliques, conduits, tuyauterie            |
+Une liaison supplémentaire n’est pas obligatoire simplement parce qu’une pièce est une cuisine ou contient du métal. Elle répond à une prescription applicable au lieu et aux éléments en présence. Le § 5.4.4.2 distingue une liaison entre deux masses d’une liaison entre une masse et un élément conducteur étranger. Voir aussi les [règles d’équipement des salles de bains](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-equipment).
 
-   :::tip Importance des liaisons équipotentielles ⚡
-   Ces connexions empêchent les différences de potentiel qui peuvent causer des chocs électriques dangereux en cas de défaut d’isolement.
-   :::
+Voir la [fiche illustrée sur les liaisons équipotentielles](/docs/infractions/liaisons-equipotentielles-non-realisees).
 
 ---
 

@@ -1337,22 +1337,19 @@ Beschermingsleiders moeten stevig worden verbonden met de apparatuur om de veili
 
 #### Onderafdeling 5.4.4.1. Hoofdequipotentiaalverbindingen
 
-Hoofdequipotentiaalverbindingen verbinden de beschermingsleiders met de geleidende delen van de installatie, zoals leidingen en metalen structuren, om het potentiaal binnen de installatie te egaliseren.
+<span id="bonding-main-sizing" />
 
-> **Toepassingsvoorbeeld :** In een badkamer worden metalen leidingen verbonden met de aarde om elektrische schokken te voorkomen bij een elektrische fout.
+De hoofdequipotentiaalverbinding beperkt potentiaalverschillen tussen de betrokken delen. Voor de doorsnede vertrekt § 5.4.4.1 van de helft van de dikste beschermingsgeleider van de installatie, zonder de aardgeleider, met minstens **6 mm² koper**. De doorsnede mag worden beperkt tot 25 mm² koper of het elektrisch equivalent voor een ander metaal.
+
+Zie de [geïllustreerde fiche over equipotentiaalverbindingen](/docs/infractions/liaisons-equipotentielles-non-realisees).
 
 #### Onderafdeling 5.4.4.2. Aanvullende equipotentiale verbindingen
 
-Aanvullende equipotentiale verbindingen worden specifiek geïnstalleerd in risicovolle ruimtes zoals badkamers en keukens om extra veiligheid te bieden door het potentiaal tussen metalen elementen gelijk te maken.
+<span id="bonding-supplementary-sizing" />
 
-| **Locatie**           | **Verbonden elementen**                              |
-|-----------------------|------------------------------------------------------|
-| **Badkamer**          | Kranen, leidingen, badkuipen, vloerverwarming        |
-| **Technische ruimtes**| Metalen kasten, buizen, leidingen                    |
+Een bijkomende verbinding is niet vereist enkel omdat een ruimte een keuken is of metaal bevat. De voorschriften voor de plaats en de betrokken delen bepalen wat nodig is. Onderafdeling 5.4.4.2 maakt onderscheid tussen een verbinding van twee massa’s en een verbinding tussen een massa en een vreemd geleidend deel. Zie ook [de regels voor toestellen in badkamers](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-equipment).
 
-:::tip Belang van equipotentiale verbindingen ⚡
-Deze verbindingen voorkomen potentiaalverschillen die gevaarlijke elektrische schokken kunnen veroorzaken bij isolatiefouten.
-:::
+Zie de [geïllustreerde fiche over equipotentiaalverbindingen](/docs/infractions/liaisons-equipotentielles-non-realisees).
 
 ---
 

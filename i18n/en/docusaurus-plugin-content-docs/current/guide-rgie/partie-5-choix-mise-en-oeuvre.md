@@ -1342,22 +1342,19 @@ Protective conductors must be securely connected to equipment to ensure safety a
 
 #### Subsection 5.4.4.1. Main Equipotential Bonding
 
-Main equipotential bonding connects protective conductors with the conductive elements of the installation, such as piping and metal structures, to equalize the potential across the entire installation.
+<span id="bonding-main-sizing" />
 
-> **Application Example:** In a bathroom, connecting metal pipes to the ground prevents shocks in case of an electrical fault.
+Main bonding limits differences in electric potential between the relevant parts. Under § 5.4.4.1, the starting point is half the cross-section of the largest protective conductor in the installation, excluding the earthing conductor, with a minimum of **6 mm² in copper**. The cross-section may be limited to 25 mm² in copper or its electrical equivalent in another metal.
+
+See the [illustrated equipotential bonding guide](/docs/infractions/liaisons-equipotentielles-non-realisees).
 
 #### Subsection 5.4.4.2. Supplementary Equipotential Bonding
 
-Supplementary equipotential bonding is specifically installed in high-risk areas, such as bathrooms or kitchens, to provide enhanced safety by equalizing potential between metal parts.
+<span id="bonding-supplementary-sizing" />
 
-| **Location**       | **Connected Elements**                            |
-|--------------------|----------------------------------------------------|
-| **Bathroom**       | Taps, pipes, bathtubs, underfloor heating         |
-| **Technical Rooms**| Metal cabinets, conduits, piping                  |
+Supplementary bonding is not required simply because a room is a kitchen or contains metal. What is required depends on the rules for the location and the parts concerned. Subsection 5.4.4.2 distinguishes bonding between two exposed conductive parts from bonding between an exposed conductive part and an extraneous conductive part. See also the [rules for bathroom equipment](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-equipment).
 
-   :::tip Importance of Equipotential Bonding ⚡
-   These connections prevent potential differences that can cause dangerous electric shocks in the event of an insulation fault.
-   :::
+See the [illustrated equipotential bonding guide](/docs/infractions/liaisons-equipotentielles-non-realisees).
 
 ---
 

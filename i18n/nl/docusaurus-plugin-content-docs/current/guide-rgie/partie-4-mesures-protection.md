@@ -128,6 +128,12 @@ De **bescherming tegen indirect contact** richt zich op het voorkomen van aanrak
 
 #### Ondersectie 4.2.3.2. Aardingsinstallatie
 
+<span id="bonding-parts" />
+
+**Welke delen komen in aanmerking voor de hoofdequipotentiaalverbinding?** Onderafdeling 4.2.3.2 noemt onder meer metalen hoofdleidingen voor water en gas, metalen hoofdstrengen van verwarming en klimaatregeling en vaste, toegankelijke metalen constructiedelen of metalen delen van andere hoofdleidingen voor zover ze onder de regel vallen. Of ze een potentiaal kunnen verspreiden is van belang; het materiaal op zichzelf volstaat niet.
+
+Zie de [geïllustreerde fiche over equipotentiaalverbindingen](/docs/infractions/liaisons-equipotentielles-non-realisees).
+
 De **aardingsinstallatie** is essentieel om de risico's van indirect contact te beperken. Deze installatie zorgt voor:
 
 1. **Vermindering van de contactspanning**: Bij een fout verlaagt de aarding de spanning op de blootgestelde delen.
@@ -155,6 +161,10 @@ In industriële omgevingen wordt passieve bescherming vaak verkozen om onderbrek
 ---
 
 #### Ondersectie 4.2.3.4. Actieve bescherming bij laagspanning met automatische uitschakeling ⚠️
+
+<span id="bonding-main-requirement" />
+
+**Hoofdequipotentiaalverbinding (§ 4.2.3.4.a.4).** Boek 1 voorziet een hoofdequipotentiaalverbinding in elk gebouw. Zie [onderafdeling 4.2.3.2](/docs/guide-rgie/partie-4-mesures-protection#bonding-parts) voor de betrokken delen. Voor de doorsnede van de geleider geldt een aparte regel: [§ 5.4.4.1](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#bonding-main-sizing).
 
 De **actieve bescherming** maakt gebruik van bewakingssystemen die afwijkingen detecteren en automatisch de stroom uitschakelen bij storingen, waardoor het risico op een elektrische schok wordt geminimaliseerd. Deze methode is bijzonder effectief in risicovolle omgevingen omdat deze onmiddellijk reageert op fouten.
 
