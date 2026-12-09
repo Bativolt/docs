@@ -18,3 +18,5 @@ Chaque module explique le vocabulaire, met un cas au tableau et propose une ques
 :::
 
 Vous préparez déjà une installation en Belgique ? Le [dossier photovoltaïque, RESCert et contrôle](/dossier-photovoltaique-rescert-controle) traite séparément des pièces et démarches. Ce parcours est pédagogique, non certifiant et indépendant de toute formation agréée RESCert. Il ne contient pas d’instructions de câblage et ne remplace ni une étude de site ni les règles applicables.
+
+Pour le parcours proprement réglementaire, voir [le contrôle RGIE et la déclaration photovoltaïque](/parcours-conformite-photovoltaique).

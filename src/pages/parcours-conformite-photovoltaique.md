@@ -46,6 +46,8 @@ Conservez la **preuve de dépôt**, la référence de dossier et la réponse du 
 
 **Exemple fictif.** Une maison dispose de 4,8 kWc de panneaux avec un onduleur de 4 kVA. Le projet prévoit une batterie de 7 kWh. On ne calcule pas « 4,8 + 4 + 7 ». Il faut savoir si la batterie passe par le convertisseur existant ou par un appareil séparé, puis demander quelles caractéristiques comptent pour le dossier, le contrôle et le GRD.
 
+Pour comprendre le matériel avant le dossier, commencez par [la mini-formation photovoltaïque](/formation-photovoltaique).
+
 ## Sources de vérification {#sources}
 
 - [SPF Économie : RGIE Livre 1, §§ 6.4, 7.112 et 9.1.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) et [contrôle domestique](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations).

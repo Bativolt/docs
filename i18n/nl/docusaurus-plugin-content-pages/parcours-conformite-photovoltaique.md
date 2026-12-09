@@ -46,6 +46,8 @@ Bewaar het **indieningsbewijs**, de dossierreferentie en het eventuele antwoord 
 
 **Fictief voorbeeld.** Een woning heeft 4,8 kWp aan panelen met een omvormer van 4 kVA. Er komt een batterij van 7 kWh bij. Je telt niet « 4,8 + 4 + 7 ». Zoek eerst uit of de batterij een eigen omvormer krijgt. Controleer dan welke gegevens voor het dossier, de keuring en de netbeheerder tellen.
 
+Wilt u eerst het materiaal begrijpen? Begin met [de minicursus fotovoltaïsche energie](/formation-photovoltaique).
+
 ## Bronnen {#sources}
 
 - [FOD Economie: AREI Boek 1, §§ 6.4, 7.112 en 9.1.2](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de) en [keuring van huishoudelijke installaties](https://economie.fgov.be/nl/themas/energie/bronnen-en-dragers-van-energie/elektriciteit/veiligheid-en-controle-van/controle-van-huishoudelijke).

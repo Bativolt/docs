@@ -45,6 +45,9 @@ Een stopcontact bij een wastafel, een kookplaat aansluiten of een keuringsversla
 
 ## Zonnepanelen en laden
 
+- [Minicursus fotovoltaïsche energie: van cel tot paneel](/formation-photovoltaique): begrijp de productie en leer een technische fiche lezen.
+- [Conformiteit van een PV-installatie in België](/parcours-conformite-photovoltaique): bereid het dossier, de keuring en de netaanmelding voor.
+- [Laadpunten: de praktijkgids voor België](/bornes-recharge-belgique): ontdek welke beveiligingen en keuringen van belang zijn en wat u aan de netbeheerder vraagt.
 - [Welke documenten horen in een PV-dossier?](/dossier-photovoltaique-rescert-controle) Onderscheid het installateurscertificaat, het keuringsverslag en de netaanmelding.
 - [Kan ik mijn wagen laden op 3×230 V zonder nulleider?](https://www.bativolt.com/nl/post/elektrische-auto-laden-3x230-v-zonder-nulleider-belgie) Het praktijkartikel maakt onderscheid tussen het net, de laadpaal en de ingebouwde lader. [Regels voor laadpunten: AREI-hoofdstuk 7.22](/docs/guide-rgie/partie-7-regles-installations-emplacements#hoofdstuk-722-voeding-van-elektrische-voertuigen).
 

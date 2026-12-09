@@ -46,6 +46,8 @@ Keep a **submission receipt**, the case reference and the DSO’s response along
 
 **Fictional example.** A home has 4.8 kWp of panels and a 4 kVA inverter. The owner wants a 7 kWh battery. Do not add “4.8 + 4 + 7”. First find out whether the battery shares the inverter or has its own; then confirm what needs recording for the installation file, inspection and DSO.
 
+To understand the equipment first, start with [the solar PV mini-course](/formation-photovoltaique).
+
 ## Sources {#sources}
 
 - [FPS Economy: Belgian RGIE Book 1, §§ 6.4, 7.112 and 9.1.2 (FR)](https://economie.fgov.be/fr/publications/reglement-general-sur-les) and [domestic electrical inspections (FR)](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations).
