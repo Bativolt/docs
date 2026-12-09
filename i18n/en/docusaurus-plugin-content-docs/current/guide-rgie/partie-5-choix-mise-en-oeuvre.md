@@ -1129,13 +1129,21 @@ Portable tools must be chosen and maintained carefully to ensure optimal safety.
 
 #### Subsection 5.3.5.2. Power Outlet Sockets and Lighting
 
+##### Protection against access to live parts (point a) {#sockets-ipxx-d}
+
+For **low-voltage socket outlets in AC installations**, § 5.3.5.2.a sets a general minimum of **IPXX-B**. For a socket rated **at most 16 A and at most 250 V**, the minimum is **IPXX-D**. It is not a rule limited to places children use. The requirements after the general minimum have specific exceptions, including certain special-purpose sockets and equipment in assemblies. Transitional rules or derogations can also apply to existing installations. Do not judge an older socket by its front plate alone.
+
+**Shutters, removable caps and earthing are different.** In some sockets, built-in shutters restrict access to the openings. IPXX-D is a requirement for protection against access to hazardous parts, not the name of a mechanism. An added cap does not prove a socket’s rating, and an earth pin does not tell you whether it has shutters. Check the model and technical data sheet without inserting anything into the openings.
+
+##### Earthing and lighting in a dwelling (point b)
+
 An ordinary socket in a home must have an earth contact connected to the circuit’s protective conductor. Point b provides exceptions for certain safety extra-low-voltage sockets and for sockets supplied via an individual isolating transformer that meets §4.2.3.3.c.
 
 The subsection also covers lighting: for a dwelling with more than two rooms or locations, point b calls for at least two separate circuits supplying lighting.
 
 **Keep these cases separate:** a legacy socket designed without an earth contact is not the same as a socket with an earth pin that is not connected. The second case is not covered by the derogation.
 
-[Unearthed sockets explained: two examples in one home](/docs/infractions/absence-terre-sur-prises) · [Official source: Book 1 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf).
+[Unearthed sockets explained: two examples in one home](../infractions/absence-terre-sur-prises.md) · [Official source: Book 1 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=179).
 
 ---
 

@@ -710,6 +710,8 @@ Het laadstation en de bijbehorende parkeerplaatsen mogen zich niet bevinden in e
 
 **Bron:** [FOD Economie, AREI Boek 1, hoofdstuk 7.22 via de officiële publicatiepagina](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
 
+Lees ook: [11 of 22 kW en het Vlaamse capaciteitstarief](https://www.bativolt.com/nl/post/laadpaal-11-22-kw-capaciteitstarief-vlaanderen-2027).
+
 ---
 
 <span id="hoofdstuk-7100-fonteinen-en-andere-waterbassins-1" aria-hidden="true"></span>

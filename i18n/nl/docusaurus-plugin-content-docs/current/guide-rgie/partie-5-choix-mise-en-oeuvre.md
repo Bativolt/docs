@@ -1124,13 +1124,21 @@ Handgereedschap moet zorgvuldig worden gekozen en onderhouden om optimale veilig
 
 #### Onderafdeling 5.3.5.2. Stopcontacten en Verlichtingsinstallaties
 
+##### Bescherming tegen toegang tot actieve delen (punt a) {#stopcontacten-ipxx-d}
+
+Voor **laagspanningscontactdozen in wisselstroominstallaties** bepaalt § 5.3.5.2.a een algemeen minimum van **IPXX-B**. Voor een stopcontact van **maximaal 16 A én maximaal 250 V** is het minimum **IPXX-D**. Die regel is niet beperkt tot plaatsen waar kinderen komen. De eisen na het algemene minimum kennen gerichte uitzonderingen, onder meer voor bepaalde specifieke toepassingen en materieel in een bord. Voor bestaande installaties kunnen overgangs- of afwijkingsbepalingen gelden. Beoordeel een oud stopcontact niet alleen op basis van zijn uitzicht.
+
+**Ingebouwde afscherming, los afdekdopje en aarding zijn niet hetzelfde.** Geïntegreerde afsluiters beperken bij sommige modellen de toegang tot de openingen. IPXX-D is een eis voor bescherming tegen toegang tot gevaarlijke delen, niet de naam van een mechanisme. Een los afdekdopje bewijst de beschermingsgraad niet en een aardingspen toont niet aan dat er afsluiters zijn. Controleer het model en de technische fiche; steek niets in de openingen.
+
+##### Aarding en verlichting in een woning (punt b)
+
 In een woning moet een gewoon stopcontact een aardingscontact hebben dat is verbonden met de beschermingsgeleider van de kring. Punt b voorziet uitzonderingen voor bepaalde contactdozen op zeer lage veiligheidsspanning of achter een individuele scheidingstransformator die aan §4.2.3.3.c voldoet.
 
 Deze onderafdeling behandelt ook verlichting: voor een woning met meer dan twee lokalen of ruimten voorziet punt b minstens twee afzonderlijke kringen die verlichting voeden.
 
 **Maak dit onderscheid:** een oud stopcontact dat zonder aardingscontact werd ontworpen, is iets anders dan een stopcontact met een aardingspen die niet is aangesloten. Dat tweede geval valt niet onder de afwijking.
 
-[Stopcontacten zonder aarding begrijpen: twee gevallen in één woning](/docs/infractions/absence-terre-sur-prises) · [Officiële bron: Boek 1](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
+[Stopcontacten zonder aarding begrijpen: twee gevallen in één woning](../infractions/absence-terre-sur-prises.md) · [Officiële bron: Boek 1](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).
 
 ---
 

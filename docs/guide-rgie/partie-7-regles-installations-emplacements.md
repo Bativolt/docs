@@ -706,6 +706,8 @@ Ni la borne ni les places de stationnement qui lui sont attenantes ne peuvent ê
 
 **Source :** [SPF Économie, Livre 1 du RGIE, chapitre 7.22](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=261).
 
+Pour aller plus loin : [11 ou 22 kW et tarif capacitaire en Flandre](https://www.bativolt.com/post/borne-recharge-11-22-kw-tarif-capacitaire-flandre-2027).
+
 ---
 
 ## CHAPITRE 7.100. FONTAINES ET AUTRES BASSINS D'EAUX
