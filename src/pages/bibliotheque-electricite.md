@@ -39,6 +39,7 @@ Une prise près d’un lavabo, une taque à raccorder ou un rapport de contrôle
 ### Prises et raccordements
 
 - [Prise belge type E : le rôle de la broche](/prise-belge-type-e). Une fiche qui entre ne prouve pas que la terre fonctionne.
+- [Mono, 3 × 230 V ou 3 × 400 V + N : quel raccordement ?](/types-raccordement-electrique-belgique) Comparez le neutre, la puissance à 25 A et les équipements compatibles.
 
 <span id="choisir-solaire-recharge" className="library-jump-target" />
 

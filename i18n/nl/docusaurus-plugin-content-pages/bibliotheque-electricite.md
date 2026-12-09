@@ -39,6 +39,7 @@ Een stopcontact bij een wastafel, een kookplaat aansluiten of een keuringsversla
 ### Stopcontacten en aansluitingen
 
 - [Belgisch type E-stopcontact: de rol van de aardingspen](/prise-belge-type-e). Dat een stekker past bewijst geen werkende aarding.
+- [Eenfasig, 3 × 230 V of 3 × 400 V + N: welke aansluiting?](/types-raccordement-electrique-belgique) Vergelijk de nulgeleider, het vermogen bij 25 A en de geschikte toestellen.
 
 <span id="choisir-solaire-recharge" className="library-jump-target" />
 

@@ -39,6 +39,7 @@ A socket near a washbasin, a new induction hob, or a confusing inspection report
 ### Sockets and connections
 
 - [Belgian Type E sockets: the earth pin explained](/prise-belge-type-e). A plug that fits does not prove that the earth connection works.
+- [Single-phase, 3 × 230 V or 3 × 400 V + N: which supply?](/types-raccordement-electrique-belgique) Compare neutral availability, capacity at 25 A and equipment compatibility.
 
 <span id="choisir-solaire-recharge" className="library-jump-target" />
 
