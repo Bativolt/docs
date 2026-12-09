@@ -10,6 +10,8 @@ description: "Interpret an earth-resistance measurement in a Belgian electrical 
 
 Earth electrode resistance **Rₑ** (Ω) describes the opposition to current passing from the earth electrode into the surrounding soil. It is not the continuity of a protective conductor. The Belgian rules require resistance to be as low as possible, regardless of any additional protective measures.
 
+For a practical example, see [why 30 ohms matters and how to read an inspection report](https://www.bativolt.com/en/post/earth-resistance-30-ohms-belgian-electrical-inspection).
+
 ## Three situations, different thresholds {#belgian-limits}
 
 <span id="images-earth-resistance-test-results" className="anchor" aria-hidden="true"></span>

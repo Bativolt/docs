@@ -10,6 +10,8 @@ description: "Lees de spreidingsweerstand op je AREI-keuringsverslag: 30 Ω, de 
 
 De spreidingsweerstand **Rₑ** (Ω) beschrijft de overgang van de stroom van de aardelektrode naar de omringende grond, niet de continuïteit van een beschermingsgeleider. Volgens het AREI moet de spreidingsweerstand zo laag mogelijk zijn, ongeacht de aanvullende beveiligingen.
 
+Lees ook op de hoofdsite: [waarom 30 ohm en hoe lees je het keuringsverslag?](https://www.bativolt.com/nl/post/aardingsweerstand-30-ohm-keuringsverslag-arei).
+
 ## Grenswaarden: drie verschillende situaties {#arei-grenzen}
 
 <span id="afbeeldingen-testresultaten-van-aardingsweerstand" className="anchor" aria-hidden="true"></span>
