@@ -231,6 +231,8 @@ De omgevingsomstandigheden kunnen van invloed zijn op de beschermingssystemen, e
 
 #### Ondersectie 4.2.4.3. Bescherming tegen indirecte elektrische schokken in huishoudelijke installaties 🏡
 
+<span id="bativolt-rcd-protection" className="library-jump-target" />
+
 Huishoudelijke installaties vereisen extra bescherming om de veiligheid van de bewoners te waarborgen. Het **AREI** beveelt een aanpak aan met verschillende preventieve maatregelen:
 
 - **Beschermingsapparaten**: De installatie van **differentieelschakelaars (DDR)** is essentieel. Deze apparaten detecteren lekstromen en schakelen automatisch de stroom uit bij een fout, waardoor het risico op ongelukken wordt geminimaliseerd.

@@ -32,6 +32,7 @@ Une prise près d’un lavabo, une taque à raccorder ou un rapport de contrôle
 ## Terre et prises
 
 - [Mon rapport indique plus de 30 Ω : comment le lire ?](/docs/infractions/resistance-terre-non-conforme) Comprendre les seuils et le rôle du différentiel sans confondre résistance et continuité.
+- [Que vérifie le bouton T du différentiel ?](/docs/infractions/disjoncteur-differentiel-non-fonctionnel#bativolt-rcd-button) Distinguer le test intégré des vérifications du rapport de contrôle.
 - [Terre et équipotentialité : est-ce la même chose ?](/docs/infractions/liaisons-equipotentielles-non-realisees) Distinguer le PE, le conducteur de terre et les liaisons principales et supplémentaires.
 - [Une prise n’a pas de terre : que dit le RGIE ?](/docs/infractions/absence-terre-sur-prises) Distinguer un socle sans broche d’une broche non raccordée. [Lire le cas pratique : obturateurs de sécurité](https://www.bativolt.com/post/prise-obturateurs-securite-enfant).
 

@@ -231,6 +231,8 @@ Les conditions environnementales peuvent affecter les systèmes de protection, e
 
 #### Sous-section 4.2.4.3. Protection contre les chocs électriques par contacts indirects dans les installations domestiques 🏡
 
+<span id="bativolt-rcd-protection" className="library-jump-target" />
+
 Les installations domestiques nécessitent une protection accrue pour assurer la sécurité des habitants. Le **RGIE** recommande une approche combinant plusieurs mesures préventives :
 
 - **Dispositifs de protection** : L’installation de **disjoncteurs différentiels (DDR)** est essentielle. Ces dispositifs surveillent les fuites de courant et coupent automatiquement l’alimentation en cas de défaut, minimisant ainsi les risques d’accidents.
