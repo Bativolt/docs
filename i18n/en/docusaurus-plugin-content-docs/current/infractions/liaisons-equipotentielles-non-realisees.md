@@ -1,142 +1,118 @@
 ---
-title: "Missing Equipotential Bonding: Importance, Risks, and Regulatory Requirements"
+title: "Equipotential bonding, earthing conductors and PE under Belgian rules"
 sidebar_label: "Equipotential Bonding"
-description: "Learn about the importance of equipotential bonding in electrical installations, the risks associated with its absence, and the regulatory requirements needed to ensure user safety. Educate yourself on best practices to ensure safe and compliant connections."
+description: "Understand earthing conductors, circuit PE and main and supplementary bonding: functions, cross-sections and references to Belgian electrical rules."
 ---
 
 # Missing Equipotential Bonding
 
 ## Introduction
 
-Equipotential bonding plays a fundamental role in the safety of electrical installations. By connecting metal masses and conductive elements, it prevents dangerous potential differences. The absence of these bonds can increase the risk of electrocution and cause equipment malfunctions. This page explores the importance of equipotential bonding, the consequences of its absence, and the regulatory requirements.
+Does your electrical inspection report say equipotential bonding is missing? That is not necessarily the same as a missing foundation earth loop or a socket with no protective conductor. The different parts have distinct functions and are checked in different ways.
 
-> **💡 Why Equipotential Bonding?**  
-> It equalizes electrical potentials to prevent dangerous discharges. Without it, even a minor current leak can turn a metal appliance into a potential hazard for the user.
-
----
+:::info[In brief]
+The electrode makes contact with the ground. The **earthing conductor** connects the earth electrode arrangement to the main earthing terminal. The **PE** protects exposed conductive parts on a circuit. **Equipotential bonding** limits the potential difference between parts you could touch at the same time.
+:::
 
 ## 1. What is Equipotential Bonding?
 
 ### 1.1. Definition
 
-Equipotential bonding is a connection that links metal parts or conductors in the installation to maintain the same electrical potential, thereby reducing the risk of electric shock.
+An **exposed conductive part** is an accessible conductive part of electrical equipment that can become live if insulation fails. An **extraneous conductive part** is not part of the electrical installation but can bring a potential into it. Where bonding is required, it brings their potentials closer together.
 
-> **Tip:** By connecting different metal masses, equipotential bonding creates a "safety zone." This prevents potential differences in case of accidental contact with live parts.
+| Component | Purpose |
+| --- | --- |
+| **Earth electrode or foundation loop** | Makes electrical contact with the ground. The earth electrode arrangement may contain one or more elements. A foundation earth loop is one form of electrode, not the earthing conductor in every installation. |
+| **Earthing conductor** | Connects the earth electrode arrangement to the main earthing terminal. The regulation includes any earth disconnecting link in this connection. |
+| **Main protective conductor** | Brings together protection at the main level. It is distinct from the PE for an individual circuit, although both are protective conductors covered by § 5.4.3. |
+| **Circuit PE** | Protective conductor for exposed conductive parts served by a circuit, such as the casing of a Class I appliance. |
+| **Main equipotential bonding** | Bonds the relevant parts of the building to the main earthing terminal. |
+| **Supplementary equipotential bonding** | Locally limits potential differences between simultaneously accessible parts and the relevant protective conductors where the rules require it. |
 
 ### 1.2. Importance of Equipotential Bonding
 
-Equipotential bonding is crucial for safety. It allows stray currents to be safely discharged and reduces the risk of shock in case of insulation failure.
-
-:::warning
-**Warning:** In damp areas like bathrooms, the absence of equipotential bonding can be particularly dangerous. In case of a fault, water, being conductive, could create unintended current paths.
-:::
-
----
+Circuit PE, earthing and equipotential bonding work together. They do not replace the automatic disconnection required on a fault for the system concerned. A green-and-yellow marking alone does not establish a conductor’s exact function or continuity.
 
 ## 2. Risks Associated with Missing Equipotential Bonding
 
 ### 2.1. Risk of Electrocution
 
-Without equipotential bonding, potential differences can exist between conductive elements. This increases the risk of electrocution, especially in humid environments.
+A person touching two conductive parts at different potentials during a fault can receive an electric shock. Bonding helps reduce the difference. It does not remove all electrical risk.
 
-:::danger
-**Caution:** A lack of equipotential bonding in a kitchen or bathroom can turn a simple faucet into a source of electric shock.
+:::caution[The measurements are different]
+A low earth electrode resistance does not prove that the bonding or a protective conductor is continuous. Conversely, a continuity result does not tell you the resistance of the earth electrode to the surrounding ground.
 :::
 
 ### 2.2. Equipment Malfunction
 
-Potential differences without equipotential bonding can cause malfunctions in sensitive equipment, such as electronic devices.
-
-> **💡 Tip:** If unexplained failures occur, check the equipotential bonding! A lack of continuity in these bonds can lead to disturbances or surges.
+Flickering, tripping or failing equipment does not on its own establish a bonding defect. Separate the symptom you can observe from a result measured or recorded by an inspector.
 
 ### 2.3. Non-Compliance with Regulations
 
-Failing to establish equipotential bonding exposes property owners to penalties during compliance inspections, as it is strictly required by Belgian regulations.
-
----
+Check whether the report refers to **main bonding**, **local supplementary bonding**, a **circuit PE** or the **earth electrode**. Each points to a different requirement and check.
 
 ## 3. Regulatory Requirements
 
 ### 3.1. Belgian Electrical Regulations
 
-According to **Article 6.4.1** of the Belgian Electrical Regulations, equipotential bonding is mandatory in all electrical installations to ensure safety.
+Book 1 requires main bonding in each building (§ 4.2.3.4.a.4) and defines the elements to consider in § 4.2.3.2. These include the building’s main metallic water and gas pipes, principal metallic heating and air-conditioning risers, and fixed, accessible metalwork in the building structure or principal metallic parts of other piping, where they can spread a potential and are regarded as exposed conductive parts. **Being made of metal does not by itself mean any particular pipe or object must be bonded.**
 
-:::info
-**Regulations:** Installations must include specific equipotential bonding that connects accessible metal parts, overcurrent protection, and grounding systems.
-:::
+Where supplementary bonding is required, what it covers depends on the location and applicable rule. See [the bathroom example, Chapter 7.1](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-equipment).
 
 ### 3.2. Exemptions for Older Installations
 
-There are exemptions for equipotential bonding in installations dating before 1981, in accordance with **Article 271 bis** of the Belgian Electrical Regulations. This means these installations may not need to meet certain modern requirements, provided they do not pose obvious safety risks.
-
-:::warning
-**Warning:** Although exemptions are possible, a safety assessment is essential to ensure the installation remains safe. Upgrading older installations is highly recommended, even if not legally required.
-:::
+For qualifying existing parts of domestic installations carried out on site **before 1 October 1981**, Book 1 allows a copper earthing conductor of at least **6 mm²** to remain in service and, in that specific context, allows the absence of main bonding (§ 8.2.1, points 11 and 13). The age of the building does not establish the age of every part of its wiring. These allowances are not sizing rules for new work and do not automatically apply to renovation work.
 
 ### 3.3. Implementation Standards
 
-Equipotential bonding must be implemented according to IEC standards, particularly to ensure effective grounding.
+Identify the **function** first, then read the conditions. These figures explain general rules: they do not select a conductor for a particular site.
 
-> **💼 Good to Know:** In certain cases, special installations like swimming pools or industrial setups require reinforced equipotential bonding to meet specific safety standards.
+| Function | Book 1 reference |
+| --- | --- |
+| **Foundation loop covered by the rule** (§ 5.4.2.1.b.1.3) | Geometric cross-section of at least **35 mm²** for the loop itself. This is not a universal rule for the earthing conductor or other electrode types. |
+| **Earthing conductor** (§ 5.4.2.2) | Size as a protective conductor, with minimums of **16 mm²** for copper with a corrosion-protective coating, **25 mm²** for copper in other cases, and **50 mm²** for aluminium or steel. Aluminium cannot be buried, including when insulated. |
+| **Main protective conductor and circuit PE** (§ 5.4.3.2) | Protective-conductor calculation or table 5.10 where its conditions are met. The table compares the live conductor and PE cross-sections and applies directly to the same metal. Outside the supply wiring system, the PE must also be at least **2.5 mm²** with mechanical protection or **4 mm²** without it. |
+| **Main bonding** (§ 5.4.4.1) | At least half the cross-section of the largest PE in the installation, **excluding the earthing conductor**, with at least **6 mm² in copper**. Required cross-section may be limited to **25 mm² in copper** or the electrically equivalent cross-section in a different metal. |
+| **Supplementary bonding** (§ 5.4.4.2) | Exposed to extraneous conductive part: at least half the PE of the exposed part, excluding the earthing conductor. Between two exposed conductive parts: at least the smaller of the affected PEs, with thermal stress checked when the sizes differ greatly. At least **2.5 mm²** with mechanical protection or **4 mm²** without it. |
 
----
+:::note[Corrosion protection and mechanical protection differ]
+A protective coating on an earthing conductor and protection from mechanical damage are not interchangeable. Insulation alone does not demonstrate either condition.
+:::
 
 ## 4. Implementation of Equipotential Bonding
 
 ### 4.1. Necessary Equipment
 
-To install equipotential bonding, the following equipment is typically required:
-- **Bonding Cables**: Ensure they are of high quality, with a cross-section suitable to handle fault currents.
-- **Earth Conductors**: These should be made of copper for optimal conductivity.
-- **Connection Terminals**: Facilitate secure connections between the cables and metallic structures.
+**Reading example, not a cable specification:** A fictional file shows **16 mm²** as the largest PE and **25 mm²** as the earthing conductor. For main bonding, the relevant figure is **16 mm²**, not 25. Half is 8 mm² before checking applicable standard sizes or site conditions. The example does not validate any particular cable or route.
 
-### 4.2. Installation Procedure
+**Different functions in practice:** a Class I appliance casing is on the circuit PE side. A principal metallic water pipe is an element covered by main bonding. Both may be metal, but they serve different roles.
 
-Equipotential bonding must be installed by a qualified professional. Follow these steps:
+<span id="42-installation-procedure" />
 
-1. **Identify Points to Bond**: Locate all the metal parts that require equipotential bonding, including accessible metal masses and protective equipment.
+### 4.2. Have a bonding connection checked
 
-2. **Select the Appropriate Equipment**: Choose the right materials for bonding, ensuring they are of high quality for optimal conductivity. Use copper earth conductors, and remember that the protective conductor (PE) should be green and yellow.
-
-3. **Establish Secure Connections**: Connect the points securely. It is crucial that equipotential bonding is done directly between points without interruptions, ensuring a continuous earth path. Make sure all connections are tight, and that the cables are not cut. Protective cables must be mechanically secured to prevent disconnection or damage, ensuring a solid connection to the earth bar.
+Keep the exact wording of the inspection finding, details of the circuits concerned, the date of the work and any existing documents. An electrician or recognised inspection body can assess the matter, including continuity, the parts concerned and the location’s protection requirements. Do not open the distribution board or disconnect any protective conductor to investigate it yourself.
 
 #### Example Image 📸
-:::info Example Image 📸
 
-An illustrative photo will be added here soon. Given the extent of the documentation, some sections may be awaiting visuals.
+![Functional diagram: the earthing conductor connects the earth electrode to the main earthing terminal; circuit protective conductors and equipotential bonding serve distinct purposes.](/img/equipotentialite-roles-en.svg)
 
-If you would like to help the community, you can contribute with a relevant personal photo for this section! Send it to [docs@bativolt.com](mailto:docs@bativolt.com), and we will include your name as a contributor. Together, let's enhance the educational experience of Bativolt!
-
-:::
----
+*Functional diagram only. No live conductors, wiring instructions or installation plan.*
 
 ## 5. Costs Associated with Implementation
 
 ### 5.1. Material Costs
 
-The components for equipotential bonding are relatively affordable:
-- **Bonding Cables**: €1 to €3 per meter, depending on the cross-section.
-- **Earth Conductors**: Between €50 and €200, depending on the length.
-- **Connection Terminals**: Between €5 and €20 per unit.
-
-> **Tip:** It is often more cost-effective to purchase the materials in a kit, especially if multiple bonding points are required.
+The cost of materials depends on the conductor’s function, access and the protection required. A label such as “earth cable” does not define the scope of work.
 
 ### 5.2. Installation Costs
 
-The cost of installation can range from €100 to €500, depending on the complexity of the setup and the number of points to bond.
-
----
+Ask for a quotation that distinguishes assessment, any work needed and the inspection. [Electrical compliance services at BATIVOLT](https://www.bativolt.com/en/expertises/conformite-electrique-rgie).
 
 ## Conclusion
 
-Equipotential bonding is essential for electrical safety and must be installed according to current standards. Without it, the risk of electrocution increases, and equipment is more vulnerable to malfunctions. Ensure that your installation complies with these standards to protect users and avoid compliance issues. If in doubt, consult a professional to verify and implement equipotential bonding in your installation.
+Read about [earth electrode resistance](/docs/infractions/resistance-terre-non-conforme), [unearthed sockets](/docs/infractions/absence-terre-sur-prises) and [appliance protection classes](/docs/guide-rgie/partie-2-termes-definitions#section-243-classification-of-equipment-for-protection-against-electric-shocks).
 
----
+**Sources:** FPS Economy, consolidated Belgian wiring rules, Book 1 (2026, French): [§ 4.2.3.2, earthing components](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=97) and [§ 4.2.3.4.a.4, requirement for main bonding](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=101), [§§ 5.4.2–5.4.4, conductors and cross-sections](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=186), and [§ 8.2.1, allowances for qualifying existing parts](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=285).
 
-**Disclaimer:**  
-The contents of this site, docs.bativolt.com, are provided by Bativolt, a licensed electrical company. Intended for educational purposes, they are based on our interpretation and experience with the Belgian Electrical Regulations. Bativolt cannot be held responsible for any misuse or misinterpretation of the regulations or our documentation.
-
-**Copyright © {new Date().getFullYear()} Bativolt. All rights reserved.**  
-Reproduction of the content on this site, even partially, is prohibited without prior authorization.
-
----
+*This guide explains the general rules. It is not a design, instruction for work or compliance report.*

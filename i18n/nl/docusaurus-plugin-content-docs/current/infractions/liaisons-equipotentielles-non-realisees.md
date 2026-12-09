@@ -1,132 +1,118 @@
 ---
-title: "Niet-Gerealiseerde Equipotentiaalverbindingen: Belang, Risico's en Wettelijke Vereisten"
+title: "Equipotentiaalverbindingen en aardgeleiders: functies en AREI-doorsneden"
 sidebar_label: "Equipotentiaalverbindingen"
-description: "Ontdek het belang van equipotentiaalverbindingen in elektrische installaties, de risico's van hun afwezigheid, en de wettelijke vereisten om de veiligheid van gebruikers te garanderen. Leer meer over de beste praktijken voor veilige en conforme verbindingen."
+description: "Begrijp de aardgeleider, PE en hoofd- en bijkomende equipotentiaalverbindingen: functies, doorsneden en verwijzingen naar het Belgische AREI."
 ---
 
 # Niet-Gerealiseerde Equipotentiaalverbindingen
 
 ## Inleiding
 
-Equipotentiaalverbindingen spelen een fundamentele rol in de veiligheid van elektrische installaties. Door metalen delen en geleidende elementen met elkaar te verbinden, voorkomen ze gevaarlijke potentiaalverschillen. Het ontbreken van deze verbindingen kan het risico op elektrocutie vergroten en storingen in apparatuur veroorzaken. Op deze pagina bespreken we het belang van deze verbindingen, de gevolgen van het ontbreken ervan, en de wettelijke vereisten.
+Staat er in het keuringsverslag dat een equipotentiaalverbinding ontbreekt? Dat betekent niet automatisch dat er geen aardingslus is of dat een stopcontact geen PE heeft. Die beveiligingen hebben verschillende functies en worden anders gecontroleerd.
 
-> **💡 Waarom Equipotentiaalverbindingen?**  
-> Ze zorgen voor gelijke elektrische potentialen om gevaarlijke ontladingen te voorkomen. Zonder deze verbindingen kan een kleine lekstroom een metalen apparaat omtoveren tot een potentieel gevaar voor de gebruiker.
-
----
+:::info[In het kort]
+De elektrode maakt contact met de bodem. De **aardgeleider** verbindt de aardelektrode met de hoofdaardingsklem. De **PE** beschermt de massa’s van een stroombaan. Een **equipotentiaalverbinding** beperkt het spanningsverschil tussen delen die u tegelijk zou kunnen aanraken.
+:::
 
 ## 1. Wat is een Equipotentiaalverbinding?
 
 ### 1.1. Definitie
 
-Een equipotentiaalverbinding is een verbinding die metalen of geleidende delen van de installatie met elkaar verbindt om een gelijk potentiaal te behouden, waardoor het risico op elektrische schokken wordt verminderd.
+Een **massa** is een aanraakbaar geleidend deel van een elektrisch toestel dat bij een isolatiefout onder spanning kan komen. Een **vreemd geleidend deel** behoort niet tot de elektrische installatie maar kan een potentiaal binnenbrengen. Waar een equipotentiaalverbinding verplicht is, brengt die hun potentialen dichter bij elkaar.
 
-> **Tip:** Door verschillende delen te verbinden, creëren equipotentiaalverbindingen een "veiligheidszone". Ze voorkomen potentiaalverschillen bij onbedoeld contact met onder spanning staande delen.
+| Onderdeel | Functie |
+| --- | --- |
+| **Aardelektrode of aardingslus** | Element in elektrisch contact met de grond; één of meer elementen vormen de aardverbinding. Een funderingslus is één type van aardverbinding, niet de aardgeleider van elke installatie. |
+| **Aardgeleider** | Verbindt de aardverbinding met de hoofdaardingsklem. Een eventuele aardingsonderbreker hoort volgens de definitie bij die verbinding. |
+| **Hoofdbeschermingsgeleider** | Bundelt de beschermingsfunctie op hoofdniveau. Hij verschilt van de PE van een afzonderlijke stroombaan, al zijn het allebei beschermingsgeleiders volgens § 5.4.3. |
+| **PE van een stroombaan** | Beschermingsgeleider voor de massa’s op die stroombaan, bijvoorbeeld de behuizing van een toestel van klasse I. |
+| **Hoofdequipotentiaalverbinding** | Verbindt de in het AREI bedoelde delen van het gebouw met de hoofdaardingsklem. |
+| **Bijkomende equipotentiaalverbinding** | Brengt de potentialen van gelijktijdig aanraakbare delen en de betrokken PE’s plaatselijk dichter bij elkaar waar het AREI dat vereist. |
 
 ### 1.2. Belang van Equipotentiaalverbindingen
 
-Equipotentiaalverbindingen zijn cruciaal voor de veiligheid. Ze zorgen voor afvoer van lekstromen en beperken de kans op schokken bij isolatiefouten.
-
-:::warning
-**Waarschuwing:** In vochtige ruimtes, zoals badkamers, kan het ontbreken van een equipotentiaalverbinding bijzonder gevaarlijk zijn. Bij een storing kan water, als geleider, onbedoelde stroompaden creëren.
-:::
-
----
+PE, aarding en equipotentiaalverbindingen vullen elkaar aan. Geen van die functies vervangt de automatische uitschakeling die het betrokken aardingsstelsel bij een fout vereist. De groen-gele kleur alleen bewijst de precieze functie of de continuïteit van een geleider niet.
 
 ## 2. Risico's van het Ontbreken van Equipotentiaalverbindingen
 
 ### 2.1. Risico op Elektrocutie
 
-Zonder equipotentiaalverbindingen kunnen potentiaalverschillen optreden tussen geleidende delen. Dit verhoogt het risico op elektrocutie, vooral in vochtige omgevingen.
+Wie bij een fout twee geleidende delen met een verschillend potentiaal tegelijk aanraakt, kan een elektrische schok krijgen. De equipotentiaalverbinding helpt dat verschil te verkleinen, maar neemt niet elk risico weg.
 
-:::danger
-**Gevaar:** Een gebrek aan equipotentiaalverbinding in een keuken of badkamer kan een simpele kraan veranderen in een bron van elektrische schokken.
+:::caution[Een meting vervangt de andere niet]
+Een lage spreidingsweerstand van de aardverbinding bewijst niet dat de equipotentiaalverbinding of de PE doorlopend is. De continuïteit van een verbinding vertelt omgekeerd niets over de spreidingsweerstand in de bodem.
 :::
 
 ### 2.2. Storingen in Apparatuur
 
-Potentiaalverschillen zonder equipotentiaalverbindingen kunnen storingen veroorzaken in gevoelige apparatuur, zoals elektronische apparaten.
-
-> **💡 Tip:** Als er onverklaarbare storingen optreden, controleer dan de equipotentiaalverbindingen! Gebrekkige continuïteit kan leiden tot verstoringen of spanningspieken.
+Een flikkerend, uitvallend of haperend toestel bewijst op zich geen gebrekkige equipotentiaalverbinding. Maak onderscheid tussen het merkbare symptoom en het resultaat van een meting of keuring.
 
 ### 2.3. Niet-Conformiteit met de Regels
 
-Het niet realiseren van equipotentiaalverbindingen kan leiden tot sancties tijdens conformiteitscontroles, aangezien ze wettelijk verplicht zijn volgens de Belgische regelgeving.
-
----
+Laat verduidelijken wat precies in het keuringsverslag staat: de **hoofdequipotentiaalverbinding**, een **bijkomende plaatselijke verbinding**, de **PE van een stroombaan** of de **aardverbinding**? Die vragen leiden naar verschillende regels en controles.
 
 ## 3. Wettelijke Vereisten
 
 ### 3.1. Algemeen Reglement op de Elektrische Installaties (AREI)
 
-Volgens artikel **6.4.1** van het AREI zijn equipotentiaalverbindingen verplicht in alle elektrische installaties om de veiligheid te waarborgen.
+Boek 1 vereist een hoofdequipotentiaalverbinding in elk gebouw (§ 4.2.3.4.a.4) en verduidelijkt in § 4.2.3.2 welke delen in aanmerking komen. Denk aan de metalen hoofdleidingen voor water en gas, de metalen hoofdstrengen van verwarming en klimaatregeling en vaste, toegankelijke metalen constructiedelen of metalen hoofddelen van andere leidingen die een potentiaal kunnen verspreiden en als massa’s worden beschouwd. **Dat een buis of voorwerp metaal bevat, maakt een verbinding niet automatisch verplicht.**
 
-:::info
-**Regelgeving:** Installaties moeten specifieke equipotentiaalverbindingen bevatten die metalen delen, overbelastingsbeveiligingen en aardingsinstallaties met elkaar verbinden.
-:::
+Waar een bijkomende verbinding vereist is, hangen de begrenzing en de betrokken delen af van de ruimte en de toepasselijke regel. Zie [badkamers: hoofdstuk 7.1](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-equipment).
 
 ### 3.2. Uitzonderingen voor Oude Installaties
 
-Er zijn uitzonderingen voor installaties van vóór 1981 volgens artikel **271 bis** van het AREI. Dit betekent dat deze installaties niet aan moderne eisen hoeven te voldoen, mits ze geen duidelijk veiligheidsrisico vormen.
-
-:::warning
-**Waarschuwing:** Hoewel uitzonderingen mogelijk zijn, is een veiligheidsbeoordeling essentieel om te garanderen dat de installatie veilig blijft. Modernisering van oude installaties wordt sterk aanbevolen, zelfs als dit wettelijk niet vereist is.
-:::
+Voor bestaande delen van huishoudelijke installaties die ter plaatse zijn uitgevoerd **vóór 1 oktober 1981**, laat Boek 1 onder meer toe een koperen aardgeleider van minstens **6 mm²** in dienst te laten en aanvaardt het in dit specifieke kader dat de hoofdequipotentiaalverbinding ontbreekt (§ 8.2.1, punten 11 en 13). Het bouwjaar bepaalt niet de leeftijd van elk deel van de installatie. Die afwijkingen zijn geen maatstaf voor nieuwe werken en gelden niet automatisch voor een renovatie.
 
 ### 3.3. Normen voor Implementatie
 
-Equipotentiaalverbindingen moeten worden geïmplementeerd volgens de IEC-normen, om een effectieve aarding te garanderen.
+Bepaal eerst over welke **functie** het gaat en lees dan de voorwaarden. De cijfers hieronder geven algemene referenties, geen keuze voor uw eigen installatie.
 
-> **💼 Wist u dat?** Voor speciale installaties, zoals zwembaden of industriële installaties, zijn versterkte equipotentiaalverbindingen vereist om aan specifieke veiligheidsnormen te voldoen.
+| Functie | Referentie in Boek 1 |
+| --- | --- |
+| **Bedoelde funderingslus** (§ 5.4.2.1.b.1.3) | Geometrische doorsnede van minstens **35 mm²** voor de lus. Dit getal geldt niet voor de aardgeleider of elk ander type elektrode. |
+| **Aardgeleider** (§ 5.4.2.2) | Berekening als beschermingsgeleider, met minstens **16 mm²** voor koper met een corrosiewerende bekleding, **25 mm²** voor koper in andere gevallen en **50 mm²** voor aluminium of staal. Aluminium mag niet worden ingegraven, ook niet met isolatie. |
+| **Hoofdbeschermingsgeleider en PE van een stroombaan** (§ 5.4.3.2) | Berekening als beschermingsgeleider of, onder de bijbehorende voorwaarden, tabel 5.10. Die vergelijkt de doorsnede van de actieve geleider met de PE en geldt rechtstreeks voor hetzelfde metaal. Buiten de elektrische voedingsleiding geldt voor de PE bovendien minstens **2,5 mm²** met mechanische bescherming of **4 mm²** zonder. |
+| **Hoofdequipotentiaalverbinding** (§ 5.4.4.1) | Minstens de helft van de dikste PE in de installatie, **zonder de aardgeleider mee te tellen**, met minstens **6 mm² koper**. De vereiste doorsnede mag worden beperkt tot **25 mm² koper**, of het elektrisch equivalent voor een ander metaal. |
+| **Bijkomende equipotentiaalverbinding** (§ 5.4.4.2) | Massa met vreemd geleidend deel: minstens de helft van de PE van de massa, zonder de aardgeleider mee te tellen. Tussen twee massa’s: minstens de kleinste van de betrokken PE’s, met controle van de thermische belasting bij sterk verschillende doorsneden. Minimum **2,5 mm²** met mechanische bescherming, anders **4 mm²**. |
 
----
+:::note[Corrosie en mechanische beschadiging verschillen]
+Een corrosiewerende bekleding rond een aardgeleider en bescherming tegen mechanische beschadiging zijn niet hetzelfde. De enkele aanwezigheid van isolatie bewijst geen van beide.
+:::
 
 ## 4. Implementatie van Equipotentiaalverbindingen
 
 ### 4.1. Benodigd Materiaal
 
-Om equipotentiaalverbindingen te installeren, heeft u de volgende materialen nodig:
-- **Verbindingskabels**: Zorg ervoor dat ze van hoge kwaliteit zijn, met een geschikte doorsnede voor lekstromen.
-- **Aardingsgeleiders**: Koper wordt aanbevolen voor optimale geleiding.
-- **Aansluitklemmen**: Vergemakkelijken de verbinding tussen kabels en metalen constructies.
+**Rekenvoorbeeld, geen materiaalkeuze:** wijst een fictief dossier **16 mm²** aan als grootste PE en **25 mm²** als aardgeleider, dan telt voor de hoofdequipotentiaalverbinding de **16 mm²**. De helft is 8 mm², vóór de selectie van een genormaliseerde doorsnede of beoordeling van de omstandigheden. Dit voorbeeld geeft geen toestemming voor een doorsnede of verloop op een werf.
 
-### 4.2. Installatieprocedure
+**Voorbeeld van twee functies:** de behuizing van een klasse I-toestel hoort bij de PE van de stroombaan. Een metalen hoofdwaterleiding hoort bij de delen die voor de hoofdequipotentiaalverbinding in aanmerking komen. Het feit dat beide uit metaal bestaan, bepaalt hun functie niet.
 
-De installatie moet worden uitgevoerd door een gekwalificeerde professional. Volg deze stappen:
+<span id="42-installatieprocedure" />
 
-1. **Identificatie van Verbindingspunten**: Markeer alle metalen delen die een equipotentiaalverbinding nodig hebben.
-2. **Keuze van Materiaal**: Selecteer kwalitatief hoogstaand materiaal om een optimale geleiding te garanderen.
-3. **Uitvoering van de Verbindingen**: Zorg voor stevige aansluitingen en bevestig de kabels mechanisch om ontkoppeling te voorkomen.
+### 4.2. Een verbinding laten controleren
 
----
+Noteer de letterlijke opmerking, welke stroombanen betrokken zijn, de datum van de werken en welke documenten u hebt. Een elektricien of erkend controleorganisme beoordeelt de situatie, waaronder continuïteit, relevante delen en de plaatselijke beveiliging. Open het bord niet en maak geen verbinding los om een storing na te gaan.
+
+#### Schema van de functies
+
+![Functiekaart: de aardverbinding bereikt de hoofdaardingsklem via de aardgeleider; beschermingsgeleiders en equipotentiaalverbindingen hebben afzonderlijke functies.](/img/equipotentialite-roles-nl.svg)
+
+*Functiekaart, geen aansluitschema en geen werkwijze.*
 
 ## 5. Kosten van Implementatie
 
 ### 5.1. Materiaalkosten
 
-De kosten voor equipotentiaalverbindingen zijn relatief laag:
-- **Verbindingskabels**: €1 tot €3 per meter, afhankelijk van de doorsnede.
-- **Aardingsgeleiders**: €50 tot €200, afhankelijk van de lengte.
-- **Aansluitklemmen**: €5 tot €20 per stuk.
-
-> **Tip:** Het is vaak voordeliger om een kit te kopen als er meerdere verbindingen nodig zijn.
+De materiaalkosten hangen af van de functie, de betrokken delen en de vereiste bescherming of bereikbaarheid. Het label « aardingskabel » is te algemeen om het werk te bepalen.
 
 ### 5.2. Installatiekosten
 
-De installatiekosten variëren tussen €100 en €500, afhankelijk van de complexiteit van de installatie en het aantal te verbinden punten.
-
----
+Vraag een offerte die vaststelling, mogelijke werkzaamheden en keuring apart vermeldt. [Elektrische installatie conform maken met BATIVOLT](https://www.bativolt.com/nl/expertises/conformite-electrique-rgie).
 
 ## Conclusie
 
-Equipotentiaalverbindingen zijn essentieel voor elektrische veiligheid en moeten volgens de geldende normen worden geïnstalleerd. Zonder deze verbindingen neemt het risico op elektrocutie toe en zijn apparaten gevoeliger voor storingen. Zorg ervoor dat uw installatie aan deze normen voldoet om gebruikers te beschermen en conformiteitsproblemen te voorkomen. Raadpleeg bij twijfel een professional om equipotentiaalverbindingen te controleren en te implementeren.
+Lees ook over de [spreidingsweerstand van een aardverbinding](/docs/infractions/resistance-terre-non-conforme), [stopcontacten zonder aarding](/docs/infractions/absence-terre-sur-prises) en [beschermingsklassen van elektrische toestellen](/docs/guide-rgie/partie-2-termes-definitions#sectie-243-classificatie-van-apparatuur-met-betrekking-tot-bescherming-tegen-elektrische-schokken).
 
----
+**Bron:** FOD Economie, [AREI Boek 1, geconsolideerde versie 2026](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf), §§ 4.2.3.2, 4.2.3.4.a.4, 5.4.2–5.4.4 en 8.2.1 punten 11 en 13.
 
-**Juridische toelichting:**  
-De inhoud van deze site, docs.bativolt.com, wordt aangeboden door Bativolt, een erkend elektrotechnisch bedrijf. De informatie is bedoeld voor educatief gebruik en is gebaseerd op onze interpretatie en ervaring met het Algemeen Reglement op de Elektrische Installaties (AREI). Bativolt kan niet verantwoordelijk worden gesteld voor misbruik of onjuiste interpretatie van het AREI of onze documentatie.
-
-**Copyright © {new Date().getFullYear()} Bativolt. Alle rechten voorbehouden.**  
-Het reproduceren van de inhoud van deze site, zelfs gedeeltelijk, is niet toegestaan zonder voorafgaande toestemming.
-
----
+*Deze fiche legt de algemene regels uit. Dit is geen ontwerp, werkinstructie of conformiteitsverslag.*

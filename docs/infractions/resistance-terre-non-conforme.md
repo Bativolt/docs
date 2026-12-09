@@ -10,6 +10,8 @@ description: "Comment interpréter un résultat en ohms au contrôle RGIE : 30 �
 
 La résistance de dispersion **Rₑ** (Ω) caractérise le passage du courant de la prise de terre vers le sol environnant, pas la continuité d'un conducteur de protection. Le RGIE demande une résistance de dispersion aussi faible que possible, indépendamment des protections complémentaires.
 
+Pour une lecture grand public d'un rapport, voir [pourquoi 30 Ω et comment lire le résultat](https://www.bativolt.com/post/resistance-terre-30-ohms-rapport-controle-rgie).
+
 ## Seuils : distinguer trois situations {#seuils-rgie}
 
 <span id="images--résultats-de-test-de-résistance-de-terre" className="anchor" aria-hidden="true"></span>
