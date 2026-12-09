@@ -8,6 +8,8 @@ Een stopcontact bij een wastafel, een kookplaat aansluiten of een keuringsversla
 
 ## Waar begin je?
 
+Kent u de technische term niet? [Kies een route volgens uw situatie](/parcours-electricite): basiskennis, keuringsverslag, verkoop en verhuur, werken, zonnepanelen en laden, of de juiste regel vinden.
+
 [Keuken en badkamer](#choisir-cuisine-salle-de-bains) · [Verlichting](#choisir-eclairage) · [Aarding en stopcontacten](#choisir-terre-prises) · [Zonnepanelen en laden](#choisir-solaire-recharge) · [Keuring](#choisir-controles)
 
 <span id="choisir-cuisine-salle-de-bains" className="library-jump-target" />
