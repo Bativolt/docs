@@ -333,7 +333,7 @@ Ook **TBTS-circuits** vereisen specifieke voorzorgsmaatregelen om maximale veili
 
 ---
 
-# HOOFDSTUK 4.3. BESCHERMING TEGEN THERMISCHE EFFECTEN 🔥
+## HOOFDSTUK 4.3. BESCHERMING TEGEN THERMISCHE EFFECTEN 🔥
 
 Thermische effecten in elektrische installaties kunnen ernstige risico's vormen, zoals oververhitting, brand en schade aan apparatuur. Het **AREI** stelt beschermingsmaatregelen voor om deze effecten te voorkomen en de veiligheid en duurzaamheid van elektrische componenten te waarborgen.
 
@@ -465,124 +465,43 @@ Een **correcte installatie** en **regelmatig onderhoud** van elektrische apparat
 
 ---
 
-# HOOFDSTUK 4.3. BESCHERMING TEGEN BRAND 🔥
-
-**Bescherming tegen brand** is cruciaal in elke elektrische installatie, aangezien elektriciteit gemakkelijk brand kan veroorzaken bij kortsluiting, overbelasting of defecte installaties. Om de veiligheid van personen en eigendommen te garanderen, stelt het **AREI** preventieve maatregelen en systemen voor branddetectie en -blussing voor om brand vroegtijdig onder controle te houden.
-
----
-
 ### Sectie 4.3.3. Bescherming tegen brand 🔥
 
-De beschermingsmaatregelen tegen brand zijn gericht op het voorkomen van incidenten door ervoor te zorgen dat installaties volgens de normen zijn ontworpen en onderhouden. De belangrijkste aspecten omvatten **preventie**, **detectie**, **blussing** en **evacuatie**.
+Afdeling 4.3.3 hoort bij het hoofdstuk over thermische invloeden. Het gaat om voorzorgsmaatregelen in de elektrische installatie om het ontstaan of de uitbreiding van brand te beperken. Die afdeling legt op zichzelf geen detectoren, sprinklers of één onderhoudsfrequentie voor alle gebouwen op.
+
+:::info Twee verschillende controles
+Een AREI-keuring vervangt niet de beoordeling van de brandveiligheidsverplichtingen voor het gebouw. Op een arbeidsplaats steunen de maatregelen uit de Codex over het welzijn op het werk onder meer op een brandrisicoanalyse. Zie ook de [fiche over veiligheidsverlichting](/nl/docs/checklist/luminaires-de-secours).
+:::
 
 #### Ondersectie 4.3.3.1. Algemeen
 
-1. **Preventie**: Het is essentieel om **brandrisico’s te minimaliseren** vanaf het ontwerp. Dit omvat het kiezen van brandwerende materialen, het correct dimensioneren van kabels en het strikt naleven van veiligheidsnormen.
-
-2. **Detectie** 🔍: Vroege detectie is cruciaal. Installeer rook- en brandmelders op strategische plaatsen om snelle interventie mogelijk te maken.
-
-3. **Blussing** 💧: Voorzie blusmiddelen zoals brandblussers, sprinklers en automatische blussystemen in risicovolle ruimtes om de verspreiding van brand te beperken.
-
-4. **Evacuatie** 🚪: Installaties moeten duidelijke en toegankelijke vluchtwegen hebben om een veilige evacuatie te waarborgen.
-
-   :::info Veiligheidsadvies 🔥
-   Zorg ervoor dat rook- en brandmelders elke zes maanden worden gecontroleerd om hun werking te garanderen.
-   :::
-
----
+Deze onderafdeling bakent de elektrische beschermingsmaatregelen tegen brand af. Lees ze samen met de bepalingen over uitwendige invloeden, elektrisch materieel en kabels. Voor detectie, blusmiddelen en evacuatie moet je ook de regels voor het gebouw en zijn gebruik nagaan.
 
 #### Ondersectie 4.3.3.2. Specifieke definities
 
-Om de beschermingsmaatregelen tegen brand goed te begrijpen, is het nuttig om enkele termen te kennen:
-
-- **Ontstekingsbron**: Elk element dat brand kan veroorzaken, zoals een vonk, heet oppervlak of open vlam.
-- **Brandstof**: Elk brandbaar materiaal, zoals hout, brandbare vloeistoffen of bepaalde gassen.
-- **Brandzone**: Gebied waar de omstandigheden brand kunnen veroorzaken en verspreiden.
-- **Brandbeveiligingssysteem**: Geheel van middelen en procedures voor brandpreventie, detectie en blussing.
-
-   :::tip Beste praktijken 🔍
-   Houd ontstekingsbronnen weg van brandbare materialen om brandrisico’s te verminderen.
-   :::
+Twee begrippen helpen bij het lezen. Een **compartiment** moet de uitbreiding van brand tussen delen van een bouwwerk tijdelijk beperken. Een **evacuatieweg** is het traject naar een veilige plaats. Een kabel die een compartimentsgrens kruist en een kabel die langs een evacuatieweg loopt, vragen dus een andere beoordeling.
 
 #### Ondersectie 4.3.3.3. Classificatie van brandgevaar op locatie
 
-De **classificatie van brandgevaar** helpt bij het inschatten van brandrisico’s en het kiezen van de juiste beschermingsmaatregelen. Hier zijn de belangrijkste categorieën:
-
-| Classificatie              | Beschrijving                                                                                 | Aanbevolen maatregelen                       |
-|----------------------------|---------------------------------------------------------------------------------------------|----------------------------------------------|
-| **Laag risico zone**       | Gebieden zonder ontstekingsbronnen of significante brandbare materialen.                    | Basismaatregelen voor brandveiligheid.       |
-| **Matig risico zone**      | Gebieden met ontstekingsbronnen en brandbare materialen, maar met voorzorgsmaatregelen.    | Detectiesystemen, brandblussers.             |
-| **Hoog risico zone**       | Gebieden met brandbare materialen en gunstige omstandigheden voor brandontwikkeling.       | Automatische blussystemen, verhoogde bewaking.|
-
-   :::warning Let op! ⚠️
-   In hoogrisicogebieden moeten regelmatige controles worden uitgevoerd en moet continue bewaking worden geïnstalleerd om tekenen van hitte of rook te detecteren.
-   :::
-
----
+Het AREI hanteert hier geen schaal « laag / matig / hoog ». Het onderscheidt normaal en verhoogd brandgevaar op basis van **uitwendige invloeden**, waaronder de aanwezige stoffen (BE), bouwmaterialen (CA) en structuur (CB). De naam van een lokaal volstaat niet om de indeling te bepalen.
 
 #### Ondersectie 4.3.3.4. Classificatie van geïsoleerde geleiders en kabels
 
-De **classificatie van kabels** is cruciaal om het brandrisico te minimaliseren door materialen te kiezen die geschikt zijn voor risicovolle omgevingen.
-
-1. **Vlamvertragende kabels** 🔥: Ontworpen om vlammen niet langs de lengte van de kabel te verspreiden. Ideaal voor hoogrisicogebieden.
-   
-2. **Laagrook-emissie kabels** 💨: Deze kabels produceren weinig toxische rook bij verbranding, wat de veiligheid van de gebruikers verhoogt tijdens een brand.
-
-3. **Brandwerende kabels** 💥: Gemaakt om bestand te zijn tegen hoge temperaturen en blootstelling aan vlammen. Deze kabels beperken de verspreiding van brand.
-
-   :::tip Beste praktijken 🔧
-   Gebruik in openbare gebouwen bij voorkeur laagrook-emissie kabels om het risico op rookintoxicatie tijdens brand te verminderen.
-   :::
-
----
+Brandgedrag en functiebehoud zijn niet hetzelfde. Brandgedrag gaat over de reactie van een kabel op brand, zoals vlamuitbreiding of rookvorming volgens de betrokken klasse. Functiebehoud gaat over de werking van een dienst tijdens brand en kan ook afhangen van draagconstructie en bevestigingen. Een verkoopbenaming als « brandwerend » volstaat niet om beide prestaties af te leiden.
 
 #### Ondersectie 4.3.3.5. Algemene brandbeveiligingsmaatregelen
 
-De **brandbeveiligingsmaatregelen** moeten al tijdens de ontwerpfase worden geïntegreerd:
-
-1. **Materiaalkeuze**: Gebruik onbrandbare of brandwerende materialen voor elektrische installaties.
-
-2. **Scheiding van circuits** 🔌: Om de verspreiding van brand te voorkomen, moeten elektrische circuits zodanig worden geïnstalleerd dat interferentie en kruisontsteking worden geminimaliseerd.
-
-3. **Veiligheidsapparatuur** ⚙️: Gebruik aardlekschakelaars om de stroom af te sluiten bij overbelasting en installeer hitte-detectoren in gevoelige gebieden.
-
-4. **Noodplan** 🚨: Stel een evacuatieplan op en train medewerkers om effectief te reageren bij brand.
-
-   :::warning Veiligheidsherinnering ⚠️
-   Een goed opgesteld en regelmatig geoefend noodplan kan levens redden bij brand. Organiseer jaarlijks oefeningen.
-   :::
-
----
+Deze bepalingen gaan onder andere over de keuze van het materieel, zijn omgeving en de plaatsing van leidingen. Materieel op een brandbare ondergrond of materieel dat warmte concentreert vraagt een afzonderlijke beoordeling. Een differentieel detecteert lekstroom en vervangt geen beveiliging tegen overbelasting en kortsluiting.
 
 #### Ondersectie 4.3.3.6. Aanvullende beschermingsmaatregelen in risicovolle gebieden
 
-Gebieden met een hoog brandrisico vereisen **aanvullende beschermingsmaatregelen**:
-
-1. **Automatische blussystemen** 💧: Installeer automatische systemen zoals sprinklers of waternevel om snel beginnende branden te blussen.
-
-2. **Continue bewaking** 📡: Gebruik bewakingssystemen om warmte en rook te detecteren. Deze systemen maken snelle interventie mogelijk bij incidenten.
-
-3. **Regelmatige controles** 🛠️: Plan inspecties om te controleren of alle brandbeveiligingssystemen in optimale staat verkeren.
-
-   :::info Praktische tip 🔍
-   In industriële omgevingen moet de beschikbaarheid van blussystemen maandelijks worden gecontroleerd om betrouwbaarheid te garanderen.
-   :::
-
----
+Bij verhoogd brandgevaar hangen bijkomende voorschriften af van de vastgestelde uitwendige invloeden. Zo kan het nodig zijn om na te gaan welk materieel geschikt is of welke voorwaarden gelden voor kabels die de ruimte alleen doorkruisen. De indeling op zich is geen voorschrift voor sprinklers of permanent toezicht.
 
 #### Ondersectie 4.3.3.7. Specifieke beschermingsmaatregelen
 
-Sommige locaties vereisen specifieke maatregelen, afhankelijk van het gebruik en de aanwezige risico’s:
+Punt a behandelt onder meer **rookvorming bij brand**: tabel 4.10 wijst de betrokken ruimten aan en de tekst voorziet uitzonderingen volgens de plaatsingswijze. Ga bij een kabel in een trappenhuis bijvoorbeeld na of het traject deel uitmaakt van een bedoelde evacuatieweg en hoe de kabel is geplaatst. Dat volgt niet alleen uit het etiket « halogeenvrij ».
 
-1. **Hoogrisicogebieden** 🔥: Gebruik in opslagruimtes voor gevaarlijke materialen systemen voor insluiting om de verspreiding van brandbare stoffen bij brand te beperken.
-
-2. **Gespecialiseerde training** 🎓: Medewerkers die in risicovolle omgevingen werken, moeten gespecialiseerde training krijgen om brandrisico’s te beheersen en veiligheidsuitrusting te gebruiken.
-
-3. **Specifieke apparatuur** 🧯: Voorzie brandblussers die geschikt zijn voor de aanwezige brandklassen (bijv. CO₂-blussers voor elektrische branden, poederblussers voor brandbare vloeistoffen).
-
-   :::tip Beste praktijken 👷
-   Zorg ervoor dat elke medewerker weet hoe een brandblusser te gebruiken en waar de verzamelplaatsen zijn bij een evacuatie.
-   :::
+**Bronnen:** [AREI boek 1, §4.3.3, FOD Economie](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de) en [brandpreventie op de arbeidsplaatsen, FOD Werkgelegenheid](https://werk.belgie.be/nl/themas/welzijn-op-het-werk/arbeidsplaatsen/brandpreventie-op-de-arbeidsplaatsen). Dit is een toelichting, geen beoordeling van de conformiteit van een installatie.
 
 ---
 
