@@ -1,0 +1,727 @@
+{
+  "edition": "2026-07-27",
+  "verified": "2026-12-09",
+  "source": "https://economie.fgov.be/sites/default/files/Files/Energy/Installations-electriques-liste-d-organismes-agrees-pour-le-controle-Elektrische-installaties-%20lijst-van-erkende-organismen-voor-het-uitvoeren-van-controles.pdf",
+  "listing": "https://economie.fgov.be/fr/organismes-de-controle-agrees",
+  "rows": [
+    {
+      "name": "ACA",
+      "domain": [
+        "A",
+        "B",
+        "D"
+      ],
+      "tel": [
+        "051/20.00.02"
+      ],
+      "mail": [
+        "info@acavzw.be"
+      ],
+      "websites": [
+        "https://www.acavzw.be"
+      ],
+      "id": "0811.407.869",
+      "place": "Roeselare"
+    },
+    {
+      "name": "ACEG",
+      "domain": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "tel": [
+        "02/880.88.90"
+      ],
+      "mail": [
+        "info@aceg.be"
+      ],
+      "websites": [
+        "https://aceg.be"
+      ],
+      "id": "0839.866.481",
+      "place": "Strombeek-Bever"
+    },
+    {
+      "name": "ACMV",
+      "domain": [
+        "A",
+        "B"
+      ],
+      "tel": [
+        "050/84.17.85"
+      ],
+      "mail": [
+        "info@acmv-vzw.be"
+      ],
+      "websites": [],
+      "id": "0861.150.162",
+      "place": "Zedelgem"
+    },
+    {
+      "name": "APAVE BELGIUM",
+      "domain": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "tel": [
+        "067/79.44.79"
+      ],
+      "mail": [
+        "Apave.be@apave.com"
+      ],
+      "websites": [
+        "https://apave.be/"
+      ],
+      "id": "0871.547.374",
+      "place": "Nivelles"
+    },
+    {
+      "name": "APRAGAZ",
+      "domain": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "tel": [
+        "02/264.03.60"
+      ],
+      "mail": [
+        "info@apragaz.com",
+        "elec@apragaz.com"
+      ],
+      "websites": [
+        "https://apragaz.com/"
+      ],
+      "id": "0407.199.070",
+      "place": "Bruxelles"
+    },
+    {
+      "name": "A”S”C",
+      "domain": [
+        "A",
+        "B",
+        "D"
+      ],
+      "tel": [
+        "0483/42.98.30"
+      ],
+      "mail": [
+        "bureel@asc-controle.be"
+      ],
+      "websites": [
+        "https://elektrischekeuringasc.be/"
+      ],
+      "id": "0826.131.776",
+      "place": "Rummen"
+    },
+    {
+      "name": "ASCON – All safety controls",
+      "domain": [
+        "A",
+        "B"
+      ],
+      "tel": [
+        "016/41.45.33"
+      ],
+      "mail": [
+        "info@asconvzw.be"
+      ],
+      "websites": [
+        "https://www.ascon.be/"
+      ],
+      "id": "1003.190.430",
+      "place": "Tielt"
+    },
+    {
+      "name": "ATECON",
+      "domain": [
+        "A",
+        "B",
+        "D"
+      ],
+      "tel": [
+        "03/770.75.14"
+      ],
+      "mail": [
+        "info@atecon.be"
+      ],
+      "websites": [
+        "https://www.atecon.be/"
+      ],
+      "id": "0408.677.925",
+      "place": "Edegem"
+    },
+    {
+      "name": "ATENAS BELGIUM",
+      "domain": [
+        "B",
+        "C",
+        "D"
+      ],
+      "tel": [
+        "0485/59.91.35"
+      ],
+      "mail": [
+        "atenas@atenas.be"
+      ],
+      "websites": [
+        "http://www.atenas.be/"
+      ],
+      "id": "0560.807.577",
+      "place": "Flobecq"
+    },
+    {
+      "name": "A.T.K.",
+      "domain": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "tel": [
+        "015/55.51.51"
+      ],
+      "mail": [
+        "atk@atk.be"
+      ],
+      "websites": [
+        "https://www.atk.be/"
+      ],
+      "id": "0406.583.319",
+      "place": "Bonheiden"
+    },
+    {
+      "name": "ATLAS CONTROLE",
+      "domain": [
+        "A",
+        "B",
+        "D"
+      ],
+      "tel": [
+        "02/726.64.04"
+      ],
+      "mail": [
+        "info@atlascontrole.be"
+      ],
+      "websites": [
+        "https://www.atlascontrole.be/"
+      ],
+      "id": "0732.536.476",
+      "place": "Schaarbeek"
+    },
+    {
+      "name": "BELGATEQ",
+      "domain": [
+        "A",
+        "B"
+      ],
+      "tel": [
+        "02/230.30.23"
+      ],
+      "mail": [
+        "info@belgateq.be"
+      ],
+      "websites": [
+        "https://btq.be/"
+      ],
+      "id": "0844.752.016",
+      "place": "Vilvoorde"
+    },
+    {
+      "name": "BELGOTEST",
+      "domain": [
+        "A",
+        "B"
+      ],
+      "tel": [
+        "0491/76.94.51"
+      ],
+      "mail": [
+        "contact@belgotest.be"
+      ],
+      "websites": [
+        "https://www.belgotest.be/"
+      ],
+      "id": "0727.720.427",
+      "place": "Dison",
+      "phoneSource": "https://www.belgotest.be/contact",
+      "pdfPhone": "049/76.94.51"
+    },
+    {
+      "name": "BELOR",
+      "domain": [
+        "A",
+        "B",
+        "D"
+      ],
+      "tel": [],
+      "mail": [
+        "info@belor.be"
+      ],
+      "websites": [
+        "https://www.belor.be/"
+      ],
+      "id": "0888.990.449",
+      "place": "Jodoigne"
+    },
+    {
+      "name": "BE R1GHT",
+      "domain": [
+        "A"
+      ],
+      "tel": [
+        "0498/28.38.29"
+      ],
+      "mail": [
+        "Jelle.de.pauw@ber1ght.be"
+      ],
+      "websites": [
+        "https://ber1ght.be/"
+      ],
+      "id": "1006.872.569",
+      "place": "Waasmunster"
+    },
+    {
+      "name": "BTI",
+      "domain": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "tel": [
+        "09/242.92.00"
+      ],
+      "mail": [
+        "info@btigroup.be"
+      ],
+      "websites": [
+        "https://www.bticonsult.be/"
+      ],
+      "id": "0459.361.613",
+      "place": "Gent (Sint-Denijs Westrem)"
+    },
+    {
+      "name": "CERTIGREEN TEST",
+      "domain": [
+        "A",
+        "B"
+      ],
+      "tel": [
+        "0471/58.07.08"
+      ],
+      "mail": [
+        "info@certigreen.be"
+      ],
+      "websites": [
+        "https://www.certigreen.be/"
+      ],
+      "id": "0650.647.987",
+      "place": "Boncelles"
+    },
+    {
+      "name": "CERTINERGIE",
+      "domain": [
+        "A",
+        "B",
+        "D"
+      ],
+      "tel": [
+        "02/880.21.71"
+      ],
+      "mail": [
+        "info@certinergie.be"
+      ],
+      "websites": [
+        "https://www.certinergie.be/"
+      ],
+      "id": "0536.501.654",
+      "place": "Verlaine"
+    },
+    {
+      "name": "E-CTRL",
+      "domain": [
+        "A",
+        "B"
+      ],
+      "tel": [
+        "056/94.01.20"
+      ],
+      "mail": [
+        "admin@e-ctrl.be"
+      ],
+      "websites": [
+        "http://www.E-Ctrl.be"
+      ],
+      "id": "1008.517.611",
+      "place": "Waregem"
+    },
+    {
+      "name": "ENERCETEC",
+      "domain": [
+        "A",
+        "B",
+        "D"
+      ],
+      "tel": [
+        "071/16.65.67"
+      ],
+      "mail": [
+        "info@enercetec.be"
+      ],
+      "websites": [
+        "https://enercetec.be/"
+      ],
+      "id": "0724.701.846",
+      "place": "Fosses-la-Ville"
+    },
+    {
+      "name": "HOUSE CHECK",
+      "domain": [
+        "A",
+        "B"
+      ],
+      "tel": [
+        "02/582.62.32"
+      ],
+      "mail": [
+        "robin@housecheck.be"
+      ],
+      "websites": [
+        "https://www.housecheck.be/"
+      ],
+      "id": "0681.840.318",
+      "place": "Ternat"
+    },
+    {
+      "name": "INDUCTANCE",
+      "domain": [
+        "A",
+        "B"
+      ],
+      "tel": [
+        "081/83.59.44"
+      ],
+      "mail": [
+        "info@inductance.be"
+      ],
+      "websites": [],
+      "id": "1022.562.914",
+      "place": "Namur"
+    },
+    {
+      "name": "INSPECT BELGIUM",
+      "domain": [
+        "A",
+        "B"
+      ],
+      "tel": [
+        "010/28.05.77"
+      ],
+      "mail": [
+        "info@inspectbelgium.be"
+      ],
+      "websites": [
+        "https://www.inspectbelgium.be/"
+      ],
+      "id": "0647.601.296",
+      "place": "Jodoigne"
+    },
+    {
+      "name": "KEA",
+      "domain": [
+        "A"
+      ],
+      "tel": [
+        "09/282.58.88"
+      ],
+      "mail": [
+        "info@keakeuringen.be"
+      ],
+      "websites": [
+        "https://www.keakeuringen.be/"
+      ],
+      "id": "0821.773.706",
+      "place": "Sint-Niklaas"
+    },
+    {
+      "name": "KEURteam",
+      "domain": [
+        "A"
+      ],
+      "tel": [
+        "050/68.55.55"
+      ],
+      "mail": [
+        "info@KEURteam.be"
+      ],
+      "websites": [
+        "https://keurteam.be/"
+      ],
+      "id": "0831.542.002",
+      "place": "Beernem (Oedelem)"
+    },
+    {
+      "name": "KEURTECH",
+      "domain": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "tel": [
+        "0470/50.79.92"
+      ],
+      "mail": [
+        "info@keurtech.be"
+      ],
+      "websites": [
+        "https://www.keurtech.be/"
+      ],
+      "id": "0809.589.912",
+      "place": "Ekeren"
+    },
+    {
+      "name": "Normec BTV",
+      "domain": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "tel": [
+        "03/633.51.72"
+      ],
+      "mail": [
+        "com-btv@normecgroup.com"
+      ],
+      "websites": [
+        "https://normecbtv.com/"
+      ],
+      "id": "0406.486.616",
+      "place": "Berchem"
+    },
+    {
+      "name": "O.C.B.",
+      "domain": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "tel": [
+        "0800/13.890"
+      ],
+      "mail": [
+        "info@ocb.be"
+      ],
+      "websites": [
+        "https://www.ocb.be/"
+      ],
+      "id": "0404.312.034",
+      "place": "Kontich"
+    },
+    {
+      "name": "PROCONTROL",
+      "domain": [
+        "A",
+        "B",
+        "D"
+      ],
+      "tel": [
+        "04/230.33.00"
+      ],
+      "mail": [
+        "secretariat@pro-control.be"
+      ],
+      "websites": [
+        "https://www.pro-control.be"
+      ],
+      "id": "0507.735.513",
+      "place": "Herstal"
+    },
+    {
+      "name": "SECO BELGIUM",
+      "domain": [
+        "A",
+        "B",
+        "D"
+      ],
+      "tel": [
+        "02/410.06.94"
+      ],
+      "mail": [
+        "sales.asbl@groupseco.com"
+      ],
+      "websites": [
+        "https://insp.groupseco.be"
+      ],
+      "id": "0758.726.674",
+      "place": "Machelen"
+    },
+    {
+      "name": "SGS Statutory Services Belgium",
+      "domain": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "tel": [
+        "02/411.60.35"
+      ],
+      "mail": [
+        "sgs.brussels.sgsssb@sgs.com"
+      ],
+      "websites": [
+        "https://www.sgs.com"
+      ],
+      "id": "0407.573.610",
+      "place": "Bruxelles"
+    },
+    {
+      "name": "SMART CONTROL",
+      "domain": [
+        "A",
+        "B"
+      ],
+      "tel": [
+        "010/60.02.71"
+      ],
+      "mail": [
+        "info@smart-control.be"
+      ],
+      "websites": [
+        "https://www.smart-control.be"
+      ],
+      "id": "0803.468.222",
+      "place": "Wavre"
+    },
+    {
+      "name": "SOCOTEC BELGIUM",
+      "domain": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E"
+      ],
+      "tel": [
+        "04/234.17.00"
+      ],
+      "mail": [
+        "inspection.belgium@socotec.com"
+      ],
+      "websites": [
+        "https://www.socotec-inspection.be"
+      ],
+      "id": "0406.671.312",
+      "place": "Rocourt"
+    },
+    {
+      "name": "SOFISTES",
+      "domain": [
+        "A",
+        "B"
+      ],
+      "tel": [
+        "069/81.78.20"
+      ],
+      "mail": [
+        "info@sofistes.be"
+      ],
+      "websites": [
+        "https://www.sofistes.be"
+      ],
+      "id": "0543.365.690",
+      "place": "Callenelle"
+    },
+    {
+      "name": "Vastgoedexperts",
+      "domain": [
+        "A",
+        "B"
+      ],
+      "tel": [
+        "014/89.34.76"
+      ],
+      "mail": [
+        "info@vastgoedexpertsvzw.be"
+      ],
+      "websites": [
+        "https://www.vastgoedexpertsvzw.be"
+      ],
+      "id": "1011.092.168",
+      "place": "Laakdal"
+    },
+    {
+      "name": "VAN HEMELEN J.",
+      "domain": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "tel": [
+        "02/380.52.71"
+      ],
+      "mail": [
+        "info@vanhemelen.org"
+      ],
+      "websites": [
+        "https://www.vanhemelen.org"
+      ],
+      "id": "0422.507.353",
+      "place": "Sint-Genesius-Rode"
+    },
+    {
+      "name": "VINÇOTTE",
+      "domain": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F"
+      ],
+      "tel": [
+        "02/674.57.11"
+      ],
+      "mail": [
+        "info@vincotte.be"
+      ],
+      "websites": [
+        "https://www.vincotte.be"
+      ],
+      "id": "0402.726.875",
+      "place": "Vilvoorde"
+    },
+    {
+      "name": "VINÇOTTE (Division Electro-Test)",
+      "domain": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "tel": [
+        "02/751.98.39"
+      ],
+      "mail": [
+        "info@electro-test.be"
+      ],
+      "websites": [
+        "http://www.electro-test.be"
+      ],
+      "id": "0402.726.875",
+      "place": "Vilvoorde"
+    }
+  ]
+}
