@@ -146,7 +146,7 @@ Under § 4.2.3.2 the resistance to earth must be **as low as possible**. For dom
 
 - **30 Ω or less**: a practical target for a home. The measures triggered by exceeding 30 Ω do not apply. This number is not proof of compliance.
 - **Over 30 Ω and below 100 Ω**: assess [the applicable RCD protection](/docs/guide-rgie/partie-4-mesures-protection#bativolt-rcd-protection) and the history of the installation before drawing conclusions.
-- **Shared earth electrode under § 5.4.2.1(c)**: its specific maximum is **30 Ω**, not 100 Ω. An electrode shared by several installations is not the same thing as the installation supplying a communal stairwell or cellar. See [when the electrode is shared](/docs/infractions/resistance-terre-non-conforme#prise-de-terre-commune).
+- **Shared earth electrode under § 5.4.2.1(c)**: its specific maximum is **30 Ω**, not 100 Ω. An electrode shared by several installations is not the same thing as the installation supplying a communal stairwell or cellar. See [when the electrode is shared](/docs/infractions/resistance-terre-non-conforme#shared-earth-electrode).
 
 **Regulation:** [RGIE Book 1, § 4.2.3.2 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=96).
 
@@ -247,7 +247,7 @@ Environmental conditions can affect protection systems, and the **Belgian Electr
 
 In the reference arrangement under **§ 4.2.4.3(b)**, at least one RCD rated at **no more than 300 mA** is installed at the origin. Socket outlets not intended for fixed equipment, lighting, circuits for locations containing a bath or shower, and washing machines, tumble dryers and dishwashers are covered downstream by one or more high- or very-high-sensitivity RCDs (**30 mA or less** in domestic AC installations). Up to **eight final circuits** may be assigned to each RCD concerned.
 
-Above **30 Ω**, that group requires **at least two** of these RCDs. The limit of **sixteen single, multiple or equivalent socket outlets per RCD concerned** is additional to the eight-circuit limit: one counts outlets and the other counts circuits. The regulations also set out separate conditions for certain other circuits, with an RCD of **no more than 100 mA** per circuit or group. Read [what must be checked above 30 Ω](/docs/infractions/resistance-terre-non-conforme#plus-de-30-ohms).
+Above **30 Ω**, that group requires **at least two** of these RCDs. The limit of **sixteen single, multiple or equivalent socket outlets per RCD concerned** is additional to the eight-circuit limit: one counts outlets and the other counts circuits. The regulations also set out separate conditions for certain other circuits, with an RCD of **no more than 100 mA** per circuit or group. Read [what must be checked above 30 Ω](/docs/infractions/resistance-terre-non-conforme#above-30-ohms).
 
 :::tip[Example: 46 Ω on an inspection report]
 In a home with its own earth electrode, **46 Ω** does not on its own establish a fail or a pass. A professional checks the protective measures and applicable rules. For a shared earth electrode subject to a 30 Ω maximum, the same result exceeds that limit. Use the example to read a report, not to work inside a panel.

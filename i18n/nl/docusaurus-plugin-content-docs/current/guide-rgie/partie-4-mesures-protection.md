@@ -146,7 +146,7 @@ Volgens § 4.2.3.2 moet de spreidingsweerstand **zo laag mogelijk** zijn. Voor e
 
 - **30 Ω of lager**: een praktisch streefdoel voor een woning. De maatregelen die voortvloeien uit een overschrijding gelden dan niet. Het cijfer is geen conformiteitsverklaring.
 - **Meer dan 30 Ω en minder dan 100 Ω**: kijk naar [de toepasselijke differentieelbeveiliging](/docs/guide-rgie/partie-4-mesures-protection#bativolt-rcd-protection) en de geschiedenis van de installatie voor u een besluit trekt.
-- **Gemeenschappelijke aardverbinding volgens § 5.4.2.1 c**: hier is het maximum **30 Ω**, niet 100 Ω. Een aardverbinding die meerdere installaties delen, is iets anders dan de installatie die de gemeenschappelijke trap of kelders voedt. Lees [wanneer de aardverbinding gemeenschappelijk is](/docs/infractions/resistance-terre-non-conforme#prise-de-terre-commune).
+- **Gemeenschappelijke aardverbinding volgens § 5.4.2.1 c**: hier is het maximum **30 Ω**, niet 100 Ω. Een aardverbinding die meerdere installaties delen, is iets anders dan de installatie die de gemeenschappelijke trap of kelders voedt. Lees [wanneer de aardverbinding gemeenschappelijk is](/docs/infractions/resistance-terre-non-conforme#gemeenschappelijke-aardelektrode).
 
 **Officiële tekst:** [AREI Boek 1, § 4.2.3.2 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=96).
 
@@ -247,7 +247,7 @@ De omgevingsomstandigheden kunnen van invloed zijn op de beschermingssystemen, e
 
 In de referentieconfiguratie van **§ 4.2.4.3 b** staat aan het begin minstens één differentieel van **maximaal 300 mA**. Stopcontacten die niet bestemd zijn voor vaste of vast opgestelde toestellen, verlichting, kringen van ruimten met bad of douche en wasmachine, droogkast en vaatwasser worden stroomafwaarts beveiligd door één of meer differentieelschakelaars met grote of zeer grote gevoeligheid (**maximaal 30 mA** voor huishoudelijke wisselstroom). Per betrokken differentieel zijn hoogstens **acht eindstroombanen** toegestaan.
 
-Boven **30 Ω** moet die groep over **minstens twee** van deze differentieelschakelaars verdeeld zijn. De grens van **zestien enkelvoudige, meervoudige of gelijkgestelde contactdozen per betrokken differentieel** geldt naast de grens van acht kringen: deze aantallen meten iets anders. Voor bepaalde andere kringen gelden de aparte voorwaarden rond **maximaal 100 mA** per kring of groep. Lees [wat boven 30 Ω wordt nagegaan](/docs/infractions/resistance-terre-non-conforme#plus-de-30-ohms).
+Boven **30 Ω** moet die groep over **minstens twee** van deze differentieelschakelaars verdeeld zijn. De grens van **zestien enkelvoudige, meervoudige of gelijkgestelde contactdozen per betrokken differentieel** geldt naast de grens van acht kringen: deze aantallen meten iets anders. Voor bepaalde andere kringen gelden de aparte voorwaarden rond **maximaal 100 mA** per kring of groep. Lees [wat boven 30 Ω wordt nagegaan](/docs/infractions/resistance-terre-non-conforme#meer-dan-30-ohm).
 
 :::tip[Voorbeeld: 46 Ω op het keuringsverslag]
 Bij een woning met een eigen aardverbinding volstaat **46 Ω** niet om de installatie af te keuren, en ook niet om ze goed te keuren. De vakman kijkt naar de beveiligingen en de toepasselijke regeling. Op een gemeenschappelijke aardverbinding waarvoor 30 Ω het maximum is, overschrijdt dezelfde meting wel het maximum. Dit voorbeeld helpt bij het lezen van een verslag, niet bij werken in het bord.
