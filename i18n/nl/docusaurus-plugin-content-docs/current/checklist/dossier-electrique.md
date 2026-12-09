@@ -37,7 +37,7 @@ De regels voor een huishoudelijk dossier volstaan niet. Bekijk de Codex over het
 
 [Hoe lees je het keuringsverslag?](./rapport-conformite.md).
 
-[AREI-gids: schema’s, plannen en documenten](/docs/guide-rgie/partie-2-termes-definitions#hoofdstuk-212-schemas-plannen-en-documenten-van-elektrische-installaties).
+[AREI-gids: schema’s, plannen en documenten, § 3.1.2](/docs/guide-rgie/partie-3-determination-caracteristiques#schemas-plans-documents).
 
 **Gebouw in mede-eigendom:** [Keuring van de gemeenschappelijke delen: documenten en termijnen](/docs/checklist/controle-parties-communes).
 

@@ -37,7 +37,7 @@ Les règles du dossier domestique ne suffisent pas. L’employeur examine le Cod
 
 [Comment lire le rapport de contrôle ?](./rapport-conformite.md).
 
-[Guide RGIE : schémas, plans et documents](/docs/guide-rgie/partie-2-termes-definitions#chapitre-212-schémas-plans-et-documents-des-installations-électriques).
+[Guide RGIE : schémas, plans et documents, § 3.1.2](/docs/guide-rgie/partie-3-determination-caracteristiques#schemas-plans-documents).
 
 **Immeuble en copropriété :** [Contrôle des parties communes : échéances et pièces à préparer](/docs/checklist/controle-parties-communes).
 

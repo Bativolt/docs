@@ -63,6 +63,8 @@ Pour les installations non domestiques, la composition du dossier dépend du typ
 
 [Retrouver les plans ou faire corriger le dossier](/docs/infractions/schema-electriques-absents) · [Lire le rapport de contrôle](/docs/checklist/rapport-conformite).
 
+[Contenu des deux documents dans le Guide RGIE, §§ 3.1.2.2 et 3.1.2.3](/docs/guide-rgie/partie-3-determination-caracteristiques#contenu-schema-unifilaire).
+
 ## Sources officielles {#sources}
 
 - [Livre 1 du RGIE : documents domestiques, §§ 3.1.2.1 à 3.1.2.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73)

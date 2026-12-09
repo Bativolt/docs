@@ -37,7 +37,7 @@ The domestic file rules are not enough. Where Book III, Title 2 of the Belgian C
 
 [How do you read the inspection report?](./rapport-conformite.md).
 
-[RGIE guide: schematics, plans and documents](/docs/guide-rgie/partie-2-termes-definitions#chapter-212-schematics-plans-and-documents-of-electrical-installations).
+[RGIE guide: diagrams, plans and other documents, § 3.1.2](/docs/guide-rgie/partie-3-determination-caracteristiques#schemas-plans-documents).
 
 **Apartment building:** [Common-area inspections: deadlines and documents](/docs/checklist/controle-parties-communes).
 

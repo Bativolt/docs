@@ -63,6 +63,8 @@ De dossiervereisten voor niet-huishoudelijke installaties hangen af van het type
 
 [De schema’s terugvinden of het dossier laten verbeteren](/docs/infractions/schema-electriques-absents) · [Een keuringsverslag lezen](/docs/checklist/rapport-conformite).
 
+[Inhoud van beide documenten in de AREI-gids, §§ 3.1.2.2 en 3.1.2.3](/docs/guide-rgie/partie-3-determination-caracteristiques#contenu-schema-unifilaire).
+
 ## Officiële bronnen {#sources}
 
 - [AREI Boek 1: documenten voor huishoudelijke installaties, §§ 3.1.2.1–3.1.2.3 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73)

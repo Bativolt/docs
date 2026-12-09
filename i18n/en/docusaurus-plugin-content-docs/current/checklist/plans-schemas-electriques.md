@@ -63,6 +63,8 @@ Records for non-domestic installations depend on the type and context, including
 
 [Recover the drawings or have the records corrected](/docs/infractions/schema-electriques-absents) · [Read an inspection report](/docs/checklist/rapport-conformite).
 
+[Contents of both documents in the RGIE guide, §§ 3.1.2.2 and 3.1.2.3](/docs/guide-rgie/partie-3-determination-caracteristiques#contenu-schema-unifilaire).
+
 ## Official sources {#sources}
 
 - [RGIE Book 1: domestic documents, §§ 3.1.2.1–3.1.2.3 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73)

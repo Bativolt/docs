@@ -26,86 +26,55 @@ For each circuit, choose protections in accordance with the recommendations of t
 #### Resolution:
 - **Regulatory Compliance**: Follow the specifications of the Belgian Electrical Regulations for cable sections and protections to ensure optimal safety.
 
-### Section 3.1.2. Schematics, Plans, and Installation Documents
+<span id="section-312-schematics-plans-and-installation-documents" aria-hidden="true"></span>
 
-Schematics and plans are essential for a comprehensive understanding and safe operation of any installation. A well-designed schematic can make a significant difference in terms of safety and efficiency.
+<span id="importance-of-schematics-and-plans" aria-hidden="true"></span>
 
-#### Importance of Schematics and Plans
+### Section 3.1.2. Electrical diagrams, plans and documents {#schemas-plans-documents}
 
-1. **Clarity and Precision**: Schematics must be explicit and easy to read to avoid any confusion during implementation, maintenance, or modifications.
-2. **Safety**: Accurate schematics ensure maximum safety by allowing professionals to quickly identify components and connections.
-3. **Compliance with Standards**: Any changes in the Belgian Electrical Regulations must be integrated to maintain the conformity of the installation.
+A diagram describes the electrical installation; a plan tells you where its components are. Start by checking the **document number, version and version date**. The [illustrated dossier](/dossier-electrique-exemple) walks through one circuit serving two floors.
 
-:::info Example Image 📸
-An illustrative photo will be added here shortly.
-:::
+<span id="subsection-3121-general-requirements" aria-hidden="true"></span>
 
-#### Subsection 3.1.2.1. General Requirements
+<span id="recent-changes" aria-hidden="true"></span>
 
-Schematics must include the following elements:
+<span id="3125-compliance-documentation" aria-hidden="true"></span>
 
-- **Circuit Connections**: Clearly indicate the connections between devices, protection devices, and the distribution board to avoid short circuits and overloads.
-- **Position of Protection Devices**: Accurately specify the location of circuit breakers and fuses to facilitate maintenance interventions.
-- **Material References**: List the types of cables and materials used to ensure they comply with standards.
+<span id="best-practices-for-compliance" aria-hidden="true"></span>
 
-#### Recent Changes
+#### Subsection 3.1.2.1. Who prepares the documents and keeps them current? {#etablir-tenir-documents}
 
-As of July 2023, the Belgian Electrical Regulations require additional details on earthing and protection devices. These details must be included for each new or renovated installation.
+**Homes.** The person responsible for carrying out the work prepares the single-line diagram and layout plan for a new installation or a major alteration or extension. If the conformity inspection is favourable, that person and the recognised body sign and date both documents. For a minor alteration or extension, the responsible person provides a dated, signed short description instead of redrawing the entire diagram. Every change or extension is reflected on the layout plan. See [which documents to collect after electrical work](/docs/checklist/plans-schemas-electriques#documents-apres-travaux).
 
-:::warning Warning
-The new requirements apply to both new and renovated installations. Electricians must stay informed about updates to the regulations.
-:::
+**Non-domestic installations.** The core documents include circuit diagrams, layout plans, earthing electrode location plans and external influence documents. Additional papers are required where applicable, for instance for zoning, safety installations or critical installations. Point e allows the domestic documentation provisions for [common parts in residential developments](/docs/checklist/controle-parties-communes). That does not reclassify their installations as domestic.
 
-### Subsection 3.1.2.2. Content of Circuit Diagrams
+The documents must be kept current and available on site to authorised people. If something is missing from a home dossier, [work out which document to recover first](/docs/infractions/schema-electriques-absents#retrouver-documents).
 
-Circuit diagrams must clearly show the connection of devices, earthing, and the routing of conductors.
+<span id="subsection-3122-content-of-circuit-diagrams" aria-hidden="true"></span>
 
-1. **Device Identification**: Ensure that each device (outlet, switch, etc.) is identifiable on the diagram to avoid confusion.
-2. **Routing of Conductors**: Indicate the cable paths, with safe distances between them to prevent interference.
-3. **Earthing**: Clearly represent the earthing for each device to prevent electrical shocks.
+#### Subsection 3.1.2.2. What does the single-line diagram show? {#contenu-schema-unifilaire}
 
-:::info Example Image 📸
-An illustrative photo will be added here shortly.
-:::
+For a home, the diagram records, among other items, the characteristics of the wiring (type, cross-sectional area and number of conductors), its installation method, and the characteristics of residual-current and overcurrent protection. It also shows controls, junction or connection boxes, sockets, lighting points, fixed equipment and sources such as an inverter or a battery. The **installation method** is not a map of every cable route behind the walls.
 
-### Subsection 3.1.2.3. Content of Position Plans
+For non-domestic installations, § 3.1.2.2(b) sets out additional items in the circuit diagrams or annexes, including supply voltage, earthing arrangement, and source and protection characteristics.
 
-Position plans indicate the location of equipment and must meet the following requirements:
+<span id="subsection-3123-content-of-position-plans" aria-hidden="true"></span>
 
-- **Precise Location**: Equipment must be accurately positioned, including safety distances.
-- **Accessibility**: Ensure that devices are accessible for maintenance and guarantee safe interventions.
+#### Subsection 3.1.2.3. What does the layout plan locate? {#contenu-plan-position}
 
-:::danger Important
-Failure to respect safety distances in the plans can pose risks to occupants. Always consult the guidelines of the Belgian Electrical Regulations.
-:::
+In a home the plan locates items shown on the single-line diagram, such as distribution boards, boxes, socket outlets, lighting points, controls, fixed equipment and sources. In the [illustrated example](/dossier-electrique-exemple), **C2** is in the upstairs study and belongs to circuit **C**, which also serves the living room. The number identifies the point within the circuit, not the floor.
 
-### Subsection 3.1.2.4. Zoning Plans and Zoning Reports
+For non-domestic installations, point (b) allows some items to be omitted if their wiring routes and endpoints are clearly identified or easy to identify.
 
-Zoning plans identify areas with risks of fire or explosion:
+<span id="subsection-3124-zoning-plans-and-zoning-reports" aria-hidden="true"></span>
 
-1. **Identification of Hazardous Zones**: Clearly mark areas containing flammable or explosive substances.
-2. **Preventive Measures**: Indicate safety devices and protective equipment needed for safe interventions.
-3. **Zoning Reports**: Justify zoning decisions in detailed reports, which are essential for maintaining installation safety.
+<span id="conclusion" aria-hidden="true"></span>
 
-#### 3.1.2.5. Compliance Documentation
+#### Subsection 3.1.2.4. Zoning plans and reports {#documents-de-zonage}
 
-Documentation must be updated regularly to reflect changes and ensure continued compliance. This includes maintaining up-to-date circuit diagrams, position plans, and zoning reports.
+Where zoning applies, these documents cover matters such as relevant properties of substances, emission sources, ventilation, zone boundaries and admissible equipment categories and temperatures. They are not a blanket requirement for every home.
 
-### Best Practices for Compliance
-
-- **Use Standardized Symbols**: Follow IEC and Belgian standards for graphical symbols to ensure universal readability.
-- **Integrate Regulatory Updates**: Regularly review and update documentation to align with the latest regulatory requirements.
-- **Consult Experts for Complex Installations**: For installations involving hazardous areas, consult specialized professionals to ensure accurate zoning and compliance.
-
-:::tip Pro Advice
-Keeping documentation up to date not only facilitates maintenance but also helps avoid costly penalties for non-compliance.
-:::
-
-#### Conclusion
-
-Schematics, plans, and documents are key elements for compliance and the safety of electrical installations. Adhering to the prescriptions of the Belgian Electrical Regulations, including recent updates, ensures installations that are both functional and safe.
-
-**Note**: For specific questions regarding schematics or symbols not listed, please consult a qualified electrician.
+**Official text:** [RGIE Book 1, § 3.1.2 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73).
 
 ---
 

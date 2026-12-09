@@ -28,81 +28,51 @@ Kies voor elk circuit beveiligingen die in overeenstemming zijn met de aanbeveli
 #### Oplossing:
 - **AREI-conformiteit** : Volg de AREI-specificaties voor kabelsecties en beveiligingen om optimale veiligheid te garanderen.
 
-### Sectie 3.1.2. Schema's, Plannen en Documenten van Elektrische Installaties
+<span id="sectie-312-schemas-plannen-en-documenten-van-elektrische-installaties" aria-hidden="true"></span>
 
-Schema's en plannen zijn onmisbaar voor een goed begrip en een veilige werking van elke installatie. Een goed ontworpen schema maakt een groot verschil in termen van veiligheid en efficiëntie.
+<span id="belang-van-schemas-en-plannen" aria-hidden="true"></span>
 
-#### Belang van Schema's en Plannen
+### Sectie 3.1.2. Schema’s, plannen en documenten van elektrische installaties {#schemas-plans-documents}
 
-1. **Helderheid en Nauwkeurigheid** : De schema's moeten duidelijk en leesbaar zijn om verwarring te voorkomen tijdens de uitvoering, het onderhoud of wijzigingen.
+Een schema beschrijft de installatie; op een plan ziet u waar de onderdelen zich bevinden. Controleer eerst het **nummer, de versie en de versiedatum**. In het [uitgewerkte voorbeeld](/dossier-electrique-exemple) volgt u dezelfde kring over twee verdiepingen.
 
-2. **Veiligheid** : Een nauwkeurig schema garandeert maximale veiligheid door technici in staat te stellen snel componenten en verbindingen te identificeren.
+<span id="subsectie-3121-algemene-voorschriften" aria-hidden="true"></span>
 
-3. **Voldoen aan Normen** : Elke wijziging in het AREI moet worden verwerkt om de conformiteit van de installatie te behouden.
+<span id="recente-wijzigingen" aria-hidden="true"></span>
 
-:::info Voorbeeldafbeelding 📸
-Een illustratieve foto wordt hier binnenkort toegevoegd.
-:::
+#### Subsectie 3.1.2.1. Wie stelt de documenten op en houdt ze bij? {#etablir-tenir-documents}
 
-#### Subsectie 3.1.2.1. Algemene Voorschriften
+**Woning.** Bij een nieuwe installatie, belangrijke wijziging of belangrijke uitbreiding stelt de verantwoordelijke voor de uitvoering het eendraadschema en het situatieplan op. Bij een gunstige gelijkvormigheidscontrole dateren en ondertekenen die verantwoordelijke en het erkend organisme beide stukken. Voor een niet-belangrijke wijziging of uitbreiding volstaat voor het schema een gedateerde en ondertekende korte beschrijving. Elke wijziging of uitbreiding wordt aangeduid op het situatieplan. Bekijk [welke stukken u na de werken vraagt](/docs/checklist/plans-schemas-electriques#documents-apres-travaux).
 
-De schema's moeten de volgende elementen bevatten:
+**Niet-huishoudelijke installatie.** De basis bestaat uit de stroombaanschema’s, situatieplannen, liggingsplannen van de aardelektroden en documenten over uitwendige invloeden. Afhankelijk van de installatie zijn extra stukken nodig, bijvoorbeeld over zonering, veiligheidsinstallaties of kritische installaties. Punt e laat voor [gemeenschappelijke delen van een residentieel geheel](/docs/checklist/controle-parties-communes) de huishoudelijke documentatievoorschriften toe. De gemeenschappelijke delen worden daardoor geen huishoudelijke installatie.
 
-- **Circuitverbindingen** : De verbindingen tussen apparaten, beveiligingsapparaten en verdeelpanelen moeten duidelijk worden aangegeven om kortsluitingen en overbelasting te voorkomen.
+Houd de stukken actueel en ter plaatse beschikbaar voor bevoegde personen. Ontbreekt een stuk van het woningdossier? [Kijk eerst of u het kunt terugvinden](/docs/infractions/schema-electriques-absents#retrouver-documents).
 
-- **Positie van Beveiligingsapparaten** : Geef duidelijk de aardlekschakelaars en zekeringen aan om onderhoudswerkzaamheden te vergemakkelijken.
+<span id="subsectie-3122-inhoud-van-circuitdiagrammen" aria-hidden="true"></span>
 
-- **Referenties naar Gebruikte Materialen** : Vermeld de soorten kabels en materialen om hun conformiteit aan de normen te garanderen.
+#### Subsectie 3.1.2.2. Wat staat op het eendraadschema? {#contenu-schema-unifilaire}
 
-#### Recente Wijzigingen
+Bij een woning omvat het eendraadschema onder meer de kenmerken van de elektrische leidingen (type, doorsnede en aantal geleiders), hun plaatsingswijze en de kenmerken van de differentieel- en overstroombeveiliging. Ook bedieningen, verbindings- en aftakdozen, stopcontacten, lichtpunten, vaste toestellen en bronnen zoals een omvormer of batterij staan erop. De **plaatsingswijze** vermelden is niet hetzelfde als het hele kabeltraject achter de muur optekenen.
 
-Sinds juli 2023 vereist het AREI nieuwe details over aarding en beveiligingsapparaten. Deze informatie moet worden opgenomen voor elke gerenoveerde of nieuwe installatie.
+Voor niet-huishoudelijke installaties somt § 3.1.2.2 b andere gegevens voor de schema’s of hun bijlagen op, zoals de spanning, het aardingsschema en de kenmerken van bronnen en beveiligingen.
 
-:::warning Waarschuwing
-De nieuwe eisen gelden voor nieuwe en gerenoveerde installaties. Elektriciens moeten op de hoogte blijven van de AREI-updates.
-:::
+<span id="subsectie-3123-inhoud-van-positieplannen" aria-hidden="true"></span>
 
-### Subsectie 3.1.2.2. Inhoud van Circuitdiagrammen
+#### Subsectie 3.1.2.3. Wat staat op het situatieplan? {#contenu-plan-position}
 
-Circuitdiagrammen moeten de verbinding van apparaten, de aarding en het verloop van de geleiders nauwkeurig weergeven.
+In een woning toont het plan waar de onderdelen van het eendraadschema zich bevinden, zoals het verdeelbord, de dozen, stopcontacten, lichtpunten, bedieningen, vaste toestellen en bronnen. In het [voorbeeld](/dossier-electrique-exemple) vindt u **C2** in het bureau. Het hoort bij kring **C**, die ook de leefruimte bedient. Het cijfer is het volgnummer van het punt, niet dat van de verdieping.
 
-1. **Identificatie van Apparaten** : Zorg ervoor dat elk apparaat (stopcontact, schakelaar, enz.) herkenbaar is op het schema om verwarring te voorkomen.
+Bij niet-huishoudelijke installaties mogen bepaalde punten volgens b ontbreken wanneer het traject van hun leidingen en de uiteinden duidelijk aangeduid of gemakkelijk te identificeren zijn.
 
-2. **Verloop van de Geleiders** : Geef het traject van de kabels aan, met veilige afstanden tussen de kabels om interferentie te voorkomen.
+<span id="subsectie-3124-zoneplannen-en-zonerapporten" aria-hidden="true"></span>
 
-3. **Aarding** : Geef de aarding voor elk apparaat duidelijk weer om elektrische schokken te voorkomen.
+<span id="conclusie" aria-hidden="true"></span>
 
-:::info Voorbeeldafbeelding 📸
-Een illustratieve foto wordt hier binnenkort toegevoegd.
-:::
+#### Subsectie 3.1.2.4. Zoneplannen en zoneringsverslagen {#documents-de-zonage}
 
-### Subsectie 3.1.2.3. Inhoud van Positieplannen
+Als zonering van toepassing is, documenteren deze stukken onder meer de relevante eigenschappen van de stoffen, emissiebronnen, ventilatie, zonegrenzen en de toegelaten categorieën en temperaturen van het materieel. Deze verplichting geldt niet zomaar voor elke woning.
 
-De positieplannen geven de locatie van de apparatuur aan en moeten voldoen aan de volgende eisen:
-
-- **Precieze Locatie** : De apparatuur moet nauwkeurig worden geplaatst, inclusief veilige afstanden.
-
-- **Toegankelijkheid** : Zorg voor goede toegankelijkheid van de apparaten om onderhoud en veilige interventies mogelijk te maken.
-
-:::danger Belangrijk
-Het niet naleven van de veiligheidsafstanden in de plannen kan risico's opleveren voor de gebruikers. Raadpleeg altijd de AREI-richtlijnen.
-:::
-
-### Subsectie 3.1.2.4. Zoneplannen en Zonerapporten
-
-Zoneplannen identificeren de risicogebieden voor brand of explosie:
-
-1. **Identificatie van Risicogebieden** : Markeer duidelijk de zones met brandbare of explosieve stoffen.
-
-2. **Preventieve Maatregelen** : Geef de beveiligingsapparaten en beschermingsmaatregelen aan die nodig zijn voor veilige interventies.
-
-3. **Zonerapporten** : Geef verantwoording voor de beslissingen over zonering in gedetailleerde rapporten, essentieel voor het waarborgen van de veiligheid van de installatie.
-
-#### Conclusie
-
-Schema's, plannen en documenten zijn essentiële elementen voor de conformiteit en veiligheid van installaties. Door de AREI-voorschriften te respecteren en recente wijzigingen te integreren, zorgt u voor functionele en veilige installaties.
-
-**Opmerking** : Voor specifieke vragen over niet-vermelde schema's of symbolen, raadpleeg een gekwalificeerde elektricien.
+**Officiële tekst:** [AREI Boek 1, § 3.1.2 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73).
 
 ---
 
