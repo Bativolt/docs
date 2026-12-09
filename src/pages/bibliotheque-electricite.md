@@ -1,10 +1,23 @@
 ---
 title: "Bibliothèque de l’électricité : éclairage, normes et contrôles"
-description: "Comprendre les mesures d’éclairage et les rôles du RGIE, du NBN, de BELAC et des organismes de contrôle en Belgique."
+description: "Trouvez les explications du RGIE et les cas pratiques BATIVOLT sur les prises, la cuisine, la salle de bains, la terre, le solaire et les contrôles."
 ---
 # Bibliothèque de l’électricité
 
-Apprenez à lire une fiche technique, à choisir le bon sujet à vérifier et à comprendre qui définit les règles. Les explications se lisent séparément du texte réglementaire.
+Une prise près d’un lavabo, une taque à raccorder ou un rapport de contrôle à comprendre ? Partez de la situation, puis ouvrez le passage technique ou l’exemple correspondant. La bibliothèque complète le guide réglementaire.
+
+## Par où commencer ?
+
+[Cuisine et salle de bains](#choisir-cuisine-salle-de-bains) · [Éclairage](#choisir-eclairage) · [Terre et prises](#choisir-terre-prises) · [Solaire et recharge](#choisir-solaire-recharge) · [Contrôles](#choisir-controles)
+
+<span id="choisir-cuisine-salle-de-bains" className="library-jump-target" />
+
+## Cuisine et salle de bains
+
+- [Une prise près du lavabo : quels volumes vérifier ?](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-volumes) Le § 7.1 expliqué à partir de la baignoire ou de la douche. [Lire le cas pratique : lavabo ou évier](https://www.bativolt.com/post/prise-pres-lavabo-evier-distance-rgie-belgique).
+- [Une taque ou un four a-t-il besoin d’un circuit dédié ?](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#circuits-dedies-appareils) La liste des appareils et le seuil du § 5.2.1.2. [Lire le cas pratique : induction et bridage](https://www.bativolt.com/post/taque-induction-prise-ordinaire-bridage-circuit-dedie-belgique).
+
+<span id="choisir-eclairage" className="library-jump-target" />
 
 ## Éclairage
 
@@ -14,11 +27,30 @@ Apprenez à lire une fiche technique, à choisir le bon sujet à vérifier et à
 - [Mesurer l’éclairement en lux](/mesurer-eclairement-lux). Placer le luxmètre, relever neuf points et calculer la moyenne et l’uniformité.
 - [Éclairage de secours : points à vérifier dans le guide](/docs/checklist/luminaires-de-secours). Un sujet distinct de l’éclairage de confort.
 
-## Prises et raccordements
+<span id="choisir-terre-prises" className="library-jump-target" />
+
+## Terre et prises
+
+- [Mon rapport indique plus de 30 Ω : comment le lire ?](/docs/infractions/resistance-terre-non-conforme) Comprendre les seuils et le rôle du différentiel sans confondre résistance et continuité.
+- [Terre et équipotentialité : est-ce la même chose ?](/docs/infractions/liaisons-equipotentielles-non-realisees) Distinguer le PE, le conducteur de terre et les liaisons principales et supplémentaires.
+- [Une prise n’a pas de terre : que dit le RGIE ?](/docs/infractions/absence-terre-sur-prises) Distinguer un socle sans broche d’une broche non raccordée. [Lire le cas pratique : obturateurs de sécurité](https://www.bativolt.com/post/prise-obturateurs-securite-enfant).
+
+### Prises et raccordements
 
 - [Prise belge type E : le rôle de la broche](/prise-belge-type-e). Une fiche qui entre ne prouve pas que la terre fonctionne.
 
+<span id="choisir-solaire-recharge" className="library-jump-target" />
+
+## Solaire et recharge
+
+- [Que doit contenir le dossier d’une installation solaire ?](/dossier-photovoltaique-rescert-controle) Séparer le certificat de l’installateur, le rapport de contrôle et la déclaration réseau.
+- [Puis-je recharger ma voiture sur du 3×230 V sans neutre ?](https://www.bativolt.com/post/recharger-voiture-electrique-3x230-v-sans-neutre-belgique) L’exemple pratique sur le blog distingue le réseau, la borne et le chargeur embarqué. [Règles pour les bornes : chapitre 7.22 du RGIE](/docs/guide-rgie/partie-7-regles-installations-emplacements#chapitre-722-alimentation-des-v%C3%A9hicules-%C3%A9lectriques-routiers).
+
+<span id="choisir-controles" className="library-jump-target" />
+
 ## Normes, accréditation et contrôle
+
+- [Qui contrôle les parties communes d’un immeuble ?](/docs/checklist/controle-parties-communes) Checklist et repères pour préparer le contrôle.
 
 - [NBN, BELAC et organismes agréés : qui fait quoi ?](/nbn-belac-agrement). Comprendre la différence entre une norme et une autorisation de contrôler.
 - [Questions fréquentes sur le contrôle électrique](/questions-controle-electrique). Du constat sur un rapport à la bonne fiche détaillée.
