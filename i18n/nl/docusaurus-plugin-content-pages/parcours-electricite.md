@@ -47,7 +47,7 @@ Begin bij de behoefte, niet bij het materiaal. Denk in een keuken of badkamer te
 
 1. [Keuken: wanneer heeft een toestel een aparte stroombaan nodig?](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#circuits-dedies-appareils).
 2. [Badkamer: bepaal de volumes vóór u een toestel kiest](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-volumes).
-3. [Nagaan wanneer een keuring nodig is](/docs/guide-rgie/partie-6-controles-installations).
+3. [Nagaan wanneer een keuring nodig is](/docs/guide-rgie/partie-6-controles-installations#controle-modification-extension).
 
 Gebruik deze fiches om de juiste vragen te stellen, niet als bedradingsplan.
 

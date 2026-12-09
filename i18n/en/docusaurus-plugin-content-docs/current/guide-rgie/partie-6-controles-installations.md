@@ -20,11 +20,9 @@ Regular inspections are particularly important in high-risk environments, such a
 
 ## CHAPTER 6.2. SCOPE OF APPLICATION
 
-The scope of **electrical installation inspections** covers all installations subject to current safety standards. This includes low-voltage, very low-voltage, and critical installations that require special attention. The inspections vary based on the type of installation, its use, and the environment in which it is installed.
+[Book 1, Chapter 6.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=209) covers low- and extra-low-voltage installations, both AC and DC. It also covers certain high-voltage devices supplied from low voltage: their high-voltage section must not exceed 500 VA, or 200 VA for discharge lamps in illuminated signs.
 
-:::example 🔍 Practical Example
-For public buildings, inspections are often more frequent and rigorous due to the high density of people and associated risks.
-:::
+To check whether work needs an inspection before use, see [the distinction between major and minor work](#controle-modification-extension). For installations that are already in use, see [inspection intervals](#section-652-frequency-of-inspection-visits).
 
 ---
 
@@ -338,7 +336,10 @@ An **inspection before putting the work into service** is required for a **major
 | --- | --- |
 | Like-for-like replacement of electrical equipment | A genuinely identical replacement is an example of a minor modification. Check what actually changes, not just the size of the enclosure. |
 | Non-identical replacement of a distribution board | Book 1 gives this as an example of a major modification. Keeping the old cables does not remove the need for inspection. |
-| Adding a circuit to a domestic installation | A major modification, even if a spare protective device is already fitted. Adding a socket as a continuation of an existing socket circuit is different. |
+| Adding a circuit to a domestic installation | A major modification, even if a spare protective device is already fitted. |
+| Adding a socket on an existing socket circuit | Extending an existing socket circuit with another socket is an example of a minor modification. The applicable requirements for that circuit still apply. |
+
+**After minor work in a home**, the work itself does not trigger a prior inspection or require a new single-line diagram. Keep a brief description dated and signed by the person responsible for the work, with their name, role and address. Mark the change on the position plan. See [Book 1, § 3.1.2.1(a), in French](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=74).
 
 :::tip[Example: replacing a fuse with a circuit breaker]
 An old heating panel is replaced with a new board fitted with a circuit breaker. Even with the same cables, do not assume like-for-like replacement: the equipment and protection change. Have the scope assessed and arrange the required inspection before putting the changed part into service. A new enclosure does not fix a cable or earthing defect that makes use unsafe.
