@@ -160,58 +160,39 @@ The accessibility and robustness of electrical duct installations contribute to 
 
 ---
 
-### Section 5.1.6. Equipment Identification ⚙️
+<span id="section-516-equipment-identification-️" aria-hidden="true"></span>
 
-**Identification of electrical installations** is crucial for quick and safe interventions, facilitating maintenance and equipment management. A clear and structured identification system not only helps understand the configuration of the installation but also prevents errors during work, thus enhancing overall safety.
+### Section 5.1.6. Identification of equipment and conductors {#reperage-equipements-conducteurs}
 
-   :::tip Why Identification is Essential 📌
-   Proper identification enables technicians to quickly diagnose issues and locate each critical component at a glance. It also reduces the risk of errors, as each piece of equipment is immediately identifiable.
-   :::
+Keep **equipment markings** separate from the **insulation colours of electrical conductors**.
 
----
+<span id="subsection-5161-identification-of-electrical-equipment-️" aria-hidden="true"></span>
 
-#### Subsection 5.1.6.1. Identification of Electrical Equipment 🏷️
+#### Subsection 5.1.6.1. Identification of electrical equipment {#identification-materiel-electrique}
 
-Each piece of equipment must be **clearly identified** to allow for a quick understanding of its function and to facilitate interventions.
-
-- **Visible Labels**: Each panel, circuit breaker, and switch should have a clear label indicating its function, circuit number, and any relevant safety warnings.
-- **Reference Documents**: Place schematics and manuals near the main equipment. These documents should provide detailed explanations of each component to aid in repairs and troubleshooting.
-- **Coding System**: Using a color code or alphanumeric system can further simplify identification. For example, circuit breakers can be coded red for overload protection, and residual current devices yellow for leak protection.
-
-| Equipment                  | Color Code        | Description                                      |
-|----------------------------|-------------------|--------------------------------------------------|
-| **Circuit Breaker**        | Red               | Protection against overloads                     |
-| **Residual Current Device**| Yellow            | Protection against leak currents                 |
-| **Power Outlets**          | Green             | Secure power supply points                       |
-
-   :::info Practical Tip 🛠️
-   Use durable, weather-resistant labels to ensure they remain legible over time, even in harsh environmental conditions (humidity, heat).
-   :::
+Fixed machinery and equipment and low-voltage switchgear assemblies need clear, visible and indelible individual markings where confusion is possible. The RGIE does not prescribe red for circuit breakers, yellow for RCDs or green for sockets. A readable identifier ties in with the [marking of circuits and boards, § 3.1.3](/docs/guide-rgie/partie-3-determination-caracteristiques#reperage-et-indications).
 
 ### Practical Example 💡
-When installing a distribution panel in a large setup, label each circuit breaker with a description of the area it serves (e.g., “Kitchen”, “Office 1”). Include a summary diagram inside the panel door to guide users and technicians.
 
----
+You can locate C2 without relying on colour: follow the identifier [in the worked dossier example](/dossier-electrique-exemple).
 
-#### Subsection 5.1.6.2. Color Code for Insulated Conductors 🎨
+<span id="subsection-5162-color-code-for-insulated-conductors-" aria-hidden="true"></span>
 
-The **color code** for insulated conductors is a vital standard to ensure safety in electrical installations. Incorrect wiring can lead to short circuits or electrocution risks. By following this color code, electricians can instantly identify the function of each conductor.
+#### Subsection 5.1.6.2. Colour code for insulated conductors {#couleurs-conducteurs-isoles}
 
-| **Color**           | **Function**                               |
-|---------------------|--------------------------------------------|
-| Brown               | Phase                                      |
-| Blue                | Neutral                                    |
-| Green/Yellow        | Earth                                      |
-| Grey                | Phase (for three-phase circuits)           |
-| Black               | Phase (for three-phase circuits)           |
-| Red                 | Phase (historical, avoid in new installations) |
+| Insulation | What § 5.1.6.2 says |
+| --- | --- |
+| Green-and-yellow | Within this rule, the combination along the full length is reserved for a protective conductor (PE), a bonding conductor or an earthed live conductor (PEN, PEM, PEL). |
+| Blue, in a circuit with a neutral | Blue is reserved for the neutral conductor. |
+| Blue, in a circuit without a neutral | Within a multicore cable the blue core may be used for a different purpose, but not as a protective or bonding conductor. |
 
-   :::warning Safety Reminder ⚠️
-   Following the color code is mandatory to prevent wiring errors and ensure the safety of personnel working on the installation. Any deviation must be documented and clearly signaled.
-   :::
+The text deals separately with green or yellow used alone or in other colour combinations. Colour alone cannot establish what an existing conductor actually does.
 
 ### Practical Example 💡
-In an industrial installation with three-phase circuits, make sure to use the standardized color code for each phase. This system simplifies interventions and ensures continuity of identification across installations, avoiding confusion.
+
+On a photo of older wiring, blue insulation is not sufficient evidence that a conductor is neutral and never proves that there is no voltage. Ask a qualified professional to identify the conductor if needed.
+
+**Official source:** [RGIE Book 1, § 5.1.6 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=140).
 
 ---
 

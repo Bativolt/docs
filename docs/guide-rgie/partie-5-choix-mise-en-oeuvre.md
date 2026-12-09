@@ -159,58 +159,39 @@ Les **canalisations électriques** doivent être installées de manière à perm
 
 L’accessibilité et la robustesse des installations de canalisations électriques contribuent à la sécurité et à la durabilité des installations, facilitant également les interventions en cas de besoin.
 
-### Section 5.1.6. Repérage des Équipements ⚙️
+<span id="section-516-repérage-des-équipements-️" aria-hidden="true"></span>
 
-Le **repérage des installations électriques** est essentiel pour garantir une intervention rapide et sécurisée, facilitant ainsi la maintenance et la gestion des équipements. Un système de repérage clair et structuré permet non seulement de comprendre la configuration de l’installation, mais aussi d’éviter les erreurs pendant les travaux, renforçant ainsi la sécurité globale.
+### Section 5.1.6. Repérage des équipements et des conducteurs {#reperage-equipements-conducteurs}
 
-   :::tip Pourquoi le Repérage est Essentiel 📌
-   Un bon repérage permet aux techniciens de diagnostiquer rapidement les problèmes et de localiser chaque composant critique en un coup d'œil. Il réduit également les risques d'erreur, car chaque équipement est immédiatement identifiable.
-   :::
+Cette section distingue deux sujets : les **marques qui identifient le matériel** et les **couleurs de l’isolant qui se rapportent aux conducteurs**.
 
----
+<span id="sous-section-5161-repérage-du-matériel-électrique-️" aria-hidden="true"></span>
 
-#### Sous-section 5.1.6.1. Repérage du Matériel Électrique 🏷️
+#### Sous-section 5.1.6.1. Repérage du matériel électrique {#identification-materiel-electrique}
 
-Chaque élément du matériel doit être **clairement identifié** pour permettre une compréhension rapide de sa fonction et faciliter les interventions.
+Les machines et appareils fixes et les ensembles d’appareillage basse tension reçoivent un marquage individuel clair, visible et indélébile lorsqu’une confusion est possible. Le texte ne prescrit pas de code rouge pour les disjoncteurs, jaune pour les différentiels ou vert pour les prises. Un repère lisible fait le lien avec le [repérage des circuits et tableaux, § 3.1.3](/docs/guide-rgie/partie-3-determination-caracteristiques#reperage-et-indications).
 
-- **Étiquettes visibles** : Chaque tableau, disjoncteur et interrupteur doit être pourvu d’une étiquette claire mentionnant sa fonction, son numéro de circuit, et tout avertissement de sécurité pertinent.
-- **Documents de référence** : Placez des schémas et manuels à proximité des équipements principaux. Ces documents doivent contenir des explications détaillées de chaque composant pour faciliter les réparations et le dépannage.
-- **Système de codage** : Utiliser un code couleur ou un système alphanumérique peut simplifier encore davantage le repérage. Par exemple, les disjoncteurs peuvent être codés en rouge pour les surcharges, les interrupteurs différentiels en jaune pour la protection contre les courants de fuite, etc.
+### Exemple Pratique 💡
 
-| Équipement                | Code de Couleur   | Description                                   |
-|---------------------------|-------------------|-----------------------------------------------|
-| **Disjoncteur**           | Rouge            | Protection contre les surcharges              |
-| **Interrupteur différentiel** | Jaune       | Protection contre les courants de fuite       |
-| **Prises de courant**     | Vert             | Points d'alimentation sécurisés               |
+Relever C2 sur un document n’exige pas de se fier à une couleur : partez du repère [dans l’exemple du dossier](/dossier-electrique-exemple).
 
-   :::info Astuce Pratique 🛠️
-   Prévoir des étiquettes durables et résistantes aux conditions environnementales (humidité, chaleur) pour s’assurer qu’elles restent lisibles au fil du temps.
-   :::
+<span id="sous-section-5162-code-de-couleurs-des-conducteurs-isolés-" aria-hidden="true"></span>
 
-   ### Exemple Pratique 💡
-   Lors de la mise en place d'un tableau de distribution dans une grande installation, étiquetez chaque disjoncteur avec une description de sa zone desservie (ex. : « Cuisine », « Bureau 1 »). Ajoutez un schéma récapitulatif à l’intérieur de la porte du tableau pour guider les utilisateurs et techniciens.
+#### Sous-section 5.1.6.2. Couleurs des conducteurs isolés {#couleurs-conducteurs-isoles}
 
----
+| Isolant | Ce que précise le § 5.1.6.2 |
+| --- | --- |
+| Vert-jaune | La combinaison, présente sur toute la longueur, est réservée au conducteur de protection (PE), d’équipotentialité ou actif mis à la terre (PEN, PEM, PEL) dans le périmètre de la règle. |
+| Bleu, si le circuit comporte un neutre | Le bleu est réservé au neutre. |
+| Bleu, si le circuit ne comporte pas de neutre | Dans un câble multipolaire, le conducteur bleu peut servir à une autre fonction, sauf comme conducteur de protection ou d’équipotentialité. |
 
-#### Sous-section 5.1.6.2. Code de Couleurs des Conducteurs Isolés 🎨
+Le texte traite séparément des conditions applicables aux couleurs vert et jaune seules ou dans d’autres combinaisons. Il ne permet pas de déduire une fonction certaine de la couleur observée dans une installation existante.
 
-Le **code de couleurs** des conducteurs isolés est un standard essentiel pour garantir la sécurité dans les installations électriques. Un mauvais raccordement des fils peut mener à des courts-circuits ou des risques d'électrocution. En suivant ce code de couleurs, les électriciens peuvent identifier instantanément la fonction de chaque conducteur.
+### Exemple Pratique 💡
 
-| **Couleur**          | **Fonction**                                |
-|----------------------|---------------------------------------------|
-| Marron               | Phase                                       |
-| Bleu                 | Neutre                                      |
-| Vert/Jaune           | Terre                                       |
-| Gris                 | Phase (pour circuits triphasés)             |
-| Noir                 | Phase (pour circuits triphasés)             |
-| Rouge                | Phase (historique, éviter pour les nouvelles installations) |
+Sur une photo d’un ancien câblage, le bleu d’un isolant ne suffit pas à affirmer qu’il s’agit d’un neutre et ne prouve jamais l’absence de tension. Demandez à un professionnel d’identifier le conducteur si nécessaire.
 
-   :::warning Rappel Sécurité ⚠️
-   Respecter le code de couleurs est impératif pour éviter les erreurs de branchement et garantir la sécurité des personnes intervenant sur l'installation. Toute déviation doit être documentée et signalée clairement.
-   :::
-
-   ### Exemple Pratique 💡
-   Dans une installation industrielle comportant des circuits triphasés, assurez-vous d’utiliser le code de couleurs standardisé pour chaque phase. Ce système facilite les interventions et garantit une continuité de repérage entre les installations, évitant ainsi toute confusion.
+**Source officielle :** [Livre 1 du RGIE, § 5.1.6](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=140).
 
 ---
 

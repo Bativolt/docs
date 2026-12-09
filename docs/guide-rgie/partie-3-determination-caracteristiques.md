@@ -76,57 +76,41 @@ Si le zonage s’applique, le plan et le rapport documentent notamment les propr
 
 ---
 
-### Section 3.1.3. Repérage et Indications en Basse et Très Basse Tension
+<span id="section-313-repérage-et-indications-en-basse-et-très-basse-tension" aria-hidden="true"></span>
 
-Le repérage précis et les indications dans les installations électriques sont indispensables pour garantir la sécurité, faciliter la maintenance et permettre une intervention rapide en cas de problème. Cette section couvre le repérage des circuits, du matériel électrique, ainsi que des tableaux de répartition et de manœuvre.
+### Section 3.1.3. Repérage et indications {#reperage-et-indications}
 
-#### Sous-section 3.1.3.1. Repérage des Circuits
+Un **repère de circuit** permet de faire le lien entre le dispositif, le schéma et l’installation. Une couleur choisie pour rendre un dessin lisible n’est ni un repère suffisant ni la preuve de la fonction d’un fil.
 
-Un repérage rigoureux des circuits permet de localiser et d’identifier chaque circuit d’une installation. Voici les pratiques clés :
+<span id="sous-section-3131-repérage-des-circuits" aria-hidden="true"></span>
 
-1. **Identification Claire** : Chaque circuit doit avoir une désignation unique sur les schémas et dans les tableaux de distribution. Utilisez des étiquettes ou numéros distincts pour identifier les circuits (par exemple, éclairage, prises, appareils spécifiques).
+#### Sous-section 3.1.3.1. Repérage des circuits {#reperage-circuits}
 
-2. **Codes Couleurs** : Utiliser des codes couleurs aide à différencier les types de circuits (rouge pour l'alimentation, bleu pour l'éclairage), facilitant ainsi leur repérage.
+Les dispositifs de commande, de protection et de sectionnement doivent pouvoir être identifiés. Le RGIE prévoit des repères individuels clairs, visibles et indélébiles, sauf lorsqu’aucune confusion n’est possible. Un circuit raccordé en amont de l’interrupteur général du tableau doit être indiqué comme tel. Des repères répétés le long des canalisations sont prévus si c’est indispensable à leur identification.
 
-3. **Documentation des Circuits** : Gardez les documents associés (schémas de câblage, plans de position) à jour pour refléter les modifications. Cela inclut les nouveaux circuits ajoutés.
-
-4. **Facilite la Maintenance** : Un bon repérage permet de localiser rapidement les circuits pour les entretiens ou les réparations, minimisant ainsi les interruptions de service.
-
-:::tip Conseil
-Pour les installations complexes, une légende des codes couleurs et des numéros de circuit directement dans le tableau de distribution peut aider les techniciens lors des interventions.
+:::tip[Exemple : retrouver le circuit C]
+Dans le [dossier électrique illustré](/dossier-electrique-exemple), **C** est le repère du circuit et **C2** celui d’un point sur ce circuit. Sur le dessin, vous pouvez surligner C pour le retrouver. Ni le rouge ni le bleu ne disent si le circuit alimente un éclairage. N’ouvrez pas le tableau pour vérifier un repère absent.
 :::
 
-#### Sous-section 3.1.3.2. Repérage du Matériel Électrique
+<span id="sous-section-3132-repérage-du-matériel-électrique" aria-hidden="true"></span>
 
-Le repérage du matériel électrique est crucial pour une compréhension immédiate de l’installation et une maintenance efficace.
+#### Sous-section 3.1.3.2. Repérage du matériel électrique {#reperage-materiel}
 
-1. **Identification des Appareils** : Chaque appareil électrique, comme un moteur, un éclairage ou une prise, doit être marqué clairement avec des étiquettes ou autres indications spécifiques.
+Les appareils et machines fixes ainsi que les ensembles d’appareillage basse tension portent des marques individuelles lisibles et durables lorsqu’il peut y avoir confusion. Une prise, un interrupteur ou un point lumineux ne doit pas nécessairement porter une étiquette physique si son circuit d’alimentation peut être identifié. Cela ne supprime pas les [repères sur les documents](/docs/guide-rgie/partie-3-determination-caracteristiques#schemas-plans-documents).
 
-2. **Tableaux de Distribution** : Ces tableaux doivent être repérés avec précision, en indiquant les circuits qu’ils contrôlent, pour éviter toute confusion pendant les manœuvres de commutation.
+<span id="sous-section-3133-repérage-des-tableaux-de-répartition-et-de-manœuvre" aria-hidden="true"></span>
 
-3. **Dispositifs de Protection** : Assurez-vous que tous les dispositifs de protection (disjoncteurs, fusibles) sont identifiés par leurs capacités et leurs fonctions pour un entretien adapté.
+#### Sous-section 3.1.3.3. Repérage des tableaux {#reperage-tableaux}
 
-4. **Impact Sécuritaire** : Un bon repérage réduit les erreurs humaines, offrant ainsi une sécurité accrue lors des interventions.
+| Périmètre | Que vérifier sur le tableau ? |
+| --- | --- |
+| Domestique | Tension d’alimentation visible sur chaque tableau ; repère individuel sauf si toute confusion est écartée. |
+| Non domestique | Repère individuel avec numéro, tension d’alimentation, schéma de mise à la terre, courant de court-circuit présumé maximal et indication de la filiation si elle s’applique. |
+| Communs d’un ensemble résidentiel | Possibilité de se limiter au repérage domestique au § 3.1.3.3 c, sans requalifier le reste de l’installation. |
 
-:::info Image d'Exemple 📸
-Une photo illustrative sera ajoutée ici prochainement. Envoyez votre photo à [docs@bativolt.com](mailto:docs@bativolt.com) pour contribuer !
-:::
+**À distinguer :** [couleurs de l’isolant des conducteurs, § 5.1.6.2](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#couleurs-conducteurs-isoles) · [les pièces d’un dossier électrique](/docs/checklist/dossier-electrique).
 
-#### Sous-section 3.1.3.3. Repérage des Tableaux de Répartition et de Manœuvre
-
-Le repérage des tableaux de répartition et de manœuvre est essentiel pour les opérations de maintenance et de dépannage.
-
-1. **Visibilité et Accessibilité** : Placez les tableaux de répartition dans des zones bien éclairées et faciles d’accès, avec des repérages clairs des circuits qu’ils contrôlent.
-
-2. **Étiquetage des Circuits** : À l’intérieur du tableau, chaque circuit doit être étiqueté, indiquant sa fonction (ex. « éclairage du couloir » ou « prises du salon »).
-
-3. **Plan de Maintenance** : Élaborer un plan de maintenance pour chaque tableau, incluant les procédures d’entretien préventif et les intervalles de vérification recommandés.
-
-4. **Importance en Cas d’Urgence** : Un bon repérage des tableaux permet aux intervenants d’identifier rapidement les dispositifs à actionner en cas d’urgence pour éviter tout dommage.
-
-:::warning Avertissement Sécurité
-Assurez-vous que tous les dispositifs de coupure sont correctement repérés pour permettre une intervention rapide en cas d’urgence. 
-:::
+**Source officielle :** [Livre 1 du RGIE, § 3.1.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=77).
 
 ---
 

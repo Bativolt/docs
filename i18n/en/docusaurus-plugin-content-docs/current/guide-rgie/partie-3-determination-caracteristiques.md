@@ -78,57 +78,41 @@ Where zoning applies, these documents cover matters such as relevant properties 
 
 ---
 
-### Section 3.1.3. Identification and Labeling for Low and Extra-Low Voltage
+<span id="section-313-identification-and-labeling-for-low-and-extra-low-voltage" aria-hidden="true"></span>
 
-Precise identification and labeling in electrical installations are essential to guarantee safety, facilitate maintenance, and enable quick intervention in case of an issue. This section covers the identification of circuits, electrical equipment, as well as distribution and control panels.
+### Section 3.1.3. Identification and marking {#reperage-et-indications}
 
-#### Subsection 3.1.3.1. Circuit Identification
+A **circuit identifier** connects the device, the diagram and the installation. A colour chosen to make a drawing easier to read is not a sufficient identifier and cannot prove a wire’s function.
 
-Proper circuit identification helps locate and recognize each circuit in an installation. Key practices include:
+<span id="subsection-3131-circuit-identification" aria-hidden="true"></span>
 
-1. **Clear Identification**: Each circuit must have a unique designation on the schematics and in the distribution panels. Use distinct labels or numbers to identify the circuits (e.g., lighting, sockets, specific appliances).
+#### Subsection 3.1.3.1. Circuit identification {#reperage-circuits}
 
-2. **Color Coding**: Using color codes helps differentiate circuit types (e.g., red for power supply, blue for lighting), making them easier to identify.
+Switching, protection and isolation devices must be identifiable. The RGIE requires clear, visible and indelible individual identifiers unless there is no possibility of confusion. A circuit connected upstream of the main switch of a distribution and control board must be marked as such. Where needed to identify wiring, its markings are repeated at intervals.
 
-3. **Circuit Documentation**: Keep associated documents (wiring diagrams, layout plans) up to date to reflect any changes. This includes newly added circuits.
-
-4. **Maintenance Efficiency**: Proper labeling allows for quick circuit identification during maintenance or repairs, minimizing service interruptions.
-
-:::tip Advice
-For complex installations, include a legend of color codes and circuit numbers directly on the distribution panel to assist technicians during interventions.
+:::tip[Example: find circuit C]
+In the [illustrated electrical dossier](/dossier-electrique-exemple), **C** identifies the circuit and **C2** a point on it. Highlight C on the drawing if it helps. Red or blue does not tell you whether it supplies lighting. Do not open the board to check a missing label.
 :::
 
-#### Subsection 3.1.3.2. Electrical Equipment Identification
+<span id="subsection-3132-electrical-equipment-identification" aria-hidden="true"></span>
 
-The identification of electrical equipment is crucial for immediate understanding of the installation and effective maintenance.
+#### Subsection 3.1.3.2. Identification of electrical equipment {#reperage-materiel}
 
-1. **Device Labeling**: Each electrical device, such as a motor, light, or socket, must be clearly marked with labels or other specific indications.
+Fixed machines and appliances and low-voltage switchgear assemblies require legible, durable individual markings where confusion is possible. A socket, switch or lighting point does not need its own physical label if the source of its supply circuit can be identified. This does not remove any [identifiers required in the documents](/docs/guide-rgie/partie-3-determination-caracteristiques#schemas-plans-documents).
 
-2. **Distribution Panels**: These panels must be precisely labeled, indicating the circuits they control, to avoid confusion during switching operations.
+<span id="subsection-3133-labeling-of-distribution-and-control-panels" aria-hidden="true"></span>
 
-3. **Protective Devices**: Ensure that all protective devices (circuit breakers, fuses) are labeled with their capacities and functions for appropriate maintenance.
+#### Subsection 3.1.3.3. Identification of distribution and control boards {#reperage-tableaux}
 
-4. **Safety Impact**: Proper identification reduces human errors, providing increased safety during interventions.
+| Setting | What must be visible on the board? |
+| --- | --- |
+| Domestic | Supply voltage on every board; an individual identifier unless confusion is impossible. |
+| Non-domestic | Individual marking with the board number, supply voltage, earthing arrangement, maximum prospective short-circuit current and, where applicable, the use of back-up protection (cascading). |
+| Common parts of residential developments | § 3.1.3.3(c) allows domestic marking without reclassifying the rest of the installation. |
 
-:::info Example Image 📸
-An illustrative photo will be added here soon. Please send your photo to [docs@bativolt.com](mailto:docs@bativolt.com) to contribute!
-:::
+**Keep separate:** [insulation colours for conductors, § 5.1.6.2](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#couleurs-conducteurs-isoles) · [electrical dossier documents](/docs/checklist/dossier-electrique).
 
-#### Subsection 3.1.3.3. Labeling of Distribution and Control Panels
-
-Labeling distribution and control panels is vital for maintenance and troubleshooting operations.
-
-1. **Visibility and Accessibility**: Place distribution panels in well-lit and easily accessible areas, with clear labeling of the circuits they control.
-
-2. **Circuit Labeling**: Inside the panel, each circuit must be labeled, indicating its function (e.g., “hallway lighting” or “living room sockets”).
-
-3. **Maintenance Plan**: Develop a maintenance plan for each panel, including preventive maintenance procedures and recommended inspection intervals.
-
-4. **Importance in Emergencies**: Proper labeling of panels allows responders to quickly identify the devices to operate in case of an emergency to prevent any damage.
-
-:::warning Safety Warning
-Ensure all cut-off devices are properly labeled to allow for quick intervention in case of an emergency.
-:::
+**Official source:** [RGIE Book 1, § 3.1.3 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=77).
 
 ---
 
