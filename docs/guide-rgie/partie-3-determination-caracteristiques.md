@@ -28,81 +28,51 @@ Pour chaque circuit, optez pour des protections en accord avec les recommandatio
 #### Résolution :
 - **Conformité RGIE** : Suivez les spécifications RGIE pour les sections de câbles et les protections afin d’assurer une sécurité optimale.
 
-### Section 3.1.2. Schémas, Plans et Documents des Installations Électriques
+<span id="section-312-schémas-plans-et-documents-des-installations-électriques" aria-hidden="true"></span>
 
-Les schémas et plans sont indispensables pour une compréhension approfondie et une exploitation sécurisée de toute installation. Un schéma bien conçu fait la différence en termes de sécurité et d’efficacité.
+<span id="importance-des-schémas-et-plans" aria-hidden="true"></span>
 
-#### Importance des Schémas et Plans
+### Section 3.1.2. Schémas, plans et documents des installations électriques {#schemas-plans-documents}
 
-1. **Clarté et Précision** : Les schémas doivent être explicites et lisibles pour éviter toute confusion pendant la mise en œuvre, la maintenance ou les modifications.
+Un schéma décrit l’installation électrique ; un plan situe ses éléments. Sur les pièces du dossier, contrôlez d’abord le **numéro, la version et la date de version**. Pour voir comment circuler d’un document à l’autre, prenez le [même circuit sur deux niveaux](/dossier-electrique-exemple) comme exemple.
 
-2. **Sécurité** : Un schéma précis garantit une sécurité maximale en permettant aux intervenants de repérer rapidement les composants et connexions.
+<span id="sous-section-3121-prescriptions-générales" aria-hidden="true"></span>
 
-3. **Conformité aux Normes** : Tout changement dans le RGIE doit être intégré pour maintenir la conformité de l’installation.
+<span id="changements-récents" aria-hidden="true"></span>
 
-:::info Image d'Exemple 📸
-Une photo illustrative sera ajoutée ici prochainement.
-:::
+#### Sous-section 3.1.2.1. Qui établit et tient les documents à jour ? {#etablir-tenir-documents}
 
-#### Sous-section 3.1.2.1. Prescriptions Générales
+**Logement.** Le responsable de l’exécution établit l’unifilaire et le plan de position pour le neuf, les modifications importantes et les extensions importantes. Si le contrôle de conformité est favorable, le responsable et l’organisme agréé signent et datent les deux pièces. Pour un changement non important, le responsable consigne la modification dans une description succincte datée et signée ; tout changement figure sur le plan de position. Voir [les pièces à demander selon les travaux](/docs/checklist/plans-schemas-electriques#documents-apres-travaux).
 
-Les schémas doivent comprendre les éléments suivants :
+**Installation non domestique.** Les pièces de base comprennent les schémas de circuits, les plans de position, les plans de position des prises de terre et les documents d’influences externes. Le dossier comporte d’autres pièces si le cas l’exige, notamment de zonage ou relatives aux installations de sécurité ou critiques. Au point e, le Livre 1 permet d’appliquer aux [parties communes d’un ensemble résidentiel](/docs/checklist/controle-parties-communes) les modalités documentaires domestiques : cela ne transforme pas les communs en installation domestique.
 
-- **Connexions des Circuits** : Les liaisons entre appareils, dispositifs de protection et tableau doivent être clairement indiquées pour éviter les courts-circuits et surcharges.
+Les pièces sont tenues à jour et disponibles sur place pour les personnes autorisées. Si une pièce domestique manque, [vérifiez d’abord quel document récupérer](/docs/infractions/schema-electriques-absents#retrouver-documents).
 
-- **Position des Dispositifs de Protection** : Indiquez précisément les disjoncteurs et fusibles pour faciliter les interventions de maintenance.
+<span id="sous-section-3122-contenu-des-schémas-de-circuits" aria-hidden="true"></span>
 
-- **Références aux Matériaux Utilisés** : Mentionnez les types de câbles et matériaux, garantissant ainsi leur conformité aux normes.
+#### Sous-section 3.1.2.2. Que représente l’unifilaire ? {#contenu-schema-unifilaire}
 
-#### Changements Récents
+Pour un logement, l’unifilaire rassemble notamment les caractéristiques des canalisations (type, section et nombre de conducteurs), leur mode de pose, et les caractéristiques des protections différentielles et contre les surintensités. Il identifie aussi les commandes, les boîtes, les prises, les points lumineux, les appareils fixes et les sources : par exemple un onduleur ou une batterie. Il ne faut pas confondre **mode de pose** et relevé du trajet de chaque câble derrière les murs.
 
-Depuis juillet 2023, le RGIE exige de nouveaux détails sur la mise à la terre et les dispositifs de protection. Ces informations doivent être intégrées pour chaque installation rénovée ou récente.
+Pour le non-domestique, le § 3.1.2.2 b énumère d’autres données à consigner dans les schémas ou leurs annexes, dont la tension, le schéma de mise à la terre et les caractéristiques des sources et protections.
 
-:::warning Avertissement
-Les nouvelles exigences s'appliquent aux installations neuves et rénovées. Les électriciens doivent se tenir informés des mises à jour du RGIE.
-:::
+<span id="sous-section-3123-contenu-des-plans-de-position" aria-hidden="true"></span>
 
-### Sous-section 3.1.2.2. Contenu des Schémas de Circuits
+#### Sous-section 3.1.2.3. Que localise le plan de position ? {#contenu-plan-position}
 
-Les schémas de circuits doivent montrer avec précision la connexion des appareils, la mise à la terre et le cheminement des conducteurs. 
+Dans un logement, le plan situe les éléments figurant à l’unifilaire, par exemple le tableau, les boîtes, les prises, les points lumineux, les commandes, les appareils fixes et les sources. **C2** se retrouve au bureau dans le [dossier illustré](/dossier-electrique-exemple), mais appartient au circuit **C**, qui dessert aussi le séjour. Le code associé sert à retrouver le point sur le bon circuit ; il ne numérote pas les étages.
 
-1. **Identification des Appareils** : Assurez-vous que chaque dispositif (prise, interrupteur, etc.) soit identifiable sur le schéma pour éviter toute confusion.
+Pour les installations non domestiques, le point b admet sous conditions que certains points ne figurent pas sur le plan si leur canalisation et leurs extrémités sont clairement identifiées ou facilement identifiables.
 
-2. **Cheminement des Conducteurs** : Indiquez le parcours des câbles, avec des distances sécurisées entre eux pour prévenir les risques d’interférences.
+<span id="sous-section-3124-plans-de-zonage-et-rapports-de-zonage" aria-hidden="true"></span>
 
-3. **Mise à la Terre** : Représentez clairement la mise à la terre pour chaque appareil afin de prévenir les chocs électriques.
+<span id="conclusion" aria-hidden="true"></span>
 
-:::info Image d'Exemple 📸
-Une photo illustrative sera ajoutée ici prochainement.
-:::
+#### Sous-section 3.1.2.4. Plans et rapports de zonage {#documents-de-zonage}
 
-### Sous-section 3.1.2.3. Contenu des Plans de Position
+Si le zonage s’applique, le plan et le rapport documentent notamment les propriétés pertinentes des substances, les sources d’émission, la ventilation, la délimitation des zones et les catégories et températures admissibles du matériel. Il ne s’agit pas d’une formalité imposée à chaque logement.
 
-Les plans de position indiquent la localisation des équipements et doivent répondre aux exigences suivantes :
-
-- **Localisation Précise** : Les équipements doivent être placés avec exactitude, y compris les distances de sécurité.
-
-- **Accessibilité** : Assurez une accessibilité aux dispositifs pour faciliter la maintenance et garantir la sécurité des interventions.
-
-:::danger Important
-Le non-respect des distances de sécurité dans les plans peut entraîner des risques pour les occupants. Consultez toujours les directives du RGIE.
-:::
-
-### Sous-section 3.1.2.4. Plans de Zonage et Rapports de Zonage
-
-Les plans de zonage identifient les zones à risques d’incendie ou d’explosion :
-
-1. **Identification des Zones à Risque** : Marquez clairement les zones contenant des substances inflammables ou explosives.
-
-2. **Mesures Préventives** : Indiquez les dispositifs de sécurité et les équipements de protection nécessaires pour intervenir en toute sécurité.
-
-3. **Rapports de Zonage** : Justifiez les décisions en matière de zonage dans des rapports précis, essentiels pour maintenir la sécurité de l’installation.
-
-#### Conclusion
-
-Les schémas, plans et documents sont des éléments clés pour la conformité et la sécurité des installations. Respecter les prescriptions RGIE, en intégrant les changements récents, assure des installations à la fois fonctionnelles et sûres.
-
-**Note** : Pour toute question spécifique sur les schémas ou symboles non listés, consultez un électricien qualifié.
+**Texte de référence :** [Livre 1 du RGIE, § 3.1.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73).
 
 ---
 
