@@ -74,31 +74,23 @@ Non-domestic installations in service also benefit from derogations to ensure a 
 
 ### Section 8.3.1. Older Non-Domestic Electrical Installations
 
-Non-domestic electrical installations in use must adhere to certain safety rules without requiring immediate modifications.
+For **existing parts** of older non-domestic electrical installations, the test is not how many hours the premises are occupied. It is whether people covered by Article 2 of the Act of 4 August 1996 on well-being at work are employed there.
 
-#### Subsection 8.3.1.1. Installations Not Permanently Occupied
+#### Subsection 8.3.1.1. Premises without workers covered by the Act {#subsection-8311-installations-not-permanently-occupied}
 
-In environments not continuously occupied:
+The derogations in [section 8.2.1](#section-821-existing-parts-of-older-domestic-electrical-installations) can apply to the existing parts under the conditions in subsection 8.3.1.1. The protective measures laid down in that subsection still apply.
 
-- **Passive Protection**: Reduces risks in case of failure.
-- **Periodic Inspections**: Regular checks monitor the condition of the installation.
+#### Subsection 8.3.1.2. Premises with workers covered by the Act {#subsection-8312-installations-in-workplaces}
 
-#### Subsection 8.3.1.2. Installations in Workplaces
-
-In workplaces, additional protections are required:
-
-- **Additional Safety Devices**: Enhancements to reduce risks.
-- **Regular Monitoring**: Ensures early detection of defects before they become hazardous.
+For these existing parts, subsection 8.3.1.2 refers to Book III, Title 2 of the Code on Well-being at Work. A room used for only a few hours is not automatically a workplace without workers covered by the Act.
 
 ### Section 8.3.2. Non-Domestic Installations Under Old Regulations
 
-Installations compliant with previous standards require adjustments to meet current requirements.
+This regime concerns non-domestic installations that complied with the old Belgian regulations. Section 8.3.2 describes how a difference from current Book 1 can be addressed, for example by adapting the installation, using a derogation explicitly provided for, or taking protective measures justified by a risk assessment. In the last case, the assessment is part of the electrical file and is available to the approved inspection body.
 
-| Evaluation Criteria              | Requirement                                                   |
-|----------------------------------|---------------------------------------------------------------|
-| Condition of Equipment           | Visual and functional inspection                              |
-| Safety Level of Devices          | Add devices if risks are deemed high                          |
-| Inspection Frequency             | Annual or biennial inspections based on the installation's condition |
+**When is the next visit?** Section 8.3.2 does not set an annual or biennial interval. Under [section 6.5.2](/docs/guide-rgie/partie-6-controles-installations#section-652-frequency-of-inspection-visits), the ordinary interval for other installations under Book 1 is **five years**. Certain categories require annual visits, including temporary installations as defined in Book 1 and installations in explosive hazardous areas. Check the latest report and applicable rules. For common areas of residential buildings, see the [checklist and transition rule](/docs/checklist/controle-parties-communes).
+
+Source: [Belgian electrical regulations, Book 1, sections 8.3.1 and 8.3.2 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=291).
 
 ---
 

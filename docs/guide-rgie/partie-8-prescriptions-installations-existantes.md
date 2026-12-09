@@ -74,31 +74,23 @@ Les installations non-domestiques en service bénéficient également de déroga
 
 ### Section 8.3.1. Anciennes installations électriques non-domestiques
 
-Les installations électriques non-domestiques en service doivent respecter certaines règles de sécurité sans nécessiter de modifications immédiates.
+Pour les **parties existantes** des anciennes installations non domestiques, la première question n’est pas combien d’heures le local est occupé, mais si des personnes relevant de l’article 2 de la loi du 4 août 1996 sur le bien-être au travail y sont occupées.
 
-#### Sous-section 8.3.1.1. Installations non occupées en permanence
+#### Sous-section 8.3.1.1. Lieux sans travailleurs visés par la loi {#sous-section-8311-installations-non-occupées-en-permanence}
 
-Dans les environnements non occupés en continu :
+Les dérogations du [§ 8.2.1](#section-821-parties-existantes-des-anciennes-installations-électriques-domestiques) peuvent s’appliquer aux parties existantes dans les conditions du § 8.3.1.1. Elles ne dispensent pas des mesures de protection que cette sous-section énumère.
 
-- **Protection passive** : Assure la limitation des risques en cas de défaillance.
-- **Contrôles périodiques** : Les inspections régulières permettent de surveiller l’état de l’installation.
+#### Sous-section 8.3.1.2. Lieux avec des travailleurs visés par la loi {#sous-section-8312-installations-dans-des-lieux-où-des-personnes-travaillent}
 
-#### Sous-section 8.3.1.2. Installations dans des lieux où des personnes travaillent
-
-Dans les lieux de travail, des protections supplémentaires sont requises :
-
-- **Dispositifs de Sécurité Additionnels** : Ajouts pour réduire les risques.
-- **Suivi Régulier** : Assure la détection rapide des défauts avant qu'ils ne deviennent dangereux.
+Pour ces parties existantes, le § 8.3.1.2 renvoie au Livre III, titre 2, du Code du bien-être au travail. Un local occupé seulement quelques heures n’est pas pour autant un local sans travailleurs au sens de cette distinction.
 
 ### Section 8.3.2. Installations électriques non-domestiques ancien RGIE
 
-Les installations conformes aux normes anciennes nécessitent des ajustements pour répondre aux exigences actuelles.
+Ce régime concerne les installations non domestiques conformes à l’ancien RGIE. Pour traiter un écart au Livre 1 actuel, le § 8.3.2 prévoit notamment l’adaptation, une dérogation expressément prévue ou des mesures de sécurité justifiées par une analyse des risques. Dans ce dernier cas, l’analyse fait partie du dossier et est mise à disposition de l’organisme agréé.
 
-| Critère d’Évaluation              | Exigence                                                        |
-|-----------------------------------|-----------------------------------------------------------------|
-| État des équipements              | Inspection visuelle et fonctionnelle                            |
-| Niveau de sécurité des dispositifs | Ajout de dispositifs si les risques sont jugés élevés          |
-| Fréquence des contrôles           | Contrôles annuels ou biannuels selon l’état de l’installation   |
+**Quand vient la prochaine visite ?** Le § 8.3.2 ne fixe pas une fréquence annuelle ou biennale. Au [§ 6.5.2](/docs/guide-rgie/partie-6-controles-installations#section-652-périodicité-des-visites-de-contrôle), la règle ordinaire pour les autres installations du Livre 1 est de **cinq ans** ; une visite annuelle est prévue pour certaines catégories, notamment les installations temporaires au sens du Livre 1 ou celles des zones dangereuses explosives. Vérifiez le dernier rapport et le régime applicable. Pour les communs résidentiels, consultez la [checklist et le régime transitoire](/docs/checklist/controle-parties-communes).
+
+Source : [RGIE Livre 1, §§ 8.3.1 et 8.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=291).
 
 ---
 
