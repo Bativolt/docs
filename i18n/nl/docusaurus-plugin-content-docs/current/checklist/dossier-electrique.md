@@ -23,6 +23,8 @@ Boek 1, §9.1.2, bepaalt dat de eigenaar, beheerder of uitbater het dossier in *
 
 Voor huishoudelijke installaties onder hoofdstuk 7.112 bevat het dossier ook de gebruiks- en onderhoudsinstructies, veiligheidsinstructies en technische gegevens van het geïnstalleerde materieel.
 
+[PV-dossier: RESCert, AREI-keuring en netmelding onderscheiden](/dossier-photovoltaique-rescert-controle).
+
 :::tip[Voorbeeld: het plan van de verdieping ontbreekt]
 Een uitbreiding staat op het eendraadsschema, maar het bezorgde plan toont alleen het gelijkvloers. Zoek de juiste versie van het plan of laat het actualiseren. Het vroegere verslag bewaren is nuttig, maar bewijst niet dat het de recentere werken dekt.
 :::

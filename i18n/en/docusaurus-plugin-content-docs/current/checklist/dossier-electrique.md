@@ -23,6 +23,8 @@ Book 1, §9.1.2, requires the owner, manager or operator to hold the electrical 
 
 For domestic installations covered by Chapter 7.112, the file also includes use and maintenance instructions, safety instructions and technical details of the equipment installed.
 
+[Solar PV file: RESCert, the RGIE report and grid registration](/dossier-photovoltaique-rescert-controle).
+
 :::tip[Worked example: a floor plan is missing]
 An extension appears on the single-line diagram, but the available layout shows only the ground floor. Locate the correct version or have the layout updated. Keep the earlier report, but do not assume it also covers more recent work.
 :::
