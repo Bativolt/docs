@@ -140,6 +140,16 @@ The installation of **earthing** is essential to reduce the risks of indirect co
 2. **Current Discharge**: Fault current is directed to the ground, thereby limiting risks.
 3. **Compliance with Belgian Electrical Regulations**: Adhering to safety requirements.
 
+##### Earth electrode resistance: 30 Ω is not the general limit {#dispersion-terre-limites-rgie}
+
+Under § 4.2.3.2 the resistance to earth must be **as low as possible**. For domestic installations and common parts of residential developments it must be **strictly below 100 Ω**. A result of **exactly 100 Ω** does not meet this criterion.
+
+- **30 Ω or less**: a practical target for a home. The measures triggered by exceeding 30 Ω do not apply. This number is not proof of compliance.
+- **Over 30 Ω and below 100 Ω**: assess [the applicable RCD protection](/docs/guide-rgie/partie-4-mesures-protection#bativolt-rcd-protection) and the history of the installation before drawing conclusions.
+- **Shared earth electrode under § 5.4.2.1(c)**: its specific maximum is **30 Ω**, not 100 Ω. An electrode shared by several installations is not the same thing as the installation supplying a communal stairwell or cellar. See [when the electrode is shared](/docs/infractions/resistance-terre-non-conforme#shared-earth-electrode).
+
+**Regulation:** [RGIE Book 1, § 4.2.3.2 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=96).
+
 ---
 
 #### Sub-section 4.2.3.3. Passive Protection in Low Voltage Without Automatic Power Shutdown
@@ -233,23 +243,19 @@ Environmental conditions can affect protection systems, and the **Belgian Electr
 
 <span id="bativolt-rcd-protection" className="library-jump-target" />
 
-Domestic installations require enhanced protection to ensure the safety of occupants. The **Belgian Electrical Regulations** recommend a combined approach using multiple preventive measures:
+**30 Ω is resistance to earth. 30 mA is a device’s operating residual current.** The values are not interchangeable, and an RCD does not replace earthing.
 
-- **Protection Devices**: The installation of **Residual Current Devices (RCDs)** is essential. These devices monitor current leaks and automatically cut off power in case of a fault, minimizing accident risks.
+In the reference arrangement under **§ 4.2.4.3(b)**, at least one RCD rated at **no more than 300 mA** is installed at the origin. Socket outlets not intended for fixed equipment, lighting, circuits for locations containing a bath or shower, and washing machines, tumble dryers and dishwashers are covered downstream by one or more high- or very-high-sensitivity RCDs (**30 mA or less** in domestic AC installations). Up to **eight final circuits** may be assigned to each RCD concerned.
 
-   :::tip Practical Tip 💡
-   Choose 30 mA RCDs for optimal protection in domestic environments, especially in damp areas (kitchen, bathroom).
-   :::
+Above **30 Ω**, that group requires **at least two** of these RCDs. The limit of **sixteen single, multiple or equivalent socket outlets per RCD concerned** is additional to the eight-circuit limit: one counts outlets and the other counts circuits. The regulations also set out separate conditions for certain other circuits, with an RCD of **no more than 100 mA** per circuit or group. Read [what must be checked above 30 Ω](/docs/infractions/resistance-terre-non-conforme#above-30-ohms).
 
-- **Earthing of Appliances**: All electrical appliances must be earthed to ensure that fault currents are directed to the ground, preventing their flow through the human body.
+:::tip[Example: 46 Ω on an inspection report]
+In a home with its own earth electrode, **46 Ω** does not on its own establish a fail or a pass. A professional checks the protective measures and applicable rules. For a shared earth electrode subject to a 30 Ω maximum, the same result exceeds that limit. Use the example to read a report, not to work inside a panel.
+:::
 
-- **Awareness and Education**: Inform occupants about best practices, such as not overloading outlets, avoiding damaged appliances, and never handling electrical equipment with wet hands to prevent accidents.
+**Check the setting.** Some existing installations, alterations or extensions are covered by special provisions, including § 6.5.8.1. Under § 4.2.4.4(e), the indirect-contact protection in § 4.2.4.3 also applies to common parts of residential developments, with an exception to the requirement for an RCD at the origin for certain safety or critical circuits. The usual periodic inspection for a domestic installation is every **25 years from the conformity inspection**, not every five years. It is not the same as [deadlines following work or other inspections](/docs/guide-rgie/partie-6-controles-installations#section-652-frequency-of-inspection-visits).
 
-- **Regular Inspections** 🔍: Electrical installations should be inspected regularly by qualified professionals to ensure compliance with standards and prevent malfunctions.
-
-   :::info Recommendation 📆
-   It is recommended to have installations inspected every 5 years to ensure they remain compliant and safe.
-   :::
+**Regulation:** [RGIE Book 1, § 4.2.4.3(b) (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=113).
 
 ---
 
