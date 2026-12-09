@@ -47,7 +47,7 @@ Begin with the need rather than the equipment. In a kitchen or bathroom, conside
 
 1. [Kitchen: when an appliance needs a dedicated circuit](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#circuits-dedies-appareils).
 2. [Bathroom: identify the zones before selecting equipment](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-volumes).
-3. [Check when an inspection is needed](/docs/guide-rgie/partie-6-controles-installations).
+3. [Check when an inspection is needed](/docs/guide-rgie/partie-6-controles-installations#controle-modification-extension).
 
 Use these guides to prepare your questions, not as wiring instructions.
 

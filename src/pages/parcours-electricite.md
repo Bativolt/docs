@@ -47,7 +47,7 @@ Identifiez le besoin avant le matériel. Dans une cuisine ou une salle d’eau, 
 
 1. [Cuisine : savoir quand un appareil demande un circuit dédié](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#circuits-dedies-appareils).
 2. [Salle de bains : identifier les volumes avant de choisir un appareil](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-volumes).
-3. [Vérifier quand un contrôle est nécessaire](/docs/guide-rgie/partie-6-controles-installations).
+3. [Vérifier quand un contrôle est nécessaire](/docs/guide-rgie/partie-6-controles-installations#controle-modification-extension).
 
 Ces fiches aident à poser les bonnes questions ; elles ne fournissent pas un plan de câblage.
 

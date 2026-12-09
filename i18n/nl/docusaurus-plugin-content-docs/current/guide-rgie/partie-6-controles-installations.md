@@ -20,11 +20,9 @@ Regelmatige inspecties zijn vooral belangrijk in risicovolle omgevingen, zoals i
 
 ## HOOFDSTUK 6.2. TOEPASSINGSGEBIED
 
-Het toepassingsgebied van **controle van elektrische installaties** omvat alle installaties die vallen onder de geldende veiligheidsnormen. Dit omvat installaties op laagspanning, zeer laagspanning, en kritieke installaties die extra aandacht vereisen. De inspecties variëren afhankelijk van het type installatie, het gebruik ervan, en de omgeving waarin ze zijn geïnstalleerd.
+[Hoofdstuk 6.2 van Boek 1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=209) gaat over installaties op lage en zeer lage wissel- of gelijkspanning. Ook bepaalde hoogspanningstoestellen die op lage spanning worden gevoed vallen eronder: het vermogen van hun hoogspanningsgedeelte bedraagt hoogstens 500 VA, of 200 VA voor ontladingslampen in lichtreclames.
 
-:::example 🔍 Praktisch voorbeeld
-In het geval van publiek toegankelijke gebouwen zijn de controles vaak frequenter en strenger vanwege de hoge bezettingsgraad en de bijbehorende risico's.
-:::
+Wilt u weten of werken vóór ingebruikname gekeurd moeten worden? Zie [het verschil tussen een belangrijke en niet-belangrijke wijziging](#controle-modification-extension). Voor installaties die al in gebruik zijn, zie [de periodiciteit van controlebezoeken](#sectie-652-frequentie-van-controlebezoeken).
 
 ---
 
@@ -329,7 +327,10 @@ Een **gelijkvormigheidscontrole vóór ingebruikname** is vereist bij een **bela
 | --- | --- |
 | Identieke vervanging van elektrisch materieel | Een werkelijk identieke vervanging is een voorbeeld van een niet-belangrijke wijziging. Kijk naar wat er echt verandert, niet alleen naar het formaat van de kast. |
 | Niet-identieke vervanging van een verdeelbord | Boek 1 noemt dit als voorbeeld van een belangrijke wijziging. Hergebruik van de bestaande kabels neemt de controleplicht niet weg. |
-| Nieuwe stroombaan in een huishoudelijke installatie | Belangrijke wijziging, ook als u een beveiliging gebruikt die al in reserve was. Een stopcontact bijplaatsen in het verlengde van een bestaande stopcontactenkring is iets anders. |
+| Nieuwe stroombaan in een huishoudelijke installatie | Belangrijke wijziging, ook als u een beveiliging gebruikt die al in reserve was. |
+| Stopcontact bijplaatsen op een bestaande stopcontactenkring | Als de nieuwe aansluiting in het verlengde van de bestaande stopcontactenkring ligt, is dit een voorbeeld van een niet-belangrijke wijziging. De regels voor de kring blijven gelden. |
+
+**Na niet-belangrijke werken in een woning** is voor die werken op zich geen voorafgaande keuring en geen nieuw eendraadsschema verplicht. Bewaar een korte, gedateerde en ondertekende beschrijving, met naam, hoedanigheid en adres van de verantwoordelijke voor de werken. Duid de wijziging aan op het situatieplan. Zie [Boek 1, § 3.1.2.1 a (Frans)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=74).
 
 :::tip[Voorbeeld: van smeltzekering naar automaat]
 Een oud verwarmingsbord wordt vervangen door een nieuw bord met een automaat. Ook als de kabels blijven liggen, mag u niet uitgaan van een identieke vervanging: het materieel en de beveiliging veranderen. Laat de ingreep beoordelen en plan de vereiste controle vóór u het gewijzigde deel gebruikt. Een nieuwe kast verhelpt geen kabel- of aardingsgebrek dat de veiligheid in gevaar brengt.

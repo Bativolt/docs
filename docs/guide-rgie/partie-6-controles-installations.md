@@ -21,11 +21,9 @@ Les inspections régulières sont particulièrement importantes dans des environ
 
 ## CHAPITRE 6.2. DOMAINE D'APPLICATION
 
-Le domaine d'application des **contrôles des installations électriques** couvre toutes les installations soumises aux normes de sécurité en vigueur. Cela inclut les installations à basse tension, très basse tension, et les installations critiques nécessitant une attention particulière. Les inspections varient selon le type d'installation, son usage, et l'environnement dans lequel elle est installée.
+Le [chapitre 6.2 du Livre 1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=209) couvre les installations à basse et très basse tension en courant alternatif ou continu. Il inclut aussi certains appareils à haute tension alimentés en basse tension : la puissance de leur partie haute tension ne dépasse pas 500 VA, ou 200 VA pour les lampes à décharge des enseignes lumineuses.
 
-:::example 🔍 Exemple concret 
-Dans le cas des établissements recevant du public, les contrôles sont souvent plus fréquents et rigoureux en raison de la densité de personnes présentes et des risques associés.
-:::
+Pour savoir si des travaux exigent un contrôle avant utilisation, consultez [la distinction entre modification importante et non importante](#controle-modification-extension). Pour une installation déjà en service, voyez [la périodicité des visites](#section-652-périodicité-des-visites-de-contrôle).
 
 ---
 
@@ -333,7 +331,10 @@ Un **contrôle de conformité avant mise en usage** est requis pour une **modifi
 | --- | --- |
 | Remplacement à l’identique d’un matériel électrique | Un remplacement réellement identique est un exemple de modification non importante. Vérifiez ce qui change effectivement, pas seulement la taille du coffret. |
 | Remplacement non identique d’un tableau de répartition | Le Livre 1 le cite comme exemple de modification importante. Réutiliser les anciens câbles ne dispense pas du contrôle. |
-| Ajout d’un circuit dans une installation domestique | Modification importante, même si on utilise une protection déjà présente en réserve. Ajouter une prise dans la continuité d’un circuit de prises existant n’est pas la même chose. |
+| Ajout d’un circuit dans une installation domestique | Modification importante, même si on utilise une protection déjà présente en réserve. |
+| Ajout d’une prise sur un circuit de prises existant | Si elle s’inscrit dans la continuité d’un circuit de prises existant, c’est un exemple de modification non importante. Les règles applicables au circuit restent à respecter. |
+
+**Après des travaux non importants dans un logement**, pas de contrôle préalable du seul fait de ces travaux et pas de nouveau schéma unifilaire obligatoire. Conservez une courte description datée et signée par le responsable des travaux, avec son nom, sa qualité et son adresse. Reportez la modification sur le plan de position. C’est la règle du [§ 3.1.2.1 a du Livre 1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=74).
 
 :::tip[Exemple : du fusible au disjoncteur]
 Un ancien coffret de chauffage reçoit un nouveau tableau avec disjoncteur. Même si les câbles restent en place, il ne faut pas présumer un remplacement identique : le matériel et la protection changent. Faites qualifier les travaux et prévoir le contrôle requis avant l’utilisation de la partie modifiée. Si l’état d’un câble ou de la terre compromet la sécurité, le changement de coffret ne résout pas ce problème.
