@@ -1,130 +1,74 @@
 ---
-title: "Test de Résistance de Terre : Procédure et Exigences"
+title: "Résistance de terre : lire une mesure et les seuils du RGIE"
 sidebar_label: "Test de Résistance de Terre"
-description: "Guide détaillé sur le test de la résistance de terre, comprenant la procédure, l'interprétation des résultats, l'équipement nécessaire et les coûts associés."
+description: "Comment interpréter un résultat en ohms au contrôle RGIE : 30 Ω, limite stricte de 100 Ω, prise de terre commune, continuité PE et protection différentielle."
 ---
 
+# Résistance de terre : lire une mesure et les seuils du RGIE
 
-# Test de Résistance de Terre : Procédure et Exigences
+<span id="introduction" className="anchor" aria-hidden="true"></span>
 
-## Introduction
+La résistance de dispersion **Rₑ** (Ω) caractérise le passage du courant de la prise de terre vers le sol environnant, pas la continuité d'un conducteur de protection. Le RGIE demande une résistance de dispersion aussi faible que possible, indépendamment des protections complémentaires.
 
-Tester la résistance de terre est une étape essentielle pour garantir la sécurité des installations électriques. Les tests permettent de s'assurer que la mise à la terre est conforme aux normes réglementaires, limitant ainsi les risques de chocs électriques et de dysfonctionnements. Ce guide explique comment effectuer un test de résistance de terre, comment interpréter les résultats, et fournit des informations sur les coûts et le matériel requis.
+## Seuils : distinguer trois situations {#seuils-rgie}
 
-> **Exemple :** Voici deux résultats de test de résistance de terre avec un **testeur Fluke 1663** :
->
-> - **46,6 Ω** : vérifier les protections différentielles et la répartition des circuits applicables ; cette mesure seule ne conclut pas à une non-conformité.
-> - **23 Ω** : sous le seuil de 30 Ω ; cette mesure seule ne confirme pas la conformité de l’installation.
+<span id="images--résultats-de-test-de-résistance-de-terre" className="anchor" aria-hidden="true"></span>
+<span id="1-pourquoi-tester-la-résistance-de-terre-" className="anchor" aria-hidden="true"></span>
 
-### Images : Résultats de test de résistance de terre
-> **Exemple :** Voici deux résultats de test de résistance de terre avec un **testeur Fluke 1663** :
->
-> - **46,6 Ω** : vérifier les protections différentielles et la répartition des circuits applicables ; cette mesure seule ne conclut pas à une non-conformité.
-![Mesure de résistance de terre : 46,6 Ω](../../static/img/bativolt-resistance-terre-non-conforme.jpg)
+| Situation au sens du Livre 1 | Comment lire la mesure |
+| --- | --- |
+| Installation domestique ou parties communes d’un ensemble résidentiel | **Rₑ strictement inférieure à 100 Ω** (§ 4.2.3.2). **À 100 Ω exactement, la limite n'est pas respectée.** |
+| Protection contre les contacts indirects selon le § 4.2.4.3(b) | Pour **Rₑ ≤ 30 Ω**, les exigences supplémentaires liées au dépassement ne s’appliquent pas. Pour **30 Ω &lt; Rₑ &lt; 100 Ω**, lire le régime de protection complémentaire ci-après, sauf disposition particulière ou dérogation applicable. |
+| Prise de terre commune à plusieurs installations domestiques, visée au § 5.4.2.1(c) | **Rₑ ≤ 30 Ω** (§ 5.4.2.1(c.2), 1°). Ce maximum spécifique ne doit pas être confondu avec la règle générale applicable à l’installation qui alimente uniquement les communs. |
 
-> - **23 Ω** : sous le seuil de 30 Ω ; cette mesure seule ne confirme pas la conformité de l’installation.
-![Mesure de résistance de terre : 23 Ω](../../static/img/bativolt-resistance-terre-conforme.jpg)
+Une mesure de **23 Ω** ne prouve pas la conformité de l'ensemble de l'installation. Une mesure de **47 Ω** ne tranche pas à elle seule le cas d'une maison : il faut vérifier le régime de protection. Cette même mesure dépasse le maximum si elle concerne une prise de terre commune visée au § 5.4.2.1(c.2).
 
+### Que vérifie-t-on au-dessus de 30 Ω ? {#plus-de-30-ohms}
 
-## 1. Pourquoi Tester la Résistance de Terre ?
+Dans la configuration de référence du § 4.2.4.3(b), en aval de la protection d’origine de maximum 300 mA, les circuits du cinquième alinéa doivent être répartis sous **au moins deux DDR de haute ou très haute sensibilité (≤ 30 mA)**. Chaque DDR concerné protège au plus **16 socles** simples, multiples ou assimilés. Un appareil fixe, ou un ensemble d’appareils fixes commandé par un appareil de manœuvre commun, compte comme un socle. Le plafond de **huit circuits terminaux** par DDR concerné est un comptage distinct. En domestique, le § 5.3.5.2(b) fixe par ailleurs le maximum de huit socles par circuit terminal de prises ou mixte, sous réserve de dérogations applicables.
 
-Le [§ 4.2.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=96) du Livre 1 du RGIE exige que la résistance de dispersion de la prise de terre soit aussi faible que possible et strictement inférieure à **100 Ω** dans les installations domestiques et les parties communes des ensembles résidentiels. Pour les installations domestiques visées au [§ 4.2.4.3(b)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=113), une valeur supérieure à **30 Ω** déclenche des exigences supplémentaires de protection différentielle et de répartition des circuits.
+Le § 4.2.4.3(b) vise aussi, pour les circuits de son huitième alinéa, une protection différentielle **de maximum 100 mA** par circuit ou groupe de circuits. Voir l’alinéa et les configurations non limitatives des figures 4.10–4.11, ainsi que l’historique de l’installation avant de conclure. N'ajoutez ni ne modifiez de protection vous-même.
 
-:::info
-**Note :** Tester régulièrement la résistance de terre permet de s'assurer que le système de mise à la terre fonctionne correctement et qu'il reste conforme aux normes.
-:::
+Les installations des parties communes des ensembles résidentiels sont non domestiques depuis le 1er juin 2023 ; le § 4.2.4.4(e) y rend néanmoins applicable la protection contre les contacts indirects du § 4.2.4.3, avec la dérogation prévue pour certains circuits de sécurité ou critiques. Contrôler aussi les dispositions transitoires et dérogatoires des parties 6 et 8 selon la date et la nature des travaux. Les locaux techniques sont définis séparément : ne pas leur appliquer ce régime en se fondant seulement sur leur usage collectif.
 
-## 2. Matériel Nécessaire : Testeur de Résistance de Terre
+### Quand une prise de terre est-elle commune ? {#prise-de-terre-commune}
 
-Le **testeur de résistance de terre** est un outil essentiel pour vérifier la sécurité et la conformité d'une installation. Bien qu’un modèle comme le **Fluke 1663** soit utilisé pour illustrer le test ci-dessus, d’autres appareils peuvent également être employés pour des mesures précises de la résistance de terre.
+Au § 5.4.2.1(c.1), elle est exigée pour les immeubles à appartements construits depuis le **1er juin 2020**, qui peuvent aussi comprendre des installations non domestiques. Elle est également admise lors de nouvelles constructions de plusieurs maisons ou bâtiments à appartements dont les fondations communes sont prévues dans le projet, et pour des unités individuelles appartenant au propriétaire du village de vacances ou du terrain de camping, dans les conditions du texte. Dans ce dernier cas, une habitation d'un autre propriétaire garde une prise de terre individuelle avec sectionneur ; elle peut rester connectée à la terre commune. Le § 5.4.2.1(c.2) fixe notamment la limite de **30 Ω**, l'accessibilité et le repérage du sectionneur commun ainsi que son indication dans les documents. Le rapport mentionne la présence de la prise de terre commune et, le cas échéant, les défauts d'accessibilité.
 
-### Fonctionnement et Utilisation
+## Quelles mesures comparer sur le rapport ? {#lire-le-rapport}
 
-1. **Préparation** : Connectez le testeur aux électrodes de test et aux piquets de terre.
-2. **Mise en place des Piquets** : Enfoncez les piquets de terre dans le sol à une distance spécifique de la prise de terre principale.
-3. **Test** : Le testeur applique une tension et mesure le courant, calculant ainsi la résistance selon la loi d'Ohm.
+<span id="33-lecture-et-interprétation-des-résultats" className="anchor" aria-hidden="true"></span>
 
-> **💡 Astuce :** Utilisez un marteau ou une masse pour enfoncer les piquets de terre. Cela garantit une bonne connexion avec le sol pour des résultats précis.
+- **Rₑ (Ω)** : dispersion de l'électrode et de son contact avec le sol.
+- **Continuité du PE (Ω ou constat)** : liaison effective entre l'élément à protéger et le réseau de protection. Une bonne Rₑ ne démontre pas cette liaison.
+- **Impédance de boucle de défaut Zₛ (Ω)** : trajet complet du courant de défaut vers la source. Une valeur de Zₛ n'est pas Rₑ.
+- **Essai de DDR (constat, éventuellement courant en mA et temps en ms)** : réponse du dispositif lors de l'essai. Son courant différentiel assigné (en mA) n'est pas une résistance. Une mesure d'isolement (en MΩ) est également distincte.
 
-### Alternatives : Utiliser un Marteau-Piqueur pour l’Installation des Piquets de Terre
+Relever le **repère, l’unité, le point de mesure, le périmètre et la référence RGIE**. Si le rapport est ambigu, demander à l’organisme émetteur de préciser la grandeur mesurée. [Voir des exemples de lecture d'un rapport](https://docs.bativolt.com/questions-controle-electrique) ou [le contrôle des communs](https://docs.bativolt.com/docs/checklist/controle-parties-communes).
 
-Il est également possible d’utiliser un **marteau-piqueur** avec un embout spécial pour faciliter l’installation des piquets, surtout si le sol est dur. Cet embout s’adapte à la tête du piquet et permet de l’enfoncer rapidement et uniformément dans le sol, sans endommager le piquet.
+## Méthodes : ce que le résultat représente {#methodes-professionnelles}
 
-#### Exemple d’image : Utilisation d’un marteau-piqueur avec embout pour enfoncer un piquet de terre
-:::info Image d'Exemple 📸
+<span id="2-matériel-nécessaire--testeur-de-résistance-de-terre" className="anchor" aria-hidden="true"></span>
+<span id="fonctionnement-et-utilisation" className="anchor" aria-hidden="true"></span>
+<span id="alternatives--utiliser-un-marteau-piqueur-pour-linstallation-des-piquets-de-terre" className="anchor" aria-hidden="true"></span>
+<span id="exemple-dimage--utilisation-dun-marteau-piqueur-avec-embout-pour-enfoncer-un-piquet-de-terre" className="anchor" aria-hidden="true"></span>
+<span id="3-procédure-de-test--étape-par-étape" className="anchor" aria-hidden="true"></span>
+<span id="31-préparation-du-site" className="anchor" aria-hidden="true"></span>
+<span id="32-configuration-du-testeur" className="anchor" aria-hidden="true"></span>
+<span id="5-méthode-de-calcul--la-loi-dohm" className="anchor" aria-hidden="true"></span>
 
-Une photo illustrative sera ajoutée ici prochainement. Vu l'ampleur de la documentation, il peut y avoir des sections en attente de visuels.
+Avec des électrodes auxiliaires, une mesure de dispersion s'appuie sur le courant et la variation de potentiel dans le sol. Une mesure à la pince sans électrode auxiliaire dépend de la présence d'un chemin de retour parallèle et mesure une **boucle** ; son résultat n'équivaudra pas automatiquement à la résistance de l'électrode seule. Le professionnel sélectionne une méthode adaptée, tient compte de la configuration et de chemins parallèles, puis documente le résultat et ses limites. Un simple multimètre, un testeur de prise ou le bouton du différentiel ne fournissent pas la mesure de dispersion.
 
-Si vous souhaitez aider la communauté, vous pouvez contribuer avec une photo personnelle en lien avec cette section ! Envoyez-la à [docs@bativolt.com](mailto:docs@bativolt.com), et nous l'intégrerons en mentionnant votre nom en tant que contributeur. Ensemble, enrichissons l’expérience éducative de Bativolt !
+## Que faire d'un résultat douteux ? {#suite-du-controle}
 
-:::
+<span id="4-coûts-associés" className="anchor" aria-hidden="true"></span>
+<span id="41-location-de-matériel" className="anchor" aria-hidden="true"></span>
+<span id="42-installation-et-matériel-supplémentaire" className="anchor" aria-hidden="true"></span>
+<span id="43-intervention-professionnelle" className="anchor" aria-hidden="true"></span>
+<span id="conclusion" className="anchor" aria-hidden="true"></span>
 
-## 3. Procédure de Test : Étape par Étape
+Relire les autres constats avant de commander des travaux. Le diagnostic peut concerner la prise de terre elle-même, la continuité des conducteurs, les liaisons équipotentielles ou la protection différentielle. Leur vérification doit être confiée à un professionnel ; le contrôle réglementaire relève d’un organisme agréé. Ne démontez pas le tableau ou le matériel pour tenter de reproduire une mesure.
 
-### 3.1. Préparation du Site
+**Références :** [RGIE Livre 1, §§ 4.2.3.2, 4.2.4.3(b), 4.2.4.4(e), 5.4.2.1(c) et parties 6–8 (SPF Économie)](https://economie.fgov.be/fr/publications/reglement-general-sur-les) ; [FAQ officielle sur les modifications de 2023, regroupement des circuits et dérogations](https://economie.fgov.be/sites/default/files/Files/Energy/rgie-faq.pdf).
 
-1. **Débarrasser le sol** : Assurez-vous que le sol autour du piquet est dégagé de tout débris ou de matériau isolant.
-2. **Distance des Piquets** : Placez les piquets à une distance spécifique (minimum de 2 mètres entre les piquets) pour obtenir une mesure précise.
-
-### 3.2. Configuration du Testeur
-
-1. **Brancher les Fils** : Connectez les câbles du testeur Fluke 1663 aux bornes de la terre et des piquets.
-2. **Choisir le Mode de Test** : Réglez le testeur sur le mode de test de résistance de terre.
-
-### 3.3. Lecture et Interprétation des Résultats
-
-Pour les installations domestiques et les parties communes visées ci-dessus, sous réserve des dispositions applicables à l’installation :
-
-- **Jusqu’à 30 Ω inclus** : les mesures supplémentaires liées à ce seuil ne sont pas déclenchées. Les autres exigences restent applicables.
-- **Au-dessus de 30 Ω et en dessous de 100 Ω** : vérifier les mesures supplémentaires applicables. **À partir de 100 Ω** : la limite de résistance de dispersion n’est pas respectée.
-
-:::caution
-**Attention :** Si les résultats sont non conformes, il peut être nécessaire d’ajouter des piquets ou d'améliorer le contact avec le sol.
-:::
-
-## 4. Coûts Associés
-
-Le coût d’un test de résistance de terre dépend du matériel, du temps nécessaire et des frais de main-d’œuvre si effectué par un professionnel.
-
-### 4.1. Location de Matériel
-
-- **Location du Testeur de résistance de terre** : Environ 50 à 100 € par jour.
-- **Achat du Testeur de résistance de terre** : Entre 300 et 1500 €, selon les options.
-  
-### 4.2. Installation et Matériel Supplémentaire
-
-- **Piquets de Terre** : Environ 10 à 30 € par piquet.
-- **Câbles de Connexion** : Variable selon la longueur/section nécessaire, de 5 à 20 €.
-
-### 4.3. Intervention Professionnelle
-
-Faire appel à un électricien pour réaliser le test peut coûter entre 100 et 200 €, incluant le déplacement, la main-d'œuvre, et l’utilisation du matériel professionnel.
-
-## 5. Méthode de Calcul : La Loi d’Ohm
-
-Le testeur utilise la loi d’Ohm pour calculer la résistance : **R = V/I**, où :
-- **R** est la résistance de terre (en ohms),
-- **V** est la tension appliquée,
-- **I** est le courant mesuré.
-
-> **Exemple :** Si le testeur applique une tension de 10 volts et que le courant mesuré est de 0,5 ampères, alors la résistance est de **R = 10 / 0,5 = 20 ohms**.
-
-:::tip
-**Conseil :** Vérifiez plusieurs points autour du piquet pour vous assurer que les valeurs sont cohérentes. Les variations peuvent indiquer des problèmes avec le sol ou les piquets.
-:::
-
-## Conclusion
-
-Assurer une résistance de terre conforme est essentiel pour la sécurité des installations électriques. En cas de doute, ou si les résultats sont non conformes, il est fortement recommandé de consulter un professionnel. La mise en conformité des systèmes de mise à la terre permet de prévenir des risques potentiels et de garantir la sécurité des utilisateurs.
-
-> **Rappel :** Tester la résistance de terre est indispensable pour toute installation, qu'elle soit nouvelle ou ancienne. Des valeurs conformes garantissent une protection efficace contre les défaillances électriques.
-
----
-
-**Disclaimer :**  
-Les contenus de ce site, docs.bativolt.com, sont fournis par Bativolt, entreprise d'électricité agréée. Destinés à un usage éducatif, ils reposent sur notre interprétation et notre expérience avec le Règlement Général sur les Installations Électriques (RGIE). Bativolt ne peut être tenu responsable d'un mauvais usage ou d'une interprétation erronée du RGIE ou de notre documentation.
-
-**Copyright © {new Date().getFullYear()} Bativolt. Tous droits réservés.**  
-La reproduction, même partielle, du contenu de ce site est interdite sans autorisation préalable.
-
----
+*Fiche pédagogique. Elle ne remplace ni une intervention professionnelle ni le contrôle réglementaire. Références vérifiées le 9 décembre 2026.*

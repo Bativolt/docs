@@ -443,10 +443,6 @@ The various types of circuits and their functions ensure safe operation tailored
   - **Definition**: Part of an installation between two successive overcurrent protection devices.
   - **Example**: Domestic lighting circuit with a protective circuit breaker.
 
-- **Dedicated Circuit**:
-  - **Definition**: Circuit supplying only one or several devices for a specific use.
-  - **Example**: Circuit for the oven and refrigerator in the kitchen to prevent overloading.
-
 - **Circuit**:
   - **Definition**: A collection of several interconnected basic circuits linked to a main electrical panel.
 
@@ -474,6 +470,10 @@ Safety circuits, connected to a backup power source, ensure the operation of ess
 **Best Practices for Circuits:**
 - **Secure critical circuits** using additional protection devices.
 - **Verify the continuity of conductors** to avoid disruptions that could cause malfunctions or risks.
+
+#### Dedicated and exclusively dedicated circuits {#circuit-dedie-definition}
+
+In § 2.6.1 these are two terms for the same purpose: an elementary circuit exclusively supplying one or more appliances for a specific use. That does not allow appliances that [§ 5.2.1.2](./partie-5-choix-mise-en-oeuvre.md#circuits-dedies-appareils) requires to have separate supplies to share a circuit. For instance, a circuit dedicated to the electric oven does not also serve a refrigerator.
 
 ---
 

@@ -442,10 +442,6 @@ Les différents types de circuits et leurs fonctions assurent un fonctionnement 
   - **Définition** : Partie d’une installation située entre deux dispositifs de protection successifs contre les surintensités.
   - **Exemple** : Circuit d’éclairage domestique avec un disjoncteur de protection.
 
-- **Circuit exclusivement dédié** :
-  - **Définition** : Circuit alimentant uniquement un ou plusieurs appareils pour un usage spécifique.
-  - **Exemple** : Circuit pour le four et le réfrigérateur en cuisine pour éviter les surcharges.
-
 - **Circuit** :
   - **Définition** : Ensemble de plusieurs circuits élémentaires interconnectés reliés à un tableau électrique principal.
   
@@ -460,6 +456,10 @@ Les circuits de sécurité, reliés à une source de secours, garantissent le fo
 - **Circuit critique** :
   - **Définition** : Circuit connecté à la source principale ou de secours pour les équipements critiques.
   - **Exemple** : Circuits dans les data centers pour les systèmes informatiques sensibles.
+
+#### Circuit dédié et circuit exclusivement dédié {#circuit-dedie-definition}
+
+Les deux termes désignent la même fonction au § 2.6.1 : un circuit élémentaire réservé à un usage déterminé, qui alimente un ou plusieurs appareils répondant à cet usage. Cela ne permet pas de grouper des appareils que le [§ 5.2.1.2](./partie-5-choix-mise-en-oeuvre.md#circuits-dedies-appareils) exige d’alimenter séparément. Exemple : un circuit réservé à un four électrique ne dessert pas aussi un réfrigérateur.
 
 ---
 
