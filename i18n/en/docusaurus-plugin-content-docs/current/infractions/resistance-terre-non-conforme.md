@@ -1,137 +1,74 @@
 ---
-title: "Earth Resistance Testing: Procedure and Requirements"
-sidebar_label: "Earth Resistance Test"
-description: "A detailed guide on earth resistance testing, including the procedure, result interpretation, required equipment, and associated costs."
+title: "Earth resistance: reading the measurement and Belgian limits"
+sidebar_label: "Earth Resistance Testing"
+description: "Interpret an earth-resistance measurement in a Belgian electrical inspection: 30 Ω, the strict 100 Ω limit, shared earth electrodes, PE continuity and RCD protection."
 ---
 
-# Earth Resistance Testing: Procedure and Requirements
+# Earth resistance: reading the measurement and Belgian limits
 
-## Introduction
+<span id="introduction" className="anchor" aria-hidden="true"></span>
 
-Testing earth resistance is a crucial step in ensuring the safety of electrical installations. These tests verify that the grounding system complies with regulatory standards, reducing the risk of electric shocks and malfunctions. This guide explains how to perform an earth resistance test, how to interpret the results, and provides information on the costs and required equipment.
+Earth electrode resistance **Rₑ** (Ω) describes the opposition to current passing from the earth electrode into the surrounding soil. It is not the continuity of a protective conductor. The Belgian rules require resistance to be as low as possible, regardless of any additional protective measures.
 
-> **Example:** Here are two earth resistance test results using a **Fluke 1663 tester**:
->
-> - **46.6 Ω**: check the applicable residual-current protection and circuit allocation. The reading alone does not establish non-compliance.
-> - **23 Ω**: below the 30 Ω threshold. The reading alone does not establish that the installation complies.
+## Three situations, different thresholds {#belgian-limits}
 
-### Images: Earth Resistance Test Results
-> **Example:** Here are two earth resistance test results using a **Fluke 1663 tester**:
->
-> - **46.6 Ω**: check the applicable residual-current protection and circuit allocation. The reading alone does not establish non-compliance.
-![Earth resistance reading: 46.6 Ω](/img/bativolt-resistance-terre-non-conforme.jpg)
+<span id="images-earth-resistance-test-results" className="anchor" aria-hidden="true"></span>
+<span id="1-why-test-earth-resistance" className="anchor" aria-hidden="true"></span>
 
-> - **23 Ω**: below the 30 Ω threshold. The reading alone does not establish that the installation complies.
-![Earth resistance reading: 23 Ω](/img/bativolt-resistance-terre-conforme.jpg)
+| Situation under Book 1 | How to interpret the result |
+| --- | --- |
+| Domestic installation or common areas of a residential complex | **Rₑ strictly below 100 Ω** (§ 4.2.3.2). **Exactly 100 Ω does not meet the limit.** |
+| Protection against indirect contact under § 4.2.4.3(b) | At **Rₑ ≤ 30 Ω**, the extra requirements for exceeding 30 Ω are not triggered. At **30 Ω &lt; Rₑ &lt; 100 Ω**, see the extra protective measures below, subject to any applicable special rule or exception. |
+| Shared earth electrode for several domestic installations, under § 5.4.2.1(c) | **Rₑ ≤ 30 Ω** (§ 5.4.2.1(c.2), 1°). This specific maximum is not the general limit for an installation serving only the common areas. |
 
----
+**23 Ω** is not proof that the whole installation passes. In a house, **47 Ω** calls for a check of the applicable protective arrangements. The same number exceeds the limit for a shared electrode under § 5.4.2.1(c.2).
 
-## 1. Why Test Earth Resistance?
+### What is checked above 30 Ω? {#above-30-ohms}
 
-Book 1 of the Belgian RGIE, [§ 4.2.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=96), requires the earth electrode resistance to be as low as possible and strictly below **100 Ω** for domestic installations and common areas of residential complexes. For domestic installations covered by [§ 4.2.4.3(b)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=113), a reading above **30 Ω** triggers additional requirements for residual-current protection and circuit allocation.
+In the baseline arrangement under § 4.2.4.3(b), downstream of the incoming RCD rated no higher than 300 mA, the circuits in paragraph five are divided between **at least two high- or very-high-sensitivity RCDs (≤ 30 mA)**. Each relevant RCD protects at most **16 single, multiple or equivalent socket outlets**. A fixed appliance, or a set of fixed appliances operated by one common control, counts as one outlet. The limit of **eight final circuits** per relevant RCD is a separate count. In a domestic installation, § 5.3.5.2(b) separately limits a socket-outlet or mixed final circuit to eight outlets, subject to applicable exceptions.
 
-:::info
-**Note:** Regular testing of earth resistance helps ensure that the grounding system functions properly and remains compliant with standards.
-:::
+For the circuits in paragraph eight, § 4.2.4.3(b) also requires a protective device rated at **no more than 100 mA** per circuit or group of circuits. Review the relevant wording, non-exhaustive examples in figures 4.10–4.11 and the installation history. Do not modify the protective devices yourself.
 
----
+Electrical installations in common areas of residential complexes have been non-domestic since 1 June 2023. Section 4.2.4.4(e) nonetheless applies the rules on indirect contact in § 4.2.4.3, with the specified exception for safety or critical circuits. Check the transitional provisions and exceptions in Parts 6 and 8 against the date and nature of the works. Technical rooms are defined separately; do not extend the rules for common areas to them solely because they serve several households.
 
-## 2. Required Equipment: Earth Resistance Tester
+### When is an earth electrode shared? {#shared-earth-electrode}
 
-An **earth resistance tester** is essential for verifying the safety and compliance of an installation. Although a model like the **Fluke 1663** is used in the example above, other devices can also provide accurate measurements of earth resistance.
+Section 5.4.2.1(c.1) requires a shared electrode for apartment buildings constructed from **1 June 2020**, including buildings with some non-domestic installations. The rule also permits a shared electrode for certain new developments of multiple houses and/or apartment buildings designed with common foundations, or for individual dwellings owned by the owner of the holiday park or campsite, under the conditions in the text. In that last case, a dwelling owned separately retains its own electrode with an earth disconnecting link; it may still be connected to the shared electrode. Section 5.4.2.1(c.2) sets the **30 Ω** maximum and rules on access, identification and documentation of the shared link. The report notes that a shared electrode is present and any access-related infringements.
 
-### Operation and Usage
+## What does each report entry mean? {#reading-the-report}
 
-1. **Preparation**: Connect the tester to the test electrodes and ground rods.
-2. **Placement of Ground Rods**: Drive the rods into the soil at a specified distance from the main grounding point.
-3. **Testing**: The tester applies a voltage and measures the current, calculating the resistance using Ohm's law.
+<span id="33-reading-and-interpreting-results" className="anchor" aria-hidden="true"></span>
 
-> **💡 Tip:** Use a hammer or mallet to drive the ground rods into the soil to ensure good contact for accurate results.
+- **Rₑ (Ω)**: electrode resistance to the surrounding soil.
+- **PE continuity (Ω or finding)**: whether the part requiring protection is connected to the protective system. A low Rₑ does not prove that connection exists.
+- **Fault loop impedance Zₛ (Ω)**: the entire return path a fault current would take back to its source. Zₛ is not Rₑ.
+- **RCD test (finding, possibly mA and ms)**: the device’s response during the test. Its rated residual operating current (mA) is not a resistance. Insulation resistance (MΩ) is also a separate test.
 
-### Alternative: Using a Jackhammer for Ground Rod Installation
+Note **the circuit or location reference, the unit, where it was measured, the inspection scope and the regulatory reference**. Ask the inspection body which quantity was measured if the report is unclear. [See worked examples for reading inspection findings](https://docs.bativolt.com/en/questions-controle-electrique) or [read about inspecting common areas](https://docs.bativolt.com/en/docs/checklist/controle-parties-communes).
 
-A **jackhammer** with a special attachment can be used to install ground rods, especially in hard soil. The attachment fits the head of the rod, allowing it to be driven quickly and evenly without causing damage.
+## Professional methods: what the value represents {#professional-methods}
 
-#### Example Image: Using a Jackhammer for Ground Rod Installation
-:::info Example Image 📸
+<span id="2-required-equipment-earth-resistance-tester" className="anchor" aria-hidden="true"></span>
+<span id="operation-and-usage" className="anchor" aria-hidden="true"></span>
+<span id="alternative-using-a-jackhammer-for-ground-rod-installation" className="anchor" aria-hidden="true"></span>
+<span id="example-image-using-a-jackhammer-for-ground-rod-installation" className="anchor" aria-hidden="true"></span>
+<span id="3-step-by-step-testing-procedure" className="anchor" aria-hidden="true"></span>
+<span id="31-site-preparation" className="anchor" aria-hidden="true"></span>
+<span id="32-configuring-the-tester" className="anchor" aria-hidden="true"></span>
+<span id="5-calculation-method-ohms-law" className="anchor" aria-hidden="true"></span>
 
-An illustrative photo will be added here soon. Given the extent of the documentation, some sections may temporarily lack visuals.
+Measurements using auxiliary electrodes rely on current and changes in soil potential. A clamp measurement without auxiliary electrodes requires a parallel return path and measures a **loop**; its reading is not necessarily the resistance of the electrode alone. The professional selects a method that fits the installation, considers parallel paths and documents the result and its limitations. An ordinary multimeter, socket tester or RCD test button does not measure earth electrode resistance.
 
-To support the community, you can contribute by sending your own relevant photos for this section! Send them to [docs@bativolt.com](mailto:docs@bativolt.com), and we will include your name as a contributor. Together, let's enhance the educational experience of Bativolt!
-:::
+## What to do about an unclear finding {#after-the-inspection}
 
----
+<span id="4-associated-costs" className="anchor" aria-hidden="true"></span>
+<span id="41-equipment-rental" className="anchor" aria-hidden="true"></span>
+<span id="42-installation-and-additional-materials" className="anchor" aria-hidden="true"></span>
+<span id="43-professional-services" className="anchor" aria-hidden="true"></span>
+<span id="conclusion" className="anchor" aria-hidden="true"></span>
 
-## 3. Step-by-Step Testing Procedure
+Read the other findings before commissioning work. Investigating the fault may involve the electrode itself, conductor continuity, equipotential bonding or residual-current protection. Have an electrical professional investigate; statutory inspection is the role of an approved inspection body. Do not open the panel or equipment in an attempt to reproduce a measurement.
 
-### 3.1. Site Preparation
+**References:** [Belgian RGIE Book 1, §§ 4.2.3.2, 4.2.4.3(b), 4.2.4.4(e), 5.4.2.1(c) and Parts 6–8 (FPS Economy, FR)](https://economie.fgov.be/fr/publications/reglement-general-sur-les); [official FAQ on the 2023 changes (FR)](https://economie.fgov.be/sites/default/files/Files/Energy/rgie-faq.pdf).
 
-1. **Clear the Ground**: Ensure the soil around the rod is free of debris or insulating material.
-2. **Rod Distance**: Place the rods at a specific distance (minimum of 2 meters apart) to obtain accurate measurements.
-
-### 3.2. Configuring the Tester
-
-1. **Connect the Leads**: Attach the Fluke 1663 tester cables to the ground terminals and rods.
-2. **Select Test Mode**: Set the tester to earth resistance testing mode.
-
-### 3.3. Reading and Interpreting Results
-
-For the domestic installations and common areas covered above, subject to the provisions applicable to the installation:
-
-- **Up to and including 30 Ω**: the additional measures tied to this threshold are not triggered. Other requirements still apply.
-- **Above 30 Ω and below 100 Ω**: check the applicable additional measures. **100 Ω or higher**: the earth resistance limit is not met.
-
-:::caution
-**Warning:** If the results are non-compliant, additional ground rods may be required, or the contact with the soil may need improvement.
-:::
-
----
-
-## 4. Associated Costs
-
-The cost of an earth resistance test depends on the equipment, time required, and labor fees if performed by a professional.
-
-### 4.1. Equipment Rental
-
-- **Earth Resistance Tester Rental**: Approximately €50 to €100 per day.
-- **Earth Resistance Tester Purchase**: Between €300 and €1500, depending on the features.
-
-### 4.2. Installation and Additional Materials
-
-- **Ground Rods**: Around €10 to €30 per rod.
-- **Connection Cables**: Costs vary based on length and section needed, from €5 to €20.
-
-### 4.3. Professional Services
-
-Hiring an electrician to perform the test may cost between €100 and €200, including travel, labor, and the use of professional equipment.
-
-## 5. Calculation Method: Ohm's Law
-
-The tester uses Ohm's Law to calculate the resistance: **R = V/I**, where:
-- **R** is the earth resistance (in ohms),
-- **V** is the applied voltage,
-- **I** is the measured current.
-
-> **Example:** If the tester applies a voltage of 10 volts and the measured current is 0.5 amperes, then the resistance is **R = 10 / 0.5 = 20 ohms**.
-
-:::tip
-**Advice:** Check multiple points around the ground rod to ensure consistent values. Variations may indicate issues with the soil or the rods.
-:::
-
----
-
-## Conclusion
-
-Ensuring compliant earth resistance is essential for the safety of electrical installations. If in doubt, or if the results are non-compliant, it is highly recommended to consult a professional. Bringing grounding systems into compliance helps prevent potential risks and guarantees user safety.
-
-> **Reminder:** Testing earth resistance is crucial for all installations, whether new or old. Compliant values ensure effective protection against electrical failures.
-
----
-
-**Disclaimer:**  
-The contents of this site, docs.bativolt.com, are provided by Bativolt, a licensed electrical company. Intended for educational purposes, they are based on our interpretation and experience with the Belgian Electrical Regulations. Bativolt cannot be held responsible for any misuse or misinterpretation of the regulations or our documentation.
-
-**Copyright © {new Date().getFullYear()} Bativolt. All rights reserved.**  
-Reproduction of the content on this site, even partially, is prohibited without prior authorization.
-
----
+*Educational guidance only. It does not replace professional work or a statutory inspection. Sources checked 9 December 2026.*

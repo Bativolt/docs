@@ -250,15 +250,17 @@ Een identificatiecode helpt bij het eenvoudig herkennen van de verschillende soo
 
 #### Onderafdeling 5.2.1.2. Keuze van Elektrische Leidingen ⚡
 
-De keuze van leidingen hangt af van verschillende criteria, zoals de installatieomgeving en de elektrische belasting.
+##### Toegekende stroombanen in een woning {#circuits-dedies-appareils}
 
-- **Vochtige omgevingen**: Gebruik PVC- of roestvrijstalen leidingen om bestand te zijn tegen corrosie.
-- **Hoge temperaturen**: Kies voor metalen leidingen of hittebestendige buizen.
-- **Zware belastingen**: In industriële omgevingen, gebruik robuuste leidingen die bestand zijn tegen hoge stromen.
+Voor huishoudelijke installaties volgens § 5.2.1.2 krijgt elk vast opgesteld toestel of elke vast opgestelde machine met een nominaal vermogen **vanaf 2 600 W** een afzonderlijke voeding. Het voorschrift noemt ook zes toestellen die elk afzonderlijk via een toegekende stroombaan worden gevoed: **wasmachine, afwasmachine, droogkast, elektrisch fornuis, elektrische kookplaat en elektrische oven**. Dit staat los van de grens van 2 600 W. Elektrische verwarmingstoestellen met een vaste standplaats vallen onder een afzonderlijke bepaling met één of meer toegekende stroombanen.
 
-   :::warning Brandveiligheid 🔥
-   Leidingen moeten brandwerend zijn in gebieden met brandrisico om de verspreiding van vlammen bij oververhitting te beperken.
-   :::
+**Voorbeeld:** een elektrische oven van 2 400 W staat nog steeds op de lijst. Een stopcontact dat gereserveerd lijkt, kan toch een stroombaan delen met andere stopcontacten. De handleiding bepaalt de aansluiting; het begrip toegekend zegt iets over het gebruik van de stroombaan. De regel staat al in de eerste uitgave van Boek 1 die sinds 1 juni 2020 geldt. Het besluit van 10 juli 2022 verduidelijkte de terminologie, niet de lijst. Voor behoud van bestaande delen hebben mogelijke afwijkingen in §§ 8.2.1 en 8.2.2 een eigen toepassingsgebied.
+
+##### Een minimumdoorsnede is geen dimensionering {#section-minimum-dimensionnement}
+
+§ 5.2.1.2 bepaalt in beginsel minstens 2,5 mm² voor geïsoleerde geleiders die geen onderdeel zijn van een toestel. Tabel 5.1 vermeldt uitzonderingen, waaronder een minimum van 1,5 mm² voor stroombanen zonder stopcontact, met het bijzondere geval in de tabel. **Een minimum bewijst niet dat de doorsnede voor elk project volstaat.** Onder meer gebruik, stroom, lengte, spanningsval, plaatsingswijze, uitwendige invloeden en beveiliging tellen mee.
+
+[Definitie van de toegekende stroombaan](./partie-2-termes-definitions.md#circuit-dedie-definition) · [Controle van een wijziging of uitbreiding](./partie-6-controles-installations.md#controle-modification-extension) · [Primaire bron: Boek 1, § 5.2.1.2 en tabel 5.1 (Frans)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=141).
 
 ---
 

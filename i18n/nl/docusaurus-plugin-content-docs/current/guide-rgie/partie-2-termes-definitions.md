@@ -423,10 +423,6 @@ De verschillende soorten circuits en hun functies zorgen voor een veilige werkin
   - **Definitie**: Deel van een installatie tussen twee opeenvolgende overbelastingsbeveiligingsapparaten.
   - **Voorbeeld**: Verlichtingscircuit in een woning met een beveiligingsschakelaar.
 
-- **Exclusief circuit**:
-  - **Definitie**: Circuit dat uitsluitend één of meerdere apparaten van stroom voorziet voor een specifieke toepassing.
-  - **Voorbeeld**: Circuit voor de oven en koelkast in de keuken om overbelasting te voorkomen.
-
 - **Circuit**:
   - **Definitie**: Geheel van meerdere eenvoudige circuits die zijn verbonden met een hoofdverdeelkast.
 
@@ -454,6 +450,10 @@ Veiligheidscircuits, verbonden met een noodvoeding, zorgen voor de werking van e
 **Beste praktijken voor circuits**:
 - **Beveilig kritische circuits** met extra beschermingsapparatuur.
 - **Controleer de continuïteit van de geleiders** om onderbrekingen te voorkomen die tot storingen of risico’s kunnen leiden.
+
+#### Toegekende en exclusief toegekende stroombaan {#circuit-dedie-definition}
+
+In § 2.6.1 zijn dit twee termen voor dezelfde functie: een elementaire stroombaan die uitsluitend één of meer toestellen voor een bepaald gebruik voedt. Dat laat niet toe om toestellen te groeperen die volgens [§ 5.2.1.2](./partie-5-choix-mise-en-oeuvre.md#circuits-dedies-appareils) afzonderlijk moeten worden gevoed. Een stroombaan voor de elektrische oven dient bijvoorbeeld niet ook voor de koelkast.
 
 ---
 

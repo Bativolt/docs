@@ -252,15 +252,17 @@ An identification code allows for easy identification of different types of cond
 
 #### Subsection 5.2.1.2. Selection of Electrical Conduits ⚡
 
-The selection of conduits depends on several criteria, including the installation environment and electrical loads.
+##### Dedicated circuits in dwellings {#circuits-dedies-appareils}
 
-- **Humid environments**: Use PVC or stainless steel conduits to resist corrosion.
-- **High temperatures**: Opt for metal conduits or heat-resistant sheathing.
-- **Heavy loads**: In industrial settings, choose robust conduits capable of handling high current loads.
+Under § 5.2.1.2, each fixed-position appliance or machine in scope with a rated power of **at least 2,600 W** must be supplied separately. The section also names six appliances that need separate dedicated circuits: **washing machine, dishwasher, tumble dryer, electric cooker, electric hob and electric oven**. This list is not conditional on the 2,600 W threshold. Fixed-position electric heating has a separate provision for one or more dedicated circuits.
 
-   :::warning Fire Safety 🔥
-   Conduits must be flame-retardant in fire-prone areas to limit the spread of flames in case of overheating.
-   :::
+**Example:** a 2,400 W electric oven is still on the list. A socket may look reserved but share a circuit with other outlets. The instructions specify how an appliance is connected; dedication describes the circuit. The rule is already documented in the initial Book 1 applicable from 1 June 2020. The decree of 10 July 2022 clarified terminology rather than introducing that list. Check the separate scope of any concessions for existing wiring under §§ 8.2.1 and 8.2.2.
+
+##### A minimum cross-section is not a design result {#section-minimum-dimensionnement}
+
+§ 5.2.1.2 generally sets 2.5 mm² as a minimum for insulated conductors in wiring outside an appliance. Table 5.1 includes exceptions, such as a minimum of 1.5 mm² for circuits without socket outlets, with the special case stated in the table. **These minima do not establish which size is sufficient for a project.** Consider use, current, length, voltage drop, installation method, external influences and protective devices.
+
+[Definition of a dedicated circuit](./partie-2-termes-definitions.md#circuit-dedie-definition) · [Inspection of a modification or extension](./partie-6-controles-installations.md#controle-modification-extension) · [Primary source: Book 1, § 5.2.1.2 and Table 5.1 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=141).
 
 ---
 

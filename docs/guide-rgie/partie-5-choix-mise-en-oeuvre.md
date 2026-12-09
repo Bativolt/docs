@@ -251,15 +251,17 @@ Un code d'identification permet de repérer facilement les différents types de 
 
 #### Sous-section 5.2.1.2. Choix des Canalisations Électriques ⚡
 
-Le choix des canalisations dépend de plusieurs critères, notamment l’environnement d’installation et les charges électriques.
+##### Circuits dédiés en habitation {#circuits-dedies-appareils}
 
-- **Milieux humides** : Utilisez des conduits en PVC ou en acier inoxydable pour résister à la corrosion.
-- **Températures élevées** : Privilégiez les conduits en métal ou les gaines thermorésistantes.
-- **Charges lourdes** : Dans des environnements industriels, optez pour des canalisations robustes capables de supporter des courants élevés.
+Dans le régime domestique du § 5.2.1.2, chaque appareil ou machine à poste fixe d’une puissance nominale **d’au moins 2 600 W** est alimenté séparément. Le texte nomme aussi six appareils à alimenter séparément par un circuit dédié : **lave-linge, lave-vaisselle, sèche-linge, cuisinière électrique, taque électrique et four électrique**. Cette liste ne dépend pas du seuil de 2 600 W. Les appareils d’un chauffage électrique fixe sont couverts par une disposition distincte qui prévoit un ou plusieurs circuits dédiés.
 
-   :::warning Sécurité Incendie 🔥
-   Les canalisations doivent être ignifuges dans les zones à risque d'incendie pour limiter la propagation des flammes en cas de surchauffe.
-   :::
+**Exemple :** un four électrique de 2 400 W fait toujours partie de la liste. Une prise réservée en apparence peut partager son circuit avec d’autres prises : la façade n’est pas une preuve. La notice détermine comment l’appareil doit être raccordé ; le caractère dédié décrit le circuit. La règle est vérifiable dans le Livre 1 initial applicable depuis le 1er juin 2020. L’arrêté du 10 juillet 2022 a précisé la terminologie, sans introduire cette liste. Pour le maintien de l’existant, les éventuelles dérogations des §§ 8.2.1 et 8.2.2 ont leur propre périmètre.
+
+##### Section minimale n’est pas dimensionnement {#section-minimum-dimensionnement}
+
+Le § 5.2.1.2 prévoit en principe au moins 2,5 mm² pour les conducteurs isolés des canalisations qui ne font pas partie d’un appareil. Le tableau 5.1 prévoit des exceptions, notamment un minimum de 1,5 mm² pour les circuits sans socle de prise de courant, avec le cas particulier décrit dans ce tableau. **Ces minima ne disent pas quelle section suffit pour un projet.** Il faut notamment connaître l’usage, le courant, la longueur, la chute de tension, le mode de pose, les influences externes et la protection.
+
+[Définition du circuit dédié](./partie-2-termes-definitions.md#circuit-dedie-definition) · [Le contrôle d’une modification ou extension](./partie-6-controles-installations.md#controle-modification-extension) · [Source primaire : Livre 1, § 5.2.1.2 et tableau 5.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=141).
 
 ---
 
