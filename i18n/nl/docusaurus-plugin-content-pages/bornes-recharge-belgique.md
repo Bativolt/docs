@@ -21,7 +21,7 @@ Het **AREI** regelt de elektrische veiligheid. Het **erkende keuringsorganisme**
 3. **Rond of na de indienstname:** volg de procedure van de netbeheerder en bewaar het meldingsbewijs samen met het keuringsverslag. Betrek de netbeheerder al bij het ontwerp als een wijziging van de aansluiting of collectief project moet worden beoordeeld.
 
 :::note[Een mobiele laadkabel is geen vast laadstation]
-[AREI 7.22.1](/nl/docs/guide-rgie/partie-7-regles-installations-emplacements#afdeling-7221-toepassingsgebied-1) gaat over vaste geleidende laadstations en hun kringen tot het aansluitpunt. Opladen zonder vast laadstation valt onder de algemene voorschriften van Boek 1; lokale regels kunnen bijkomen. Dat maakt niet elk stopcontact geschikt. Vermijd verlengsnoeren, verdeelstekkers en geïmproviseerde adapters; laat het punt beoordelen op langdurige laadbelasting.
+[AREI 7.22.1](/nl/docs/guide-rgie/partie-7-regles-installations-emplacements#afdeling-7221-toepassingsgebied) gaat over vaste geleidende laadstations en hun kringen tot het aansluitpunt. Opladen zonder vast laadstation valt onder de algemene voorschriften van Boek 1; lokale regels kunnen bijkomen. Dat maakt niet elk stopcontact geschikt. Vermijd verlengsnoeren, verdeelstekkers en geïmproviseerde adapters; laat het punt beoordelen op langdurige laadbelasting.
 :::
 
 Bronnen: [FOD Economie, Boek 1, hoofdstuk 7.22](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf) · [AREI-boeken en toelichting](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de). Stand van de bronnen: **9 december 2026**.
