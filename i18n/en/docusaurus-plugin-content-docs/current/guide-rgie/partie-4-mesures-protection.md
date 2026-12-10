@@ -956,17 +956,13 @@ Chapter 4.6 covers various other effects that may impact electrical installation
 
 ### Section 4.6.2. Protection Against Biological Effects of Electric and Magnetic Fields
 
-**Electromagnetic fields (EMFs)** can have biological effects on the health of exposed individuals. Installations must minimize exposure.
+Section 4.6.2 of Book 1 provides for the ministers responsible for energy and for well-being at work to set safety measures within their respective powers if harmful biological effects are found. In particular, the energy minister may set measures for fields from electricity transmission or distribution lines, measurement methods, and requirements for measuring instruments and software. **This section does not set a universal separation distance or a general exposure limit for homes.**
 
-| **Measure**                          | **Description**                                                                                     |
-|-------------------------------------|-----------------------------------------------------------------------------------------------------|
-| **Risk Assessment**                 | Conduct an electromagnetic field study to identify high-risk areas.                                |
-| **Shielding**                       | Use shielding materials to reduce exposure in sensitive areas.                                      |
-| **Distance Maintenance**            | Keep a safe distance between sources of EMFs and work or living spaces.                             |
+It does set one specific earthing rule. Where the electric field of an electricity transmission or distribution installation raises a metal part to a potential that results in a **steady-state contact current of at least 1 mA**, that part must be earthed. In this context **1 mA** refers to contact current, not to a general field-exposure limit or an RCD rating.
 
-   :::info Health Reminder 🧑‍⚕️
-   Prolonged exposure to electromagnetic fields may cause sleep disturbances and other effects. Maintaining a safe distance is recommended.
-   :::
+**At work**, Book V, Title 7 of the Belgian Code on Well-being at Work deals separately with worker exposure. It covers employer risk assessment, exposure limits and preventive measures. Occupational limits do not automatically apply to homes.
+
+**Official sources:** [RGIE Book 1, § 4.6.2 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=133) · [Belgian rules on electromagnetic fields at work (French text)](https://emploi.belgique.be/fr/themes/bien-etre-au-travail/facteurs-denvironnement-et-agents-physiques/champs-electromagnetiques) · [EU Directive 2013/35/EU (English)](https://eur-lex.europa.eu/eli/dir/2013/35/oj/eng).
 
 ---
 

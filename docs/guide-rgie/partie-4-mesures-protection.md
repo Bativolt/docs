@@ -961,17 +961,13 @@ Les **baisses de tension** peuvent nuire au bon fonctionnement des appareils et 
 
 ### Section 4.6.2. Protection contre les effets biologiques des champs électriques et magnétiques
 
-Les **champs électromagnétiques** peuvent avoir des effets biologiques sur la santé des personnes exposées. Les installations doivent donc minimiser cette exposition.
+Le § 4.6.2 du Livre 1 prévoit que les ministres compétents en matière d’énergie et de bien-être au travail fixent, chacun dans son domaine, des mesures de sécurité si des effets biologiques néfastes sont constatés. Le ministre de l’Énergie peut notamment préciser les mesures liées aux champs des lignes de transport ou de distribution, les méthodes de mesure et les exigences pour les instruments et logiciels. **Cette section ne fixe pas de distance universelle ni de valeur générale d’exposition pour un logement.**
 
-| **Mesure**                            | **Description**                                                                                     |
-|---------------------------------------|-----------------------------------------------------------------------------------------------------|
-| **Évaluation des risques**            | Réaliser une étude des champs électromagnétiques pour identifier les zones à risque.               |
-| **Blindage**                          | Utiliser des matériaux de blindage pour réduire l’exposition dans les espaces sensibles.           |
-| **Maintien des distances**            | Garder une distance sécuritaire entre les sources de champs et les lieux de travail ou d’habitation. |
+Elle contient en revanche une règle précise : si le champ électrique d’une installation de transport ou de distribution d’électricité met une pièce métallique à un potentiel qui entraîne un **courant de contact d’au moins 1 mA en régime permanent**, cette pièce doit être mise à la terre. Le **1 mA** vise la pièce et le courant de contact dans cette situation ; ce n’est ni une limite générale d’exposition aux champs ni le calibre d’un différentiel.
 
-   :::info Rappel santé 🧑‍⚕️
-   L’exposition prolongée aux champs électromagnétiques peut causer des troubles du sommeil et d’autres effets. Maintenir une distance sécuritaire est recommandé.
-   :::
+**Au travail**, le Livre V, titre 7 du Code du bien-être au travail est le cadre distinct pour l’exposition des travailleurs. Il prévoit notamment l’évaluation du risque par l’employeur, des valeurs limites et des mesures de prévention. Ces valeurs professionnelles ne s’appliquent pas par défaut à un logement.
+
+**Sources officielles :** [RGIE Livre 1, § 4.6.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=133) · [SPF Emploi, champs électromagnétiques au travail](https://emploi.belgique.be/fr/themes/bien-etre-au-travail/facteurs-denvironnement-et-agents-physiques/champs-electromagnetiques).
 
 ---
 
