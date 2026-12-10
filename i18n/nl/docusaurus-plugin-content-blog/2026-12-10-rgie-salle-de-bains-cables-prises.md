@@ -8,6 +8,18 @@ description: "Belgische AREI-regels voor kabels en aftakdozen achter de douche, 
 
 <!-- truncate -->
 
+:::tip[In gewone taal: twee kabels, twee antwoorden]
+
+**Uitzondering: de kabel voedt een toestel dat in de douche is toegelaten.** Denk aan een vaste lamp die volgens de fabrikant geschikt is voor **volume 0**, de zone vlak onderaan de douche. De lamp moet vast aangesloten zijn en gevoed worden met **zeer lage veiligheidsspanning (ZLVS)**. De voedingsbron staat buiten volumes 0 en 1 en de voedingskabel wordt volgens de regels in de vaste wand ingewerkt. Een aftakdoos blijft verboden in volume 0, ook bij ZLVS.
+
+**Tegenvoorbeeld: de kabel gaat alleen naar de slaapkamer.** Loopt een nieuwe kabel in de eerste 5 cm van de wand aan de douchekant, op een plaats in volume 1? Dan mag hij niet alleen een stopcontact in de slaapkamer voeden. Kies een ander traject.
+
+**En onder de douchebak?** De ruimte onder de douchebak behoort tot **volume 1**, niet tot volume 0. Een doos die een toestel in een andere ruimte voedt of beveiligt, mag daar niet. Kies voor een gewone aftakking liever een droge, bereikbare plaats.
+
+[Regeltekst: § 7.1.5.2, a, b en e (FR)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=245).
+
+:::
+
 ## 1. Welke afstanden hebben welke betekenis?
 
 Sinds **1 maart 2025** maakt Boek 1 een onderscheid tussen de **ruimte met bad of douche** en de **beschermingsvolumes** daarbinnen. Volumes 0, 1 en 2 blijven bestaan naargelang de opstelling. Volume 1bis en volume 3 zijn uit de nieuwe indeling verdwenen.
@@ -33,10 +45,6 @@ Schematische doorsnede, niet op schaal
 Douchezijde │ afgewerkt vlak │ eerste 5 cm vaste wand │ rest van de wand
             │                 │ toets § 7.1.5.2 e      │ toets overige regels
 ~~~
-
-:::caution[Voorbeeld op de werf]
-Een nieuwe kabel naar een stopcontact in de slaapkamer mag niet ondiep door het wanddeel van douchevolume 1 lopen. Kies een ander traject. Tegels of een buis maken het traject op zichzelf niet toegelaten.
-:::
 
 ## 3. Aftakdozen
 

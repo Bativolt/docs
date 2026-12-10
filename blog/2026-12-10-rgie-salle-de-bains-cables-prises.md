@@ -8,6 +8,18 @@ description: "Belgique : que dit le RGIE sur les câbles et boîtes derrière la
 
 <!-- truncate -->
 
+:::tip[En clair : deux câbles, deux réponses]
+
+**Exception : le câble qui alimente un appareil admis dans la douche.** Par exemple, un luminaire fixe que le fabricant autorise dans le **volume 0**, la zone tout en bas de la douche. Il doit être raccordé à demeure et alimenté en **très basse tension de sécurité (TBTS)**. Sa source d’alimentation doit être hors des volumes 0 et 1, et son câble d’alimentation est encastré dans la paroi fixe selon les règles de pose. Une boîte de dérivation reste interdite dans le volume 0, même en TBTS.
+
+**Contre-exemple : le câble qui va seulement vers la chambre.** Si un câble neuf passe dans les 5 premiers centimètres de la paroi, côté douche, à un endroit qui relève du volume 1, il ne peut pas servir uniquement à alimenter une prise de la chambre. Il faut prévoir un autre trajet.
+
+**Et sous le receveur ?** L’espace sous le bac de douche fait partie du **volume 1**, pas du volume 0. Une boîte qui sert à alimenter ou protéger du matériel dans un autre local n’y est pas admise. Pour une dérivation ordinaire, préférez un endroit sec et accessible.
+
+[Texte du RGIE : § 7.1.5.2, a, b et e](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=245).
+
+:::
+
 ## 1. Les distances qui changent la conception
 
 Depuis le **1er mars 2025**, le Livre 1 distingue le **lieu contenant une douche ou une baignoire** et les **volumes de protection** à l’intérieur de ce lieu. Les volumes 0, 1 et 2 subsistent selon la configuration ; le volume 1bis et le volume 3 ne font plus partie du nouveau découpage.
@@ -33,10 +45,6 @@ Coupe de principe, non à l’échelle
 Côté douche  │ face finie │ premiers 5 cm de paroi fixe │ reste de la paroi
              │            │ vérifier le § 7.1.5.2 e   │ vérifier les autres règles
 ~~~
-
-:::caution[Exemple de chantier]
-Un câble neuf prévu pour une prise de chambre ne doit pas traverser à faible profondeur la partie de paroi qui relève du volume 1 de la douche. Faites passer ce circuit ailleurs plutôt que de présumer que le carrelage ou une gaine règle le problème.
-:::
 
 ## 3. Boîtes de dérivation
 

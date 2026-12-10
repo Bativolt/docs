@@ -8,6 +8,18 @@ description: "Belgium: wiring and junction boxes behind shower tiles, protection
 
 <!-- truncate -->
 
+:::tip[In plain language: two cables, two answers]
+
+**Exception: the cable feeds equipment permitted in the shower.** Take a fixed light that the manufacturer says is suitable for **zone 0**, the area at the very bottom of the shower. It must be permanently connected and supplied by **safety extra-low voltage (SELV)**. Its power source must be outside zones 0 and 1, and its supply cable is recessed into the fixed wall in line with the wiring rules. A junction box is still prohibited in zone 0, even on SELV.
+
+**Counterexample: a cable only going to the bedroom.** If the new cable runs within the first 5 cm of the wall on the shower side at a point in zone 1, it cannot be there just to feed a bedroom socket. Use a different route.
+
+**And under the shower tray?** The space beneath the tray is part of **zone 1**, not zone 0. A junction box feeding or protecting equipment in another room is not permitted there. Choose a dry, accessible location for an ordinary junction.
+
+[Official requirements: § 7.1.5.2, a, b and e (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=245).
+
+:::
+
 ## 1. What the distances actually mean
 
 Since **1 March 2025**, Book 1 distinguishes the **location containing a bath or shower** from the **protection zones** within it. Zones 0, 1 and 2 still apply, depending on the layout. Former zones 1bis and 3 are not part of the new classification.
@@ -33,10 +45,6 @@ Conceptual cross-section, not to scale
 Shower side │ finished face │ first 5 cm of fixed wall │ rest of wall
             │               │ check § 7.1.5.2 e       │ check other rules
 ~~~
-
-:::caution[Site example]
-Do not run a new cable to a bedroom socket just beneath the surface of a wall section that falls in shower zone 1. Route it elsewhere. Tiles or a conduit alone do not make that route permissible.
-:::
 
 ## 3. Junction boxes
 
