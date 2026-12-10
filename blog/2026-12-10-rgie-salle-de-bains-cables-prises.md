@@ -1,99 +1,61 @@
 ---
-title: "RGIE 2026 : salle de bains, câbles derrière la douche, prises et dérogations"
+title: "RGIE salle de bains : câbles derrière la douche, prises et dérogations"
 slug: rgie-salle-de-bains-cables-prises
-description: "Guide pratique belge : distances de 4 m, 3 m et 5 cm, volumes de sécurité, boîtes de dérivation et installations existantes."
+description: "Belgique : que dit le RGIE sur les câbles et boîtes derrière la douche, les distances, les prises et les installations existantes ?"
 ---
 
-Peut-on encastrer un XVB derrière le carrelage d'une douche ? Installer une boîte de dérivation dans cette paroi ? Depuis le 1er mars 2025, il faut distinguer le lieu contenant une douche ou une baignoire des volumes de protection à l'intérieur de ce lieu.
+**Un câble derrière le carrelage de la douche n’est pas toujours interdit.** Un câble neuf qui ne fait que traverser un volume de protection pour alimenter une autre pièce n’est pas dans le même cas qu’une alimentation destinée à un équipement admis dans ce volume. La destination du câble, son trajet exact et sa profondeur font la différence.
 
 <!-- truncate -->
 
 ## 1. Les distances qui changent la conception
 
-Le chapitre 7.1 du Livre 1 définit un lieu jusqu'à 4 m horizontalement des arrivées d'eau fixes et jusqu'à 3 m au-dessus du sol fini, avec limitation par les parois fixes répondant aux critères réglementaires. Les prescriptions relatives aux canalisations s'étendent également aux premiers 5 cm des parois fixes.
+Depuis le **1er mars 2025**, le Livre 1 distingue le **lieu contenant une douche ou une baignoire** et les **volumes de protection** à l’intérieur de ce lieu. Les volumes 0, 1 et 2 subsistent selon la configuration ; le volume 1bis et le volume 3 ne font plus partie du nouveau découpage.
 
-Les volumes 0, 1 et 2 subsistent. Le volume 3 et le volume 1bis ne font plus partie de la nouvelle classification.
+| Repère | Ce qu’il sert à vérifier |
+| --- | --- |
+| 4 m horizontalement et 3 m en hauteur | Limites du lieu, à apprécier avec les arrivées d’eau fixes, le sol fini et les parois admissibles. Ce n’est pas une règle imposant de placer chaque prise à 4 m. |
+| 1,20 m | Repère horizontal du volume 1 d’une douche seule, depuis le centre des arrivées fixes, sous réserve de la configuration et des règles sur les parois. |
+| 60 cm | Étendue du volume 2 autour du volume 1 d’une baignoire, selon les règles de mesure. Le régime actuel ne prévoit pas de volume 2 pour une douche seule. |
+| 5 cm | Profondeur à prendre en compte dans les parois fixes du côté du lieu pour les prescriptions relatives aux canalisations. Ce n’est pas un feu vert automatique à une profondeur plus grande. |
 
-```text
-Coupe de principe (non à l’échelle)
-
-          plafond / limite 3 m
-          ┌─────────────────────────────┐
-          │                             │
- arrivée  ●──── 1,20 m ────┐            │
- fixe     │ volume 1       │ hors volume│
-          │                │            │
- sol fini └────────────────┴────────────┘
-          |──────── jusqu’à 4 m ────────|
-
- Coupe de paroi :
- douche | carrelage | premiers 5 cm | reste du mur
-        |           | câble A       | câble B
-        |           | § 7.1.5.2 e   | règles générales*
- * Sous réserve des autres prescriptions applicables.
-```
-
-La mesure horizontale part de la sortie du robinet de baignoire, de la douche de tête fixe ou du raccord fixe du flexible. Une paroi verticale doit notamment atteindre 2,25 m ou rejoindre un plafond admissible pour limiter le lieu. Un rideau ou une paroi coulissante ne constitue pas une paroi fixe. Les portes de douche ne sont pas prises en compte pour délimiter le lieu. Les règles de contournement des obstacles pour les volumes sont distinctes : consulter le § 7.1.3 et ses figures.
+Avec un flexible, on repère son raccord fixe, pas la douchette en mouvement. Un rideau n’est pas une paroi fixe. Les portes et les obstacles ne sont pas traités de la même façon pour délimiter le lieu et pour mesurer les volumes. Voyez les [vues en plan et en élévation du guide RGIE](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-plan).
 
 ## 2. Câbles derrière le carrelage : ce qui est interdit
 
-Référence : § 7.1.5.2 e.
+Dans les volumes 1 et 2, le § 7.1.5.2 e limite les canalisations à celles qui alimentent le matériel électrique des volumes 0, 1 ou 2. Le volume 0 est soumis à des restrictions encore plus strictes. Dans le lieu et jusqu’à 5 cm dans ses parois fixes, les canalisations ne peuvent pas comporter d’élément métallique autre que leurs conducteurs, par exemple une armure ou un conduit en acier.
 
-- Dans le volume 0, seules les canalisations intégrées au matériel admis sont possibles ; son alimentation fait l'objet de prescriptions particulières de pose encastrée.
-- Dans les volumes 1 et 2, les câbles doivent servir aux équipements des volumes 0, 1 ou 2. Un nouveau câble traversant la paroi de douche à faible profondeur pour alimenter uniquement une chambre voisine ne répond pas à cette règle.
-- Dans le lieu et jusqu'à 5 cm dans ses parois fixes, les canalisations ne peuvent comporter de parties métalliques autres que leurs conducteurs.
-- Un câble alimentant un équipement autorisé dans la douche peut être encastré selon les modes de pose admis. Il n'existe donc pas d'interdiction absolue de tout câble derrière le carrelage.
-- Au-delà de 5 cm, la prescription particulière d'encastrement ne s'applique plus sur cette seule base ; les règles générales de pose, de protection mécanique et les éventuelles autres influences externes restent applicables.
+Un circuit de la salle de bains peut aussi desservir un autre local. Cela ne rend pas pour autant admissible un tronçon qui ne fait que traverser un volume 1 ou 2 sans servir au matériel des volumes.
 
-:::caution[Conseil de chantier]
-Évitez de faire transiter les circuits étrangers à la douche dans ses parois superficielles. Privilégiez un cheminement extérieur aux volumes et vérifiez la profondeur réelle depuis la face finie avant fermeture.
+~~~text
+Coupe de principe, non à l’échelle
+
+Côté douche  │ face finie │ premiers 5 cm de paroi fixe │ reste de la paroi
+             │            │ vérifier le § 7.1.5.2 e   │ vérifier les autres règles
+~~~
+
+:::caution[Exemple de chantier]
+Un câble neuf prévu pour une prise de chambre ne doit pas traverser à faible profondeur la partie de paroi qui relève du volume 1 de la douche. Faites passer ce circuit ailleurs plutôt que de présumer que le carrelage ou une gaine règle le problème.
 :::
 
 ## 3. Boîtes de dérivation
 
-Le § 7.1.5.2 a interdit les boîtes de jonction, connexion et dérivation dans le volume 0. Dans les volumes 1 et 2, une boîte ne peut servir à alimenter ou protéger du matériel situé dans un autre lieu. L'absence d'interdiction générale dans ces deux volumes ne dispense pas de vérifier les autres conditions de pose, d'accessibilité et de protection contre l'eau.
-
-Une boîte ordinaire recouverte définitivement de carrelage n'est pas une solution de maintenance acceptable. BATIVOLT recommande de placer les jonctions accessibles hors des volumes, idéalement du côté sec de la paroi. Un indice IP élevé ne dispense pas des autres prescriptions.
+Pas de boîte de jonction, de connexion ou de dérivation dans le volume 0. Dans les volumes 1 et 2, une boîte ne peut pas servir à alimenter ou protéger du matériel situé dans un autre lieu (§ 7.1.5.2 a). Pour une jonction ordinaire, privilégiez un emplacement accessible hors des volumes, côté sec si possible. L’indice IP ne suffit pas à autoriser l’emplacement ; ne condamnez pas la boîte sous le carrelage.
 
 ## 4. Prises, interrupteurs et équipements
 
-| Emplacement | Prescription pratique |
-| --- | --- |
-| Douche, volume 1 | Rayon de 1,20 m depuis l'arrivée fixe, sous réserve des parois et règles de mesure |
-| Baignoire, volume 1 | Emprise de la baignoire |
-| Baignoire, volume 2 | Bande de 60 cm autour du volume 1 |
-| Douche | Pas de volume 2 dans le nouveau régime |
-| Volume 0 | Pas de prise ordinaire ; matériel spécifiquement autorisé, protection contre l'immersion |
-| Volume 1 | Pas de prise 230 V ordinaire ; appareils fixes adaptés et raccordés à demeure, commandes et prises TBTS selon conditions |
-| Volume 2 | Prise basse tension sous différentiel très haute sensibilité (10 mA maximum) ou séparation individuelle par transformateur de 100 W maximum |
-| Hors volumes, dans le lieu | Prises et commandes ordinaires possibles sous réserve des protections et influences externes applicables |
+Pas de prise 230 V ordinaire en volume 0 ou 1. En volume 2 d’une baignoire, le texte prévoit des conditions particulières pour les socles basse tension : notamment un différentiel de très haute sensibilité ou une séparation individuelle par transformateur de 100 W maximum. Il faut vérifier **la prise et l’appareil** séparément ; une rallonge ne rend pas un appareil admissible. Hors volumes, les protections applicables au lieu restent à vérifier, ainsi que l’exposition à l’eau et l’équipotentialité selon le cas.
 
-La hauteur du volume 1 est normalement au moins 2,25 m ; vérifier notamment les arrivées d'eau plus hautes. Pour une douche sans receveur ou avec receveur de profondeur inférieure à 10 cm, le volume 0 atteint 10 cm au-dessus du sol dans la zone définie par le règlement. Les figures officielles du § 7.1.3 font foi.
-
-Les protections contre l'eau sont généralement IPX7 en volume 0 et IPX4 en volumes 1 et 2 ; des conditions particulières existent, notamment en présence de jets d'eau et pour certaines prises du volume 2. Consulter le tableau 7.3. Les circuits concernés doivent bénéficier de la protection différentielle prescrite, généralement 30 mA maximum, avec dispositifs placés hors du lieu. Vérifier également la liaison équipotentielle supplémentaire et les conditions propres à la TBTS.
-
-Un lavabo seul ne crée pas les volumes d'une douche ou d'une baignoire. Il faut néanmoins tenir compte des projections et de la présence éventuelle d'une douche à proximité.
+Un lavabo seul ne crée pas les volumes d’une douche ou d’une baignoire. Si une douche se trouve dans la même pièce, la distance à mesurer pour déterminer ses volumes part de ses références réglementaires, pas du lavabo. Voir [appareils et prises selon le volume](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-equipment).
 
 ## 5. Dérogations : ancien chantier ou nouvelle installation ?
 
-Le § 7.1.1.2 permet, pour les travaux réellement entamés sur place avant le 1er mars 2025 et contrôlés avant mise en usage à partir de cette date, d'appliquer les dérogations pertinentes des §§ 6.5.8.1 point 3 et 6.5.8.2 point 4. Le demandeur informe l'organisme agréé, qui le consigne dans son rapport.
+Pour certains travaux réellement entamés **sur place avant le 1er mars 2025**, et contrôlés avant mise en usage à partir de cette date, le § 7.1.1.2 renvoie aux dérogations des §§ 6.5.8.1 et 6.5.8.2. Le demandeur en informe l’organisme agréé. Une dérogation peut permettre le maintien de certaines canalisations traversantes **existantes** ; elle ne permet pas de poser aujourd’hui un nouveau câble de la même manière. Pour les anciennes installations domestiques, la partie 8 est à vérifier selon la date et le champ précis de chaque disposition.
 
-Le § 6.5.8.1 point 3 permet notamment de conserver l'ancienne délimitation des volumes dans les installations visées, y compris certaines modifications non importantes ou sans incidence sur les volumes ou l'installation. Dans l'ancien régime, le volume 3 s'étendait normalement sur 2,40 m au-delà du volume 2 ; le volume 1bis existait également.
-
-Le § 6.5.8.2 point 4.2 permet, dans son champ d'application, de conserver des câbles traversants existants qui n'alimentent pas le lieu. Si ces câbles sont armés, leur armure doit être isolée sur tout le trajet. Ce maintien ne constitue pas une permission de poser aujourd'hui de nouveaux câbles non conformes.
-
-Pour les installations domestiques anciennes, les sections 8.2.1 et 8.2.2 prévoient d'autres dispositions spécifiques, notamment sous conditions une extension du volume 2 à 1 m pour certaines dérogations anciennes concernant les canalisations, l'équipotentialité et le chauffage incorporé. Ne pas appliquer ces exceptions indistinctement aux rénovations neuves.
-
-Voir aussi notre [article sur les dispositions transitoires](./2026-12-07-salle-de-bains-rgie-transition.md).
+[Deux cas concrets sur le régime transitoire](./salle-de-bains-rgie-transition-2025).
 
 ## 6. Avant de fermer les murs
 
-Identifiez les arrivées d'eau fixes, reportez les distances sur le plan, identifiez la destination de chaque câble, contrôlez la profondeur d'encastrement et l'accessibilité des jonctions. Photographiez les cheminements avant carrelage. En cas de configuration atypique ou de dérogation, faites valider le cas précis par l'organisme agréé avant fermeture.
+Identifiez les arrivées fixes, délimitez les volumes sur le plan, notez ce que chaque câble alimente, vérifiez le trajet et la profondeur depuis la face finie, puis photographiez avant fermeture. Si une paroi, un circuit existant ou une dérogation change la réponse, soumettez le plan à l’organisme agréé avant le carrelage.
 
-## Sources réglementaires
-
-- [Livre 1 du RGIE – SPF Économie](https://economie.fgov.be/fr/publications/reglement-general-sur-les) : §§ 7.1.1 à 7.1.5, 6.5.8 et partie 8.
-- [Arrêté royal du 3 octobre 2024](https://etaamb.openjustice.be/fr/arrete-royal-du-03-octobre-2024_n2024009613.html), applicable depuis le 1er mars 2025.
-- [Synthèse technique Techlink](https://www.techlink.be/sites/default/files/media/files/2025-02/Techlink%20-%20RGIE%20Modification%20chapitre%20Salle%20de%20bain%20-%20022025.pdf).
-
-Guide pédagogique non exhaustif : les figures et le texte réglementaire applicables à la date des travaux priment sur les schémas simplifiés.
+**Source :** [SPF Économie, Livre 1 du RGIE](https://economie.fgov.be/fr/publications/reglement-general-sur-les), chap. 7.1, § 6.5.8 et partie 8. Ce guide est pédagogique : il ne remplace ni les figures réglementaires ni la vérification d’un chantier précis.
