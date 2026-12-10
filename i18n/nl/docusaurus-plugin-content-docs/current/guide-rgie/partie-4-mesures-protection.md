@@ -954,17 +954,13 @@ Overweeg in omgevingen met gevoelige apparatuur het gebruik van UPS-systemen om 
 
 ### Sectie 4.6.2. Bescherming tegen biologische effecten van elektrische en magnetische velden
 
-**Elektromagnetische velden** kunnen biologische effecten hebben op de gezondheid van blootgestelde personen. Installaties moeten deze blootstelling minimaliseren.
+Volgens § 4.6.2 van Boek 1 stellen de ministers bevoegd voor Energie en Welzijn op het Werk, elk binnen zijn bevoegdheid, veiligheidsmaatregelen vast als schadelijke biologische effecten worden vastgesteld. De minister van Energie kan onder meer maatregelen voor velden van transmissie- en distributielijnen, meetmethoden en eisen voor meetapparatuur en software bepalen. **Deze afdeling legt geen universele afstand of algemene blootstellingsgrens voor een woning vast.**
 
-| **Maatregel**                        | **Beschrijving**                                                                                     |
-|-------------------------------------|-----------------------------------------------------------------------------------------------------|
-| **Risicobeoordeling**               | Voer een studie uit naar elektromagnetische velden om risicogebieden te identificeren.             |
-| **Afscherming**                     | Gebruik afschermingsmaterialen om de blootstelling in gevoelige ruimtes te verminderen.            |
-| **Afstand bewaren**                 | Houd een veilige afstand tussen de bronnen van velden en werk- of woonruimtes.                    |
+Ze bevat wel een specifieke regel. Als het elektrisch veld van een transmissie- of distributie-installatie een metalen onderdeel op een potentiaal brengt waardoor in stationaire toestand een **contactstroom van minstens 1 mA** ontstaat, moet dat onderdeel geaard worden. Die **1 mA** slaat op de contactstroom in die situatie. Het is geen algemene blootstellingsgrens voor velden en geen aanspreekwaarde van een differentieelschakelaar.
 
-:::info Gezondheidsadvies 🧑‍⚕️
-Langdurige blootstelling aan elektromagnetische velden kan slaapstoornissen en andere effecten veroorzaken. Het wordt aanbevolen om een veilige afstand te bewaren.
-:::
+**Op het werk** geldt voor blootstelling van werknemers het afzonderlijke kader van Boek V, titel 7 van de Codex over het welzijn op het werk. Het omvat onder meer risicobeoordeling door de werkgever, grenswaarden en preventiemaatregelen. Die beroepsgrenswaarden gelden niet automatisch voor woningen.
+
+**Officiële bronnen:** [AREI Boek 1, § 4.6.2 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=133) · [FOD Werkgelegenheid, elektromagnetische velden op het werk](https://werk.belgie.be/nl/themas/welzijn-op-het-werk/omgevingsfactoren-en-fysische-agentia/elektromagnetische-velden).
 
 ---
 ### Sectie 4.6.3. Bescherming tegen besmettingsrisico's
