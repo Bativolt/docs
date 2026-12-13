@@ -35,4 +35,7 @@ Une fois les spots posés, [mesurez l’éclairement sur la surface](/mesurer-ec
 
 [Lumens, lux et watts](/lumens-lux-watts) · [Éclairage de secours](/docs/checklist/luminaires-de-secours) · [Bibliothèque électricité](/bibliotheque-electricite).
 
+## Ce que change une étagère rehaussée {#distance-plan}
+Le même spot de 36° donne un diamètre repère d’environ **78 cm à 1,20 m** et **52 cm à 80 cm** (distance du spot à la surface, pas au sol). Si l’étagère est surélevée, deux faisceaux qui se rejoignaient auparavant peuvent laisser une zone moins éclairée entre eux. Le calcul ne prédit pas le contraste : confirmez sur la surface et regardez aussi les ombres.
+
 [CIE, définition de l’angle du faisceau](https://cie.co.at/eilvterm/17-27-077).

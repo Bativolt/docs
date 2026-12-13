@@ -35,4 +35,7 @@ Hangen de spots al? [Meet de verlichtingssterkte op het werkvlak](/mesurer-eclai
 
 [Lumen, lux en watt](/lumens-lux-watts) · [Noodverlichting](/docs/checklist/luminaires-de-secours) · [Elektriciteitsbibliotheek](/bibliotheque-electricite).
 
+## Wat verandert bij een hogere plank? {#distance-plan}
+Bij dezelfde spot van 36° bedraagt de richtdiameter ongeveer **78 cm op 1,20 m** en **52 cm op 80 cm** (afstand tussen spot en oppervlak, niet tot de vloer). Op een hogere plank kunnen twee bundels die elkaar eerst raakten een donkerdere strook vrijlaten. De berekening voorspelt het contrast niet: controleer op het oppervlak en let op schaduwen.
+
 [CIE, definitie van bundelhoek](https://cie.co.at/eilvterm/17-27-077).

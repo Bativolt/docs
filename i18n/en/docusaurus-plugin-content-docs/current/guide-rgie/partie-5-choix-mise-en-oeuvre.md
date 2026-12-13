@@ -1029,17 +1029,13 @@ Automatic reset devices provide an additional layer of protection. These systems
 
 #### Subsection 5.3.4.1. Household Appliances 🍽️
 
-Household appliances, such as refrigerators or washing machines, consume energy for various functions. To minimize costs and environmental impact, it is recommended to select appliances with **high energy efficiency ratings** (A+++ class). Their installation must also comply with safety standards to prevent risks of shock or fire.
+**Buying guidance, not an RGIE rule.** [Household fridges and freezers](https://energy-efficient-products.ec.europa.eu/product-list/fridges-and-freezers_en) and [household washing machines](https://energy-efficient-products.ec.europa.eu/product-list/washing-machines_en) have used the EU A–G scale since 1 March 2021. Compare similar capacities and uses by **kWh per year** for refrigeration and **kWh per 100 Eco 40–60 cycles** for washing machines. The old letter cannot be directly converted: the methods have changed. The label does not tell you whether the connection is suitable.
 
 ---
 
 #### Subsection 5.3.4.2. Lighting Devices 💡
 
-Lighting devices should be chosen for their **luminous efficiency** and safety. For example, **LED bulbs** are highly efficient in terms of energy savings and durability. Install luminaires according to recommendations to ensure optimal safety and extend their lifespan.
-
-   :::tip Energy-Efficient Lighting 🌱
-   Choose LED luminaires to reduce electricity costs and minimize environmental impact.
-   :::
+When replacing a spotlight with LED, compare the cap, stated voltage, dimensions and any dimming control. A matching cap alone is not enough: verify the lamp, supply and dimmer combination in the product instructions. See [how to read a compatibility matrix](/compatibilite-spots-led#lire-matrice) and [compare useful light output](/lumens-lux-watts). In bathrooms, separately check [the zones and conditions in § 7.1](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-volumes). These are selection pointers, not approval of the connection.
 
 ---
 

@@ -44,4 +44,10 @@ The 3 × 3 grid, example lux values and ratio are not regulatory measurement rul
 
 To understand how light spreads, see [LED spotlight beam angles](/spots-led-angle). To compare the appearance of two whites, see [CCT, CRI and Duv](/temperature-couleur-cct). The [BATIVOLT blog on light bulb lumens](https://www.bativolt.com/en/post/lumens-light-bulb-lux-watts) helps you read the box before buying. Browse the [electrical library](/bibliotheque-electricite) for related guides.
 
+## Compare before and after without mixing in daylight {#avant-apres}
+Mark your measurement points and repeat the survey at the same locations, keeping the sensor height and orientation fixed. To compare the luminaires alone, preferably measure without daylight and use the same control settings. Record the mean **and** the minimum: an average rising from **247 to 280 lx** while the darkest point falls from **210 to 170 lx** may be bad news for someone working at that exact spot. This is an invented example, not a threshold.
+
+## A bright source can cause glare even at low lux {#eblouissement}
+A lux meter measures light arriving at the chosen point. It cannot tell whether a small, bright source in your field of view is uncomfortable. A worktop can be well lit while a bare spotlight is uncomfortable to look at from the table. Check at seated eye level too, considering direct views of sources and reflections. An average lux value is not a glare measurement. [CIE definition of glare](https://cie.co.at/eilvterm/17-22-098).
+
 **Sources:** CIE, [illuminance](https://cie.co.at/eilvterm/17-21-060), [illuminance uniformity](https://cie.co.at/eilvterm/17-29-160), [photometric distance law](https://cie.co.at/eilvterm/17-25-104) and [illuminance meter performance, ISO/CIE 19476](https://www.cie.co.at/publications/characterization-performance-illuminance-meters-and-luminance-meters).

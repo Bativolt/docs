@@ -23,6 +23,8 @@ Not sure what the technical term is? [Choose a route by situation](/parcours-ele
 
 ## Lighting
 
+**What are you trying to solve?** [Replacing a halogen spotlight with LED](/compatibilite-spots-led#lire-matrice) · [Comparing energy labels](/lumens-lux-watts#classe-efficacite-ue) · [The worktop is still dark after replacement](/mesurer-eclairement-lux#avant-apres).
+
 - [Lumens, lux and watts on an LED spotlight specification](/lumens-lux-watts). A worked calculation explains the difference between light output and light arriving at a surface.
 - [Choose an LED spotlight by beam angle and height](/spots-led-angle). Compare 24° and 60° on the illuminated plane.
 - [Colour temperature: CCT, CRI, Duv and SDCM](/temperature-couleur-cct). Read an LED datasheet and see why two 3,000 K whites can look different.

@@ -23,6 +23,8 @@ Vous ne connaissez pas le terme technique ? [Choisissez un parcours selon votre 
 
 ## Éclairage
 
+**Quel est votre problème ?** [Un spot LED doit remplacer un halogène](/compatibilite-spots-led#lire-matrice) · [L’étiquette est difficile à comparer](/lumens-lux-watts#classe-efficacite-ue) · [Le plan paraît trop sombre malgré le remplacement](/mesurer-eclairement-lux#avant-apres).
+
 - [Lumens, lux et watts : lire la fiche d’un spot](/lumens-lux-watts). Un calcul illustré pour comprendre ce qu’un spot annonce et ce que reçoit une surface.
 - [Choisir un spot LED : angle et hauteur](/spots-led-angle). Comparer 24° et 60° sur un plan éclairé.
 - [Température de couleur : CCT, IRC, Duv et SDCM](/temperature-couleur-cct). Lire une fiche LED et comprendre pourquoi deux blancs à 3 000 K peuvent différer.

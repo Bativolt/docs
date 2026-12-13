@@ -1024,17 +1024,13 @@ Automatische herinschakelingsapparaten bieden een extra laag bescherming. Deze s
 
 #### Onderafdeling 5.3.4.1. Huishoudelijke Apparaten 🍽️
 
-Huishoudelijke apparaten, zoals koelkasten en wasmachines, verbruiken energie voor verschillende functies. Om kosten en milieu-impact te minimaliseren, wordt aanbevolen apparaten te kiezen met een **hoge energie-efficiëntie** (klasse A+++). De installatie moet ook voldoen aan de veiligheidsnormen om risico's op schokken of brand te voorkomen.
+**Kooptip, geen AREI-voorschrift.** Voor [huishoudelijke koelkasten en diepvriezers](https://energy-efficient-products.ec.europa.eu/product-list/fridges-and-freezers_en) en [huishoudelijke wasmachines](https://energy-efficient-products.ec.europa.eu/product-list/washing-machines_en) geldt sinds 1 maart 2021 het EU-label van A tot G. Vergelijk bij gelijkaardige capaciteit en gebruik de **kWh/jaar** bij koeltoestellen en de **kWh/100 cycli van het programma Eco 40–60** bij wasmachines. De oude letter is niet rechtstreeks om te rekenen: de methoden zijn veranderd. Het label zegt niet of de aansluiting geschikt is.
 
 ---
 
 #### Onderafdeling 5.3.4.2. Verlichtingsapparaten 💡
 
-Verlichtingsapparaten moeten worden gekozen op basis van hun **lichtopbrengst** en veiligheid. **LED-lampen** zijn zeer efficiënt op het gebied van energie en duurzaamheid. Installeer de armaturen volgens de aanbevelingen voor optimale veiligheid en een langere levensduur.
-
-   :::tip Energiezuinige Verlichting 🌱
-   Kies voor LED-verlichting om energiekosten te verlagen en de milieu-impact te minimaliseren.
-   :::
+Wie een spot door led vervangt, vergelijkt de lampvoet, de aangegeven spanning, de afmetingen en, indien aanwezig, de dimmer. Een passende lampvoet volstaat niet: raadpleeg de handleidingen voor de combinatie van lamp, voeding en dimmer. Bekijk [hoe je een compatibiliteitstabel leest](/compatibilite-spots-led#lire-matrice) en [hoe je de nuttige lichtstroom vergelijkt](/lumens-lux-watts). Controleer in een badkamer apart [de volumes en voorwaarden van § 7.1](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-volumes). Dit zijn selectiecriteria, geen goedkeuring van de aansluiting.
 
 ---
 

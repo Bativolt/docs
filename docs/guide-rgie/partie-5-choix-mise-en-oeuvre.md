@@ -1029,17 +1029,13 @@ Les dispositifs à refermeture automatique apportent une couche de protection su
 
 #### Sous-section 5.3.4.1. Appareils électrodomestiques 🍽️
 
-Les appareils électrodomestiques, comme les réfrigérateurs ou les machines à laver, consomment de l'énergie pour leurs diverses fonctions. Pour minimiser les coûts et l’impact environnemental, il est recommandé de choisir des appareils avec une **efficacité énergétique élevée** (classe A+++). Leur installation doit également respecter les normes de sécurité pour éviter les risques de choc ou d’incendie.
+**Repère d’achat, distinct du RGIE.** Les [réfrigérateurs et congélateurs domestiques](https://energy-efficient-products.ec.europa.eu/product-list/fridges-and-freezers_en) et les [lave-linge domestiques](https://energy-efficient-products.ec.europa.eu/product-list/washing-machines_en) sont étiquetés sur l’échelle UE de A à G depuis le 1er mars 2021. À capacité et usage comparables, lisez les **kWh/an** pour le froid et les **kWh/100 cycles du programme Eco 40–60** pour le lave-linge. L’ancienne lettre ne se convertit pas directement : les méthodes ont changé. L’étiquette ne dit pas si le raccordement convient.
 
 ---
 
 #### Sous-section 5.3.4.2. Appareils d'éclairage 💡
 
-Les appareils d’éclairage doivent être choisis pour leur **efficacité lumineuse** et leur sécurité. Les **ampoules LED** sont par exemple très performantes en termes d'efficacité énergétique et de durabilité. Installez les luminaires conformément aux recommandations pour garantir une sécurité optimale et prolonger leur durée de vie.
-
-   :::tip Éclairage écoénergétique 🌱
-   Optez pour des luminaires LED pour réduire les coûts d’électricité et minimiser l’impact environnemental.
-   :::
+Pour remplacer un spot par une LED, comparez le culot, la tension indiquée, l’encombrement et, si elle existe, la commande de variation. Un culot compatible mécaniquement ne suffit pas : il faut vérifier l’association lampe, alimentation et variateur d’après les notices. Voir [comment lire une matrice de compatibilité](/compatibilite-spots-led#lire-matrice) et [comparer la lumière utile](/lumens-lux-watts). Pour une salle de bains, vérifiez séparément [les volumes et les conditions du § 7.1](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-volumes). Ce sont des repères de choix, pas une validation du raccordement.
 
 ---
 

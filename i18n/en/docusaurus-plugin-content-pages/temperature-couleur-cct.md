@@ -45,4 +45,7 @@ The nominal white and average Ra are identical. For the one saturated red sample
 
 For the origin of the kelvin and the story of warm and cool light, read [BATIVOLT’s blog: what does kelvin mean in lighting?](https://www.bativolt.com/en/post/kelvin-lighting-warm-cool-white). Find related guides in the [electrical library](/bibliotheque-electricite).
 
+## Compare two whites without mixing variables {#comparer-deux-blancs}
+Compare the lamps side by side on the same material, with stable ambient light and similar illuminance. Start on matte grey or white to compare tint, then look at the materials the lights will actually illuminate. Note separately if the new spot is brighter or more directional: you cannot attribute the whole difference to its kelvin value. Use [the same measurement method before and after](/mesurer-eclairement-lux#avant-apres) to check the light level.
+
 **Sources:** BIPM, [SI Brochure](https://www.bipm.org/en/si-brochure-9); CIE, [CCT definition](https://cie.co.at/eilvterm/17-23-068), [Duv definition and example in the CIE proceedings](https://files.cie.co.at/x047_2020/x047_CIE_2020_Open_Access_Papers.pdf#page=16), [technical note on chromaticity differences](https://www.cie.co.at/publications/chromaticity-difference-specification-light-sources) and [colour rendering method](https://cie.co.at/publications/method-measuring-and-specifying-colour-rendering-properties-light-sources).

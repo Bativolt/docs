@@ -44,4 +44,10 @@ Het raster van 3 × 3, de voorbeeldwaarden en de berekende gelijkmatigheid zijn 
 
 Lees ook hoe de [bundelhoek van ledspots](/spots-led-angle) het licht verdeelt en hoe je [CCT, CRI en Duv](/temperature-couleur-cct) leest. De [BATIVOLT-blog over lumen, lux en watt](https://www.bativolt.com/nl/post/lumen-lamp-lux-watt) helpt je de verpakking lezen. Meer fiches vind je in de [elektriciteitsbibliotheek](/bibliotheque-electricite).
 
+## Voor en na vergelijken zonder daglicht mee te rekenen {#avant-apres}
+Markeer de meetpunten en herhaal de meting op dezelfde plaats, met de sensor op dezelfde hoogte en in dezelfde richting. Meet bij voorkeur zonder daglicht als je alleen de verlichting vergelijkt en behoud dezelfde instellingen. Noteer gemiddelde **én** minimum: van gemiddeld **247 naar 280 lx** gaan terwijl het donkerste meetpunt van **210 naar 170 lx** zakt kan ongunstig zijn voor wie precies daar werkt. Fictief voorbeeld, geen grenswaarde.
+
+## Een felle bron kan verblinden, ook bij weinig lux {#eblouissement}
+Een luxmeter meet het invallende licht op het gekozen punt. Hij geeft niet aan of een kleine, felle lichtbron in je gezichtsveld hinderlijk is. Voorbeeld: een werkblad is goed verlicht, maar van aan tafel zie je rechtstreeks in een open spot. Vergelijk ook vanuit zithoogte, let op de zichtbaarheid van de bron en op reflecties. Een gemiddeld aantal lux is geen maat voor verblinding. [CIE-definitie van verblinding](https://cie.co.at/eilvterm/17-22-098).
+
 **Bronnen:** CIE, [verlichtingssterkte](https://cie.co.at/eilvterm/17-21-060), [gelijkmatigheid](https://cie.co.at/eilvterm/17-29-160), [fotometrische afstandswet](https://cie.co.at/eilvterm/17-25-104) en [prestaties van luxmeters, ISO/CIE 19476](https://www.cie.co.at/publications/characterization-performance-illuminance-meters-and-luminance-meters).
