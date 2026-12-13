@@ -261,18 +261,13 @@ Bij een woning met een eigen aardverbinding volstaat **46 Ω** niet om de instal
 
 #### Ondersectie 4.2.4.4. Bescherming tegen indirecte elektrische schokken in niet-huishoudelijke installaties 🏢
 
-Niet-huishoudelijke installaties, zoals in commerciële en industriële omgevingen, vereisen strengere beschermingsnormen om de veiligheid van werknemers en gebruikers te waarborgen.
+**Het AREI legt niet één gevoeligheid op voor alle niet-huishoudelijke installaties.** Bij gebruik van een differentieelschakelaar bepaalt § 4.2.4.4.d onder meer dat het product van de toegekende differentieelstroom (in A) en de spreidingsweerstand van de aarding van de massa’s (in Ω) niet hoger mag zijn dan de toepasselijke conventionele grensspanning. Het AREI stelt ook verschillende maxima voor die weerstand vast naargelang de omstandigheden. Een industrieel of commercieel gebruik bepaalt dus niet op zichzelf de gevoeligheid.
 
-| Beschermingsmaatregelen       | Beschrijving                                                                                                                                          | Toepassingsvoorbeelden             |
-|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------|
-| **Verhoogde veiligheidsnormen** | Installaties moeten voldoen aan specifieke eisen voor aarding, automatische beschermingen en foutdetectiesystemen.                                   | Industriële zones, openbare sites  |
-| **Toezichtsystemen** 🖥️       | Integratie van toezicht- en controlesystemen om fouten in realtime te detecteren en snelle interventies mogelijk te maken.                             | Ziekenhuizen, grote bedrijven      |
-| **Infrastructuurplanning**    | Ontwerp installaties zodanig dat toegang tot onder spanning staande delen wordt geminimaliseerd om onbedoeld contact te voorkomen.                     | Ondergrondse kabels, beveiligde kasten |
-| **Risicobeoordeling**         | Voer risicoanalyses uit om kwetsbaarheden te identificeren en corrigeren, afhankelijk van het type installatie.                                       | Fabrieken, opslagruimtes, openbare ruimtes |
+**Gemeenschappelijke delen van een residentieel geheel zijn een apart geval.** § 4.2.4.4.e verwijst naar de huishoudelijke bescherming tegen onrechtstreekse aanraking, met een uitzondering op het differentieel aan het begin voor bepaalde veiligheids- of kritische stroombanen. Voor de verdeelkast van de gemeenschappelijke delen gelden dus niet automatisch dezelfde regels als voor een werkplaats.
 
-   :::warning Veiligheidswaarschuwing! ⚠️
-   In omgevingen met veel verkeer, zoals winkelcentra of industriële ruimtes, moeten de beschermingssystemen elk kwartaal worden geïnspecteerd.
-   :::
+Zie de [frequentie van controlebezoeken](/docs/guide-rgie/partie-6-controles-installations#sectie-652-frequentie-van-controlebezoeken) voor de termijnen. Onderhoud van de beveiliging staat los van een reglementaire controle.
+
+[Officiële tekst: AREI Boek 1, § 4.2.4.4.d–e (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=116).
 
 ---
 

@@ -51,17 +51,7 @@ Brandpreventie is essentieel bij de keuze en installatie van materieel.
 
 ### Sectie 5.1.2. Toepassingsgebied 📏
 
-De algemene regels zijn van toepassing op alle soorten elektrische installaties, zowel **residentieel, commercieel als industrieel**.
-
-| Toepassingsgebied | Doelstelling                                                   |
-|-------------------|----------------------------------------------------------------|
-| **Residentieel**  | Veiligheid van bewoners garanderen en storingen minimaliseren.  |
-| **Industrieel**   | Conformiteit van installaties met compatibele apparatuur.       |
-| **Commercieel**   | Incidentenrisico's verminderen en de veiligheid en duurzaamheid optimaliseren.|
-
-   :::tip Installatietips 🏠
-   Controleer of de materialen en apparaten geschikt zijn voor de specifieke omgeving van de installatie.
-   :::
+§ 5.1.2 bepaalt voor welk **materieel** de gemeenschappelijke regels gelden: zeer lage spanning, lage spanning en bepaalde hoogspanningstoestellen die met lage spanning worden gevoed en een beperkt vermogen hebben. Wonen, handel of industrie is hier niet het criterium. Zie voor dat laatste geval het [toepassingsgebied van Boek 1, § 1.2.1](/docs/guide-rgie/partie-1-prescriptions-generales#sectie-121-algemeen-regime).
 
 ---
 
@@ -69,58 +59,44 @@ De algemene regels zijn van toepassing op alle soorten elektrische installaties,
 
 #### Onderafdeling 5.1.3.1. Algemene Richtlijnen
 
-Conformiteit met normen garandeert de veiligheid, betrouwbaarheid en efficiëntie van elektrische apparatuur.
+§ 5.1.3.1 bepaalt wanneer elektrisch materieel **geacht wordt de vereiste veiligheid te bieden**. Het verwijst onder meer naar Boek IX van het Wetboek van economisch recht voor het op de markt brengen van niet-gereglementeerd elektrisch materieel. Voor hoogspanningstoestellen die met lage spanning worden gevoed en een beperkt vermogen hebben, bestaat ook een specifieke mogelijkheid met isolatieproeven en een kenplaat.
 
-- **Internationale Normen**: Gebruik apparatuur die voldoet aan de **IEC**- en Europese normen.
-- **Certificering**: Apparaten moeten gecertificeerd zijn om hun conformiteit aan te tonen.
-- **Documentatie**: Zorg voor volledige documentatie, inclusief technische fiches en installatiehandleidingen.
-
-   :::tip Conformiteitstip ✔️
-   Houd de conformiteitscertificaten van elk apparaat up-to-date om controles te vergemakkelijken en de conformiteit van uw installatie te waarborgen.
-   :::
+**Product en installatie zijn twee verschillende controles.** Een markering of productfiche bewijst op zichzelf niet dat het materieel geschikt is voor die plaats of stroombaan. Controleer ook het door de fabrikant beoogde gebruik en de [uitwendige invloeden](#choix-influences-externes). [Brondocument, p. 127](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=139).
 
 ---
 
 #### Onderafdeling 5.1.3.2. Uitzonderingen op de Normen
 
-Bepaalde uitzonderingen op de normen zijn mogelijk voor tijdelijke installaties of specifieke situaties.
-
-- **Risicoanalyse**: Voer een risicoanalyse uit voordat u afwijkt van de normen.
-- **Verantwoording van Uitzonderingen**: Documenteer elke uitzondering om traceerbaarheid te waarborgen tijdens controles.
-
-   :::info Specifieke Vereiste 📄
-   Uitzonderingen op de normen moeten technisch onderbouwd en gedocumenteerd zijn om de veiligheid van de installatie te garanderen.
-   :::
+Deze uitzondering betreft **geen tijdelijke werven in het algemeen en geen gewone huishoudelijke stopcontacten of verdeelborden**. Ze geldt voor hoogspanningstoestellen die met lage spanning worden gevoed, een beperkt vermogen hebben en niet aan § 5.1.3.1 voldoen. De tekst bepaalt afstanden in lucht en bij andere isolatiematerialen een minstens gelijkwaardig isolatieniveau. [Zie Boek 1, p. 127](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=139).
 
 ---
 
 ### Onderafdeling 5.1.3.3. Differentieelstroombeschermingsinrichtingen (RCD)
 
-**RCD's** spelen een cruciale rol bij de bescherming tegen elektrische schokken.
+**30 mA en 300 mA zijn geen categorieën van gebouwen.** Het zijn waarden voor de gevoeligheid (toegekende differentieelstroom, IΔn), niet de toegekende stroom in ampère.
 
-| Type RCD          | Gevoeligheid (mA) | Toepassing                                    |
-|-------------------|-------------------|-----------------------------------------------|
-| **Huishoudelijk** | 30 mA             | Bescherming van personen                      |
-| **Industrieel**   | 300 mA            | Bescherming van apparatuur en personeel       |
+- **Huishoudelijke installatie:** aan het begin staat in de regel minstens één differentieelschakelaar van **maximaal 300 mA**. Voor de kringen en situaties die het AREI noemt, geldt bij huishoudelijke wisselstroom een gevoeligheid van **maximaal 30 mA**. Die bescherming is niet beperkt tot badkamers. Zie [Deel 4, § 4.2.4.3](/docs/guide-rgie/partie-4-mesures-protection#ondersectie-4243-bescherming-tegen-indirecte-elektrische-schokken-in-huishoudelijke-installaties-) voor de betrokken kringen en bijzondere situaties.
+- **Niet-huishoudelijke installatie:** de keuze hangt af van de beschermingsmaatregelen en de situatie. Voor gemeenschappelijke delen van een residentieel geheel gelden specifieke bepalingen. Zie [Deel 4, § 4.2.4.4](/docs/guide-rgie/partie-4-mesures-protection#ondersectie-4244-bescherming-tegen-indirecte-elektrische-schokken-in-niet-huishoudelijke-installaties-).
 
-   :::tip Onderhoudstip voor RCD's 🔧
-   Test RCD's regelmatig om hun werking te controleren. Druk minstens één keer per maand op de testknop.
-   :::
+:::tip Testknop T (TEST)
+Volg de handleiding van het toestel en de toepasselijke onderhoudsvoorschriften. Met de [testknop T](/docs/infractions/disjoncteur-differentiel-non-fonctionnel) controleer je of het toestel via zijn ingebouwde testkring uitschakelt. Dit is geen meting van de aardingsweerstand en geen gelijkvormigheidscontrole.
+:::
 
 ---
 
 ### Onderafdeling 5.1.3.3. Differentieelstroombeschermingsinrichtingen
 
-Differentieelstroombeschermingsinrichtingen spelen een cruciale rol bij de bescherming tegen elektrische schokken.
+Zie de [toelichting over de gevoeligheid en de testknop](#onderafdeling-5133-differentieelstroombeschermingsinrichtingen-rcd) hierboven.
 
-| Type Differentieel | Gevoeligheid (mA) | Toepassing                                    |
-|--------------------|-------------------|-----------------------------------------------|
-| **Huishoudelijk**  | 30 mA             | Bescherming van personen                      |
-| **Industrieel**    | 300 mA            | Bescherming van apparatuur en personeel       |
+---
 
-   :::tip Onderhoudstip voor differentieelschakelaars 🔧
-   Test differentieelschakelaars regelmatig om hun werking te controleren. Druk minstens één keer per maand op de testknop.
-   :::
+### Sectie 5.1.4. Keuze volgens uitwendige invloeden {#choix-influences-externes}
+
+Kies materieel volgens de **werkelijk aanwezige uitwendige invloeden**. Kijk ook naar hun gecombineerde effect: water, stof, temperatuur, stoten en corrosieve stoffen kunnen verschillende eigenschappen vereisen. « Vochtige ruimte = IP65 » is geen algemene regel van § 5.1.4. Een IP-code bewijst op zichzelf geen bestendigheid tegen corrosie of stoten.
+
+**Voorbeeld:** een toestel onder een afdak en een toestel dat met een waterstraal wordt gereinigd, kies je niet alleen op basis van het woord « buiten ». Hou rekening met de werkelijke blootstelling, de producteigenschappen en de regels voor de plaats. Aanvullende gelijkwaardige bescherming kan, zolang die de werking niet hindert. Als de bevoegde overheden geen bijkomende voorwaarden hebben vastgesteld, gebeurt de keuze en het gebruik in overleg met de vertegenwoordiger van het controleorganisme bedoeld in hoofdstuk 6.3.
+
+[Documenten over uitwendige invloeden in het dossier, § 3.1.2.1](/docs/guide-rgie/partie-3-determination-caracteristiques#etablir-tenir-documents) · [Brondocument, p. 128](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=140).
 
 ---
 
@@ -138,25 +114,9 @@ Toegankelijkheid is essentieel voor een effectieve onderhoudsplanning.
 
 #### Onderafdeling 5.1.5.2. Elektrische Leidingen 🛠️
 
-**Elektrische leidingen** moeten zo worden geïnstalleerd dat inspecties, reparaties en toekomstige interventies eenvoudig uit te voeren zijn. Een goede planning van de locatie en toegangsmogelijkheden is essentieel voor efficiënt onderhoud en het beperken van serviceonderbrekingen.
+De plaatsing moet toelaten de **isolatie te meten en fouten op te sporen en te identificeren**, zo nodig na buitengebruikstelling. § 5.1.5.2 vereist op zichzelf niet dat elke kabel over zijn volledige lengte zichtbaar is.
 
-| **Criteria**                | **Aanbeveling**                                                                                  |
-|-----------------------------|--------------------------------------------------------------------------------------------------|
-| **Toegankelijkheid**        | Installeer leidingen op gemakkelijk bereikbare locaties voor snelle interventies.               |
-| **Stevige Bevestigingen**   | Gebruik sterke steunen om de leidingen stevig op hun plaats te houden en beweging te voorkomen.  |
-| **Circuitmarkering**        | Voorzie elk circuit van duurzame labels voor een eenvoudige identificatie.                       |
-
-   :::tip Beste Praktijken voor Leidingen 🔧
-   - **Directe toegang voorzien**: Vermijd het insluiten van leidingen in onbereikbare muren of plafonds om snelle toegang bij storingen mogelijk te maken.
-   - **Duidelijke markering**: Elke leiding moet zichtbaar worden gemarkeerd met informatie over de inhoud en herkomst, vooral in complexe omgevingen zoals industriële gebouwen.
-   - **Trillingsbestendige steunen**: In omgevingen met veel trillingen (bijvoorbeeld industriële sites), moeten steunen speciaal worden ontworpen om te voorkomen dat leidingen losraken of verschuiven.
-   :::
-
-   :::info Tip 💡
-   Een goede markering van leidingen bespaart tijd tijdens interventies en vermindert het risico op fouten bij diagnose of reparaties. Gebruik duurzame labels en zorg ervoor dat deze zichtbaar en leesbaar blijven in de loop der tijd.
-   :::
-
-De toegankelijkheid en robuustheid van elektrische leidingen dragen bij aan de veiligheid en duurzaamheid van installaties en vergemakkelijken interventies indien nodig.
+**Voorbeeld:** een ingebouwde kabel is alleen daarom niet uitgesloten. De stroombaan moet wel identificeerbaar zijn en de nodige controles moeten mogelijk blijven. De voorschriften voor de plaatsingswijze en de verbindingen blijven gelden. [Brondocument, p. 128](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=140).
 
 <span id="sectie-516-identificatie-van-apparatuur-️" aria-hidden="true"></span>
 
@@ -1123,14 +1083,9 @@ Deze onderafdeling behandelt ook verlichting: voor een woning met meer dan twee 
 
 #### Onderafdeling 5.3.5.3. Differentieelschakelaars (RCD)
 
-**Differentieelschakelaars** (RCD) detecteren lekstromen die elektrische schokken of brand kunnen veroorzaken. Bij detectie van een lekstroom onderbreekt de RCD automatisch de stroomtoevoer.
+De differentieelschakelaar bewaakt de **som van de stromen in de actieve geleiders die hij meet**. Bij normale werking heffen de heen- en terugstromen elkaar op. Als een deel van de stroom langs een andere weg terugvloeit, ontstaat een verschil en kan het toestel uitschakelen. Dat geldt ook voor een kring **zonder nulleider**.
 
-- **Werking** : De RCD vergelijkt de stroom tussen de fasedraad en de nuldraad. Bij een abnormaal verschil schakelt de RCD de stroom uit.
-- **Installaties** : In huishoudelijke installaties worden RCD’s van 30 mA gebruikt in natte ruimtes. In industriële installaties varieert de gevoeligheid afhankelijk van de risico's.
-
-   :::info Weetje 📘
-   In industriële omgevingen worden vaak RCD’s van 300 mA gebruikt voor de bescherming van apparatuur, terwijl RCD’s van 30 mA essentieel zijn voor de bescherming van gebruikers in woningen.
-   :::
+**Niet verwarren:** een differentieelschakelaar beschermt op zichzelf niet tegen overbelasting of kortsluiting. Een differentieelautomaat combineert beide functies. Zie de [huishoudelijke voorschriften in Deel 4](/docs/guide-rgie/partie-4-mesures-protection#ondersectie-4243-bescherming-tegen-indirecte-elektrische-schokken-in-huishoudelijke-installaties-) voor de toepassing van 300 mA en 30 mA.
 
 ---
 
