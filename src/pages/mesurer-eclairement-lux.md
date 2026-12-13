@@ -44,4 +44,10 @@ La grille 3 × 3, les valeurs et le ratio ci-dessus ne sont ni un protocole rég
 
 Pour comprendre où se répartit la lumière, voir [l’angle des spots LED](/spots-led-angle). Pour comparer l’apparence de deux blancs, voir [CCT, IRC et Duv](/temperature-couleur-cct). Le [blog BATIVOLT sur les lumens d’une ampoule](https://www.bativolt.com/post/lumens-ampoule-lux-watts) explique comment lire l’emballage avant achat. Les guides connexes sont dans la [bibliothèque électricité](/bibliotheque-electricite).
 
+## Comparer avant/après sans confondre lampe et lumière du jour {#avant-apres}
+Repérez les points de mesure et refaites le relevé au même endroit, avec le capteur à la même hauteur et dans la même orientation. Pour comparer seulement les luminaires, mesurez de préférence sans lumière du jour et conservez les mêmes réglages des commandes. Notez moyenne **et** minimum : passer de **247 à 280 lx en moyenne** tout en descendant de **210 à 170 lx au point le plus sombre** peut être une mauvaise nouvelle pour la personne qui travaille précisément à cet endroit. Exemple fictif, pas un seuil.
+
+## Un point lumineux qui éblouit peut coexister avec peu de lux {#eblouissement}
+Le luxmètre mesure la lumière reçue au point choisi. Il ne vous dit pas si une petite source très brillante est gênante dans votre champ de vision. Exemple : un plan de travail éclairé sans difficulté peut rester inconfortable si l’on voit directement un spot nu depuis la table. Comparez alors aussi la position assise, la visibilité de la source et les reflets. Une moyenne en lux n’est pas une mesure d’éblouissement. [Définition CIE de l’éblouissement](https://cie.co.at/eilvterm/17-22-098).
+
 **Sources :** CIE, [éclairement](https://cie.co.at/eilvterm/17-21-060), [uniformité](https://cie.co.at/eilvterm/17-29-160), [loi photométrique de la distance](https://cie.co.at/eilvterm/17-25-104) et [performances des luxmètres, ISO/CIE 19476](https://www.cie.co.at/publications/characterization-performance-illuminance-meters-and-luminance-meters).

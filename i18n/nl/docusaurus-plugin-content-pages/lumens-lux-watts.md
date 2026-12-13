@@ -40,4 +40,20 @@ Deel het aantal lumen op de verpakking niet zomaar door de oppervlakte van de ka
 
 Wil je de schatting controleren? Volg [de meetmethode met een luxmeter](/mesurer-eclairement-lux). Gaat je vraag over warm of koel wit? Lees dan [hoe kelvin, tint en kleurweergave verschillen](/temperature-couleur-cct).
 
+## Waarom krijgen twee lampen van 806 lm niet dezelfde energieklasse? {#classe-efficacite-ue}
+
+Lumen geeft de lichtstroom aan; de Europese letter A–G beoordeelt **de efficiëntie van de lichtbron**, niet de verlichtingssterkte of de kleur. Voor een niet-gerichte lichtbron op netspanning deel je de opgegeven nuttige lichtstroom door het opgegeven vermogen in ingeschakelde toestand.
+
+| Dezelfde nuttige lichtstroom | Opgegeven vermogen | Berekende efficiëntie | EU-klasse |
+| --- | ---: | ---: | :---: |
+| 806 lm | 3,8 W | ≈ 212 lm/W | A |
+| 806 lm | 8,5 W | ≈ 95 lm/W | F |
+
+Het verschil is **4,7 kWh per 1.000 branduren**. Reken met de vermogens op de fiche: het verbruik op het label wordt naar boven afgerond tot een geheel getal. Bij een gerichte spot heeft de nuttige lichtstroom betrekking op de toepasselijke lichtkegel en geldt een andere factor. Leid de letter niet uitsluitend af uit de ruwe lm/W-waarde.
+
+[Bekijk beide labels en de productfiches](https://www.bativolt.com/nl/post/ledlampen-energielabel-a-f-806-lumen) · [Gedelegeerde Verordening (EU) 2019/2015, bijlagen II en III](https://eur-lex.europa.eu/eli/reg_del/2019/2015/2023-09-30/nld).
+
+## Van vermogen naar kosten: reken voor de hele ruimte {#cout-usage}
+Vier spots van **6 W** die **2 uur per dag** branden, verbruiken **17,52 kWh per jaar** (4 × 6 × 2 × 365 ÷ 1.000). Bij **€ 0,30/kWh** variabele kosten is dat ongeveer **€ 5,26 per jaar** voor die branduren. Dit is een voorbeeld, geen Belgisch tarief of volledige factuur. Het eigen verbruik van een eventuele dimmer of voeding zit niet in de berekening op basis van alleen het lampvermogen. Gebruik voor een renovatie je werkelijke branduren.
+
 **Bronnen:** CIE, [lichtstroom](https://cie.co.at/eilvterm/17-21-039) en [verlichtingssterkte](https://cie.co.at/eilvterm/17-21-060); Europese Commissie, [label voor lichtbronnen](https://energy-efficient-products.ec.europa.eu/product-list/light-sources_en).

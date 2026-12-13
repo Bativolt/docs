@@ -45,4 +45,7 @@ Le blanc nominal et la moyenne Ra sont identiques. Sur le seul échantillon de r
 
 Pour l’origine du kelvin et l’histoire du blanc chaud et froid, lire aussi [le blog BATIVOLT : à quoi servent les kelvins en éclairage ?](https://www.bativolt.com/post/kelvin-eclairage-blanc-chaud-froid). Retrouvez les autres fiches dans la [bibliothèque électricité](/bibliotheque-electricite).
 
+## Comparer deux blancs sans mélanger les variables {#comparer-deux-blancs}
+Placez les deux sources côte à côte sur le même matériau, avec une lumière ambiante stable et un niveau d’éclairement comparable. Commencez par un support gris ou blanc mat pour comparer la teinte, puis regardez les matériaux réellement utilisés. Si le nouveau spot est aussi plus directif ou plus lumineux, notez-le séparément : le test ne permet pas d’attribuer toute la différence aux kelvins. Pour contrôler le niveau, utilisez [le même protocole de mesure avant et après](/mesurer-eclairement-lux#avant-apres).
+
 **Sources :** BIPM, [Brochure sur le SI](https://www.bipm.org/en/si-brochure-9) ; CIE, [définition de la CCT](https://cie.co.at/eilvterm/17-23-068), [Duv : définition et exemple dans les actes CIE](https://files.cie.co.at/x047_2020/x047_CIE_2020_Open_Access_Papers.pdf#page=16), [note technique sur les écarts de chromaticité](https://www.cie.co.at/publications/chromaticity-difference-specification-light-sources) et [méthode de calcul du rendu des couleurs](https://cie.co.at/publications/method-measuring-and-specifying-colour-rendering-properties-light-sources).

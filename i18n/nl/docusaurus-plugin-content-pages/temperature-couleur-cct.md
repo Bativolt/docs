@@ -45,4 +45,7 @@ Beide spots hebben dezelfde nominale witkleur en Ra. Voor het ene verzadigd rode
 
 Lees ook [de BATIVOLT-blog over de oorsprong en toepassing van kelvin in verlichting](https://www.bativolt.com/nl/post/kelvin-verlichting-warm-wit-koel-wit) of ontdek meer in de [elektriciteitsbibliotheek](/bibliotheque-electricite).
 
+## Twee wittinten vergelijken zonder variabelen te mengen {#comparer-deux-blancs}
+Vergelijk beide bronnen naast elkaar op hetzelfde materiaal, bij stabiel omgevingslicht en ongeveer dezelfde verlichtingssterkte. Begin op een matte grijze of witte ondergrond om de tint te vergelijken; bekijk vervolgens de materialen die je echt gebruikt. Noteer apart als de nieuwe spot ook gerichter of feller is: je kunt dan niet het hele verschil aan de kelvinwaarde toeschrijven. Gebruik [dezelfde meetmethode voor en na](/mesurer-eclairement-lux#avant-apres) om het lichtniveau te vergelijken.
+
 **Bronnen:** BIPM, [SI-brochure](https://www.bipm.org/en/si-brochure-9); CIE, [CCT-definitie](https://cie.co.at/eilvterm/17-23-068), [Duv: definitie en voorbeeld in de CIE-proceedings](https://files.cie.co.at/x047_2020/x047_CIE_2020_Open_Access_Papers.pdf#page=16), [technische nota over chromaticiteitsverschillen](https://www.cie.co.at/publications/chromaticity-difference-specification-light-sources) en [meet- en rekenmethode voor kleurweergave](https://cie.co.at/publications/method-measuring-and-specifying-colour-rendering-properties-light-sources).

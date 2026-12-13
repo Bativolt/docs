@@ -40,4 +40,20 @@ L’[éclairage de secours](/docs/checklist/luminaires-de-secours) se traite sé
 
 Pour passer de l’estimation au relevé, suivez [la méthode de mesure au luxmètre](/mesurer-eclairement-lux). Et si votre question est « blanc chaud ou blanc froid ? », consultez [la fiche sur les kelvins, la teinte et le rendu des couleurs](/temperature-couleur-cct).
 
+## Pourquoi deux ampoules de 806 lm n’ont-elles pas la même classe énergétique ? {#classe-efficacite-ue}
+
+Les lumens indiquent le flux lumineux ; la lettre européenne A–G classe **l’efficacité de la source**, pas son niveau d’éclairement ni sa couleur. Pour une source secteur non directionnelle, on divise le flux lumineux utile déclaré par la puissance déclarée en marche.
+
+| Même flux utile | Puissance déclarée | Efficacité calculée | Classe UE |
+| --- | ---: | ---: | :---: |
+| 806 lm | 3,8 W | ≈ 212 lm/W | A |
+| 806 lm | 8,5 W | ≈ 95 lm/W | F |
+
+L’écart est de **4,7 kWh pour 1 000 heures de fonctionnement**. Pour le calcul, utilisez les puissances de la fiche : les consommations de l’étiquette sont arrondies à l’entier supérieur. Pour un spot directionnel, le flux utile se rapporte au cône applicable et le règlement prévoit un facteur différent. Ne comparez pas les seuls lm/W bruts pour retrouver la lettre.
+
+[Lire les deux étiquettes et retrouver les fiches produits](https://www.bativolt.com/post/ampoules-led-etiquette-energie-a-f-806-lumens) · [Règlement délégué (UE) 2019/2015, annexes II et III](https://eur-lex.europa.eu/eli/reg_del/2019/2015/2023-09-30/fra).
+
+## De la puissance au coût : calculez à l’échelle de la pièce {#cout-usage}
+Quatre spots de **6 W** allumés **2 h par jour** représentent **17,52 kWh par an** (4 × 6 × 2 × 365 ÷ 1 000). À **0,30 €/kWh** variable, cela fait environ **5,26 €/an** pour ces heures d’allumage. C’est un exemple, pas un tarif belge ni la facture complète. Si le variateur ou l’alimentation a une consommation propre, le calcul sur la puissance des seules lampes ne l’inclut pas. Pour comparer une rénovation, estimez les heures réelles plutôt que de reprendre celles de cet exemple.
+
 **Sources :** CIE, [flux lumineux](https://cie.co.at/eilvterm/17-21-039) et [éclairement](https://cie.co.at/eilvterm/17-21-060) ; Commission européenne, [étiquette des sources lumineuses](https://energy-efficient-products.ec.europa.eu/product-list/light-sources_en).

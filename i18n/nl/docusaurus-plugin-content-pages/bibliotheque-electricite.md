@@ -23,6 +23,8 @@ Kent u de technische term niet? [Kies een route volgens uw situatie](/parcours-e
 
 ## Verlichting
 
+**Welke vraag heb je?** [Een halogeenspot door led vervangen](/compatibilite-spots-led#lire-matrice) · [Energielabels vergelijken](/lumens-lux-watts#classe-efficacite-ue) · [Het werkblad blijft donker na vervanging](/mesurer-eclairement-lux#avant-apres).
+
 - [Lumen, lux en watt op de fiche van een ledspot](/lumens-lux-watts). Een berekening toont het verschil tussen lichtstroom en licht op een oppervlak.
 - [Een ledspot kiezen: hoek en hoogte](/spots-led-angle). Vergelijk 24° en 60° op een verlicht vlak.
 - [Kleurtemperatuur: CCT, CRI, Duv en SDCM](/temperature-couleur-cct). Lees een ledfiche en ontdek waarom twee spots van 3.000 K toch anders ogen.

@@ -35,4 +35,7 @@ After installation, [measure the light reaching the work surface](/mesurer-eclai
 
 [Lumens, lux and watts](/lumens-lux-watts) · [Emergency lighting](/docs/checklist/luminaires-de-secours) · [Electrical library](/bibliotheque-electricite).
 
+## What changes when you raise a shelf? {#distance-plan}
+The same 36° spot gives a reference diameter of about **78 cm at 1.20 m** and **52 cm at 0.80 m** (spot-to-surface distance, not distance to the floor). Raising a shelf can leave a darker strip between beams that previously met. The calculation does not predict the contrast: check on the actual surface and look for shadows.
+
 [CIE, definition of beam angle](https://cie.co.at/eilvterm/17-27-077).
