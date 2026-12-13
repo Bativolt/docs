@@ -261,18 +261,13 @@ In a home with its own earth electrode, **46 Ω** does not on its own establish 
 
 #### Sub-section 4.2.4.4. Protection Against Electric Shocks by Indirect Contact in Non-Domestic Installations 🏢
 
-Non-domestic installations, particularly in commercial and industrial environments, require stricter protection standards to ensure the safety of workers and users.
+**Belgium’s RGIE does not set one RCD sensitivity for all non-domestic installations.** Where an RCD is used, § 4.2.4.4(d) requires, among other things, that its rated residual operating current (in A) multiplied by the earth electrode resistance for the exposed conductive parts (in Ω) does not exceed the applicable conventional touch-voltage limit. The provision also sets different maximum values for that resistance depending on local conditions. Industrial or commercial use alone does not determine the sensitivity.
 
-| Protection Measures           | Description                                                                                                                | Application Examples                 |
-|-------------------------------|----------------------------------------------------------------------------------------------------------------------------|--------------------------------------|
-| **Enhanced Safety Standards** | Installations must meet specific requirements for earthing, automatic protection, and anomaly detection devices.           | Industrial zones, public sites       |
-| **Monitoring Systems** 🖥️     | Integrate monitoring and control devices to detect faults in real-time, enabling quick intervention.                      | Hospitals, large companies           |
-| **Infrastructure Planning**   | Design installations to minimize access to live parts, reducing the risk of accidental contact.                           | Underground cables, secure cabinets  |
-| **Risk Assessments**          | Conduct risk analyses to identify and mitigate vulnerabilities specific to each type of installation.                      | Factories, warehouses, public spaces |
+**Common parts of a residential development are a separate case.** § 4.2.4.4(e) refers to the domestic rules for protection against indirect contact, with an exception to the requirement for an RCD at the origin for certain safety or critical circuits. A common-area distribution board and a workshop therefore need not follow the same rules.
 
-   :::warning Safety Alert! ⚠️
-   In high-traffic environments like shopping centers or industrial spaces, ensure that protection systems are inspected quarterly.
-   :::
+See the [inspection intervals](/docs/guide-rgie/partie-6-controles-installations#section-652-frequency-of-inspection-visits) for statutory visits. Maintenance of protective devices is separate from statutory inspections.
+
+[Regulation: RGIE Book 1, § 4.2.4.4(d)–(e) (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=116).
 
 ---
 

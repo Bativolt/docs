@@ -261,18 +261,13 @@ Dans une maison avec sa propre prise de terre, **46 Ω** ne suffit pas à pronon
 
 #### Sous-section 4.2.4.4. Protection contre les chocs électriques par contacts indirects dans les installations non-domestiques 🏢
 
-Les installations non-domestiques, notamment dans les environnements commerciaux et industriels, requièrent des normes de protection plus strictes pour garantir la sécurité des travailleurs et des usagers.
+**Le RGIE ne fixe pas une sensibilité unique pour le non-domestique.** Lorsqu’un différentiel est utilisé, le § 4.2.4.4.d impose notamment que le produit de son courant différentiel assigné (en A) et de la résistance de dispersion de la prise de terre des masses (en Ω) ne dépasse pas la tension limite conventionnelle applicable. Le texte fixe aussi des plafonds distincts pour cette résistance selon les conditions du lieu. L’usage industriel ou commercial, à lui seul, ne détermine donc pas la sensibilité.
 
-| Mesures de Protection      | Description                                                                                                                                               | Exemples d'application              |
-|----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|
-| **Normes de sécurité renforcées** | Les installations doivent respecter des exigences spécifiques en matière de mise à la terre, de protections automatiques et de dispositifs de détection d'anomalies. | Zones industrielles, sites publics |
-| **Systèmes de surveillance** 🖥️  | Intégrer des dispositifs de surveillance et de contrôle pour détecter les défauts en temps réel et permettre une intervention rapide.                      | Hôpitaux, grandes entreprises       |
-| **Planification des infrastructures** | Concevoir des installations qui minimisent l'accès aux parties sous tension, évitant ainsi les risques de contact accidentel.                     | Câbles souterrains, coffrets sécurisés |
-| **Évaluation des risques** | Réaliser des analyses de risques pour identifier et corriger les vulnérabilités spécifiques à chaque type d'installation.                                   | Usines, entrepôts, espaces publics |
+**Communs résidentiels : un cas à part.** Le § 4.2.4.4.e renvoie aux règles domestiques de protection contre les contacts indirects, avec une exception au différentiel à l’origine pour certains circuits de sécurité ou critiques. Un tableau des communs et un atelier ne relèvent donc pas automatiquement du même raisonnement.
 
-   :::warning Alerte sécurité ! ⚠️
-   Dans les environnements à haute densité de passage, comme les centres commerciaux ou les espaces industriels, veillez à ce que les systèmes de protection soient inspectés trimestriellement.
-   :::
+Pour les échéances, consultez la [périodicité des visites de contrôle](/docs/guide-rgie/partie-6-controles-installations#section-652-périodicité-des-visites-de-contrôle). L’entretien des protections est distinct d’une visite réglementaire.
+
+[Texte de référence : Livre 1, § 4.2.4.4.d–e](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=116).
 
 ---
 

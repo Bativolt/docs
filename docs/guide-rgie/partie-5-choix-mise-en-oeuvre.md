@@ -51,17 +51,7 @@ La prévention des incendies est essentielle dans le choix et l’installation d
 
 ### Section 5.1.2. Domaine d’application 📏
 
-Les règles communes s'appliquent à tous types d'installations électriques, qu'elles soient **résidentielles, commerciales ou industrielles**.
-
-| Domaine | Objectif                                                        |
-|---------|------------------------------------------------------------------|
-| **Résidentiel** | Assurer la sécurité des occupants, minimiser les défaillances. |
-| **Industriel**  | Conformité des installations avec des équipements compatibles. |
-| **Commercial**  | Réduire les risques d’incidents, optimiser la sécurité et la durabilité.|
-
-   :::tip Bonnes pratiques d'installation 🏠
-   Vérifiez que les matériaux et dispositifs sont adaptés à l’environnement spécifique de l’installation.
-   :::
+Le § 5.1.2 définit les **matériels** couverts par ces règles communes : très basse tension, basse tension et certains appareils haute tension alimentés en basse tension, à puissance limitée. Le caractère résidentiel, commercial ou industriel n’est pas le critère de cette section. Pour le dernier cas, voir le [champ du Livre 1, § 1.2.1](/docs/guide-rgie/partie-1-prescriptions-generales#section-121-régime-général).
 
 ---
 
@@ -69,59 +59,40 @@ Les règles communes s'appliquent à tous types d'installations électriques, qu
 
 #### Sous-section 5.1.3.1. Généralités
 
-La conformité aux normes garantit la sécurité, la fiabilité et l’efficacité des équipements électriques.
+Le § 5.1.3.1 précise dans quels cas le matériel est **présumé offrir la sécurité requise**. Il renvoie notamment au Livre IX du Code de droit économique pour la mise sur le marché du matériel électrique non réglementé. Il prévoit aussi un cas particulier d’essais d’isolement et de plaque signalétique pour les appareils à haute tension alimentés en basse tension, à puissance limitée.
 
-- **Normes internationales** : Adoptez des matériels conformes aux normes **IEC** et européennes.
-- **Certification** : Les équipements doivent porter une certification prouvant leur conformité.
-- **Documentation** : Fournir une documentation complète, incluant les fiches techniques et les manuels d’installation.
-
-   :::tip Conseil Conformité ✔️
-   Maintenez à jour les certificats de conformité de chaque équipement pour faciliter les vérifications et assurer la conformité de votre installation.
-   :::
+**Produit et installation : deux vérifications différentes.** Un marquage ou une fiche produit ne confirme pas à lui seul que le matériel convient à cet endroit ni à ce circuit. Vérifiez aussi l’usage prévu par le fabricant et [les conditions ambiantes](#choix-influences-externes). [Texte de référence, p. 127](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=139).
 
 ---
 
 #### Sous-section 5.1.3.2. Exceptions aux normes
 
-Certaines exceptions aux normes sont possibles pour les installations temporaires ou les situations spécifiques.
-
-- **Évaluation des risques** : Avant toute dérogation, réaliser une évaluation des risques.
-- **Justification des exceptions** : Documentez chaque exception pour assurer une traçabilité en cas de contrôle.
-
-   :::info Exigence Spécifique 📄
-   Les exceptions aux normes doivent être justifiées par une expertise technique et documentées pour garantir la sécurité de l’installation.
-   :::
+Cette exception ne vise **ni les chantiers temporaires en général ni les prises ou tableaux domestiques ordinaires**. Elle concerne les appareils à haute tension alimentés en basse tension, à puissance limitée, qui ne répondent pas au § 5.1.3.1. Le texte définit des distances dans l’air et, pour d’autres isolants, un niveau d’isolement au moins équivalent. [Voir le cas précis dans le Livre 1, p. 127](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=139).
 
 ---
 
 ### Sous-section 5.1.3.3. Dispositifs de protection à courant différentiel-résiduel (RCD)
 
-Les **RCD** jouent un rôle essentiel en protégeant les utilisateurs contre les chocs électriques.
+**30 mA et 300 mA ne désignent pas des types de bâtiments.** Ce sont des valeurs de sensibilité différentielle (courant différentiel assigné, IΔn), à distinguer du courant assigné indiqué en ampères.
 
-| Type de RCD        | Sensibilité (mA) | Application                                 |
-|--------------------|------------------|---------------------------------------------|
-| **Domestique**     | 30 mA            | Protection des personnes                    |
-| **Industriel**     | 300 mA           | Protection des équipements et du personnel  |
+- **Installation domestique :** en règle générale, au moins un différentiel de **300 mA maximum** se trouve à l’origine. Une protection plus sensible, de **30 mA maximum** dans le cadre domestique en courant alternatif, s’applique aux circuits et cas prévus par le RGIE. Elle ne concerne pas seulement les salles de bains. Voir la [Partie 4, § 4.2.4.3](/docs/guide-rgie/partie-4-mesures-protection#sous-section-4243-protection-contre-les-chocs-électriques-par-contacts-indirects-dans-les-installations-domestiques-) pour les circuits visés et les situations particulières.
+- **Installation non domestique :** le choix dépend des mesures de protection et du contexte. Les parties communes d’un ensemble résidentiel font l’objet de dispositions spécifiques. Voir la [Partie 4, § 4.2.4.4](/docs/guide-rgie/partie-4-mesures-protection#sous-section-4244-protection-contre-les-chocs-électriques-par-contacts-indirects-dans-les-installations-non-domestiques-).
 
-   :::tip Maintenance des RCD 🔧
-   Testez régulièrement les RCD pour vérifier leur bon fonctionnement. Appuyez sur le bouton de test au moins une fois par mois.
-   :::
+:::tip Bouton T (TEST)
+Suivez la notice de l’appareil et les exigences d’entretien applicables. Le [bouton T](/docs/infractions/disjoncteur-differentiel-non-fonctionnel) permet de vérifier un déclenchement via le circuit de test intégré. Ce n’est ni une mesure de la prise de terre ni un contrôle de conformité.
+:::
 
 ---
 
 ### Section 5.1.4. Choix en fonction des influences externes 🌦️
 
-Les conditions environnementales influencent le choix des matériaux. L'humidité, la température et les atmosphères corrosives sont des facteurs à considérer.
+<span id="choix-influences-externes" aria-hidden="true"></span>
 
-| Influence Externe       | Matériaux Recommandés                         | Justification                                      |
-|-------------------------|-----------------------------------------------|---------------------------------------------------|
-| **Humidité élevée**      | Matériaux étanches, dispositifs IP65 et plus | Protection contre l'eau et la condensation         |
-| **Température extrême**  | Matériaux résistants aux températures        | Prévention de la déformation et du dysfonctionnement |
-| **Atmosphère corrosive** | Acier inoxydable, plastiques résistants      | Protection contre l'oxydation et la détérioration   |
+Le choix du matériel dépend des **influences réellement présentes**. Il faut examiner leurs effets combinés : eau, poussières, température, chocs ou agents corrosifs peuvent imposer des caractéristiques différentes. « Pièce humide = IP65 » n’est pas une règle générale du § 5.1.4. Un indice IP ne suffit pas à démontrer la résistance à la corrosion ou aux chocs.
 
-   :::warning Conseil d'installation 🌍
-   Choisissez des matériaux appropriés pour chaque environnement afin de prolonger la durée de vie des équipements.
-   :::
+**Exemple :** un appareil sous abri et un appareil exposé au lavage au jet ne se choisissent pas sur le seul mot « extérieur ». Tenez compte de l’exposition réelle, des propriétés du produit et des règles propres à l’emplacement. Le § 5.1.4 permet une protection complémentaire équivalente si elle ne gêne pas le fonctionnement. Il prévoit aussi que, faute de conditions supplémentaires fixées par les autorités compétentes, le choix et l’usage se font en accord avec le représentant de l’organisme de contrôle visé au chapitre 6.3.
+
+[Documents d’influences externes dans le dossier, § 3.1.2.1](/docs/guide-rgie/partie-3-determination-caracteristiques#etablir-tenir-documents) · [Texte de référence, p. 128](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=140).
 
 ---
 
@@ -139,25 +110,9 @@ Les **machines et appareils** doivent être installés pour permettre un accès 
 
 #### Sous-section 5.1.5.2. Canalisations électriques 🛠️
 
-Les **canalisations électriques** doivent être installées de manière à permettre un accès facile pour les inspections, réparations et interventions futures. Une bonne planification de leur emplacement et des moyens d'accès est essentielle pour assurer une maintenance efficace et réduire les interruptions de service.
+La pose doit permettre de **mesurer l’isolement et de localiser et identifier les défauts**, après mise hors service si nécessaire. Le § 5.1.5.2 n’impose pas à lui seul que chaque câble reste visible sur toute sa longueur.
 
-| **Critère**                | **Recommandation**                                                                                  |
-|----------------------------|-----------------------------------------------------------------------------------------------------|
-| **Accessibilité**          | Installez les canalisations dans des zones dégagées, facilement accessibles en cas d'intervention.  |
-| **Fixations robustes**     | Utilisez des supports solides pour maintenir les canalisations en place et éviter tout mouvement.   |
-| **Marquage des circuits**  | Identifiez clairement chaque circuit avec des étiquettes durables pour faciliter l'identification.  |
-
-   :::tip Bonnes pratiques pour les canalisations électriques 🔧
-   - **Prévoir des accès directs** : En évitant d’enfermer les canalisations dans des murs ou des plafonds inaccessibles, vous facilitez l'accès en cas de panne ou de révision.
-   - **Étiquetage clair** : Chaque canalisation doit être marquée de manière visible avec des indications claires sur son contenu et son origine, surtout dans des environnements complexes comme les bâtiments industriels.
-   - **Supports résistants aux vibrations** : Dans les environnements soumis à des vibrations (par exemple, sites industriels), les supports doivent être spécialement adaptés pour éviter que les canalisations ne se détachent ou ne se déplacent.
-   :::
-
-   :::info Astuce 💡
-   Un bon marquage des canalisations permet de gagner du temps lors des interventions et réduit les risques d'erreur lors des diagnostics ou des réparations. Utilisez des étiquettes résistantes et assurez-vous qu’elles restent visibles et lisibles au fil du temps.
-   :::
-
-L’accessibilité et la robustesse des installations de canalisations électriques contribuent à la sécurité et à la durabilité des installations, facilitant également les interventions en cas de besoin.
+**Exemple :** un câble encastré n’est pas exclu pour cette seule raison. En revanche, il faut pouvoir identifier son circuit et réaliser les vérifications requises. Les prescriptions propres au mode de pose et aux connexions restent applicables. [Texte de référence, p. 128](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=140).
 
 <span id="section-516-repérage-des-équipements-️" aria-hidden="true"></span>
 
@@ -1128,14 +1083,9 @@ La sous-section couvre aussi les circuits d’éclairage : pour un logement de p
 
 #### Sous-section 5.3.5.3. Dispositifs de protection à courant différentiel-résiduel (DDR)
 
-Les **DDR** détectent les fuites de courant qui peuvent provoquer des chocs électriques ou des incendies. En cas de fuite, le DDR coupe automatiquement l'alimentation.
+Le différentiel surveille la **somme des courants dans les conducteurs actifs qu’il mesure**. En fonctionnement normal, les courants aller et retour se compensent. Si une partie du courant revient par un autre chemin, un déséquilibre apparaît et peut faire déclencher l’appareil. Ce principe s’applique aussi à un circuit **sans neutre**.
 
-- **Fonctionnement** : Il compare le courant entre le conducteur de phase et le neutre, et en cas de différence anormale, il interrompt le circuit.
-- **Installations** : Dans les installations domestiques, les DDR de 30 mA sont utilisés dans les salles d'eau. Dans les installations industrielles, la sensibilité varie selon les risques.
-
-   :::info À savoir 📘
-   Les DDR de 300 mA sont souvent préférés dans les environnements industriels, où la protection des équipements est prioritaire, tandis que les DDR de 30 mA sont indispensables pour protéger les utilisateurs dans les habitations.
-   :::
+**À ne pas confondre :** un interrupteur différentiel ne protège pas à lui seul contre les surcharges ou les courts-circuits. Un disjoncteur différentiel combine les deux fonctions. Pour savoir où s’appliquent les protections de 300 mA et 30 mA, voir les [règles domestiques de la Partie 4](/docs/guide-rgie/partie-4-mesures-protection#sous-section-4243-protection-contre-les-chocs-électriques-par-contacts-indirects-dans-les-installations-domestiques-).
 
 ---
 

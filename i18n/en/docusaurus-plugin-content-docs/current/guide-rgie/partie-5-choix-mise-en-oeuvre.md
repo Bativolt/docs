@@ -51,17 +51,7 @@ Fire prevention is essential when selecting and installing equipment.
 
 ### Section 5.1.2. Scope of Application 📏
 
-The common rules apply to all types of electrical installations, whether **residential, commercial, or industrial**.
-
-| Scope         | Objective                                                     |
-|---------------|---------------------------------------------------------------|
-| **Residential** | Ensure occupant safety, minimize failures.                   |
-| **Industrial**  | Compliance of installations with compatible equipment.       |
-| **Commercial**  | Reduce incident risks, optimize safety and durability.       |
-
-   :::tip Best Installation Practices 🏠
-   Verify that the materials and devices are suited to the specific environment of the installation.
-   :::
+Section 5.1.2 identifies the **equipment** covered by the common rules: extra-low voltage, low voltage and certain limited-power high-voltage devices supplied at low voltage. Residential, commercial or industrial use is not the distinction made by this section. For the last case, see [the scope of Book 1, § 1.2.1](/docs/guide-rgie/partie-1-prescriptions-generales#section-121-general-scope).
 
 ---
 
@@ -69,58 +59,40 @@ The common rules apply to all types of electrical installations, whether **resid
 
 #### Subsection 5.1.3.1. General Requirements
 
-Compliance with standards ensures the safety, reliability, and efficiency of electrical equipment.
+Section 5.1.3.1 describes when electrical equipment is **presumed to offer the required level of safety**. It refers, among other things, to Book IX of the Belgian Code of Economic Law for placing unregulated electrical equipment on the market. It also provides for a specific case involving insulation tests and a rating plate for limited-power high-voltage devices supplied at low voltage.
 
-- **International Standards**: Use materials that comply with **IEC** and European standards.
-- **Certification**: Equipment must bear a certification proving compliance.
-- **Documentation**: Provide complete documentation, including technical data sheets and installation manuals.
-
-   :::tip Compliance Advice ✔️
-   Keep compliance certificates for each piece of equipment up to date to facilitate inspections and ensure the installation’s regulatory conformity.
-   :::
+**A product check is not an installation check.** A marking or data sheet does not by itself establish suitability for a location or circuit. Also check the manufacturer's intended use and the [external influences](#choix-influences-externes). [Source text, p. 127](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=139).
 
 ---
 
 #### Subsection 5.1.3.2. Exceptions to Standards
 
-Certain exceptions to standards are possible for temporary installations or specific situations.
-
-- **Risk Assessment**: Perform a risk evaluation before any deviation.
-- **Justification of Exceptions**: Document each exception to ensure traceability in case of inspections.
-
-   :::info Specific Requirement 📄
-   Exceptions to standards must be justified by technical expertise and documented to guarantee installation safety.
-   :::
+This exception is **not about temporary works in general or ordinary household sockets and distribution boards**. It concerns limited-power high-voltage devices supplied at low voltage that do not meet § 5.1.3.1. The text defines minimum air clearances and an at-least-equivalent insulation level where other insulating media are used. [See the specific case in Book 1, p. 127](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=139).
 
 ---
 
 ### Subsection 5.1.3.3. Residual Current Devices (RCD)
 
-**RCDs** play a key role in protecting users against electric shocks.
+**30 mA and 300 mA do not identify building types.** They specify the rated residual operating current (IΔn), not the device’s current rating in amps.
 
-| Type of RCD      | Sensitivity (mA) | Application                                |
-|------------------|------------------|--------------------------------------------|
-| **Domestic**     | 30 mA            | Protection of individuals                  |
-| **Industrial**   | 300 mA           | Protection of equipment and personnel      |
+- **Domestic installations:** the general rule requires at least one RCD rated at **no more than 300 mA** at the origin. In domestic AC installations, protection at **no more than 30 mA** applies to the circuits and cases specified in the RGIE. It is not limited to bathrooms. See [Part 4, § 4.2.4.3](/docs/guide-rgie/partie-4-mesures-protection#sub-section-4243-protection-against-electric-shocks-by-indirect-contact-in-domestic-installations-) for the circuits and special cases.
+- **Non-domestic installations:** selection depends on the protective measures and the circumstances. Specific provisions apply to common parts of residential developments. See [Part 4, § 4.2.4.4](/docs/guide-rgie/partie-4-mesures-protection#sub-section-4244-protection-against-electric-shocks-by-indirect-contact-in-non-domestic-installations-).
 
-   :::tip RCD Maintenance 🔧
-   Regularly test RCDs to verify their proper functioning. Press the test button at least once a month.
-   :::
+:::tip T (TEST) button
+Follow the device instructions and applicable maintenance rules. The [T button](/docs/infractions/disjoncteur-differentiel-non-fonctionnel) checks that the device trips through its built-in test circuit. It does not measure earth resistance or establish compliance.
+:::
+
 ---
 
 ### Section 5.1.4. Selection Based on External Influences 🌦️
 
-Environmental conditions influence the choice of materials. Factors such as humidity, temperature, and corrosive atmospheres must be considered.
+<span id="choix-influences-externes" aria-hidden="true"></span>
 
-| External Influence     | Recommended Materials                       | Justification                                       |
-|------------------------|---------------------------------------------|-----------------------------------------------------|
-| **High Humidity**      | Waterproof materials, IP65-rated devices    | Protection against water and condensation           |
-| **Extreme Temperature**| Temperature-resistant materials             | Prevention of deformation and malfunction            |
-| **Corrosive Atmosphere**| Stainless steel, corrosion-resistant plastics| Protection against oxidation and deterioration      |
+Choose equipment for the **external influences actually present** and consider how they interact. Water, dust, temperature, impact and corrosive substances may call for different properties. Section 5.1.4 does not make IP65 a blanket requirement for damp rooms. An IP code does not establish resistance to corrosion or impacts.
 
-   :::warning Installation Advice 🌍
-   Choose suitable materials for each environment to extend the lifespan of the equipment.
-   :::
+**Example:** a sheltered device and a device exposed to jet cleaning cannot be selected on the word “outdoor” alone. Check actual exposure, equipment properties and location-specific rules. Equivalent additional protection may be used if it does not impair operation. Where the competent authorities have not set additional conditions, the section calls for equipment selection and use to be agreed with the inspection-body representative referred to in Chapter 6.3.
+
+[External-influence documents in the electrical dossier, § 3.1.2.1](/docs/guide-rgie/partie-3-determination-caracteristiques#etablir-tenir-documents) · [Source text, p. 128](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=140).
 
 ---
 
@@ -138,25 +110,9 @@ Accessibility is essential for effective maintenance.
 
 #### Subsection 5.1.5.2. Electrical Ducts 🛠️
 
-**Electrical ducts** should be installed in a way that allows easy access for inspections, repairs, and future interventions. Proper planning of their location and access points is crucial to ensure efficient maintenance and reduce service interruptions.
+Install wiring so its **insulation can be measured and faults can be located and identified**, taking it out of service if necessary. Section 5.1.5.2 does not by itself require every cable to be visible along its full length.
 
-| **Criteria**               | **Recommendation**                                                                               |
-|----------------------------|--------------------------------------------------------------------------------------------------|
-| **Accessibility**          | Install ducts in clear, easily accessible areas for intervention.                               |
-| **Robust Fixings**         | Use strong supports to keep ducts in place and prevent any movement.                            |
-| **Circuit Labeling**       | Clearly label each circuit with durable tags to simplify identification.                        |
-
-   :::tip Best Practices for Electrical Ducts 🔧
-   - **Plan Direct Access**: Avoid enclosing ducts in inaccessible walls or ceilings to make troubleshooting and revisions easier.
-   - **Clear Labeling**: Ensure each duct is visibly marked with clear indications of its contents and origin, especially in complex environments like industrial buildings.
-   - **Vibration-Resistant Supports**: In environments subject to vibrations (e.g., industrial sites), use specially designed supports to prevent ducts from detaching or shifting.
-   :::
-
-   :::info Tip 💡
-   Good labeling of ducts saves time during interventions and reduces the risk of errors during diagnostics or repairs. Use durable tags and ensure they remain visible and legible over time.
-   :::
-
-The accessibility and robustness of electrical duct installations contribute to the safety and longevity of the setup, while also simplifying interventions when needed.
+**Example:** a concealed cable is not ruled out for that reason alone. The circuit still needs to be identifiable and the required checks practicable. Rules for the installation method and for connections still apply. [Source text, p. 128](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=140).
 
 ---
 
@@ -1128,14 +1084,9 @@ The subsection also covers lighting: for a dwelling with more than two rooms or 
 
 #### Subsection 5.3.5.3. Residual Current Devices (RCDs)
 
-**RCDs** detect current leakage that can cause electric shocks or fires. In the event of a leakage, the RCD automatically cuts the power supply.
+An RCD monitors the **sum of the currents in the live conductors it measures**. In normal operation, outgoing and returning currents cancel. If some current returns by another path, the imbalance can cause the device to trip. This also applies to a circuit **without a neutral conductor**.
 
-- **Operation**: It compares the current between the phase conductor and the neutral, and if an abnormal difference is detected, it interrupts the circuit.
-- **Installations**: In domestic settings, 30 mA RCDs are used in wet rooms. In industrial settings, sensitivity varies depending on the risks.
-
-   :::info Important Note 📘
-   RCDs with a 300 mA rating are often preferred in industrial environments where equipment protection is a priority, while 30 mA RCDs are essential for user protection in homes.
-   :::
+**Do not confuse the functions:** a residual current circuit-breaker without overcurrent protection (RCCB) does not by itself protect against overloads or short circuits. An RCBO combines both functions. See the [domestic rules in Part 4](/docs/guide-rgie/partie-4-mesures-protection#sub-section-4243-protection-against-electric-shocks-by-indirect-contact-in-domestic-installations-) for where 300 mA and 30 mA protection apply.
 
 ---
 
