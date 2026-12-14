@@ -1387,49 +1387,21 @@ De **aard van de materialen** die worden verwerkt in de installaties kan specifi
 
 ### Sectie 2.11.2. Controle van elektrische installaties
 
-De regelmatige controle van elektrische installaties is essentieel om te voldoen aan de veiligheidsnormen. Een grondige inspectie maakt het mogelijk om potentiële defecten te detecteren, de conformiteit te beoordelen en ongevallen te voorkomen.
-
----
+**Ingebruikname** : de eerste terbeschikkingstelling van de elektrische installatie voor exploitatie. De term benoemt dat eerste moment; [hoofdstuk 6.4](./partie-6-controles-installations.md#controle-modification-extension) licht de volgorde van controle en ingebruikname toe.
 
 #### Controleproces en sleutelterminologie
 
-| Term                          | Beschrijving                                                                                                         |
-|-------------------------------|----------------------------------------------------------------------------------------------------------------------|
-| **Erkend organisme**          | Instantie die verantwoordelijk is voor de initiële conformiteitscontroles en periodieke inspecties.                  |
-| **Inspecteur**                | Persoon gemachtigd door het erkende organisme om conformiteitscontroles uit te voeren.                               |
-| **Conformiteitscontrole voor ingebruikname** | Controle om te verifiëren of de installatie aan de normen voldoet voordat deze in gebruik wordt genomen.     |
-| **Periodieke controle**       | Regelmatige inspectie om de voortdurende conformiteit van de installaties te waarborgen.                             |
-| **Ingebruikname**             | Eerste gebruik van de elektrische installatie na controle.                                                           |
-| **Belangrijke wijziging**     | Wijziging of uitbreiding die de veiligheid significant beïnvloedt (bijv. wijziging van het aardingssysteem).        |
-
----
+Een **gelijkvormigheidscontrole vóór ingebruikname** valt onder hoofdstuk 6.4. Een **controlebezoek** valt onder hoofdstuk 6.5 en beoordeelt het behoud van de gelijkvormigheid. Het **erkend organisme** staat in voor deze controles; de **agent-bezoeker** voert de controles uit waarvoor het organisme hem machtigt.
 
 #### Stappen in de controle van installaties
 
-1. **Initiële conformiteitscontrole** ✔️ :
-   - Voor ingebruikname moet een erkend organisme bevestigen dat de installatie voldoet aan alle geldende veiligheidsnormen. Deze controle omvat alle aspecten van de installatie, inclusief verbindingen, veiligheidsafstanden en componentintegriteit.
-
-2. **Periodieke controles** 🔄 :
-   - Regelmatige inspecties moeten worden gepland om te verzekeren dat de installatie conform blijft en om eventuele problemen vroegtijdig op te sporen.
-
-   :::tip Tip  
-   Na de gelijkvormigheidscontrole voorziet het [AREI, Boek 1, afdeling 6.5.2](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de) in een periodiek controlebezoek **om de 25 jaar** voor huishoudelijke elektrische installaties. Raadpleeg uw laatste controleverslag voor de uiterste controledatum van uw installatie.
-   :::
-
-3. **Controles na wijzigingen** 🔧 :
-   - Als er een **belangrijke wijziging of uitbreiding** plaatsvindt, is een conformiteitscontrole vereist om de veiligheid van het systeem te waarborgen.
-
-   :::warning Belangrijk  
-   Elke significante wijziging, zoals een verandering in het aardingssysteem of de vervanging van een verdeelkast, moet worden gemeld aan het controle-organisme.  
-   :::
+Een **belangrijke wijziging of uitbreiding** heeft een bijkomende impact op de veiligheid van personen of goederen die nog niet door een gelijkvormigheidscontrole werd beoordeeld. De controle betreft het toegevoegde of gewijzigde deel. Als kenmerken van een ongewijzigd deel worden beïnvloed, worden die ook gecontroleerd en wordt de impact in het verslag vermeld. Zie [wanneer en wat gecontroleerd wordt](./partie-6-controles-installations.md#controle-modification-extension).
 
 #### Voorbeelden van wijzigingen die controle vereisen
 
-- **Wijziging van het aardingssysteem** 🌍 : Aanpassing van de aardingsconfiguratie om te voldoen aan nieuwe normen of omstandigheden.
-- **Verhoging van de kortsluitstroomcapaciteit** ⚡ : Als de maximale toegestane kortsluitstroom wordt overschreden, is een controle vereist om de veiligheid te garanderen.
-- **Vervanging van een verdeelkast** 🖥️ : De vervanging van een verdeelkast vereist een controle om te garanderen dat de installatie aan de normen blijft voldoen.
+Het AREI noemt onder meer een **niet-identieke** vervanging van een verdeelbord, de toevoeging van een stroombaan aan een huishoudelijke installatie, een wijziging van het aardingsschema en het overschrijden van het toelaatbare kortsluitvermogen van het geplaatste materieel. Het woord ‘vervanging’ alleen volstaat niet om te bepalen of een keuring nodig is. Zie [het voorbeeld van het verdeelbord](./partie-6-controles-installations.md#controle-modification-extension).
 
-**Tabel 2.22** : Veiligheidsafstanden DL en DV afhankelijk van de nominale spanning van het netwerk.
+Bronnen: [§ 2.11.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=59), [§ 6.4.7.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=216).
 
 ---
 

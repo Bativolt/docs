@@ -10,14 +10,14 @@ description: "Schakelt de differentieel uit met de T-knop of reageert hij niet? 
 
 De knop **T / TEST** controleert of de differentieel uitschakelt via zijn eigen testcircuit, onder de voorwaarden in de handleiding. **Een geslaagde test bewijst niet dat de aardverbinding doorlopend is, dat de werkelijke uitschakeldrempel klopt of dat de installatie conform is.**
 
-<span id="bativolt-rcd-button" className="library-jump-target" />
-
 <span id="2-testmethoden-en-onderhoud-van-aardlekschakelaars" className="library-jump-target" />
 <span id="21-frequentie-van-testen-en-beste-praktijken" className="library-jump-target" />
 <span id="5-onderhoudsprocedure-en-testen-van-aardlekschakelaars" className="library-jump-target" />
 <span id="51-testprocedure" className="library-jump-target" />
 
-## T-knop: volg de handleiding van het toestel
+<span id="t-knop-volg-de-handleiding-van-het-toestel" className="library-jump-target" />
+
+## T-knop: volg de handleiding van het toestel {#bativolt-rcd-button}
 
 Volg de handleiding van het exacte model voor de testvoorwaarden en de frequentie. Die instructies kunnen per toestel verschillen. De hieronder aangehaalde AREI-bepaling schrijft geen algemene maandelijkse gebruikerstest voor. Open het verdeelbord niet en raak geen geleiders aan.
 

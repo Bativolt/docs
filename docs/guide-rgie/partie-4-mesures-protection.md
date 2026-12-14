@@ -870,65 +870,38 @@ La **protection contre les surtensions** est cruciale pour préserver l'intégri
 
 ### Section 4.5.1. Principe de protection contre les surtensions
 
-Le principe de protection repose sur la détection rapide et la dissipation des surtensions avant qu’elles n’endommagent les équipements.
+Le RGIE vise la protection des personnes et des biens contre deux familles de risques : un défaut entre les parties actives de circuits de tensions différentes, et les surtensions liées à d’autres causes, comme un orage ou une manœuvre. Un dispositif de protection ne doit pas lui-même créer de danger lorsqu’il fonctionne. Le but ici est la sécurité, pas la réduction de la consommation.
 
-| **Principe**                         | **Description**                                                            |
-|--------------------------------------|----------------------------------------------------------------------------|
-| **Détection des surtensions**         | Les dispositifs détectent les hausses de tension et déclenchent des mesures de protection immédiates. |
-| **Économie d’énergie**                | En protégeant les appareils, on augmente leur durée de vie, ce qui réduit les coûts de remplacement. |
-| **Sécurité des utilisateurs**         | La protection des équipements réduit les risques pour les personnes qui utilisent ces installations. |
-
-   :::info Astuce 💡
-   Pour les installations domestiques, envisagez d'installer des **parafoudres** pour protéger les équipements sensibles des surtensions dues aux orages.
-   :::
+[RGIE, Livre 1, § 4.5.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=132)
 
 ---
 
 ### Section 4.5.2. Précautions d’installation pour les équipements sensibles
 
-Lors de l’installation de dispositifs électriques, des précautions spécifiques doivent être appliquées pour réduire les risques de surtension.
+Pour les installations à basse et très basse tension, la conception doit limiter les contraintes normalement prévisibles sur l’isolation afin d’éviter des courants de défaut. Cette section ne prescrit pas un appareil de protection auprès de chaque ordinateur. Pour comprendre la notion de contrainte : c’est la tension que l’isolation doit pouvoir supporter dans les conditions considérées.
 
-| **Mesure**                          | **Description**                                                                                       |
-|-------------------------------------|-------------------------------------------------------------------------------------------------------|
-| **Dispositifs de protection**       | Installer des **limiteurs de surtension** près des équipements sensibles pour dévier les surtensions vers la terre. |
-| **Mise à la terre efficace**        | Assurer une bonne mise à la terre pour évacuer rapidement les surtensions sans risque pour l’installation. |
-| **Séparation des circuits**         | Éviter le croisement des circuits d’énergie avec ceux de télécommunication pour limiter les interférences. |
-| **Câbles blindés**                  | Utiliser des câbles blindés pour limiter les interférences externes et protéger contre les surtensions induites. |
-
-   :::warning Attention ! ⚠️
-   Assurez-vous que tous les équipements sensibles, comme les systèmes informatiques, sont protégés par des dispositifs anti-surtensions.
-   :::
+[RGIE, Livre 1, § 4.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=133)
 
 ---
 
 ### Section 4.5.3. Limiteurs de surtensions en schéma IT
 
-Dans les installations en **schéma IT** (isolé), les **limiteurs de surtension (LS)** sont essentiels pour éviter les surtensions dans des environnements industriels et spécialisés.
+Cette section vise le **schéma IT**. Un limiteur de surtension à l’origine de l’installation est prévu **si nécessaire**. Le RGIE ne recommande pas ici un limiteur à gaz pour toute installation industrielle. Le choix du dispositif et son dimensionnement relèvent de l’étude de l’installation.
 
-| **Type de Limiteur**           | **Caractéristiques**                                | **Applications**                          |
-|--------------------------------|----------------------------------------------------|-------------------------------------------|
-| **Limiteur à gaz**             | Réagit rapidement aux surtensions, capacité élevée | Installations industrielles et critiques  |
-| **Limiteur à diode**           | Protection continue, adapté aux appareils électroniques sensibles | Équipements informatiques et télécoms |
-
-   :::info Conseil pratique 🔧
-   Pour les environnements industriels, optez pour des limiteurs à gaz qui offrent une réponse rapide et une capacité de protection élevée.
-   :::
+[RGIE, Livre 1, § 4.5.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=133)
 
 ---
 
 ### Section 4.5.4. Conduits communs pour les circuits d'énergie et de télécommunication
 
-Pour éviter les interférences entre circuits électriques et de télécommunication, la **protection des conduits communs** est essentielle.
+Cette section vise les **conducteurs d’énergie et de télécommunication placés côte à côte**. En principe, un écran les sépare. Le texte prévoit deux cas où cette exigence ne s’applique pas :
 
-| **Mesure de protection**            | **Description**                                                                   |
-|-------------------------------------|-----------------------------------------------------------------------------------|
-| **Séparation physique**             | Installez des conduits séparés pour l'énergie et la télécommunication pour éviter les interférences. |
-| **Conduits blindés**                | Utilisez des conduits blindés pour limiter les surtensions et interférences électromagnétiques. |
-| **Évaluation des distances**        | Maintenez une distance minimale entre les conduits d’énergie et de télécommunication. |
+- Les conducteurs des deux côtés sont constitués de câbles.
+- Les conducteurs de télécommunication relient du matériel électrique situé dans un lieu de service électrique ou dans un lieu ordinaire qui n’est pas accessible au public au sens du RGIE.
 
-   :::tip Bonnes pratiques 🔍
-   Respectez les distances recommandées dans le RGIE entre les circuits d’énergie et les circuits de télécommunication pour réduire les risques d’interférences et de surtensions.
-   :::
+Cette section ne fixe pas une distance minimale universelle et ne donne pas une autorisation générale de partager une gaine. Vérifiez aussi les autres règles applicables et les prescriptions du matériel pour le trajet envisagé.
+
+[RGIE, Livre 1, § 4.5.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=133)
 
 ---
 

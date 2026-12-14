@@ -863,65 +863,38 @@ De **bescherming tegen overspanningen** is essentieel om de integriteit van elek
 
 ### Sectie 4.5.1. Principe van bescherming tegen overspanningen
 
-Het beschermingsprincipe berust op snelle detectie en dissipatie van overspanningen voordat deze schade aanrichten aan apparatuur.
+Het AREI beoogt bescherming van personen en goederen tegen twee soorten risico’s: een fout tussen actieve delen van stroombanen met verschillende spanningen en overspanningen door andere oorzaken, zoals onweer of schakelhandelingen. Ook de werking van de beveiliging zelf mag geen gevaar opleveren. Veiligheid is het doel, niet een lager energieverbruik.
 
-| **Principe**                         | **Beschrijving**                                                            |
-|--------------------------------------|----------------------------------------------------------------------------|
-| **Detectie van overspanningen**      | Apparaten detecteren spanningspieken en nemen onmiddellijk beschermende maatregelen. |
-| **Energiebesparing**                 | Door apparatuur te beschermen, wordt de levensduur verlengd, wat de vervangingskosten verlaagt. |
-| **Gebruikersveiligheid**             | De bescherming van apparatuur vermindert de risico’s voor gebruikers van de installaties. |
-
-:::info Tip 💡
-Voor huishoudelijke installaties, overweeg het installeren van **overspanningsbeveiliging** om gevoelige apparaten te beschermen tegen spanningspieken door onweer.
-:::
+[AREI, Boek 1, § 4.5.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=132)
 
 ---
 
 ### Sectie 4.5.2. Installatievoorzorgen voor gevoelige apparatuur
 
-Bij het installeren van elektrische apparaten moeten specifieke voorzorgsmaatregelen worden genomen om de risico’s van overspanning te verminderen.
+Bij installaties op lage en zeer lage spanning beperkt het ontwerp de normaal te verwachten belasting van de isolatie om foutstromen te voorkomen. Deze sectie schrijft geen afzonderlijke beveiliging bij elke computer voor. Het gaat om de elektrische spanning die de isolatie onder de betrokken omstandigheden moet kunnen weerstaan.
 
-| **Maatregel**                        | **Beschrijving**                                                                                       |
-|-------------------------------------|-------------------------------------------------------------------------------------------------------|
-| **Beschermingsapparaten**           | Installeer **overspanningsbegrenzers** nabij gevoelige apparatuur om overspanningen naar de aarde af te leiden. |
-| **Effectieve aarding**              | Zorg voor een goede aarding om overspanningen snel af te voeren zonder risico voor de installatie.    |
-| **Scheiding van circuits**          | Vermijd het kruisen van energie- en telecommunicatiecircuits om interferentie te beperken.           |
-| **Afgeschermde kabels**             | Gebruik afgeschermde kabels om externe interferentie en geïnduceerde overspanningen te beperken.     |
-
-:::warning Let op! ⚠️
-Zorg ervoor dat alle gevoelige apparaten, zoals computersystemen, beschermd zijn met overspanningsbeveiligingsapparaten.
-:::
+[AREI, Boek 1, § 4.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=133)
 
 ---
 
 ### Sectie 4.5.3. Overspanningsbegrenzers in IT-systeem
 
-In installaties met een **IT-systeem** (geïsoleerd) zijn **overspanningsbegrenzers (LS)** essentieel om overspanningen in industriële en gespecialiseerde omgevingen te voorkomen.
+Deze sectie gaat over het **IT-stelsel**. Is een overspanningsbegrenzer nodig, dan wordt die aan het begin van de installatie voorzien. Het AREI beveelt hier niet voor elke industriële installatie een gasontladingsbegrenzer aan. De keuze en dimensionering horen bij het ontwerp van de installatie.
 
-| **Type Begrenzers**           | **Kenmerken**                                       | **Toepassingen**                           |
-|-------------------------------|----------------------------------------------------|--------------------------------------------|
-| **Gasontladingsbegrenzer**    | Reageert snel op overspanningen, hoge capaciteit   | Industriële en kritieke installaties       |
-| **Diodebegrenzer**            | Continue bescherming, geschikt voor gevoelige elektronische apparaten | IT-apparatuur en telecommunicatie          |
-
-:::info Praktische tip 🔧
-Voor industriële omgevingen, kies gasontladingsbegrenzers vanwege hun snelle respons en hoge beschermingscapaciteit.
-:::
+[AREI, Boek 1, § 4.5.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=133)
 
 ---
 
 ### Sectie 4.5.4. Gemeenschappelijke leidingen voor energie- en telecommunicatiecircuits
 
-Om interferentie tussen elektrische en telecommunicatiecircuits te voorkomen, is **bescherming van gemeenschappelijke leidingen** essentieel.
+Deze sectie gaat over **energie- en telecommunicatiegeleiders die naast elkaar liggen**. In principe worden ze gescheiden door een scherm. Die eis geldt in twee gevallen niet:
 
-| **Beschermingsmaatregel**           | **Beschrijving**                                                                   |
-|-------------------------------------|-----------------------------------------------------------------------------------|
-| **Fysieke scheiding**               | Installeer gescheiden leidingen voor energie en telecommunicatie om interferentie te voorkomen. |
-| **Afgeschermde leidingen**          | Gebruik afgeschermde leidingen om overspanningen en elektromagnetische interferentie te beperken. |
-| **Afstandsevaluatie**               | Houd een minimale afstand aan tussen energie- en telecommunicatiecircuits.       |
+- De geleiders aan beide kanten bestaan uit kabels.
+- De telecommunicatiegeleiders verbinden elektrisch materieel in een ruimte van de elektrische dienst of in een gewone ruimte die volgens het AREI niet toegankelijk is voor het publiek.
 
-:::tip Beste praktijken 🔍
-Volg de aanbevolen afstanden in het AREI tussen energie- en telecommunicatiecircuits om risico’s van interferentie en overspanningen te minimaliseren.
-:::
+Deze sectie legt geen universele minimumafstand vast en geeft geen algemene toelating om een buis te delen. Controleer ook de overige toepasselijke voorschriften en de instructies voor het gebruikte materieel.
+
+[AREI, Boek 1, § 4.5.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=133)
 
 ---
 

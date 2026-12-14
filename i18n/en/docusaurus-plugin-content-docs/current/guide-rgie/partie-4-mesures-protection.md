@@ -865,65 +865,38 @@ The order of disconnection for conductors is essential to minimize risks associa
 
 ### Section 4.5.1. Principle of Surge Protection
 
-The principle of surge protection is based on rapid detection and dissipation of surges before they can damage equipment.
+The Belgian rules aim to protect people and property from two types of hazard: a fault between live parts of circuits at different voltages, and overvoltages from other causes such as lightning or switching. The protective device must not create a hazard when it operates. The aim here is safety, not reduced energy use.
 
-| **Principle**                       | **Description**                                                            |
-|------------------------------------|----------------------------------------------------------------------------|
-| **Surge Detection**                | Devices detect voltage spikes and trigger immediate protection measures.   |
-| **Energy Efficiency**              | Protecting devices extends their lifespan, reducing replacement costs.     |
-| **User Safety**                    | Protecting equipment reduces risks to users of the installations.          |
-
-   :::info Tip 💡
-   For residential installations, consider installing **surge protectors** to safeguard sensitive equipment from lightning-induced surges.
-   :::
+[RGIE, Book 1, § 4.5.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=132)
 
 ---
 
 ### Section 4.5.2. Installation Precautions for Sensitive Equipment
 
-When installing electrical devices, specific precautions must be applied to reduce surge risks.
+Low- and extra-low-voltage installations must be designed to limit normally expected stress on insulation so as to avoid fault currents. This section does not require a separate protective device next to every computer. Insulation stress here refers to the electrical voltage the insulation is expected to withstand under the relevant conditions.
 
-| **Measure**                        | **Description**                                                                                       |
-|-----------------------------------|-------------------------------------------------------------------------------------------------------|
-| **Protection Devices**            | Install **surge limiters** near sensitive equipment to divert surges to the ground.                   |
-| **Effective Grounding**           | Ensure proper grounding to quickly dissipate surges without risk to the installation.                 |
-| **Circuit Separation**            | Avoid crossing power circuits with telecommunications circuits to limit interference.                 |
-| **Shielded Cables**               | Use shielded cables to reduce external interference and protect against induced surges.               |
-
-   :::warning Caution! ⚠️
-   Ensure all sensitive equipment, such as computer systems, is protected by surge protection devices.
-   :::
+[RGIE, Book 1, § 4.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=133)
 
 ---
 
 ### Section 4.5.3. Surge Limiters in IT Systems
 
-In **IT (isolated) systems**, **surge limiters (SL)** are essential to prevent surges in industrial and specialized environments.
+This section concerns **IT earthing systems**. A surge limiter at the origin of the installation is provided **where necessary**. The rule does not prescribe a gas-discharge device for every industrial installation. Device selection and sizing belong to the design assessment.
 
-| **Limiter Type**                   | **Characteristics**                              | **Applications**                           |
-|-----------------------------------|--------------------------------------------------|--------------------------------------------|
-| **Gas Discharge Limiter**         | Fast response, high capacity                     | Industrial and critical installations      |
-| **Diode Limiter**                 | Continuous protection, suitable for sensitive electronics | IT and telecommunications equipment        |
-
-   :::info Practical Tip 🔧
-   For industrial environments, choose gas discharge limiters for fast response and high protection capacity.
-   :::
+[RGIE, Book 1, § 4.5.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=133)
 
 ---
 
 ### Section 4.5.4. Common Conduits for Power and Telecommunications Circuits
 
-To avoid interference between electrical and telecommunications circuits, **protection of shared conduits** is essential.
+This section concerns **power and telecommunications conductors laid side by side**. A separating screen is normally required. The section provides two exceptions:
 
-| **Protection Measure**             | **Description**                                                                   |
-|-----------------------------------|-----------------------------------------------------------------------------------|
-| **Physical Separation**           | Install separate conduits for power and telecommunications to avoid interference. |
-| **Shielded Conduits**             | Use shielded conduits to reduce surges and electromagnetic interference.          |
-| **Distance Assessment**           | Maintain a minimum distance between power and telecommunications conduits.        |
+- The conductors on both sides are in cables.
+- The telecommunications conductors connect electrical equipment located in electrical service areas or in ordinary locations that are not considered accessible to the public under the Belgian rules.
 
-   :::tip Best Practices 🔍
-   Follow the recommended distances in the Belgian Electrical Regulations to minimize interference and surge risks between power and telecommunications circuits.
-   :::
+This section sets no universal minimum spacing and gives no blanket permission to share a conduit. Check the other applicable rules and the equipment instructions for the proposed route.
+
+[RGIE, Book 1, § 4.5.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=133)
 
 ---
 

@@ -12,16 +12,16 @@ Kent u de technische term niet? [Kies een route volgens uw situatie](/parcours-e
 
 [Keuken en badkamer](#choisir-cuisine-salle-de-bains) · [Verlichting](#choisir-eclairage) · [Aarding en stopcontacten](#choisir-terre-prises) · [Zonnepanelen en laden](#choisir-solaire-recharge) · [Keuring](#choisir-controles)
 
-<span id="choisir-cuisine-salle-de-bains" className="library-jump-target" />
+<span id="keuken-en-badkamer" className="library-jump-target" />
 
-## Keuken en badkamer
+## Keuken en badkamer {#choisir-cuisine-salle-de-bains}
 
 - [Een stopcontact bij de wastafel: welke volumes gelden?](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-volumes) Hoofdstuk 7.1 uitgelegd vanaf het bad of de douche. [Lees het praktijkvoorbeeld: wastafel of spoelbak](https://www.bativolt.com/nl/post/stopcontact-bij-wastafel-spoelbak-afstand-arei-belgie).
 - [Heeft mijn kookplaat of oven een aparte stroombaan nodig?](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#circuits-dedies-appareils) De toestellenlijst en de drempel van onderafdeling 5.2.1.2. [Lees het praktijkvoorbeeld: inductie en vermogensbegrenzing](https://www.bativolt.com/nl/post/inductiekookplaat-stopcontact-vermogensbegrenzing-aparte-kring-belgie).
 
-<span id="choisir-eclairage" className="library-jump-target" />
+<span id="verlichting" className="library-jump-target" />
 
-## Verlichting
+## Verlichting {#choisir-eclairage}
 
 **Welke vraag heb je?** [Een halogeenspot door led vervangen](/compatibilite-spots-led#lire-matrice) · [Energielabels vergelijken](/lumens-lux-watts#classe-efficacite-ue) · [Het werkblad blijft donker na vervanging](/mesurer-eclairement-lux#avant-apres).
 
@@ -31,9 +31,9 @@ Kent u de technische term niet? [Kies een route volgens uw situatie](/parcours-e
 - [Verlichtingssterkte in lux meten](/mesurer-eclairement-lux). Plaats de luxmeter, meet op negen punten en bereken gemiddelde en gelijkmatigheid.
 - [Noodverlichting: controlepunten in de gids](/docs/checklist/luminaires-de-secours). Een ander onderwerp dan de gewone verlichting.
 
-<span id="choisir-terre-prises" className="library-jump-target" />
+<span id="aarding-en-stopcontacten" className="library-jump-target" />
 
-## Aarding en stopcontacten
+## Aarding en stopcontacten {#choisir-terre-prises}
 
 - [Mijn verslag vermeldt meer dan 30 Ω: hoe lees ik dat?](/docs/infractions/resistance-terre-non-conforme) Begrijp de drempels en de rol van de differentieel, zonder weerstand en continuïteit te verwarren.
 - [Wat controleert de T-knop van de differentieel?](/docs/infractions/disjoncteur-differentiel-non-fonctionnel#bativolt-rcd-button) Onderscheid de ingebouwde test van de controles in het keuringsverslag.
@@ -45,9 +45,9 @@ Kent u de technische term niet? [Kies een route volgens uw situatie](/parcours-e
 - [Belgisch type E-stopcontact: de rol van de aardingspen](/prise-belge-type-e). Dat een stekker past bewijst geen werkende aarding.
 - [Eenfasig, 3 × 230 V of 3 × 400 V + N: welke aansluiting?](/types-raccordement-electrique-belgique) Vergelijk de nulgeleider, het vermogen bij 25 A en de geschikte toestellen.
 
-<span id="choisir-solaire-recharge" className="library-jump-target" />
+<span id="zonnepanelen-en-laden" className="library-jump-target" />
 
-## Zonnepanelen en laden
+## Zonnepanelen en laden {#choisir-solaire-recharge}
 
 - [Minicursus fotovoltaïsche energie: van cel tot paneel](/formation-photovoltaique): begrijp de productie en leer een technische fiche lezen.
 - [Conformiteit van een PV-installatie in België](/parcours-conformite-photovoltaique): bereid het dossier, de keuring en de netaanmelding voor.
@@ -55,9 +55,9 @@ Kent u de technische term niet? [Kies een route volgens uw situatie](/parcours-e
 - [Welke documenten horen in een PV-dossier?](/dossier-photovoltaique-rescert-controle) Onderscheid het installateurscertificaat, het keuringsverslag en de netaanmelding.
 - [Kan ik mijn wagen laden op 3×230 V zonder nulleider?](https://www.bativolt.com/nl/post/elektrische-auto-laden-3x230-v-zonder-nulleider-belgie) Het praktijkartikel maakt onderscheid tussen het net, de laadpaal en de ingebouwde lader. [Regels voor laadpunten: AREI-hoofdstuk 7.22](/docs/guide-rgie/partie-7-regles-installations-emplacements#hoofdstuk-722-voeding-van-elektrische-voertuigen).
 
-<span id="choisir-controles" className="library-jump-target" />
+<span id="normen-accreditatie-en-keuring" className="library-jump-target" />
 
-## Normen, accreditatie en keuring
+## Normen, accreditatie en keuring {#choisir-controles}
 
 - [Wie keurt de gemeenschappelijke delen van een gebouw?](/docs/checklist/controle-parties-communes) Checklist en aandachtspunten vóór de keuring.
 

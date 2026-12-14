@@ -10,14 +10,14 @@ description: "Does your RCD trip with the T button, or fail to respond? Understa
 
 The **T / TEST** button checks whether the residual current device (RCD) trips using its own test circuit, under the conditions specified by the manufacturer. **A successful test does not prove earth continuity, confirm the actual trip threshold or certify the installation.**
 
-<span id="bativolt-rcd-button" className="library-jump-target" />
-
 <span id="2-testing-methods-and-maintenance-of-rcds" className="library-jump-target" />
 <span id="21-testing-frequency-and-best-practices" className="library-jump-target" />
 <span id="5-maintenance-procedures-and-testing-of-rcds" className="library-jump-target" />
 <span id="51-testing-procedures" className="library-jump-target" />
 
-## Use the manufacturer’s test instructions
+<span id="use-the-manufacturers-test-instructions" className="library-jump-target" />
+
+## Use the manufacturer’s test instructions {#bativolt-rcd-button}
 
 Check the instructions for the exact model for test conditions and frequency. These can vary by device. The Belgian RGIE provision cited below does not set a universal monthly test interval for users. Do not remove any panel covers or touch conductors.
 

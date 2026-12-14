@@ -10,14 +10,14 @@ description: "Un différentiel déclenche au bouton T ou ne réagit pas ? Compre
 
 Le bouton **T / TEST** vérifie que le dispositif différentiel déclenche sur son propre circuit d’essai, dans les conditions prévues par sa notice. **Un déclenchement ne prouve ni la continuité de la terre, ni le seuil réel de déclenchement, ni la conformité de l’installation.**
 
-<span id="bativolt-rcd-button" className="library-jump-target" />
-
 <span id="2-méthodes-de-test-et-entretien-des-disjoncteurs-différentiels" className="library-jump-target" />
 <span id="21-fréquence-des-tests-et-bonnes-pratiques" className="library-jump-target" />
 <span id="5-procédure-de-maintenance-et-tests-des-disjoncteurs" className="library-jump-target" />
 <span id="51-procédures-de-test" className="library-jump-target" />
 
-## Bouton T : le test prévu par le fabricant
+<span id="bouton-t--le-test-prévu-par-le-fabricant" className="library-jump-target" />
+
+## Bouton T : le test prévu par le fabricant {#bativolt-rcd-button}
 
 Suivez la notice de la référence exacte pour les conditions et la fréquence de l’essai. Les consignes peuvent varier d’un appareil à l’autre : la disposition du RGIE citée plus bas ne fixe pas une périodicité mensuelle universelle pour l’utilisateur. N’ouvrez pas le tableau et ne touchez à aucun conducteur.
 
