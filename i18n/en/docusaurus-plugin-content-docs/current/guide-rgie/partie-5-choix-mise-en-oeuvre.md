@@ -84,9 +84,9 @@ Follow the device instructions and applicable maintenance rules. The [T button](
 
 ---
 
-### Section 5.1.4. Selection Based on External Influences 🌦️
+<span id="section-514-selection-based-on-external-influences-️" className="library-jump-target" aria-hidden="true"></span>
 
-<span id="choix-influences-externes" aria-hidden="true"></span>
+### Section 5.1.4. Selection Based on External Influences 🌦️ {#choix-influences-externes}
 
 Choose equipment for the **external influences actually present** and consider how they interact. Water, dust, temperature, impact and corrosive substances may call for different properties. Section 5.1.4 does not make IP65 a blanket requirement for damp rooms. An IP code does not establish resistance to corrosion or impacts.
 

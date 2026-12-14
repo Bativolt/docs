@@ -79,7 +79,7 @@ Electrical installations must adhere to **fundamental principles** to ensure saf
 
 Electrical installations must be designed based on the **nominal voltage**, a critical parameter that determines the technical and safety specifications of the equipment.
 
-<span id="raccordements-belges" className="library-jump-target" />
+#### The four connection types in Belgium {#raccordements-belges}
 
 | Connection | Voltage and neutral |
 | --- | --- |

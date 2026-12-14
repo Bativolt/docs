@@ -462,7 +462,7 @@ Les rapports de visite doivent contenir :
 
 #### Sous-section 6.5.7.2. Contenu du rapport de visite de contrôle concernant les installations domestiques
 
-<span id="bativolt-rcd-inspection" className="library-jump-target" />
+##### Différentiel et continuité : ce que le rapport distingue {#bativolt-rcd-inspection}
 
 Les points d à f du § 6.5.7.2(b.4) distinguent trois vérifications : le déclenchement au bouton intégré ; les boucles de défaut et le raccordement du différentiel par courant d’essai ; et la continuité des conducteurs de protection et des liaisons équipotentielles visés. [Comprendre ce que le bouton T ne vérifie pas](/docs/infractions/disjoncteur-differentiel-non-fonctionnel#bativolt-rcd-button).
 

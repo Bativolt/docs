@@ -1435,49 +1435,21 @@ The safety distances DL and DV are specified for each nominal network voltage. I
 
 ### Section 2.11.2. Inspection of Electrical Installations
 
-Regular inspection of electrical installations is essential to ensure compliance with safety standards. Thorough verification helps detect potential defects, assess conformity, and prevent accidents.
-
----
+**Putting into use** means first making the electrical installation available for operation. It names that event; [Chapter 6.4](./partie-6-controles-installations.md#controle-modification-extension) explains the timing of the inspection in relation to first use.
 
 #### Verification Process and Key Terminology
 
-| Term                             | Description                                                                                                       |
-|----------------------------------|-------------------------------------------------------------------------------------------------------------------|
-| **Approved Organization**        | Entity responsible for conducting initial compliance checks and periodic inspections.                            |
-| **Inspector**                    | Authorized person from the approved organization who performs conformity inspections.                            |
-| **Pre-use Compliance Check**     | Verification to ensure the installation meets standards before being put into service.                            |
-| **Control Visit**                | Regular inspection to ensure continuous compliance of installations.                                              |
-| **Commissioning**                | First use of the electrical installation after verification.                                                      |
-| **Significant Modification**     | Change or extension with a major impact on safety (e.g., change in earthing scheme).                              |
-
----
+A **conformity inspection before first use** is the inspection under Chapter 6.4. An **inspection visit** falls under Chapter 6.5 and checks continued conformity. The **approved inspection body** is responsible for these checks; its **inspector** carries out the checks covered by their authorisation.
 
 #### Steps for Installation Verification
 
-1. **Initial Compliance Check** ✔️:
-   - Before commissioning, an approved organization must certify that the installation meets all applicable safety standards. This check covers all aspects of the installation, including connections, safety distances, and component integrity.
-
-2. **Periodic Inspections** 🔄:
-   - Schedule regular control visits to ensure the installation remains compliant and to identify potential issues.
-
-   :::tip Advice
-   After the conformity assessment, the [Belgian RGIE, Book 1, section 6.5.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) requires a periodic inspection **every 25 years** for domestic electrical installations. Check your latest inspection report for the due date of your installation.
-   :::
-
-3. **Inspections After Modifications** 🔧:
-   - If the installation undergoes a **significant modification or extension**, a compliance check is required to validate the safety of the entire system.
-
-   :::warning Important
-   Any significant change, such as an alteration to the earthing system or replacement of a distribution board, must be reported to the inspection organization.
-   :::
+A **major modification or extension** introduces an additional impact on the safety of people or property that was not covered by a conformity inspection. The conformity inspection covers the part added or changed. If characteristics of an unchanged part are affected, those characteristics are also checked and the impact is recorded in the report. See [when an inspection is needed and what it covers](./partie-6-controles-installations.md#controle-modification-extension).
 
 #### Examples of Modifications Requiring Verification
 
-- **Change in Earthing Scheme** 🌍: Altering the configuration of the earthing system to meet new standards or conditions.
-- **Increase in Short-Circuit Power** ⚡: If the admissible short-circuit power is exceeded, a verification is mandatory to ensure safety.
-- **Replacement of a Distribution Board** 🖥️: Replacing a distribution board requires verification to ensure continued compliance with standards.
+The Belgian rules give examples including a **non-identical** distribution-board replacement, adding a circuit to a domestic installation, changing the earthing arrangement and exceeding the installed equipment’s admissible short-circuit power. The word ‘replacement’ alone does not determine the inspection required. See [the worked board example](./partie-6-controles-installations.md#controle-modification-extension).
 
-**Table 2.22**: Safety distances DL and DV values based on the nominal voltage of the network.
+Sources: [§ 2.11.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=59), [§ 6.4.7.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=216).
 
 ---
 

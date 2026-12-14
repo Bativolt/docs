@@ -12,16 +12,16 @@ Not sure what the technical term is? [Choose a route by situation](/parcours-ele
 
 [Kitchens and bathrooms](#choisir-cuisine-salle-de-bains) · [Lighting](#choisir-eclairage) · [Earthing and sockets](#choisir-terre-prises) · [Solar and EV charging](#choisir-solaire-recharge) · [Inspections](#choisir-controles)
 
-<span id="choisir-cuisine-salle-de-bains" className="library-jump-target" />
+<span id="kitchens-and-bathrooms" className="library-jump-target" />
 
-## Kitchens and bathrooms
+## Kitchens and bathrooms {#choisir-cuisine-salle-de-bains}
 
 - [A socket near a washbasin: which zones matter?](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-volumes) Chapter 7.1 explained with reference to the bath or shower. [Read the practical case: washbasin or kitchen sink](https://www.bativolt.com/en/post/socket-near-washbasin-kitchen-sink-belgium-rgie).
 - [Does my hob or oven need a dedicated circuit?](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#circuits-dedies-appareils) The list of appliances and the threshold in subsection 5.2.1.2. [Read the practical case: induction and power limiting](https://www.bativolt.com/en/post/induction-hob-standard-socket-power-limit-dedicated-circuit-belgium).
 
-<span id="choisir-eclairage" className="library-jump-target" />
+<span id="lighting" className="library-jump-target" />
 
-## Lighting
+## Lighting {#choisir-eclairage}
 
 **What are you trying to solve?** [Replacing a halogen spotlight with LED](/compatibilite-spots-led#lire-matrice) · [Comparing energy labels](/lumens-lux-watts#classe-efficacite-ue) · [The worktop is still dark after replacement](/mesurer-eclairement-lux#avant-apres).
 
@@ -31,9 +31,9 @@ Not sure what the technical term is? [Choose a route by situation](/parcours-ele
 - [How to measure illuminance in lux](/mesurer-eclairement-lux). Place the meter, take nine readings and calculate average lux and uniformity.
 - [Emergency lighting: checks to consider](/docs/checklist/luminaires-de-secours). A distinct topic from ordinary lighting.
 
-<span id="choisir-terre-prises" className="library-jump-target" />
+<span id="earthing-and-sockets" className="library-jump-target" />
 
-## Earthing and sockets
+## Earthing and sockets {#choisir-terre-prises}
 
 - [My report says more than 30 Ω: how should I read it?](/docs/infractions/resistance-terre-non-conforme) Understand the thresholds and the role of the residual-current device without confusing resistance and continuity.
 - [What does an RCD’s test button check?](/docs/infractions/disjoncteur-differentiel-non-fonctionnel#bativolt-rcd-button) Distinguish the built-in test from the checks listed in an inspection report.
@@ -45,9 +45,9 @@ Not sure what the technical term is? [Choose a route by situation](/parcours-ele
 - [Belgian Type E sockets: the earth pin explained](/prise-belge-type-e). A plug that fits does not prove that the earth connection works.
 - [Single-phase, 3 × 230 V or 3 × 400 V + N: which supply?](/types-raccordement-electrique-belgique) Compare neutral availability, capacity at 25 A and equipment compatibility.
 
-<span id="choisir-solaire-recharge" className="library-jump-target" />
+<span id="solar-and-ev-charging" className="library-jump-target" />
 
-## Solar and EV charging
+## Solar and EV charging {#choisir-solaire-recharge}
 
 - [Solar PV mini-course: from cell to panel](/formation-photovoltaique): see how panels produce electricity and learn to read a datasheet.
 - [Solar PV compliance in Belgium](/parcours-conformite-photovoltaique): prepare your records, arrange the inspection and notify the grid operator.
@@ -55,9 +55,9 @@ Not sure what the technical term is? [Choose a route by situation](/parcours-ele
 - [Which documents should be in a solar PV file?](/dossier-photovoltaique-rescert-controle) Distinguish installer certification, the electrical inspection report and grid registration.
 - [Can I charge my EV on 3×230 V without neutral?](https://www.bativolt.com/en/post/ev-charging-3x230-v-without-neutral-belgium) The practical article distinguishes the supply, charging station and onboard charger. [Charging-point requirements: RGIE chapter 7.22](/docs/guide-rgie/partie-7-regles-installations-emplacements#chapter-722-power-supply-for-electric-road-vehicles).
 
-<span id="choisir-controles" className="library-jump-target" />
+<span id="standards-accreditation-and-inspection" className="library-jump-target" />
 
-## Standards, accreditation and inspection
+## Standards, accreditation and inspection {#choisir-controles}
 
 - [Who inspects a building’s common areas?](/docs/checklist/controle-parties-communes) A checklist and useful points to review before inspection.
 

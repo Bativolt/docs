@@ -1435,49 +1435,21 @@ Les valeurs des distances de sécurité DL et DV sont spécifiées pour chaque t
 
 ### Section 2.11.2. Vérification des installations électriques
 
-La vérification régulière des installations électriques est essentielle pour assurer la conformité aux normes de sécurité. Une vérification approfondie permet de détecter les défauts potentiels, d’évaluer la conformité et de prévenir les risques d'accident.
-
----
+**Mise en usage** : première mise à disposition de l’installation électrique à des fins d’exploitation. Le terme désigne cette première mise à disposition ; l’ordre du contrôle et de la mise en usage est expliqué au [chapitre 6.4](./partie-6-controles-installations.md#controle-modification-extension).
 
 #### Processus de vérification et terminologie clé
 
-| Terme                            | Description                                                                                                       |
-|----------------------------------|-------------------------------------------------------------------------------------------------------------------|
-| **Organisme agréé**              | Organisme chargé d'effectuer les vérifications de conformité initiales et les contrôles périodiques. |
-| **Agent-visiteur**               | Personne habilitée par l’organisme agréé pour effectuer les inspections de conformité.                          |
-| **Contrôle de conformité avant mise en usage** | Vérification pour s'assurer que l'installation respecte les normes avant sa mise en service. |
-| **Visite de contrôle**           | Inspection régulière pour vérifier la conformité continue des installations.                                      |
-| **Mise en usage**                | Première utilisation de l'installation électrique après vérification.                                           |
-| **Modification importante**      | Modification ou extension ayant un impact significatif sur la sécurité (ex. : modification du schéma de mise à la terre). |
-
----
+Un **contrôle de conformité avant mise en usage** est celui du chapitre 6.4. Une **visite de contrôle** relève du chapitre 6.5 et vérifie le maintien de la conformité. L’**organisme agréé** assure ces contrôles ; l’**agent-visiteur** effectue ceux pour lesquels il est habilité par cet organisme.
 
 #### Étapes de vérification des installations
 
-1. **Contrôle initial de conformité** ✔️ :
-   - Avant la mise en service, un organisme agréé doit certifier que l'installation respecte toutes les normes de sécurité applicables. Ce contrôle couvre tous les aspects de l'installation, y compris les raccordements, les distances de sécurité, et l'intégrité des composants.
-
-2. **Contrôles périodiques** 🔄 :
-   - Des visites de contrôle régulières doivent être planifiées pour s'assurer que l'installation reste en conformité et pour identifier tout problème potentiel.
-
-   :::tip Astuce
-   Après le contrôle de conformité, le [RGIE, Livre 1, section 6.5.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) prévoit une visite de contrôle périodique **tous les 25 ans** pour les installations électriques domestiques. Pour connaître l’échéance de votre installation, consultez votre dernier rapport de contrôle.
-   :::
-
-3. **Contrôles après modifications** 🔧 :
-   - Si une installation subit une **modification importante ou une extension**, un contrôle de conformité doit être réalisé pour valider la sécurité de l’ensemble.
-
-   :::warning Important
-   Toute modification importante, comme un changement dans le système de mise à la terre ou le remplacement d’un tableau de répartition, doit être signalée à l'organisme de vérification.
-   :::
+Une **modification ou extension importante** ajoute un impact pour la sécurité des personnes ou des biens qui n’était pas couvert par un contrôle de conformité. Le contrôle porte sur la partie ajoutée ou modifiée. Si des caractéristiques d’une partie non modifiée sont affectées, elles sont aussi à contrôler et l’impact est à consigner dans le rapport. Voir [quand et sur quoi porte le contrôle](./partie-6-controles-installations.md#controle-modification-extension).
 
 #### Exemples de modifications nécessitant une vérification
 
-- **Modification du schéma de mise à la terre** 🌍 : Changement dans la configuration du système de mise à la terre pour répondre à de nouvelles normes ou conditions.
-- **Augmentation de la puissance de court-circuit** ⚡ : Si la puissance de court-circuit admissible est dépassée, une vérification est obligatoire pour s'assurer de la sécurité.
-- **Remplacement d’un tableau de répartition** 🖥️ : Le remplacement d'un tableau électrique nécessite une vérification pour garantir que l'installation reste conforme aux normes.
+Le RGIE cite notamment le remplacement **non identique** d’un tableau, l’ajout d’un circuit dans une installation domestique, la modification du schéma de mise à la terre et le dépassement de la puissance de court-circuit admissible pour le matériel installé. Le mot « remplacement » seul ne suffit pas pour déterminer le contrôle à prévoir ; voir [l’exemple du tableau](./partie-6-controles-installations.md#controle-modification-extension).
 
-**Tableau 2.22** : Valeurs des distances de sécurité DL et DV en fonction de la tension nominale du réseau.
+Sources: [§ 2.11.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=59), [§ 6.4.7.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=216).
 
 ---
 

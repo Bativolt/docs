@@ -84,9 +84,9 @@ Suivez la notice de l’appareil et les exigences d’entretien applicables. Le 
 
 ---
 
-### Section 5.1.4. Choix en fonction des influences externes 🌦️
+<span id="section-514-choix-en-fonction-des-influences-externes-️" className="library-jump-target" aria-hidden="true"></span>
 
-<span id="choix-influences-externes" aria-hidden="true"></span>
+### Section 5.1.4. Choix en fonction des influences externes 🌦️ {#choix-influences-externes}
 
 Le choix du matériel dépend des **influences réellement présentes**. Il faut examiner leurs effets combinés : eau, poussières, température, chocs ou agents corrosifs peuvent imposer des caractéristiques différentes. « Pièce humide = IP65 » n’est pas une règle générale du § 5.1.4. Un indice IP ne suffit pas à démontrer la résistance à la corrosion ou aux chocs.
 

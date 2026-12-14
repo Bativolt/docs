@@ -79,7 +79,7 @@ Elektrische installaties moeten voldoen aan **fundamentele principes** om veilig
 
 De installaties moeten worden ontworpen met inachtneming van de **nominale spanning**, een belangrijke parameter die de technische en veiligheidsvereisten van de apparatuur bepaalt.
 
-<span id="raccordements-belges" className="library-jump-target" />
+#### De vier aansluitingstypes in België {#raccordements-belges}
 
 | Aansluiting | Spanning en nulgeleider |
 | --- | --- |

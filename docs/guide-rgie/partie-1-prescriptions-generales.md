@@ -79,7 +79,7 @@ Les installations électriques doivent suivre des **principes fondamentaux** pou
 
 Les installations doivent être conçues en tenant compte de la **tension nominale**, un paramètre clé qui définit les spécifications techniques et de sécurité de l’équipement.
 
-<span id="raccordements-belges" className="library-jump-target" />
+#### Les quatre types de raccordement en Belgique {#raccordements-belges}
 
 | Raccordement | Tension et neutre |
 | --- | --- |
