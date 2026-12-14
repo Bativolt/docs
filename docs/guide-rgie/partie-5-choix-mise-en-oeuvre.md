@@ -1114,7 +1114,7 @@ Les **coupe-circuits à fusible** et les **disjoncteurs** protègent les circuit
 
 #### Sous-section 5.4.2.1. Prise de terre
 
-Pour une **installation domestique**, un bâtiment neuf dont le fond de fouille atteint au moins 60 cm sur tout ou partie des fondations relève de l’obligation de boucle de terre. La boucle a une section géométrique d’au moins **35 mm²**. Les autres électrodes et la prise de terre commune obéissent à leurs conditions propres : on ne remplace pas la boucle par un piquet pour la simple commodité du chantier. Une prise de terre commune relevant du point c doit présenter au plus **30 Ω**. Voir [comment interpréter une mesure](/docs/infractions/resistance-terre-non-conforme#plus-de-30-ohms).
+Pour une **installation domestique**, un bâtiment neuf dont le fond de fouille atteint au moins 60 cm sur tout ou partie des fondations relève de l’obligation de boucle de terre. La boucle a une section géométrique d’au moins **35 mm²**. Les autres électrodes et la prise de terre commune obéissent à leurs conditions propres : on ne remplace pas la boucle par un piquet pour la simple commodité du chantier. Une prise de terre commune relevant du point c doit présenter au plus **30 Ω**. Voir [comment interpréter une mesure](/docs/infractions/resistance-terre-non-conforme#prise-de-terre-commune).
 
 [Texte de référence : § 5.4.2.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=186).
 
@@ -1180,7 +1180,7 @@ Les installations de mise à la terre comprennent une **prise de terre** et des 
 
 #### Sous-section 5.4.2.1. Prise de terre
 
-Pour une **installation domestique**, un bâtiment neuf dont le fond de fouille atteint au moins 60 cm sur tout ou partie des fondations relève de l’obligation de boucle de terre. La boucle a une section géométrique d’au moins **35 mm²**. Les autres électrodes et la prise de terre commune obéissent à leurs conditions propres : on ne remplace pas la boucle par un piquet pour la simple commodité du chantier. Une prise de terre commune relevant du point c doit présenter au plus **30 Ω**. Voir [comment interpréter une mesure](/docs/infractions/resistance-terre-non-conforme#plus-de-30-ohms).
+Pour une **installation domestique**, un bâtiment neuf dont le fond de fouille atteint au moins 60 cm sur tout ou partie des fondations relève de l’obligation de boucle de terre. La boucle a une section géométrique d’au moins **35 mm²**. Les autres électrodes et la prise de terre commune obéissent à leurs conditions propres : on ne remplace pas la boucle par un piquet pour la simple commodité du chantier. Une prise de terre commune relevant du point c doit présenter au plus **30 Ω**. Voir [comment interpréter une mesure](/docs/infractions/resistance-terre-non-conforme#prise-de-terre-commune).
 
 [Texte de référence : § 5.4.2.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=186).
 

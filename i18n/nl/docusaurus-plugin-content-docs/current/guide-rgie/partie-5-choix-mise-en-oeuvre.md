@@ -1114,7 +1114,7 @@ De differentieelschakelaar bewaakt de **som van de stromen in de actieve geleide
 
 #### Onderafdeling 5.4.2.1. Aarding
 
-Voor een **huishoudelijke installatie** in een nieuw gebouw waarvan de uitgraving voor (een deel van) de fundering minstens 60 cm diep is, is een aardingslus vereist. De geometrische doorsnede van de lus is minstens **35 mm²**. Andere elektroden en een gemeenschappelijke aardelektrode hebben eigen voorwaarden: gemak op de werf rechtvaardigt geen vervanging van de verplichte lus. Voor een gemeenschappelijke aardelektrode onder punt c geldt maximaal **30 Ω**. Zie [hoe je de meetwaarde leest](/nl/docs/infractions/resistance-terre-non-conforme#plus-de-30-ohms).
+Voor een **huishoudelijke installatie** in een nieuw gebouw waarvan de uitgraving voor (een deel van) de fundering minstens 60 cm diep is, is een aardingslus vereist. De geometrische doorsnede van de lus is minstens **35 mm²**. Andere elektroden en een gemeenschappelijke aardelektrode hebben eigen voorwaarden: gemak op de werf rechtvaardigt geen vervanging van de verplichte lus. Voor een gemeenschappelijke aardelektrode onder punt c geldt maximaal **30 Ω**. Zie [hoe je de meetwaarde leest](/nl/docs/infractions/resistance-terre-non-conforme#gemeenschappelijke-aardelektrode).
 
 [Officiële bron (FR) : § 5.4.2.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=186).
 
@@ -1180,7 +1180,7 @@ Aardingsinstallaties bestaan uit een **aardelektrode** en **aardingsleidingen**,
 
 #### Onderafdeling 5.4.2.1. Aardelektrode
 
-Voor een **huishoudelijke installatie** in een nieuw gebouw waarvan de uitgraving voor (een deel van) de fundering minstens 60 cm diep is, is een aardingslus vereist. De geometrische doorsnede van de lus is minstens **35 mm²**. Andere elektroden en een gemeenschappelijke aardelektrode hebben eigen voorwaarden: gemak op de werf rechtvaardigt geen vervanging van de verplichte lus. Voor een gemeenschappelijke aardelektrode onder punt c geldt maximaal **30 Ω**. Zie [hoe je de meetwaarde leest](/nl/docs/infractions/resistance-terre-non-conforme#plus-de-30-ohms).
+Voor een **huishoudelijke installatie** in een nieuw gebouw waarvan de uitgraving voor (een deel van) de fundering minstens 60 cm diep is, is een aardingslus vereist. De geometrische doorsnede van de lus is minstens **35 mm²**. Andere elektroden en een gemeenschappelijke aardelektrode hebben eigen voorwaarden: gemak op de werf rechtvaardigt geen vervanging van de verplichte lus. Voor een gemeenschappelijke aardelektrode onder punt c geldt maximaal **30 Ω**. Zie [hoe je de meetwaarde leest](/nl/docs/infractions/resistance-terre-non-conforme#gemeenschappelijke-aardelektrode).
 
 [Officiële bron (FR) : § 5.4.2.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=186).
 

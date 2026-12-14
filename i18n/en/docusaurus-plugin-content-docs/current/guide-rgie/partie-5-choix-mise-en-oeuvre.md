@@ -1115,7 +1115,7 @@ An RCD monitors the **sum of the currents in the live conductors it measures**. 
 
 #### Subsection 5.4.2.1. Grounding Electrode
 
-For a **domestic installation** in a new building where the foundation excavation reaches at least 60 cm under any part of the foundations, an earth loop is required. The loop has a geometric cross-section of at least **35 mm²**. Other electrodes and shared electrodes have specific conditions: convenience is not a reason to substitute a rod for a required loop. A shared electrode under point c must not exceed **30 Ω**. See [how to interpret an earth-resistance reading](/en/docs/infractions/resistance-terre-non-conforme#plus-de-30-ohms).
+For a **domestic installation** in a new building where the foundation excavation reaches at least 60 cm under any part of the foundations, an earth loop is required. The loop has a geometric cross-section of at least **35 mm²**. Other electrodes and shared electrodes have specific conditions: convenience is not a reason to substitute a rod for a required loop. A shared electrode under point c must not exceed **30 Ω**. See [how to interpret an earth-resistance reading](/en/docs/infractions/resistance-terre-non-conforme#shared-earth-electrode).
 
 [Regulation (French) : § 5.4.2.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=186).
 
@@ -1181,7 +1181,7 @@ Grounding installations include a **grounding electrode** and **ground conductor
 
 #### Subsection 5.4.2.1. Grounding Electrode
 
-For a **domestic installation** in a new building where the foundation excavation reaches at least 60 cm under any part of the foundations, an earth loop is required. The loop has a geometric cross-section of at least **35 mm²**. Other electrodes and shared electrodes have specific conditions: convenience is not a reason to substitute a rod for a required loop. A shared electrode under point c must not exceed **30 Ω**. See [how to interpret an earth-resistance reading](/en/docs/infractions/resistance-terre-non-conforme#plus-de-30-ohms).
+For a **domestic installation** in a new building where the foundation excavation reaches at least 60 cm under any part of the foundations, an earth loop is required. The loop has a geometric cross-section of at least **35 mm²**. Other electrodes and shared electrodes have specific conditions: convenience is not a reason to substitute a rod for a required loop. A shared electrode under point c must not exceed **30 Ω**. See [how to interpret an earth-resistance reading](/en/docs/infractions/resistance-terre-non-conforme#shared-earth-electrode).
 
 [Regulation (French) : § 5.4.2.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=186).
 
