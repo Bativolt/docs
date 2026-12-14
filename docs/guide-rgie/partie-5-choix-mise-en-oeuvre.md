@@ -1114,21 +1114,9 @@ Les **coupe-circuits à fusible** et les **disjoncteurs** protègent les circuit
 
 #### Sous-section 5.4.2.1. Prise de terre
 
-La **prise de terre** joue un rôle essentiel en fournissant un chemin de moindre résistance pour les courants de défaut, limitant ainsi les risques d’électrocution et d’incendie. Elle doit être installée dans un sol de bonne conductivité et maintenue en bon état pour garantir une dissipation efficace du courant.
+Pour une **installation domestique**, un bâtiment neuf dont le fond de fouille atteint au moins 60 cm sur tout ou partie des fondations relève de l’obligation de boucle de terre. La boucle a une section géométrique d’au moins **35 mm²**. Les autres électrodes et la prise de terre commune obéissent à leurs conditions propres : on ne remplace pas la boucle par un piquet pour la simple commodité du chantier. Une prise de terre commune relevant du point c doit présenter au plus **30 Ω**. Voir [comment interpréter une mesure](/docs/infractions/resistance-terre-non-conforme#prise-de-terre-commune).
 
-| **Type de prise de terre** | **Description**                                                                                |
-|----------------------------|------------------------------------------------------------------------------------------------|
-| **Piquet**                 | Tige métallique enfoncée dans le sol, efficace pour les installations domestiques              |
-| **Boucle de fondation**    | Conducteur métallique sous la fondation, assurant une connexion continue                      |
-| **Plaque de terre**        | Plaque métallique enterrée, idéale pour les sols à faible conductivité                         |
-
-   :::example Pratique courante 🛠️
-   Dans les installations résidentielles, les piquets de terre sont courants car ils offrent une solution simple et fiable. Les boucles de fondation, quant à elles, sont souvent privilégiées dans les grandes structures pour assurer une continuité optimale.
-   :::
-
-   :::danger Attention ! 🚨
-   Une mauvaise connexion à la prise de terre augmente considérablement le risque de chocs électriques, notamment en cas de défaut sur un appareil électrique.
-   :::
+[Texte de référence : § 5.4.2.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=186).
 
 ---
 
@@ -1192,26 +1180,15 @@ Les installations de mise à la terre comprennent une **prise de terre** et des 
 
 #### Sous-section 5.4.2.1. Prise de terre
 
-La prise de terre est un élément essentiel de la sécurité électrique. Elle constitue le point de contact avec le sol, permettant de dissiper le courant de défaut. Selon le sol et les conditions d’installation, différents types de prises de terre sont recommandés.
+Pour une **installation domestique**, un bâtiment neuf dont le fond de fouille atteint au moins 60 cm sur tout ou partie des fondations relève de l’obligation de boucle de terre. La boucle a une section géométrique d’au moins **35 mm²**. Les autres électrodes et la prise de terre commune obéissent à leurs conditions propres : on ne remplace pas la boucle par un piquet pour la simple commodité du chantier. Une prise de terre commune relevant du point c doit présenter au plus **30 Ω**. Voir [comment interpréter une mesure](/docs/infractions/resistance-terre-non-conforme#prise-de-terre-commune).
 
-| **Type de prise de terre**  | **Description**                                                                                 |
-|-----------------------------|--------------------------------------------------------------------------------------------------|
-| **Piquet**                  | Tige métallique enfoncée dans le sol, idéale pour les installations domestiques simples.        |
-| **Boucle de fondation**     | Conducteur placé sous la fondation d'un bâtiment, offrant une connexion durable et continue.    |
-| **Plaque de terre**         | Plaque métallique enfouie, adaptée aux sols à faible conductivité.                              |
-
-La prise de terre doit être installée dans un sol offrant une conductivité optimale et doit être protégée de la corrosion pour une dissipation efficace du courant.
+[Texte de référence : § 5.4.2.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=186).
 
 #### Sous-section 5.4.2.2. Conducteur de terre
 
-Le **conducteur de terre** relie la prise de terre aux équipements. Il doit être conçu pour résister aux influences externes et aux courants de défaut.
+Le conducteur de terre relie la prise de terre à la borne principale de terre, avec le dispositif de mesure prévu. Sa section est calculée comme celle d’un conducteur de protection, sans descendre sous **16 mm²** en cuivre avec revêtement anticorrosion, **25 mm²** pour les autres conducteurs en cuivre ou **50 mm²** en aluminium ou en acier. L’aluminium, isolé ou non, ne peut pas être enterré. Ces valeurs ne sont pas celles de la boucle de fondation.
 
-- **Matériaux** : Le cuivre et l’aluminium sont couramment utilisés pour leur conductivité élevée.
-- **Installation** : Protégé mécaniquement pour éviter les dommages, il doit également être dimensionné correctement pour supporter les courants de défaut.
-
-   :::tip Bonnes pratiques pour la pose du conducteur de terre 💡
-   Assurez-vous que le conducteur de terre est installé dans un conduit dédié afin de minimiser l'exposition aux chocs et autres interférences.
-   :::
+[Texte de référence : § 5.4.2.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=190).
 
 ---
 
@@ -1221,45 +1198,39 @@ Les **conducteurs de protection** relient les masses des équipements à la terr
 
 #### Sous-section 5.4.3.1. Nature des conducteurs
 
-Les conducteurs de protection sont principalement en cuivre en raison de ses excellentes propriétés conductrices et de sa résistance à la corrosion. Dans certaines installations, l’aluminium est également utilisé.
+En domestique, **seuls les conducteurs de protection en cuivre sont admis** ; ils sont isolés autant que possible. Les possibilités conditionnelles prévues ailleurs pour des gaines ou enveloppes métalliques ne font pas d’une canalisation métallique quelconque un conducteur de protection domestique.
+
+[Texte de référence : § 5.4.3.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=190).
 
 #### Sous-section 5.4.3.2. Section minimale des conducteurs
 
-La section des conducteurs de protection est déterminée en fonction des caractéristiques de chaque circuit.
+La section résulte du calcul du § 5.4.3.2 ou, lorsque ses conditions sont remplies, du tableau 5.10. Pour le même métal, le tableau donne **S** jusqu’à 16 mm², **16 mm²** au-delà de 16 et jusqu’à 35 mm², puis **S/2** au-delà de 35 mm². Pour un autre métal, la conductance équivalente doit être vérifiée là où ce métal est admis. S’il ne fait pas partie de la canalisation d’alimentation, le conducteur de protection a en plus un minimum de **2,5 mm²** avec protection mécanique ou **4 mm²** sans. Ce ne sont pas des sections universelles par type de bâtiment.
 
-- **Installations domestiques** : Une section minimale de 2,5 mm² est souvent requise.
-- **Installations industrielles** : En fonction des intensités de courant, des sections de 10 mm² ou plus peuvent être nécessaires.
-
-   :::warning Attention 👀
-   Un dimensionnement inapproprié des conducteurs de protection peut entraîner des échauffements et augmenter le risque d’incendie.
-   :::
+[Texte de référence : § 5.4.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=191).
 
 #### Sous-section 5.4.3.3. Repérage des conducteurs
 
-Le repérage des conducteurs de protection est essentiel pour garantir une intervention rapide et sécurisée. Utiliser des couleurs normalisées, comme le vert et jaune, facilite la reconnaissance.
+L’isolation d’un conducteur de protection est normalement **vert-jaune** ou répond à des dispositions d’un niveau de sécurité équivalent. Des cas particuliers existent, notamment pour certains cordons méplats et canalisations préassemblées. Une couleur n’est pas à elle seule une preuve de continuité ou de fonction.
+
+[Texte de référence : § 5.4.3.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=192).
 
 #### Sous-section 5.4.3.4. Installation des conducteurs
 
-Les conducteurs de protection doivent être installés dans des trajets protégés et de préférence en ligne droite, réduisant ainsi la résistance et minimisant les risques de dommage.
+Le RGIE demande une protection contre les détériorations mécaniques et chimiques ainsi que les effets électrodynamiques. Les connexions doivent être sûres. Il ne prescrit pas ici un tracé systématiquement droit ou une gaine étanche pour chaque conducteur extérieur. Les conditions réelles se vérifient avec les [influences externes](#choix-influences-externes).
 
-   :::example Exemple de pose de conducteurs de protection 🛠️
-   Dans une installation en extérieur, le conducteur de protection doit être protégé par une gaine étanche pour éviter la corrosion et les dommages mécaniques.
-   :::
+[Texte de référence : § 5.4.3.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=192).
 
 #### Sous-section 5.4.3.5. Continuité électrique
 
-La continuité électrique est essentielle pour permettre au courant de défaut d’atteindre la terre. Une continuité fiable permet aux dispositifs de protection de détecter immédiatement un défaut et de couper le circuit.
+On n’insère en principe pas de fusible ni d’interrupteur dans un circuit de protection. Le **sectionneur de terre** prévu pour mesurer la résistance de dispersion est démontable uniquement à l’aide d’un outil. Ce n’est pas une commande normale du circuit ; ne le manœuvrez pas pour un essai domestique.
 
-> **À noter :** Une bonne continuité assure que les dispositifs de protection peuvent réagir rapidement en cas de défaut, réduisant les risques pour les utilisateurs.
+[Texte de référence : § 5.4.3.5](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=192).
 
 #### Sous-section 5.4.3.6. Connexion des conducteurs au matériel électrique
 
-Les conducteurs de protection doivent être solidement connectés aux équipements pour garantir la sécurité et éviter toute déconnexion accidentelle.
+Une borne de terre d’appareil de classe I est prévue pour accueillir le conducteur de protection. Enlever l’appareil ne doit pas couper la continuité de la protection du reste du circuit. Pour le domestique, le texte prévoit des exceptions ciblées à la présence du PE dans une canalisation : celles aboutissant aux interrupteurs, celles en TBTS et celles en amont du ou des différentiels généraux. Ces exceptions ne dispensent pas de protéger un appareil de classe I.
 
-| **Méthode de connexion**   | **Avantages**                        | **Inconvénients**                        |
-|----------------------------|--------------------------------------|------------------------------------------|
-| **Borniers**               | Faciles à installer et à manipuler   | Risque de desserrage avec le temps       |
-| **Soudure ou sertissage**  | Connexion permanente et fiable       | Moins flexible pour les modifications    |
+[Texte de référence : § 5.4.3.6](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=192).
 
 ---
 
@@ -1275,6 +1246,10 @@ La liaison principale rapproche les potentiels des éléments concernés. Pour s
 
 Voir la [fiche illustrée sur les liaisons équipotentielles](/docs/infractions/liaisons-equipotentielles-non-realisees).
 
+Le conducteur principal est isolé en vert-jaune et suit les règles d’installation et de connexion du PE. Pour comprendre le calcul : avec un plus gros PE de **16 mm²**, hors conducteur de terre, la moitié donne **8 mm²** comme seuil de la règle, et non le minimum générique de 6 mm². Ce calcul explique la règle, pas le choix d’un produit pour un chantier.
+
+[Texte de référence : § 5.4.4.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=193).
+
 #### Sous-section 5.4.4.2. Liaisons équipotentielles supplémentaires
 
 <span id="bonding-supplementary-sizing" />
@@ -1282,6 +1257,10 @@ Voir la [fiche illustrée sur les liaisons équipotentielles](/docs/infractions/
 Une liaison supplémentaire n’est pas obligatoire simplement parce qu’une pièce est une cuisine ou contient du métal. Elle répond à une prescription applicable au lieu et aux éléments en présence. Le § 5.4.4.2 distingue une liaison entre deux masses d’une liaison entre une masse et un élément conducteur étranger. Voir aussi les [règles d’équipement des salles de bains](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-equipment).
 
 Voir la [fiche illustrée sur les liaisons équipotentielles](/docs/infractions/liaisons-equipotentielles-non-realisees).
+
+Entre **une masse et un élément conducteur étranger**, on part de la moitié de la section du PE de la masse, sans compter le conducteur de terre. Entre **deux masses**, la règle part du plus petit PE et impose de vérifier la contrainte thermique si les sections sont très différentes. Dans les deux cas, plancher de **2,5 mm²** avec protection mécanique et de **4 mm²** sans. Ne pas confondre avec la liaison principale.
+
+[Texte de référence : § 5.4.4.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=193).
 
 ---
 

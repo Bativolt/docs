@@ -1114,21 +1114,9 @@ De differentieelschakelaar bewaakt de **som van de stromen in de actieve geleide
 
 #### Onderafdeling 5.4.2.1. Aarding
 
-**Aarding** speelt een cruciale rol door een pad met lage weerstand te bieden voor foutstromen, waardoor het risico op elektrocutie en brand wordt verminderd. De aardingsinstallatie moet in een goed geleidend grond worden geplaatst en goed worden onderhouden om een effectieve stroomafvoer te garanderen.
+Voor een **huishoudelijke installatie** in een nieuw gebouw waarvan de uitgraving voor (een deel van) de fundering minstens 60 cm diep is, is een aardingslus vereist. De geometrische doorsnede van de lus is minstens **35 mm²**. Andere elektroden en een gemeenschappelijke aardelektrode hebben eigen voorwaarden: gemak op de werf rechtvaardigt geen vervanging van de verplichte lus. Voor een gemeenschappelijke aardelektrode onder punt c geldt maximaal **30 Ω**. Zie [hoe je de meetwaarde leest](/nl/docs/infractions/resistance-terre-non-conforme#gemeenschappelijke-aardelektrode).
 
-| **Type aardingsinstallatie** | **Beschrijving**                                                                              |
-|------------------------------|-----------------------------------------------------------------------------------------------|
-| **Aardpen**                  | Metalen staaf in de grond, effectief voor huishoudelijke installaties                        |
-| **Fundamentlus**             | Metalen geleider onder de fundering, zorgt voor continue verbinding                          |
-| **Aardplaat**                | Metalen plaat in de grond, ideaal voor slecht geleidende grond                               |
-
-   :::example Praktische Tip 🛠️
-   In residentiële installaties zijn aardpennen gebruikelijk vanwege hun eenvoudige en betrouwbare oplossing. Fundamentlussen worden vaak gebruikt in grotere gebouwen voor een optimale continuïteit.
-   :::
-
-   :::danger Waarschuwing! 🚨
-   Een slechte verbinding met de aarde verhoogt aanzienlijk het risico op elektrische schokken, vooral bij een fout in een elektrisch apparaat.
-   :::
+[Officiële bron (FR) : § 5.4.2.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=186).
 
 ---
 
@@ -1192,26 +1180,15 @@ Aardingsinstallaties bestaan uit een **aardelektrode** en **aardingsleidingen**,
 
 #### Onderafdeling 5.4.2.1. Aardelektrode
 
-De aardelektrode is een essentieel onderdeel van de elektrische veiligheid. Het vormt het contactpunt met de grond, waardoor foutstromen kunnen worden afgevoerd. Afhankelijk van de bodemgesteldheid en de installatiesituatie worden verschillende soorten aardelektroden aanbevolen.
+Voor een **huishoudelijke installatie** in een nieuw gebouw waarvan de uitgraving voor (een deel van) de fundering minstens 60 cm diep is, is een aardingslus vereist. De geometrische doorsnede van de lus is minstens **35 mm²**. Andere elektroden en een gemeenschappelijke aardelektrode hebben eigen voorwaarden: gemak op de werf rechtvaardigt geen vervanging van de verplichte lus. Voor een gemeenschappelijke aardelektrode onder punt c geldt maximaal **30 Ω**. Zie [hoe je de meetwaarde leest](/nl/docs/infractions/resistance-terre-non-conforme#gemeenschappelijke-aardelektrode).
 
-| **Type aardelektrode**     | **Beschrijving**                                                                                 |
-|----------------------------|--------------------------------------------------------------------------------------------------|
-| **Aardpen**                | Metalen staaf in de grond, ideaal voor eenvoudige huishoudelijke installaties.                   |
-| **Fundamentlus**           | Geleider geplaatst onder de fundering van een gebouw, biedt een duurzame en continue verbinding. |
-| **Aardplaat**              | Metalen plaat begraven in de grond, geschikt voor bodems met lage geleidbaarheid.                |
-
-De aardelektrode moet worden geïnstalleerd in goed geleidende grond en beschermd zijn tegen corrosie voor een effectieve afvoer van foutstromen.
+[Officiële bron (FR) : § 5.4.2.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=186).
 
 #### Onderafdeling 5.4.2.2. Aardingsleiding
 
-De **aardingsleiding** verbindt de aardelektrode met de apparatuur. Hij moet bestand zijn tegen externe invloeden en foutstromen.
+De aardingsgeleider verbindt de aardelektrode met de hoofdaardingsklem, met de voorziene meetvoorziening. Bereken de doorsnede als die van een beschermingsgeleider, met minima van **16 mm²** voor koper met corrosiewerende bekleding, **25 mm²** voor ander koper en **50 mm²** voor aluminium of staal. Aluminium, geïsoleerd of niet, mag niet worden ingegraven. Dit zijn niet de maten van de funderingslus.
 
-- **Materialen** : Koper en aluminium worden vaak gebruikt vanwege hun hoge geleidbaarheid.
-- **Installatie** : Mechanisch beschermd tegen beschadigingen en correct gedimensioneerd om foutstromen te dragen.
-
-   :::tip Beste praktijken voor de installatie van aardingsleidingen 💡
-   Zorg ervoor dat de aardingsleiding in een aparte buis wordt geïnstalleerd om blootstelling aan schokken en andere interferenties te minimaliseren.
-   :::
+[Officiële bron (FR) : § 5.4.2.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=190).
 
 ---
 
@@ -1221,45 +1198,39 @@ De **aardingsleiding** verbindt de aardelektrode met de apparatuur. Hij moet bes
 
 #### Onderafdeling 5.4.3.1. Materiaal van de beschermingsleiders
 
-Beschermingsleiders zijn meestal gemaakt van koper vanwege de uitstekende geleidende eigenschappen en corrosiebestendigheid. In sommige gevallen kan aluminium worden gebruikt.
+In huishoudelijke installaties zijn **alleen koperen beschermingsgeleiders** toegelaten; ze worden zo veel mogelijk geïsoleerd. De voorwaardelijke mogelijkheden voor metalen mantels elders in de bepaling maken een willekeurige metalen leiding niet geschikt als beschermingsgeleider.
+
+[Officiële bron (FR) : § 5.4.3.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=190).
 
 #### Onderafdeling 5.4.3.2. Minimale doorsnede van de beschermingsleiders
 
-De doorsnede van de beschermingsleiders wordt bepaald op basis van de kenmerken van elk circuit.
+Gebruik de berekening uit § 5.4.3.2 of, onder de bijbehorende voorwaarden, tabel 5.10. Bij hetzelfde metaal geeft de tabel **S** tot en met 16 mm², **16 mm²** boven 16 tot en met 35 mm², en **S/2** boven 35 mm². Bij ander toegelaten metaal is gelijkwaardige geleiding vereist. Buiten de voedingsleiding is bovendien minimaal **2,5 mm²** met mechanische bescherming of **4 mm²** zonder nodig. Dit zijn geen universele gebouwgebonden doorsneden.
 
-- **Huishoudelijke installaties** : Een minimale doorsnede van 2,5 mm² is vaak vereist.
-- **Industriële installaties** : Afhankelijk van de stroomsterkte kunnen doorsneden van 10 mm² of meer nodig zijn.
-
-   :::warning Let op 👀
-   Een onjuiste dimensionering van beschermingsleiders kan leiden tot oververhitting en een verhoogd brandrisico.
-   :::
+[Officiële bron (FR) : § 5.4.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=191).
 
 #### Onderafdeling 5.4.3.3. Identificatie van de beschermingsleiders
 
-De identificatie van beschermingsleiders is essentieel voor een snelle en veilige interventie. Gebruik genormaliseerde kleuren zoals groen-geel voor een gemakkelijke herkenning.
+De isolatie van een beschermingsgeleider is normaal **groen-geel** of biedt volgens andere bepalingen een gelijkwaardig veiligheidsniveau. Er zijn specifieke gevallen, onder meer bepaalde platte snoeren en voorgemonteerde leidingen. Alleen de kleur bewijst de functie of continuïteit niet.
+
+[Officiële bron (FR) : § 5.4.3.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=192).
 
 #### Onderafdeling 5.4.3.4. Installatie van de beschermingsleiders
 
-Beschermingsleiders moeten worden geïnstalleerd in beschermde leidingen en bij voorkeur in een rechte lijn om de weerstand te verminderen en het risico op beschadiging te minimaliseren.
+Het AREI vraagt bescherming tegen mechanische en chemische beschadiging en elektrodynamische krachten, en veilige verbindingen. Deze regel vereist niet altijd een rechte route of een waterdichte buis voor iedere buitengeleider. Kijk naar de werkelijke [uitwendige invloeden](#choix-influences-externes).
 
-   :::example Voorbeeld van installatie van beschermingsleiders 🛠️
-   In een buitentoepassing moet de beschermingsleider worden beschermd met een waterdichte buis om corrosie en mechanische schade te voorkomen.
-   :::
+[Officiële bron (FR) : § 5.4.3.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=192).
 
 #### Onderafdeling 5.4.3.5. Elektrische continuïteit
 
-Elektrische continuïteit is essentieel om foutstromen naar de aarde te kunnen afvoeren. Betrouwbare continuïteit zorgt ervoor dat beschermingsapparaten onmiddellijk een fout kunnen detecteren en het circuit kunnen onderbreken.
+In beginsel hoort geen zekering of schakelaar in de beschermingskring. De **aardingsonderbreker** voor het meten van de spreidingsweerstand kan uitsluitend met gereedschap worden losgemaakt. Het is geen bedieningsschakelaar; gebruik hem niet voor een thuistest.
 
-> **Opmerking :** Een goede continuïteit zorgt ervoor dat beschermingsapparaten snel kunnen reageren bij een fout, wat het risico voor gebruikers vermindert.
+[Officiële bron (FR) : § 5.4.3.5](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=192).
 
 #### Onderafdeling 5.4.3.6. Aansluiting van de beschermingsleiders op elektrische apparatuur
 
-Beschermingsleiders moeten stevig worden verbonden met de apparatuur om de veiligheid te waarborgen en onbedoelde loskoppeling te voorkomen.
+Een toestel van klasse I heeft een aansluitklem voor de beschermingsgeleider. Het verwijderen ervan mag de continuïteit van de rest van de beschermingskring niet onderbreken. In woningen noemt het AREI specifieke uitzonderingen voor leidingen naar schakelaars, voor ZLVS en vóór het algemene differentieel of de algemene differentieelschakelaars. Dit heft de bescherming van toestellen van klasse I niet op.
 
-| **Verbindingsmethode**    | **Voordelen**                        | **Nadelen**                        |
-|---------------------------|--------------------------------------|------------------------------------|
-| **Klemmen**               | Eenvoudig te installeren en te hanteren | Gevaar voor losraken op termijn   |
-| **Solderen of krimpen**   | Permanente en betrouwbare verbinding   | Minder flexibel bij wijzigingen   |
+[Officiële bron (FR) : § 5.4.3.6](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=192).
 
 ---
 
@@ -1275,6 +1246,10 @@ De hoofdequipotentiaalverbinding beperkt potentiaalverschillen tussen de betrokk
 
 Zie de [geïllustreerde fiche over equipotentiaalverbindingen](/docs/infractions/liaisons-equipotentielles-non-realisees).
 
+De hoofdvereffeningsgeleider is groen-geel geïsoleerd en volgt de installatie- en aansluitregels voor de PE. Is de grootste PE **16 mm²**, zonder de aardingsgeleider mee te tellen, dan geeft de halveringsregel **8 mm²** als drempel, niet het algemene minimum van 6 mm². Dit voorbeeld verklaart de regel en kiest geen handelsmaat.
+
+[Officiële bron (FR) : § 5.4.4.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=193).
+
 #### Onderafdeling 5.4.4.2. Aanvullende equipotentiale verbindingen
 
 <span id="bonding-supplementary-sizing" />
@@ -1282,6 +1257,10 @@ Zie de [geïllustreerde fiche over equipotentiaalverbindingen](/docs/infractions
 Een bijkomende verbinding is niet vereist enkel omdat een ruimte een keuken is of metaal bevat. De voorschriften voor de plaats en de betrokken delen bepalen wat nodig is. Onderafdeling 5.4.4.2 maakt onderscheid tussen een verbinding van twee massa’s en een verbinding tussen een massa en een vreemd geleidend deel. Zie ook [de regels voor toestellen in badkamers](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-equipment).
 
 Zie de [geïllustreerde fiche over equipotentiaalverbindingen](/docs/infractions/liaisons-equipotentielles-non-realisees).
+
+Tussen **een massa en een vreemd geleidend deel** geldt minstens de helft van de PE van de massa; de aardingsgeleider telt niet mee. Tussen **twee massa’s** geldt de kleinste PE, met controle van de thermische belasting bij sterk verschillende doorsneden. In beide gevallen is het minimum **2,5 mm²** met mechanische bescherming en **4 mm²** zonder. Verwar dit niet met de hoofdvereffening.
+
+[Officiële bron (FR) : § 5.4.4.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=193).
 
 ---
 

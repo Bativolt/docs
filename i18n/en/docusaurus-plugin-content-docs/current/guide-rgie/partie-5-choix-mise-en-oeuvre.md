@@ -1115,21 +1115,9 @@ An RCD monitors the **sum of the currents in the live conductors it measures**. 
 
 #### Subsection 5.4.2.1. Grounding Electrode
 
-The **grounding electrode** plays a crucial role in providing a low-resistance path for fault currents, thereby reducing the risks of electric shock and fire. It must be installed in soil with good conductivity and maintained properly to ensure effective dissipation of current.
+For a **domestic installation** in a new building where the foundation excavation reaches at least 60 cm under any part of the foundations, an earth loop is required. The loop has a geometric cross-section of at least **35 mm²**. Other electrodes and shared electrodes have specific conditions: convenience is not a reason to substitute a rod for a required loop. A shared electrode under point c must not exceed **30 Ω**. See [how to interpret an earth-resistance reading](/en/docs/infractions/resistance-terre-non-conforme#shared-earth-electrode).
 
-| **Type of Grounding Electrode** | **Description**                                                                              |
-|---------------------------------|----------------------------------------------------------------------------------------------|
-| **Rod Electrode**               | Metal rod driven into the soil, effective for domestic installations                         |
-| **Foundation Loop**             | Metallic conductor placed under the building foundation, providing continuous connection     |
-| **Ground Plate**                | Buried metal plate, ideal for soils with low conductivity                                    |
-
-   :::example Common Practice 🛠️
-   In residential installations, rod electrodes are common due to their simplicity and reliability. Foundation loops are often preferred in large structures to ensure optimal continuity.
-   :::
-
-   :::danger Warning! 🚨
-   A poor connection to the grounding electrode significantly increases the risk of electric shock, especially in the event of a fault on an electrical device.
-   :::
+[Regulation (French) : § 5.4.2.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=186).
 
 ---
 
@@ -1193,26 +1181,15 @@ Grounding installations include a **grounding electrode** and **ground conductor
 
 #### Subsection 5.4.2.1. Grounding Electrode
 
-The grounding electrode is a critical component of electrical safety. It serves as the point of contact with the earth, allowing fault currents to dissipate. Depending on the soil and installation conditions, different types of grounding electrodes are recommended.
+For a **domestic installation** in a new building where the foundation excavation reaches at least 60 cm under any part of the foundations, an earth loop is required. The loop has a geometric cross-section of at least **35 mm²**. Other electrodes and shared electrodes have specific conditions: convenience is not a reason to substitute a rod for a required loop. A shared electrode under point c must not exceed **30 Ω**. See [how to interpret an earth-resistance reading](/en/docs/infractions/resistance-terre-non-conforme#shared-earth-electrode).
 
-| **Type of Grounding Electrode** | **Description**                                                                                |
-|---------------------------------|------------------------------------------------------------------------------------------------|
-| **Rod Electrode**               | Metal rod driven into the ground, ideal for simple domestic installations                      |
-| **Foundation Loop**             | Conductor placed under the building foundation, providing a durable and continuous connection   |
-| **Ground Plate**                | Buried metal plate, suitable for soils with low conductivity                                   |
-
-The grounding electrode should be installed in soil with optimal conductivity and protected against corrosion to ensure effective current dissipation.
+[Regulation (French) : § 5.4.2.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=186).
 
 #### Subsection 5.4.2.2. Ground Conductor
 
-The **ground conductor** connects the grounding electrode to the equipment. It must be designed to withstand external influences and fault currents.
+The earthing conductor connects the electrode to the main earthing terminal, with the specified test disconnect. Size it as a protective conductor, with minimums of **16 mm²** for corrosion-protected copper, **25 mm²** for other copper, and **50 mm²** for aluminium or steel. Aluminium, insulated or not, must not be buried. These are not the foundation-loop sizes.
 
-- **Materials**: Copper and aluminum are commonly used for their high conductivity.
-- **Installation**: Mechanically protected to prevent damage, it must also be properly sized to handle fault currents.
-
-   :::tip Best Practices for Ground Conductor Installation 💡
-   Ensure the ground conductor is installed in a dedicated conduit to minimize exposure to impacts and other interferences.
-   :::
+[Regulation (French) : § 5.4.2.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=190).
 
 ---
 
@@ -1222,45 +1199,39 @@ The **ground conductor** connects the grounding electrode to the equipment. It m
 
 #### Subsection 5.4.3.1. Conductor Types
 
-Protective conductors are primarily made of copper due to its excellent conductive properties and resistance to corrosion. In some installations, aluminum is also used.
+**Only copper protective conductors** are accepted in domestic installations; they are insulated as far as practicable. Conditional provisions for certain metallic sheaths elsewhere in the regulation do not make an arbitrary metal pipe a domestic protective conductor.
+
+[Regulation (French) : § 5.4.3.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=190).
 
 #### Subsection 5.4.3.2. Minimum Cross-Section of Conductors
 
-The cross-section of protective conductors is determined based on the characteristics of each circuit.
+Use the § 5.4.3.2 calculation or table 5.10 if its assumptions apply. For the same metal, the table gives **S** up to 16 mm², **16 mm²** above 16 and up to 35 mm², and **S/2** above 35 mm². Where different metals are permitted, equivalent conductance must be checked. A PE outside the supply wiring system also has a minimum of **2.5 mm²** with mechanical protection or **4 mm²** without. These are not universal sizes by building type.
 
-- **Domestic Installations**: A minimum cross-section of 2.5 mm² is often required.
-- **Industrial Installations**: Depending on current intensities, cross-sections of 10 mm² or more may be necessary.
-
-   :::warning Caution 👀
-   Incorrect sizing of protective conductors can lead to overheating and increase the risk of fire.
-   :::
+[Regulation (French) : § 5.4.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=191).
 
 #### Subsection 5.4.3.3. Identification of Conductors
 
-Identification of protective conductors is crucial to ensure quick and safe intervention. Using standardized colors, such as green and yellow, helps with easy recognition.
+An insulated protective conductor is normally **green-and-yellow** or meets equivalent safety provisions. There are specific exceptions, including certain flat flexible cords and preassembled wiring systems. Colour alone does not prove continuity or function.
+
+[Regulation (French) : § 5.4.3.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=192).
 
 #### Subsection 5.4.3.4. Installation of Conductors
 
-Protective conductors should be installed in protected paths, preferably in a straight line, to reduce resistance and minimize the risk of damage.
+The RGIE requires protection against mechanical and chemical damage and electrodynamic forces, and secure connections. This clause does not prescribe a straight route or waterproof conduit for every outdoor protective conductor. Check the actual [external influences](#choix-influences-externes).
 
-   :::example Example of Protective Conductor Installation 🛠️
-   In an outdoor installation, the protective conductor should be enclosed in a waterproof conduit to prevent corrosion and mechanical damage.
-   :::
+[Regulation (French) : § 5.4.3.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=192).
 
 #### Subsection 5.4.3.5. Electrical Continuity
 
-Electrical continuity is essential to allow fault currents to reach the ground. Reliable continuity ensures that protective devices can immediately detect a fault and disconnect the circuit.
+As a rule, no fuse or switch is inserted into the protective circuit. The **earth test disconnect** used for measuring electrode resistance can only be opened with a tool. It is not a normal operating switch; do not operate it for a home test.
 
-> **Note:** Good continuity ensures that protective devices can react quickly in the event of a fault, reducing risks for users.
+[Regulation (French) : § 5.4.3.5](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=192).
 
 #### Subsection 5.4.3.6. Connection of Conductors to Electrical Equipment
 
-Protective conductors must be securely connected to equipment to ensure safety and prevent accidental disconnection.
+Class I equipment has a terminal for the protective conductor. Removing the equipment must not interrupt continuity in the rest of the protective circuit. For domestic wiring the text identifies specific exceptions: runs ending at switches, safety extra-low-voltage runs, and runs upstream of the main RCD or RCDs. These exceptions do not remove the need to protect Class I equipment.
 
-| **Connection Method**      | **Advantages**                     | **Disadvantages**                     |
-|----------------------------|------------------------------------|---------------------------------------|
-| **Terminal Blocks**        | Easy to install and manipulate     | Risk of loosening over time           |
-| **Soldering or Crimping**  | Permanent and reliable connection  | Less flexibility for modifications    |
+[Regulation (French) : § 5.4.3.6](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=192).
 
 ---
 
@@ -1276,6 +1247,10 @@ Main bonding limits differences in electric potential between the relevant parts
 
 See the [illustrated equipotential bonding guide](/docs/infractions/liaisons-equipotentielles-non-realisees).
 
+The main bonding conductor is insulated green-and-yellow and follows the PE installation and connection rules. If the largest PE is **16 mm²**, excluding the earthing conductor, half is **8 mm²** as the rule's threshold, not the general minimum of 6 mm². This example explains the rule; it does not select a commercial size.
+
+[Regulation (French) : § 5.4.4.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=193).
+
 #### Subsection 5.4.4.2. Supplementary Equipotential Bonding
 
 <span id="bonding-supplementary-sizing" />
@@ -1283,6 +1258,10 @@ See the [illustrated equipotential bonding guide](/docs/infractions/liaisons-equ
 Supplementary bonding is not required simply because a room is a kitchen or contains metal. What is required depends on the rules for the location and the parts concerned. Subsection 5.4.4.2 distinguishes bonding between two exposed conductive parts from bonding between an exposed conductive part and an extraneous conductive part. See also the [rules for bathroom equipment](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-equipment).
 
 See the [illustrated equipotential bonding guide](/docs/infractions/liaisons-equipotentielles-non-realisees).
+
+Between **an exposed conductive part and an extraneous conductive part**, use at least half the PE size of the exposed part, excluding the earthing conductor. Between **two exposed conductive parts**, start from the smaller PE and check thermal stress if sizes differ considerably. Both cases have minimums of **2.5 mm²** with mechanical protection and **4 mm²** without. This is separate from main bonding.
+
+[Regulation (French) : § 5.4.4.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=193).
 
 ---
 
