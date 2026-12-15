@@ -736,7 +736,7 @@ Conduits integrated with heating panels require thermal precautions to ensure sa
 
 Outdoors, **actual exposure along the route** determines the wiring method. A wall run, a buried crossing and a section exposed to impact raise different questions about water, sunlight and mechanical damage. Section 5.2.9.14 does not set a universal height or require galvanised conduit or an ‘IP67 cable’. An enclosure’s IP rating does not establish suitability of the wiring system: check the cable, fittings and assembled system separately.
 
-[RGIE Book 1, §5.2.9.14](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 151.
+[RGIE Book 1, §5.2.9.14](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 152.
 
 ---
 
