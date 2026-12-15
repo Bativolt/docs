@@ -735,7 +735,7 @@ Les canalisations intégrées aux panneaux chauffants nécessitent des précauti
 
 En extérieur, c’est **l’exposition réelle du trajet** qui gouverne le choix du mode de pose. Une canalisation sur façade, une traversée enterrée et un tronçon exposé aux chocs ne posent pas les mêmes questions (eau, soleil, dommages mécaniques). Le §5.2.9.14 ne fixe ni hauteur unique, ni conduit galvanisé obligatoire, ni exigence générale de « câble IP67 ». L’indice IP d’un boîtier ne valide pas à lui seul la canalisation : vérifier séparément les conditions d’emploi du câble, des accessoires et de leur assemblage.
 
-[Livre 1 du RGIE, §5.2.9.14](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 151.
+[Livre 1 du RGIE, §5.2.9.14](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 152.
 
 ---
 
