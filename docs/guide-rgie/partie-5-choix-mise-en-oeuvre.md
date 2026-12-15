@@ -733,14 +733,9 @@ Les canalisations intégrées aux panneaux chauffants nécessitent des précauti
 
 #### Sous-section 5.2.9.14. Règles spécifiques pour les installations extérieures 🌧️🌬️
 
-Les installations extérieures doivent tenir compte des conditions environnementales pour assurer sécurité et durabilité :
+En extérieur, c’est **l’exposition réelle du trajet** qui gouverne le choix du mode de pose. Une canalisation sur façade, une traversée enterrée et un tronçon exposé aux chocs ne posent pas les mêmes questions (eau, soleil, dommages mécaniques). Le §5.2.9.14 ne fixe ni hauteur unique, ni conduit galvanisé obligatoire, ni exigence générale de « câble IP67 ». L’indice IP d’un boîtier ne valide pas à lui seul la canalisation : vérifier séparément les conditions d’emploi du câble, des accessoires et de leur assemblage.
 
-- **Résistance aux intempéries** : Utilisez des matériaux capables de résister aux **pluies, vents** et **variations d'humidité**. Privilégiez les câbles avec revêtements résistants aux UV et aux conditions climatiques extrêmes.
-- **Sécurité des personnes** : Les câbles doivent être installés à une **hauteur suffisante** pour éviter tout contact accidentel avec les piétons ou véhicules, notamment dans les zones fréquentées.
-
-   :::tip Astuce 🌍
-   Pour les installations extérieures, choisissez des matériaux spécifiques aux environnements extérieurs, comme les conduits en acier galvanisé ou les câbles IP67.
-   :::
+[Livre 1 du RGIE, §5.2.9.14](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 152.
 
 ---
 
@@ -780,97 +775,65 @@ L'appareillage électrique est crucial pour la **sécurité et la gestion** des 
 
 #### Sous-section 5.3.2.1. En fonction de la température ambiante (AA) 🌞❄️
 
-La température ambiante peut avoir un impact considérable sur les appareils électriques :
+Le code **AA** décrit les températures à l’emplacement réel de l’appareil, pas le type de bâtiment. Le tableau 5.2 distingue par exemple AA4 (−5 à +40 °C) d’AA5 (+5 à +40 °C) ; pour AA6 (+5 à +60 °C), le matériel doit être conçu à cet effet ou des dispositions adaptées sont nécessaires. Le tableau 5.3 prévoit des plages pour certains matériels particuliers. Vérifier la plage déclarée par le fabricant dans les conditions d’usage : un coffret exposé au soleil peut être plus chaud que l’air environnant.
 
-- **Températures élevées** : Les appareils doivent dissiper la chaleur pour éviter les surcharges. Des dispositifs de refroidissement peuvent être installés dans les environnements chauds.
-- **Températures basses** : Utiliser des matériaux résistants au froid pour assurer la fiabilité des appareils, même en conditions extrêmes.
-
-   **Tableau : Classement des appareils selon la température ambiante**
-
-   | Température (°C) | Type d'appareil               | Exigences de conception                    |
-   |------------------|-------------------------------|-------------------------------------------|
-   | -20 à 0          | Appareils d'extérieur         | Résistance au gel et à l'humidité         |
-   | 0 à 40           | Appareils domestiques         | Normes de fonctionnement standard         |
-   | 40 à 60          | Appareils industriels         | Dissipation de chaleur accrue nécessaire  |
-
-   :::tip Astuce 👷
-   Dans les environnements industriels, privilégiez les équipements de classe industrielle pour des performances optimales sous haute température.
-   :::
+[Livre 1 du RGIE, §5.3.2.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 153.
 
 ---
 
 #### Sous-section 5.3.2.2. En fonction de la présence d'eau (AD) 🌧️
 
-Pour les environnements humides, choisissez des appareils résistants à l'eau :
+**Un local humide n’implique pas automatiquement IP65.** Le tableau 5.4 relie la présence d’eau au second caractère de l’indice IP : AD3 → IPX3, AD4 → IPX4, AD5 → IPX5. Le X ne dit rien sur la protection contre les solides. Une projection, un jet et une immersion ne sont pas interchangeables. Ces exemples ne remplacent ni les règles particulières du lieu, comme celles de la salle de bains, ni les conditions d’installation du fabricant.
 
-- **Normes IP** : Optez pour un indice de protection IP élevé pour assurer une résistance contre l'humidité et les projections d’eau.
-- **Systèmes de drainage** : Installez des systèmes de drainage autour des appareils pour prévenir toute accumulation d'eau.
-
-   :::info Note importante 🚰
-   Les appareils avec un indice IP65 ou supérieur sont recommandés pour les environnements à forte humidité.
-   :::
+[Livre 1 du RGIE, §5.3.2.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 153–154.
 
 ---
 
 #### Sous-section 5.3.2.3. En fonction de la présence de corps solides étrangers (AE) 🌫️
 
-Les corps étrangers comme la poussière ou les débris peuvent endommager les appareils. 
+**AE** correspond à la pénétration de corps solides ; ce n’est ni le code des chocs ni celui de l’eau. Le tableau 5.5 distingue notamment le matériel protégé contre la poussière (IP5X) du matériel étanche à la poussière (IP6X), selon l’exigence du lieu. Ne déduire ni l’un ni l’autre de la seule robustesse du boîtier.
 
-- **Matériaux robustes** : Sélectionnez des boîtiers en matériaux résistants aux chocs et étanches à la poussière.
-- **Conception étanche** : Assurez-vous que les appareils sont scellés pour prévenir l’infiltration de particules.
+[Livre 1 du RGIE, §5.3.2.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 154.
 
 ---
 
 #### Sous-section 5.3.2.4. En fonction de la présence de substances corrosives ou polluantes (AF) ⚗️
 
-Les substances corrosives nécessitent des matériaux de protection spécifiques :
+Une ambiance saline (**AF2**) et le contact accidentel avec un produit chimique (**AF3**) ne se vérifient pas de la même façon : le texte prévoit respectivement une tenue au brouillard salin et à un essai de protection contre la corrosion. En **AF4**, l’exposition chimique est permanente : matériel spécialement étudié ou revêtement spécifiquement adapté à l’agent. Un boîtier marqué IP ne démontre pas à lui seul cette compatibilité.
 
-- **Matériaux résistants** : Privilégiez les matériaux résistants à la corrosion, tels que l’aluminium ou certains plastiques.
-- **Revêtements protecteurs** : Appliquez des revêtements pour prolonger la durée de vie des équipements en environnement agressif.
+[Livre 1 du RGIE, §5.3.2.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 154.
 
 ---
 
 #### Sous-section 5.3.2.5. En fonction des contraintes mécaniques dues aux chocs (AG) ⚙️
 
-Les appareils doivent résister aux chocs mécaniques :
+**AG** vise les impacts à l’emplacement d’utilisation, pas l’emballage de transport. En AG1, le texte admet notamment le matériel de type domestique répondant aux normes visées ou à un niveau de sécurité équivalent ; en AG2/AG3, la protection doit répondre aux chocs prévisibles. Un boîtier près d’un passage de chariots ne s’évalue pas comme le même appareil à l’abri.
 
-- **Tests de résistance** : Procédez à des tests pour garantir que les appareils peuvent supporter les impacts sans défaillance.
-- **Emballage et transport** : Utilisez un emballage renforcé pour protéger les appareils lors du transport.
-
-   :::tip Sécurité Transport 📦
-   Un emballage adapté réduit les risques de dommages lors du transport et de la manipulation.
-   :::
+[Livre 1 du RGIE, §5.3.2.5](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 154.
 
 ---
 
 #### Sous-section 5.3.2.6. En fonction des contraintes mécaniques dues aux vibrations (AH) 🚜
 
-Les vibrations peuvent compromettre la stabilité des appareils :
+**AH** traite des vibrations en service, pas d’un choc ponctuel. Si les vibrations sont moyennes (AH2) ou importantes (AH3), le RGIE demande du matériel spécialement étudié ou des dispositions particulières. Près d’une machine vibrante, vérifier les limites déclarées et la configuration de montage, plutôt que compter sur la seule solidité de la fixation.
 
-- **Fixation sécurisée** : Fixez solidement les appareils pour limiter les mouvements.
-- **Conception robuste** : Privilégiez des appareils conçus pour résister aux vibrations, surtout dans les environnements industriels.
-
-   :::warning Précaution 🛑
-   Inspectez régulièrement les fixations pour détecter toute détérioration due aux vibrations.
-   :::
+[Livre 1 du RGIE, §5.3.2.6](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 154.
 
 ---
 
 #### Sous-section 5.3.2.7. En fonction de la présence de flore et/ou moisissures (AK) et de faune (AL) 🌱🦊
 
-La faune et la flore peuvent affecter les appareils, notamment dans les environnements humides :
+Pour **AK**, la mesure dépend de la flore ou des moisissures et des conditions locales. Pour **AL**, les mesures peuvent porter sur la protection contre la pénétration des solides ou sur la prévention de la présence d’animaux, selon le cas. Un joint contre l’eau ne règle pas à lui seul une exposition aux rongeurs.
 
-- **Risques de moisissures** : Les appareils exposés à l’humidité doivent être protégés contre les moisissures, qui peuvent altérer les isolants.
-- **Prévention des infestations** : Utilisez des boîtiers étanches pour éviter que les animaux endommagent les câbles et autres équipements.
+[Livre 1 du RGIE, §5.3.2.7](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 154–155.
 
 ---
 
 #### Sous-section 5.3.2.8. En fonction des influences électromagnétiques, électrostatiques ou ionisantes (AM) et des rayonnements solaires (AN) 🌞🧲
 
-Les interférences électromagnétiques et les rayonnements UV nécessitent des équipements spécialisés :
+Les mesures dépendent de la source : par exemple, éloigner ou interposer un écran peut répondre à certaines influences **AM**, tandis qu’en **AN2** (soleil nuisible au matériel), le RGIE cite notamment les matériaux résistants aux UV ou les écrans. Un indice IP ne démontre pas la tenue aux UV ou aux perturbations électromagnétiques.
 
-- **Protection contre les EMI** : Utilisez des blindages et filtres pour réduire les interférences.
-- **Résistance aux UV** : Pour les installations extérieures, choisissez des matériaux résistants aux rayonnements solaires.
+[Livre 1 du RGIE, §5.3.2.8](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 155.
 
 ---
 
@@ -885,10 +848,9 @@ La compétence des utilisateurs influence la sécurité des installations :
 
 #### Sous-section 5.3.2.10. En fonction de l'état du corps humain (BB) 🧍‍♀️🧍
 
-Les appareils doivent être adaptés aux besoins des utilisateurs :
+**BB décrit l’état de la peau, pas la mobilité de l’utilisateur.** Le tableau 5.7 distingue BB1 (peau sèche ou légèrement humide par transpiration), BB2 (peau mouillée) et BB3 (peau immergée). BB2 et BB3 exigent des mesures de protection adaptées. BB n’est pas AD : le premier évalue la personne, le second l’exposition à l’eau de l’équipement.
 
-- **Accessibilité** : Les installations doivent être accessibles aux personnes à mobilité réduite.
-- **Sécurité ergonomique** : Intégrez des éléments ergonomiques pour minimiser les risques lors de l’utilisation.
+[Livre 1 du RGIE, §5.3.2.10](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 155.
 
 ---
 

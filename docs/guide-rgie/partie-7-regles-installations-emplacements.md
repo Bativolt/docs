@@ -86,6 +86,21 @@ Le volume 0 n’admet que des appareils fixes spécifiquement adaptés et alimen
 
 <span id="section-716-règles-spécifiques-pour-les-salles-de-bains-et-salles-de-douches-dans-les-installations-non-domestiques" aria-hidden="true"></span>
 
+### Interrupteur de salle de bains : intérieur ou couloir ? {#bath-switch}
+
+**La commande de la lumière et le sectionnement sont deux fonctions différentes.** Le § 5.3.5.4 b admet une commande unipolaire en aval d’un dispositif bipolaire assurant le sectionnement du circuit. Si le circuit comporte un neutre, la commande unipolaire ne se place pas sur ce conducteur (§ 5.3.3.2 c). Une lampe éteinte n’établit pas l’absence de tension.
+
+| Emplacement de la commande murale | Ce que le RGIE permet pour la commande |
+| --- | --- |
+| Couloir, hors du lieu défini au § 7.1.1.1 | L’emplacement n’impose pas le bipolaire. Les prescriptions générales et les influences du local restent applicables. |
+| Dans la salle de bains, hors volumes | Commande 230 V possible avec un matériel adapté. Le tableau 7.3 indique AD2 dans le cas général : IPX1 selon le tableau 5.4, à renforcer si les conditions réelles l’exigent. |
+| Volume 2 d’une baignoire | Une commande en basse tension est admise (§ 7.1.5.2 d.5). AD4 correspond à IPX4 ; ne pas appliquer à la commande l’exception de degré IP prévue pour certaines prises. |
+| Volumes 0 et 1 | Pas d’interrupteur mural 230 V, même bipolaire. En volume 1, une commande TBTS peut être admise avec la source hors des volumes 0 et 1 et sous les autres exigences du volume. |
+
+**Exemple :** dans une petite pièce avec douche ouverte, placer la commande côté couloir évite de la laisser dans un volume inadapté, sous réserve que l’emplacement soit bien hors du lieu réglementaire. Si la commande est côté salle de bains, vérifier la géométrie réelle à partir de la douche ou de la baignoire et les parois admissibles. Ne pas supposer que la porte, un rideau ou une paroi mobile règle le cas. La protection différentielle du circuit se vérifie séparément au [§ 7.1.4](#bath-protection), même si la lumière est commandée du couloir.
+
+[Lire l’article Bativolt : choisir le bon côté de la porte](https://www.bativolt.com/post/interrupteur-de-salle-de-bains-dedans-ou-dehors-ce-que-dit-le-rgie)
+
 ### Cas pratique : un lave-linge à côté de la baignoire ? {#bath-washing-machine}
 
 **Non pour un lave-linge ordinaire à fiche si l’appareil doit se trouver en volume 1.** En volume 2, ne concluez pas à partir de la distance seule : il faut vérifier si l’appareil relève du matériel admis, sa notice et sa protection, ainsi que l’emplacement exact et la protection du socle. Une rallonge vers une prise plus loin ne règle pas l’emplacement de l’appareil.
