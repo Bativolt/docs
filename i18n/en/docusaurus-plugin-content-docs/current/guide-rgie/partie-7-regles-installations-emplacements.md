@@ -86,6 +86,21 @@ Volume 0 only admits specifically suitable fixed SELV equipment under the stated
 
 <span id="section-716-specific-rules-for-bathrooms-and-shower-rooms-in-non-domestic-installations" aria-hidden="true"></span>
 
+### Bathroom light switch: inside or in the hallway? {#bath-switch}
+
+**Lighting control and circuit isolation are different functions.** Under § 5.3.5.4 b, a single-pole control is permitted downstream of a double-pole device providing isolation for the circuit. If there is a neutral conductor, the single-pole control is not placed on it (§ 5.3.3.2 c). A light being off does not prove that the equipment is de-energised.
+
+| Wall control location | What the Belgian RGIE permits |
+| --- | --- |
+| Hallway, outside the location defined in § 7.1.1.1 | The location does not make double-pole control mandatory. General rules and the hallway’s external influences still apply. |
+| Inside the bathroom, outside the zones | A 230 V control is possible with suitable equipment. Table 7.3 normally specifies AD2: IPX1 under Table 5.4, with higher protection where actual conditions require it. |
+| Zone 2 around a bath | A low-voltage control is allowed (§ 7.1.5.2 d.5). AD4 corresponds to IPX4; the IP exception for certain sockets does not apply to the switch. |
+| Zones 0 and 1 | No 230 V wall switch, even if double-pole. A SELV control can be allowed in zone 1 if its source is outside zones 0 and 1 and the other zone requirements are met. |
+
+**Example:** in a compact room with an open shower, a hallway switch avoids an unsuitable zone if the switch is genuinely outside the regulated location. For an inside switch, assess the actual bath or shower layout and any qualifying partitions. Do not assume a door, curtain or movable partition settles the question. Check the [circuit’s RCD protection](#bath-protection) separately, even if the light is controlled from the hallway.
+
+[Read Bativolt’s practical guide to choosing which side of the door](https://www.bativolt.com/en/post/bathroom-light-switch-inside-or-outside-what-belgian-rules-allow)
+
 ### Example: can a washing machine go next to the bath? {#bath-washing-machine}
 
 **Not for an ordinary plug-in washing machine that would sit in volume 1.** In volume 2 the distance alone does not decide the issue. Check whether the equipment is permitted, its instructions and protection, and the exact location and protection of the socket. An extension lead to a more distant outlet does not change the appliance’s location.
