@@ -734,14 +734,9 @@ Conduits integrated with heating panels require thermal precautions to ensure sa
 
 ### Subsection 5.2.9.14. Specific Rules for Outdoor Installations 🌧️🌬️
 
-Outdoor installations must consider environmental conditions to ensure safety and durability:
+Outdoors, **actual exposure along the route** determines the wiring method. A wall run, a buried crossing and a section exposed to impact raise different questions about water, sunlight and mechanical damage. Section 5.2.9.14 does not set a universal height or require galvanised conduit or an ‘IP67 cable’. An enclosure’s IP rating does not establish suitability of the wiring system: check the cable, fittings and assembled system separately.
 
-- **Weather Resistance**: Use materials capable of withstanding **rain, wind**, and **humidity variations**. Opt for cables with UV-resistant coatings and suitable for extreme weather conditions.
-- **Safety for People**: Cables must be installed at a **sufficient height** to prevent accidental contact with pedestrians or vehicles, especially in high-traffic areas.
-
-   :::tip Tip 🌍
-   For outdoor installations, choose materials designed for exterior environments, such as galvanized steel conduits or IP67-rated cables.
-   :::
+[RGIE Book 1, §5.2.9.14](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 151.
 
 ---
 
@@ -781,97 +776,65 @@ Electrical equipment is crucial for the **safety and management** of electrical 
 
 #### Subsection 5.3.2.1. Based on Ambient Temperature (AA) 🌞❄️
 
-Ambient temperature can have a significant impact on electrical devices:
+Code **AA** describes the temperature where the equipment operates, not the type of building. Table 5.2 distinguishes AA4 (−5 to +40 °C) from AA5 (+5 to +40 °C); AA6 (+5 to +60 °C) requires specially designed equipment or suitable measures. Table 5.3 gives separate ranges for certain equipment. Check the manufacturer’s operating range at the actual location: a cabinet in direct sun can be hotter than the surrounding air.
 
-- **High Temperatures**: Devices must dissipate heat to avoid overloads. Cooling systems may be installed in hot environments.
-- **Low Temperatures**: Use materials resistant to cold to ensure reliability, even in extreme conditions.
-
-   **Table: Device Classification by Ambient Temperature**
-
-   | Temperature (°C) | Device Type                | Design Requirements                      |
-   |------------------|----------------------------|------------------------------------------|
-   | -20 to 0         | Outdoor devices            | Frost and moisture resistance            |
-   | 0 to 40          | Domestic devices           | Standard operational standards           |
-   | 40 to 60         | Industrial devices         | Enhanced heat dissipation needed         |
-
-   :::tip Tip 👷
-   In industrial environments, prioritize industrial-grade equipment for optimal performance at high temperatures.
-   :::
+[RGIE Book 1, §5.3.2.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 153.
 
 ---
 
 #### Subsection 5.3.2.2. Based on the Presence of Water (AD) 🌧️
 
-For humid environments, select water-resistant devices:
+**A damp room does not automatically require IP65.** Table 5.4 links water exposure to the second IP character: AD3 → IPX3, AD4 → IPX4 and AD5 → IPX5. The X does not specify protection against solids. Splashes, jets and immersion are different conditions. Specific rules, such as those for bathrooms, and the manufacturer’s installation conditions still apply.
 
-- **IP Standards**: Choose devices with a high IP rating to ensure resistance against moisture and water splashes.
-- **Drainage Systems**: Install drainage systems around devices to prevent water accumulation.
-
-   :::info Important Note 🚰
-   Devices with an IP65 rating or higher are recommended for high-humidity environments.
-   :::
+[RGIE Book 1, §5.3.2.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 153–154.
 
 ---
 
 #### Subsection 5.3.2.3. Based on the Presence of Foreign Solid Bodies (AE) 🌫️
 
-Foreign bodies like dust or debris can damage devices.
+**AE** concerns ingress of solids, not impacts or water. For dust, Table 5.5 distinguishes dust-protected (IP5X) from dust-tight (IP6X) equipment, depending on site requirements. A sturdy enclosure alone proves neither.
 
-- **Robust Materials**: Choose enclosures made from impact-resistant, dust-tight materials.
-- **Sealed Design**: Ensure devices are sealed to prevent the infiltration of particles.
+[RGIE Book 1, §5.3.2.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 154.
 
 ---
 
 #### Subsection 5.3.2.4. Based on the Presence of Corrosive or Polluting Substances (AF) ⚗️
 
-Corrosive substances require specific protective materials:
+Salt-laden air (**AF2**) and occasional or accidental chemical exposure (**AF3**) are assessed differently: resistance is demonstrated by salt spray and corrosion-protection testing respectively. **AF4** covers permanent chemical exposure, requiring purpose-designed equipment or a coating suited to the agent. An IP marking alone does not demonstrate chemical resistance.
 
-- **Resistant Materials**: Opt for corrosion-resistant materials like aluminum or certain reinforced plastics.
-- **Protective Coatings**: Apply coatings to extend the lifespan of equipment in aggressive environments.
+[RGIE Book 1, §5.3.2.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 154.
 
 ---
 
 #### Subsection 5.3.2.5. Based on Mechanical Constraints from Shocks (AG) ⚙️
 
-Devices must withstand mechanical shocks:
+**AG** describes impacts in service, not transport packaging. AG1 permits household-type equipment meeting the referenced standards or an equivalent level of safety; AG2/AG3 require protection against foreseeable impacts. An enclosure beside a trolley route is assessed differently from the same unit in a sheltered location.
 
-- **Shock Testing**: Conduct tests to ensure devices can withstand impacts without failure.
-- **Packaging and Transport**: Use reinforced packaging to protect devices during transport.
-
-   :::tip Transport Safety 📦
-   Proper packaging reduces the risk of damage during transport and handling.
-   :::
+[RGIE Book 1, §5.3.2.5](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 154.
 
 ---
 
 #### Subsection 5.3.2.6. Based on Mechanical Constraints from Vibrations (AH) 🚜
 
-Vibrations can compromise the stability of devices:
+**AH** covers vibration in service, not a one-off impact. For medium (AH2) or significant (AH3) vibration, the RGIE requires specially designed equipment or special measures. Near vibrating machinery, check declared limits and the mounting arrangement rather than relying solely on a solid fixing.
 
-- **Secure Mounting**: Firmly secure devices to limit movement.
-- **Robust Design**: Prefer devices designed to withstand vibrations, especially in industrial environments.
-
-   :::warning Precaution 🛑
-   Regularly inspect mounting points to detect any deterioration due to vibrations.
-   :::
+[RGIE Book 1, §5.3.2.6](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 154.
 
 ---
 
 #### Subsection 5.3.2.7. Based on the Presence of Flora, Mold (AK), and Fauna (AL) 🌱🦊
 
-Flora and fauna can affect devices, particularly in humid environments:
+For **AK**, measures depend on the flora or mould and the local conditions. For **AL**, measures can address entry of solids or the presence of animals, as appropriate. A water seal alone does not resolve rodent exposure.
 
-- **Mold Risks**: Devices exposed to moisture should be protected against mold, which can damage insulation.
-- **Animal Prevention**: Use sealed enclosures to prevent animals from damaging cables and other components.
+[RGIE Book 1, §5.3.2.7](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 154–155.
 
 ---
 
 #### Subsection 5.3.2.8. Based on Electromagnetic, Electrostatic, or Ionizing Influences (AM) and Solar Radiation (AN) 🌞🧲
 
-Electromagnetic interference and UV radiation require specialized equipment:
+The measure depends on the source: distance or shielding may address certain **AM** influences, while for **AN2** (sunlight that can damage equipment), the RGIE lists measures such as UV-resistant materials or screens. An IP rating does not establish UV or electromagnetic resistance.
 
-- **EMI Protection**: Use shielding and filters to reduce interference.
-- **UV Resistance**: For outdoor installations, select materials that are resistant to solar radiation.
+[RGIE Book 1, §5.3.2.8](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 155.
 
 ---
 
@@ -886,10 +849,9 @@ User competence impacts the safety of installations:
 
 #### Subsection 5.3.2.10. Based on Human Physical Condition (BB) 🧍‍♀️🧍
 
-Devices must be adapted to user needs:
+**BB describes skin condition, not user mobility.** Table 5.7 distinguishes BB1 (dry or sweaty skin), BB2 (wet skin) and BB3 (skin immersed in water). BB2 and BB3 require appropriate protective measures. BB concerns the person; AD concerns water exposure of equipment.
 
-- **Accessibility**: Installations should be accessible to individuals with reduced mobility.
-- **Ergonomic Safety**: Incorporate ergonomic elements to minimize risks during use.
+[RGIE Book 1, §5.3.2.10](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 155.
 
 ---
 
