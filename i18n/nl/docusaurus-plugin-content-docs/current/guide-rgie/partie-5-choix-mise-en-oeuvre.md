@@ -736,7 +736,7 @@ Leidingen die geïntegreerd zijn in verwarmingspanelen vereisen thermische voorz
 
 Buiten bepaalt **de werkelijke blootstelling van het traject** de plaatsingswijze. Een leiding op de gevel, een ondergrondse doorgang en een deel met risico op aanrijding vragen een andere beoordeling (water, zon en mechanische schade). §5.2.9.14 schrijft geen algemene montagehoogte, verzinkte buis of ‘IP67-kabel’ voor. De IP-code van een doos volstaat niet: controleer afzonderlijk de gebruiksvoorwaarden van kabel, toebehoren en samenbouw.
 
-[AREI Boek 1, §5.2.9.14](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 151.
+[AREI Boek 1, §5.2.9.14](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 152.
 
 ---
 
