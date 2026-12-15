@@ -86,6 +86,21 @@ In volume 0 kan alleen specifiek geschikt vast materieel onder de ZLVS-voorwaard
 
 <span id="afdeling-716-specifieke-regels-voor-badkamers-en-doucheruimtes-in-niet-huishoudelijke-installaties" aria-hidden="true"></span>
 
+### Badkamerlichtschakelaar: binnen of in de gang? {#bath-switch}
+
+**Lichtbediening en elektrische scheiding zijn verschillende functies.** Volgens § 5.3.5.4 b mag een enkelpolige bediening stroomafwaarts van een dubbelpolige inrichting met scheidingsfunctie op de kring. Is er een nulgeleider, dan hoort de enkelpolige bediening niet op deze geleider (§ 5.3.3.2 c). Een gedoofde lamp bewijst niet dat de spanning weg is.
+
+| Plaats van de wandschakelaar | Wat het AREI voor bediening toelaat |
+| --- | --- |
+| Gang, buiten de ruimte volgens § 7.1.1.1 | De plaats maakt dubbelpolige bediening niet verplicht. De algemene regels en uitwendige invloeden van de gang blijven gelden. |
+| In de badkamer, buiten de volumes | 230 V-bediening kan met geschikt materiaal. Tabel 7.3 vermeldt standaard AD2: IPX1 volgens tabel 5.4, met hogere bescherming indien de werkelijke omstandigheden dat vereisen. |
+| Volume 2 van een bad | Bediening op laagspanning is toegestaan (§ 7.1.5.2 d.5). AD4 komt overeen met IPX4; de IP-uitzondering voor bepaalde stopcontacten geldt niet voor de schakelaar. |
+| Volume 0 en 1 | Geen 230 V-wandschakelaar, ook geen dubbelpolige. In volume 1 kan een bediening op ZLVS als de bron buiten volume 0 en 1 ligt en aan de overige eisen van het volume is voldaan. |
+
+**Voorbeeld:** in een kleine ruimte met open douche vermijd je met de schakelaar in de gang een ongeschikt volume, op voorwaarde dat de plaats effectief buiten de afgebakende ruimte ligt. Voor een binnenschakelaar controleer je de werkelijke indeling van bad of douche en de wanden die meetellen. Ga er niet van uit dat de deur, een gordijn of een verplaatsbare wand volstaat. Controleer de [differentieelbeveiliging van de kring](#bath-protection) afzonderlijk, ook bij bediening vanuit de gang.
+
+[Lees het Bativolt-artikel: aan welke kant van de deur hoort de schakelaar?](https://www.bativolt.com/nl/post/lichtschakelaar-in-de-badkamer-of-in-de-gang-dit-zegt-het-arei)
+
 ### Praktijkgeval: een wasmachine naast het bad? {#bath-washing-machine}
 
 **Niet voor een gewone wasmachine met stekker als het toestel in volume 1 komt.** In volume 2 geeft de afstand alleen geen antwoord. Controleer of het toestel tot het toegelaten materieel behoort, inclusief handleiding, bescherming en exacte plaats en bescherming van het stopcontact. Een verlengsnoer naar een verder stopcontact verandert de plaats van het toestel niet.
