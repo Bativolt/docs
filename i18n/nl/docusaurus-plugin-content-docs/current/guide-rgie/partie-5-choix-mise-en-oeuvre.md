@@ -734,14 +734,9 @@ Leidingen die geïntegreerd zijn in verwarmingspanelen vereisen thermische voorz
 
 #### Onderafdeling 5.2.9.14. Specifieke Regels voor Buitentoepassingen 🌧️🌬️
 
-Buitentoepassingen moeten rekening houden met omgevingsfactoren om veiligheid en duurzaamheid te garanderen:
+Buiten bepaalt **de werkelijke blootstelling van het traject** de plaatsingswijze. Een leiding op de gevel, een ondergrondse doorgang en een deel met risico op aanrijding vragen een andere beoordeling (water, zon en mechanische schade). §5.2.9.14 schrijft geen algemene montagehoogte, verzinkte buis of ‘IP67-kabel’ voor. De IP-code van een doos volstaat niet: controleer afzonderlijk de gebruiksvoorwaarden van kabel, toebehoren en samenbouw.
 
-- **Weerbestendigheid** : Gebruik materialen die bestand zijn tegen **regen, wind** en **schommelingen in vochtigheid**. Kies kabels met UV- en weersbestendige mantel voor extreme omstandigheden.
-- **Veiligheid voor personen** : Installeer kabels op een **voldoende hoogte** om contact met voetgangers of voertuigen te vermijden, vooral in drukke zones.
-
-   :::tip Tip 🌍
-   Kies voor buitentoepassingen materialen die speciaal zijn ontworpen voor buitenomgevingen, zoals gegalvaniseerde stalen buizen of kabels met IP67-bescherming.
-   :::
+[AREI Boek 1, §5.2.9.14](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 151.
 
 ---
 
@@ -781,97 +776,65 @@ Elektrisch schakelmateriaal is essentieel voor de **veiligheid en het beheer** v
 
 #### Onderafdeling 5.3.2.1. Op Basis van Omgevingstemperatuur (AA) 🌞❄️
 
-De omgevingstemperatuur kan een aanzienlijke invloed hebben op elektrische apparaten:
+Code **AA** gaat over de temperatuur op de plaats van het toestel, niet over het gebouwtype. Tabel 5.2 onderscheidt bijvoorbeeld AA4 (−5 tot +40 °C) van AA5 (+5 tot +40 °C); bij AA6 (+5 tot +60 °C) is speciaal ontworpen materieel of een aangepaste voorziening nodig. Tabel 5.3 geeft bereiken voor bepaalde bijzondere toestellen. Controleer het opgegeven bedrijfsbereik: een kast in de zon kan warmer worden dan de omgevingslucht.
 
-- **Hoge temperaturen** : Apparaten moeten warmte kunnen afvoeren om overbelasting te voorkomen. Koelsystemen kunnen worden geïnstalleerd in warme omgevingen.
-- **Lage temperaturen** : Gebruik koudebestendige materialen om de betrouwbaarheid van de apparaten te waarborgen, zelfs onder extreme omstandigheden.
-
-   **Tabel: Classificatie van Apparaten op Basis van Omgevingstemperatuur**
-
-   | Temperatuur (°C) | Type apparaat             | Ontwerpvereisten                           |
-   |------------------|---------------------------|--------------------------------------------|
-   | -20 tot 0        | Buitenapparatuur          | Vorst- en vochtbestendig                   |
-   | 0 tot 40         | Huishoudelijke apparaten  | Standaard functioneringsnormen             |
-   | 40 tot 60        | Industriële apparatuur    | Verhoogde warmteafvoer vereist             |
-
-   :::tip Tip 👷
-   In industriële omgevingen kies bij voorkeur apparatuur van industriële kwaliteit voor optimale prestaties bij hoge temperaturen.
-   :::
+[AREI Boek 1, §5.3.2.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 153.
 
 ---
 
 #### Onderafdeling 5.3.2.2. Op Basis van Aanwezigheid van Water (AD) 🌧️
 
-Voor vochtige omgevingen dient u apparaten te kiezen die waterbestendig zijn:
+**Een vochtige ruimte vereist niet automatisch IP65.** Tabel 5.4 koppelt aanwezigheid van water aan het tweede teken van de IP-code: AD3 → IPX3, AD4 → IPX4, AD5 → IPX5. De X zegt niets over bescherming tegen vaste voorwerpen. Spatwater, waterstralen en onderdompeling zijn verschillende omstandigheden. Bijzondere regels, zoals die voor badkamers, en de montagevoorwaarden van de fabrikant blijven gelden.
 
-- **IP-normen** : Kies een hoge IP-beschermingsgraad om weerstand te bieden tegen vocht en waterspatten.
-- **Drainagesystemen** : Installeer drainagesystemen rondom de apparaten om waterophoping te voorkomen.
-
-   :::info Belangrijke Opmerking 🚰
-   Apparaten met een IP65-classificatie of hoger worden aanbevolen voor zeer vochtige omgevingen.
-   :::
+[AREI Boek 1, §5.3.2.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 153–154.
 
 ---
 
 #### Onderafdeling 5.3.2.3. Op Basis van Aanwezigheid van Vreemde Voorwerpen (AE) 🌫️
 
-Vreemde voorwerpen zoals stof of puin kunnen apparaten beschadigen:
+**AE** betreft het binnendringen van vaste voorwerpen, niet schokken of water. Tabel 5.5 maakt bij stof onderscheid tussen stofbeschermd (IP5X) en stofdicht (IP6X), afhankelijk van wat de plaats vereist. Een stevige behuizing bewijst geen van beide.
 
-- **Duurzame materialen** : Kies behuizingen van schokbestendige en stofdichte materialen.
-- **Dichte afdichting** : Zorg ervoor dat de apparaten goed afgesloten zijn om binnendringen van deeltjes te voorkomen.
+[AREI Boek 1, §5.3.2.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 154.
 
 ---
 
 #### Onderafdeling 5.3.2.4. Op Basis van Corrosieve of Verontreinigende Stoffen (AF) ⚗️
 
-Corrosieve stoffen vereisen speciale beschermende materialen:
+Een zoutige atmosfeer (**AF2**) en incidenteel contact met chemicaliën (**AF3**) worden verschillend beoordeeld: respectievelijk via bestendigheid in een zoutnevelproef en een corrosiebeschermingsproef. Bij **AF4** is de chemische blootstelling blijvend: kies speciaal ontworpen materieel of een coating die bij de stof past. Een IP-code bewijst op zichzelf geen chemische bestendigheid.
 
-- **Corrosiebestendige materialen** : Gebruik materialen zoals aluminium of bepaalde versterkte kunststoffen.
-- **Beschermende coatings** : Breng coatings aan om de levensduur van de apparatuur te verlengen in agressieve omgevingen.
+[AREI Boek 1, §5.3.2.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 154.
 
 ---
 
 #### Onderafdeling 5.3.2.5. Op Basis van Mechanische Belastingen door Schokken (AG) ⚙️
 
-Apparaten moeten bestand zijn tegen mechanische schokken:
+**AG** slaat op schokken op de gebruiksplaats, niet op transportverpakking. Bij AG1 kan huishoudelijk materieel dat aan de bedoelde normen of een gelijkwaardig veiligheidsniveau voldoet; bij AG2/AG3 moet bescherming tegen de te verwachten schokken zijn voorzien. Een kast naast een doorgang voor karren vraagt een andere beoordeling dan hetzelfde toestel op een beschutte plaats.
 
-- **Sterktetests** : Voer tests uit om te garanderen dat de apparaten bestand zijn tegen impact zonder defecten.
-- **Verpakking en transport** : Gebruik versterkte verpakking voor bescherming tijdens transport.
-
-   :::tip Transportveiligheid 📦
-   Geschikte verpakking vermindert de kans op schade tijdens transport en hantering.
-   :::
+[AREI Boek 1, §5.3.2.5](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 154.
 
 ---
 
 #### Onderafdeling 5.3.2.6. Op Basis van Mechanische Belastingen door Trillingen (AH) 🚜
 
-Trillingen kunnen de stabiliteit van apparaten beïnvloeden:
+**AH** gaat over trillingen tijdens gebruik, niet over een eenmalige schok. Bij middelmatige (AH2) of belangrijke (AH3) trillingen verlangt het AREI speciaal ontworpen materieel of bijzondere voorzieningen. Controleer bij een trillende machine de opgegeven grenzen en de montage, niet alleen de stevigheid van de bevestiging.
 
-- **Veilige bevestiging** : Bevestig apparaten stevig om beweging te beperken.
-- **Robuust ontwerp** : Kies apparaten die ontworpen zijn om bestand te zijn tegen trillingen, vooral in industriële omgevingen.
-
-   :::warning Voorzichtigheid 🛑
-   Inspecteer regelmatig de bevestigingen om slijtage door trillingen te detecteren.
-   :::
+[AREI Boek 1, §5.3.2.6](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 154.
 
 ---
 
 #### Onderafdeling 5.3.2.7. Op Basis van Aanwezigheid van Flora, Schimmel (AK) en Fauna (AL) 🌱🦊
 
-Flora en fauna kunnen invloed hebben op apparaten, vooral in vochtige omgevingen:
+Bij **AK** hangen de maatregelen af van de flora of schimmels en de plaatselijke omstandigheden. Bij **AL** kan bescherming tegen binnendringen van vaste voorwerpen nodig zijn, of preventie tegen de aanwezigheid van dieren, naargelang het geval. Een waterdichting lost een probleem met knaagdieren op zichzelf niet op.
 
-- **Risico op schimmelvorming** : Apparaten die worden blootgesteld aan vocht moeten worden beschermd tegen schimmel, die de isolatie kan aantasten.
-- **Bescherming tegen dieren** : Gebruik dichte behuizingen om te voorkomen dat dieren kabels en apparatuur beschadigen.
+[AREI Boek 1, §5.3.2.7](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 154–155.
 
 ---
 
 #### Onderafdeling 5.3.2.8. Op Basis van Elektromagnetische, Elektrostatische of Ioniserende Invloeden (AM) en Zonne-instraling (AN) 🌞🧲
 
-Elektromagnetische interferentie en UV-straling vereisen speciale apparatuur:
+De maatregel hangt af van de bron: afstand of afscherming kan bijvoorbeeld relevant zijn voor bepaalde **AM**-invloeden. Bij **AN2** (zonnestraling die het materieel kan aantasten) noemt het AREI onder meer uv-bestendige materialen of afscherming. Een IP-code bewijst geen uv- of elektromagnetische bestendigheid.
 
-- **EMI-bescherming** : Gebruik afschermingen en filters om interferentie te verminderen.
-- **UV-bestendigheid** : Voor buiteninstallaties kiest u materialen die bestand zijn tegen UV-straling.
+[AREI Boek 1, §5.3.2.8](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 155.
 
 ---
 
@@ -886,10 +849,9 @@ De bekwaamheid van de gebruikers beïnvloedt de veiligheid van installaties:
 
 #### Onderafdeling 5.3.2.10. Op Basis van de Lichamelijke Toestand van Personen (BB) 🧍‍♀️🧍
 
-De apparatuur moet worden aangepast aan de behoeften van de gebruikers:
+**BB gaat over de toestand van de huid, niet over de mobiliteit van de gebruiker.** Tabel 5.7 onderscheidt BB1 (droge of door zweet vochtige huid), BB2 (natte huid) en BB3 (ondergedompelde huid). Voor BB2 en BB3 zijn passende beschermingsmaatregelen nodig. BB gaat over de persoon; AD over de blootstelling van het toestel aan water.
 
-- **Toegankelijkheid** : Installaties moeten toegankelijk zijn voor mensen met beperkte mobiliteit.
-- **Ergonomische veiligheid** : Integreer ergonomische elementen om risico's tijdens het gebruik te minimaliseren.
+[AREI Boek 1, §5.3.2.10](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf) · p. 155.
 
 ---
 
