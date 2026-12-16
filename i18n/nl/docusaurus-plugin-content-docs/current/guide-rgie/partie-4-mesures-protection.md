@@ -36,32 +36,13 @@ De bescherming tegen elektrische schokken is **van vitaal belang** in elektrisch
 
 #### Ondersectie 4.2.1.1. Schokstroom
 
-Schokstroom verwijst naar de elektrische stroom die door het menselijk lichaam vloeit bij contact met een spanningsbron. Volgens het **RGIE** variëren de effecten van deze stroom op basis van verschillende factoren:
-
-- **De intensiteit**: Zwakke stromen kunnen slechts tintelingen veroorzaken, terwijl hogere stromen zeer gevaarlijk kunnen zijn.
-- **De duur van het contact**: Hoe langer het contact, hoe ernstiger de gevolgen.
-- **Het pad van de stroom door het lichaam**: Een stroom die vitale delen, zoals het hart, passeert, verhoogt het risico aanzienlijk.
-
-**Voorbeeld**: Bij een langdurige blootstelling aan een stroom van 30 mA kan een persoon snel het bewustzijn verliezen. Daarom zijn differentieelschakelaars van 30 mA onmisbaar in gevoelige circuits.
-
-:::warning Gevaar! ⚠️
-Zorg ervoor dat elektrische installaties automatische uitschakelapparaten bevatten om de risico's bij langdurige schokken te minimaliseren.
-:::
+Een gevaarlijke schok kan ontstaan wanneer het lichaam een kring sluit tussen twee punten met verschillend potentiaal. De gevolgen hangen onder meer af van de stroom door het lichaam, het stroompad en de contactduur. **De aanduiding 30 mA op een differentieel geeft niet aan welke stroom door een persoon loopt of vanaf wanneer letsel ontstaat.** [AREI Boek 1 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=83)
 
 ---
 
 #### Ondersectie 4.2.1.2. Toegestane spanningsgebieden
 
-De spanningsgebieden zoals gedefinieerd in het RGIE stellen de veiligheidsdrempels vast afhankelijk van de spanning. Ze worden ingedeeld in twee categorieën:
-
-- **Laagspanning (LV)**: Onder 1000 V AC of 1500 V DC, gebruikt in de meeste huishoudelijke installaties.
-- **Zeer laagspanning (ZLV)**: Onder 50 V AC of 120 V DC, vooral geschikt voor toepassingen met verhoogde veiligheid (zoals buitenverlichting).
-
-Deze drempels zorgen ervoor dat de installaties binnen veilige spanningsgebieden blijven om de risico's op elektrische schokken te beperken.
-
-:::info Educatieve Opmerking 💡
-Installaties met **zeer laagspanning** zijn ideaal in risicovolle omgevingen, zoals speeltuinen of openbare ruimtes, om maximale veiligheid te garanderen.
-:::
+Voor de voeding van huishoudelijke installaties laat Boek 1 alleen zeer lage spanning en laagspanning van de eerste categorie toe. Die indeling maakt aanraking niet veilig. Naargelang de ruimte en het gebruik kunnen specifieke grenzen en maatregelen gelden. [AREI Boek 1 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=83)
 
 ---
 
@@ -71,15 +52,7 @@ De **bescherming tegen direct contact** is essentieel om ongevallen in elektrisc
 
 #### Ondersectie 4.2.2.1. Bij gebruik van laagspanning
 
-Voor installaties met **laagspanning** worden de volgende aanbevelingen gedaan:
-
-1. **Isolatie**: Bedek de onder spanning staande delen met isolerende mantels om contact te voorkomen.
-2. **Differentieelschakelaars (DIF)**: Deze apparaten schakelen automatisch uit bij lekstromen, wat de risico's vermindert.
-3. **Beveiliging van toegang**: Gebruik beschermingspanelen of kasten om toegang tot actieve delen te beperken.
-
-:::tip Tip 💡
-**Gebruikersopleiding**: Een geïnformeerde gebruiker is een beschermde gebruiker. Geef informatie over de goede veiligheidspraktijken bij laagspanning.
-:::
+Bescherming tegen rechtstreekse aanraking maakt toegang tot actieve delen onmogelijk of moeilijk. Bij laagspanning voorziet het AREI omhulsels, isolatie, verwijdering of hindernissen onder de voorwaarden van de ondersectie. Een differentieel met grote of zeer grote gevoeligheid kan **aanvullende bescherming** bieden maar vervangt die maatregelen niet. [AREI Boek 1 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=83)
 
 ---
 
@@ -244,6 +217,8 @@ De omgevingsomstandigheden kunnen van invloed zijn op de beschermingssystemen, e
 <span id="bativolt-rcd-protection" className="library-jump-target" />
 
 **30 Ω is een spreidingsweerstand. 30 mA is de differentiële aanspreekstroom van een beveiliging.** De waarden zijn niet uitwisselbaar: een differentieel vervangt geen aarding.
+
+**Toestellen van klasse I en II.** Bij klasse I worden de massa’s via de beschermingsgeleider beveiligd; klasse II berust op dubbele of versterkte isolatie. Welke kringen achter 30 mA horen, volgt uit het toepasselijke AREI en niet uit het label « vochtige keuken ».
 
 In de referentieconfiguratie van **§ 4.2.4.3 b** staat aan het begin minstens één differentieel van **maximaal 300 mA**. Stopcontacten die niet bestemd zijn voor vaste of vast opgestelde toestellen, verlichting, kringen van ruimten met bad of douche en wasmachine, droogkast en vaatwasser worden stroomafwaarts beveiligd door één of meer differentieelschakelaars met grote of zeer grote gevoeligheid (**maximaal 30 mA** voor huishoudelijke wisselstroom). Per betrokken differentieel zijn hoogstens **acht eindstroombanen** toegestaan.
 
@@ -559,91 +534,44 @@ Het beschermingsprincipe berust op het onderbreken van de elektrische stroomkrin
 
 ---
 
-#### Ondersectie 4.4.1.2. Typen overstroom en hun oorzaken
+#### Ondersectie 4.4.1.2. Gemeenschappelijke beveiligingsinrichting
 
-Overstroom kan worden veroorzaakt door verschillende factoren, zoals:
+<span id="ondersectie-4412-typen-overstroom-en-hun-oorzaken" className="library-jump-target" />
+<span id="ondersectie-4413-gebruikelijke-beschermingsapparaten-tegen-overstroom" className="library-jump-target" />
 
-- **Kortsluitstromen**: Ontstaan door een accidentele verbinding tussen geleiders, wat leidt tot zeer hoge stromen die de capaciteit van het circuit overschrijden.
+Eén toestel mag tegen zowel overbelasting als kortsluiting beveiligen als het voldoet aan de voorwaarden van §§ 4.4.2.1 en 4.4.3.2. Het detecteren van een stroomverschil is een andere functie.
 
-- **Overspanningen**: Een **tijdelijke spanningsverhoging**, veroorzaakt door externe gebeurtenissen (zoals blikseminslag) of defecten in de apparatuur, kan ook tot overstroom leiden.
+| Toestel | Differentieelstroom | Overbelasting en kortsluiting |
+| --- | --- | --- |
+| Differentieelschakelaar (RCCB) | Ja | Nee, geen ingebouwde beveiliging |
+| Gewone thermomagnetische automaat | Nee | Ja |
+| Differentieelautomaat (RCBO) | Ja | Ja |
 
-- **Overbelasting**: Wanneer apparaten meer stroom verbruiken dan hun nominale capaciteit, kan dit overstroom veroorzaken.
-
-   :::warning Let op overbelasting ⚠️
-   Om overbelasting te voorkomen, controleer regelmatig het stroomverbruik van de aangesloten apparaten en voeg niet te veel apparaten toe aan één aansluitpunt.
-   :::
-
----
-
-#### Ondersectie 4.4.1.3. Gebruikelijke beschermingsapparaten tegen overstroom
-
-Er zijn verschillende veelgebruikte beschermingsapparaten die een geschikte bescherming bieden tegen elk type overstroom:
-
-1. **Aardlekschakelaars (ALS)**: Beschermen tegen elektrische schokken en overstroom door stroomonevenwichtigheden tussen geleiders te detecteren.
-
-2. **Magneto-thermische schakelaars**: Bieden bescherming tegen overbelasting en kortsluiting door een combinatie van thermische en magnetische mechanismen die de onderbreking activeren.
-
-3. **Hoogstroomzekeringen**: Ontworpen voor toepassingen met hoge stroom, smelten ze snel om het circuit te beschermen bij extreme overstroom.
-
-| Type apparaat                 | Hoofdgebruik                                                     |
-|-------------------------------|------------------------------------------------------------------|
-| **Aardlekschakelaars (ALS)**  | Bescherming van personen tegen elektrische schokken             |
-| **Magneto-thermische schakelaars** | Bescherming van apparatuur tegen kortsluiting en overbelasting |
-| **Hoogstroomzekeringen**      | Bescherming van hoogstroomcircuits                              |
-
-   :::tip Beste praktijken 🔌
-   Gebruik altijd beschermingsapparaten die passen bij de behoeften van elk circuit om de veiligheid te optimaliseren en storingen te voorkomen.
-   :::
+Een voorbeeld: 40 A op een RCCB is de toegekende stroom; het betekent niet dat deze differentieelschakelaar een overbelasting bij 40 A afschakelt. [AREI Boek 1 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=128) · [IEC 61008-1](https://webstore.iec.ch/en/publication/67980) · [IEC 61009-1](https://webstore.iec.ch/en/publication/67981).
 
 ---
 
-#### Ondersectie 4.4.1.4. In serie geplaatste beschermingsapparaten
+#### Ondersectie 4.4.1.3. Coördinatie van in serie geplaatste beveiligingen
 
-Wanneer beschermingsapparaten **in serie** zijn geïnstalleerd, stroomt de volledige stroom door elk apparaat. Dit zorgt ervoor dat de stroomkring onmiddellijk wordt onderbroken wanneer overstroom wordt gedetecteerd:
+<span id="ondersectie-4414-in-serie-geplaatste-beschermingsapparaten" className="library-jump-target" />
 
-- **Voorbeeld**: In een verdeelkast kan een hoofdschakelaar in serie worden geplaatst met meerdere secundaire schakelaars. Bij een kortsluiting in een secundair circuit schakelt de hoofdschakelaar uit en beschermt de hele installatie.
-
-   :::info Praktisch advies 🛠️
-   In complexe installaties biedt het in serie plaatsen van schakelaars verbeterde bescherming op verschillende niveaus van de installatie.
-   :::
+Bij afzonderlijke toestellen voor overbelasting en kortsluiting worden de kenmerken op elkaar afgestemd: de doorgelaten energie moet binnen de grenzen van de overbelastingsbeveiliging en de leiding blijven. De tekst regelt ook back-upbeveiliging door een toestel stroomopwaarts; bij twee automaten heet dit **cascadering**. Raadpleeg de fabrikanttabellen voor de combinatie. Cascadering bewijst geen **selectiviteit**: een serieschakeling voorspelt niet welk toestel zal afschakelen. [AREI Boek 1 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=128)
 
 ---
 
-#### Ondersectie 4.4.1.5. Toelaatbare stroom in elektrische leidingen
+#### Ondersectie 4.4.1.4. Toelaatbare stroom in elektrische leidingen
 
-De **toelaatbare stroom** is de maximale stroom die een geleider kan vervoeren zonder zijn thermische limiet te overschrijden. Deze waarde hangt af van verschillende factoren:
+<span id="ondersectie-4415-toelaatbare-stroom-in-elektrische-leidingen" className="library-jump-target" />
 
-1. **Sectie van de geleider**: Hoe groter de doorsnede van de geleider, hoe hoger de toelaatbare stroom.
-
-2. **Type isolatiemateriaal**: Isolatiematerialen hebben verschillende thermische weerstanden, wat de hoeveelheid stroom die de geleider kan verdragen beïnvloedt.
-
-3. **Installatieomstandigheden**: De installatiewijze (in de grond, in leidingen, in de open lucht) beïnvloedt de capaciteit voor warmteafvoer.
-
-| Factor                    | Invloed op toelaatbare stroom                                   |
-|---------------------------|-----------------------------------------------------------------|
-| **Sectie van de geleider** | Grotere doorsnede = hogere stroomcapaciteit                     |
-| **Type isolatiemateriaal** | Afhankelijk van de maximale temperatuur die kan worden verdragen|
-| **Installatieomstandigheden** | Factoren zoals open lucht verbeteren de warmteafvoer           |
-
-   :::warning Let op overstroom ⚠️
-   Zorg ervoor dat geleiders correct zijn gedimensioneerd volgens de toelaatbare stroom om oververhitting te voorkomen.
-   :::
+De toelaatbare stroom **Iz** hangt onder meer af van de doorsnede, de isolatie, de opbouw van de leiding, de plaatsingswijze, de omgeving en de omgevingstemperatuur. De maximale waarden in tabel 4.11 voor huishoudelijke installaties vervangen die controle niet. [AREI Boek 1 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=128)
 
 ---
 
-#### Ondersectie 4.4.1.6. Aansluitingen van netgebruikers
+#### Ondersectie 4.4.1.5. Aansluitingen van netgebruikers
 
-De aansluitingen moeten zodanig worden ontworpen dat ze een **adequate bescherming tegen overstroom** bieden:
+<span id="ondersectie-4416-aansluitingen-van-netgebruikers" className="library-jump-target" />
 
-- **Aansluitpunten**: De verbindingen moeten zorgvuldig worden uitgevoerd om het risico op overstroom door verbindingsfouten te vermijden.
-
-- **Kwaliteitsmaterialen**: Gebruik kabels en connectoren die geschikt zijn voor de verwachte belasting en voldoen aan de geldende normen.
-
-- **Beschermingsapparaten in de buurt**: Elk aansluitpunt moet voorzien zijn van beschermingsapparaten die de stroom snel kunnen onderbreken bij overstroom.
-
-   :::tip Technische notitie ⚙️
-   Voer regelmatig inspecties uit van de aansluitpunten om tekenen van slijtage of overstroom te detecteren.
-   :::
+Boek 1 verwijst voor aansluitingen van netgebruikers naar de **regels van goed vakmanschap**. Deze ondersectie legt geen universele nominale stroom of algemeen beveiligingstoestel op elk aansluitpunt op. [AREI Boek 1 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=129)
 
 ---
 
@@ -653,23 +581,7 @@ De aansluitingen moeten zodanig worden ontworpen dat ze een **adequate beschermi
 
 #### Ondersectie 4.4.2.1. Apparaten voor kortsluitbeveiliging
 
-Beschermingsapparaten detecteren overmatige stromen en onderbreken de stroomkring om schade te voorkomen:
-
-| Type apparaat                   | Actie                                       | Herstelbaar       |
-|---------------------------------|---------------------------------------------|-------------------|
-| **Schakelaar** ⚡               | Directe onderbreking bij kortsluiting       | Ja                |
-| **Zekering** 💥                 | Smelt om de stroomkring te openen           | Nee (vervanging)  |
-| **Beveiligingsrelais** 🔒      | Activeert een geprogrammeerd uitschakelapparaat | Ja                |
-
-1. **Schakelaars**: Detecteren kortsluitingen en schakelen onmiddellijk uit om de stroomkring te beschermen. Ze kunnen magneto-thermisch of differentieel (ALS) zijn.
-
-2. **Zekeringen**: Smelten wanneer de stroom een bepaald niveau bereikt, waardoor de stroomkring wordt onderbroken. Ze bieden betrouwbare bescherming, maar moeten na gebruik worden vervangen.
-
-3. **Beveiligingsrelais**: Gebruikt in complexe installaties, ze monitoren de stromen en activeren uitschakelapparaten als er een kortsluiting wordt gedetecteerd.
-
-   :::info Praktische tip 📘
-   Gebruik schakelaars in residentiële installaties, omdat ze opnieuw kunnen worden ingesteld, in tegenstelling tot zekeringen die vervangen moeten worden.
-   :::
+Het afschakelvermogen moet minstens gelijk zijn aan de te verwachten kortsluitstroom op de installatieplaats, behoudens de in § 4.4.1.3 toegelaten back-upbeveiliging. De uitschakeltijd moet ook binnen de thermische grens van de geleiders blijven. Een smeltveiligheid, automaat of overstroomfunctie van een **differentieelautomaat** kan die taak vervullen als de kenmerken geschikt zijn. Een **differentieelschakelaar** alleen biedt die bescherming niet. [AREI Boek 1 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=129)
 
 ---
 

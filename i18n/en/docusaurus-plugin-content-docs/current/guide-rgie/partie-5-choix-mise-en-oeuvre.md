@@ -507,20 +507,18 @@ Installations must minimize the risk of electric shocks for user safety:
 
 ### Section 5.2.7. Selection and Implementation to Limit Fire Spread 🔥
 
-Fire protection is crucial in the design of electrical installations. The use of suitable materials and careful installation can help limit the risk of fire.
+#### Eca cables: inside and outside the distribution board
 
-#### Materials and Arrangements 🔥
-- **Use of Fire-Resistant Materials**: Cables and conduits must be fire-resistant.
-- **Separation of Installations**: Ensure a safe distance between electrical installations and combustible materials.
+**Yes, Eca can be used for internal wiring within a distribution or control board**, even in a bundle. Belgian RGIE § 5.2.7.3, item 2, requires at least F1 or Eca for that internal wiring. Outside the board, the rule depends on how the wiring is installed.
 
-| Measure                      | Objective                                      |
-|------------------------------|------------------------------------------------|
-| Fire-Resistant Materials     | Delays or prevents fire spread                 |
-| Separation of Installations  | Limits the risk of fire propagation            |
+| Installation method | General minimum |
+| --- | --- |
+| Insulated conductors or cables installed separately | F1 or Eca (§ 5.2.7.2) |
+| Insulated conductors or cables installed in a bundle or layer | F2 or Cca (§ 5.2.7.3), even over a short distance |
 
-   :::info Note 🔍
-   Halogen-free materials reduce the emission of toxic smoke in case of fire.
-   :::
+The regulations specify exceptions, including for certain installation methods (§ 5.2.7.1). Reaction to fire alone does not establish suitable sizing or compliance with other location requirements.
+
+[Belgian RGIE Book 1 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=153).
 
 ---
 
