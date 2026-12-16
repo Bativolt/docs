@@ -24,6 +24,12 @@ Het **AREI** regelt de elektrische veiligheid. Het **erkende keuringsorganisme**
 [AREI 7.22.1](/nl/docs/guide-rgie/partie-7-regles-installations-emplacements#afdeling-7221-toepassingsgebied) gaat over vaste geleidende laadstations en hun kringen tot het aansluitpunt. Opladen zonder vast laadstation valt onder de algemene voorschriften van Boek 1; lokale regels kunnen bijkomen. Dat maakt niet elk stopcontact geschikt. Vermijd verlengsnoeren, verdeelstekkers en geïmproviseerde adapters; laat het punt beoordelen op langdurige laadbelasting.
 :::
 
+## Een laadpunt dat teruglevert heeft een ander dossier {#bidirectional-c10-26}
+
+Synergrid maakt onderscheid tussen een laadpunt dat alleen de auto laadt en een laadpunt dat ook in de andere richting kan werken. Die bidirectionele mogelijkheid valt onder C10/11 en vereist C10/26-homologatie. Dat garandeert geen compatibiliteit met je auto, noodvoeding voor de woning of toestemming om te injecteren. Controleer het exacte model, de beoogde werking en de voorwaarden van je netbeheerder. Voor een eenrichtingslaadpunt blijven de toepasselijke AREI- en lokale regels gelden.
+
+[Synergrid C10/11 et C10/26](https://www.synergrid.be/fr/homologation/electricite/unites-de-production-decentralisee).
+
 Bronnen: [FOD Economie, Boek 1, hoofdstuk 7.22](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf) · [AREI-boeken en toelichting](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de). Stand van de bronnen: **9 december 2026**.
 
 *Uitleg voor België, niet voor het ontwerp van openbare snellaadinfrastructuur. Het toepasselijke reglement, de netvoorschriften, lokale voorwaarden en toestelhandleidingen moeten voor ieder project worden nagegaan.*

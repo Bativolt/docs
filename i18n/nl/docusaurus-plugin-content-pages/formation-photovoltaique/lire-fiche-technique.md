@@ -51,6 +51,14 @@ Dit voorspelt niet het dakvermogen bij 45 °C buitentemperatuur. Het lineaire vo
 **Antwoord:** nee. kWp is een referentievermogen. Dagelijkse energie hangt af van de instraling, temperatuur, oriëntatie, schaduw en andere omstandigheden van het systeem.
 :::
 
+## Nulinjectie: de omvormer blijft meetellen {#zero-export-smax}
+
+Neem een omvormer van **6 kVA** die op dit moment **0 W** aan het net levert. De 6 kVA is zijn maximale schijnbare vermogen aan de AC-zijde (Smax). De 0 W is het actieve vermogen dat op dat ogenblik in het net wordt geïnjecteerd. Met kWh druk je uit hoeveel energie er over een periode naar het net ging. Die drie cijfers beantwoorden dus verschillende vragen.
+
+Een injectielimiet via het energiebeheersysteem of een relais verlaagt de Smax die de netbeheerder hanteert niet. Zoek voor het dossier het exacte model en de bijbehorende Smax op in de C10/26-lijst. Controleer vervolgens de aansluiting en de al aanwezige toestellen. Een batterij aan de DC-zijde achter dezelfde hybride omvormer is geen tweede AC-omvormer; een afzonderlijke batterij-omvormer aan de AC-zijde moet je wel apart controleren. Raadpleeg tabel 2 voor de vereenvoudigde procedure: die maakt onderscheid tussen productie, opslag en type aansluiting.
+
+[Synergrid C10/11, §§ 4.1.7–4.1.10](https://www.synergrid.be/images/downloads/Technical_prescription_C10-11_ed2-4_20251015_tekst_FR.pdf#page=19) · [Synergrid C10/26 – Smax FAQ](https://www.synergrid.be/fr/homologation/electricite/unites-de-production-decentralisee).
+
 **Verder lezen:** [herbekijk de paneeltechnologie](/formation-photovoltaique/technologies) · [terug naar het traject](/formation-photovoltaique) · [fotovoltaïsch dossier en keuring](/dossier-photovoltaique-rescert-controle).
 
 **Bronnen:** Jinko Solar Europe, [fiche 54HL4R-BDB, 425–450 W: STC, vermogen en temperatuur](https://jinkosolar.eu/wp-content/uploads/2024/10/Neo-Green-Bifacial-54R-HC-Transparent-Black-Dual-Glass.pdf#page=2); Joint Research Centre van de Europese Commissie, [PVGIS 5-handleiding](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/using-pvgis-5/pvgis-5-user-manual_en) en [gegevens en rekenmethodes](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/general-information/data-sources-calculation-methods_en).

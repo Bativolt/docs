@@ -24,6 +24,12 @@ The **RGIE/AREI** sets electrical safety requirements. The **approved inspection
 [RGIE/AREI § 7.22.1](/en/docs/guide-rgie/partie-7-regles-installations-emplacements#section-7221-scope-of-application) covers fixed conductive stations and their circuits up to the connection point. A setup without a specific fixed station falls under the general rules of Book 1; additional local rules may apply. This does not make any ordinary socket suitable. Avoid extension leads, multiway adapters and improvised accessories, and have the intended supply point assessed for sustained charging.
 :::
 
+## A charger that can feed power back needs a different check {#bidirectional-c10-26}
+
+Synergrid distinguishes grid-to-vehicle-only charging from equipment capable of operating in both directions. Bidirectional capability brings the charger within C10/11 and requires C10/26 type approval. This does not guarantee vehicle compatibility, home backup or permission to export. Check the exact model, intended operating mode and distribution operator’s requirements. One-way charging still has to meet the applicable Belgian electrical rules and local procedures.
+
+[Synergrid C10/11 et C10/26](https://www.synergrid.be/fr/homologation/electricite/unites-de-production-decentralisee).
+
 Sources: [Belgian FPS Economy, Book 1, Chapter 7.22 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=260) · [types of domestic electrical inspection (French)](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations/types-de-controle-des). Sources checked **9 December 2026**.
 
 *This guide covers ordinary charging projects in Belgium, not the design of public fast-charging facilities. Check the applicable regulations, DSO requirements, local conditions and equipment instructions for your project.*

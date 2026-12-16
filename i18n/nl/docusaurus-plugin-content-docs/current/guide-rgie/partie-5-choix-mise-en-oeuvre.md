@@ -1006,20 +1006,13 @@ Handgereedschap moet zorgvuldig worden gekozen en onderhouden om optimale veilig
 
 #### Onderafdeling 5.3.5.1. Verdeel- en Bedieningspanelen
 
-**Verdeelpanelen** vormen het hart van elektrische installaties en zorgen voor de verdeling van elektriciteit naar verschillende circuits, terwijl elk segment wordt beschermd tegen elektrische risico's.
+Een huishoudelijk bord is van klasse I of II, voldoet aan de toepasselijke eisen en heeft een achterwand en deur (§ 5.3.5.1(a)).
 
-- **Veiligheidsvoorzieningen** : Elk circuit wordt beschermd door een zekering of stroomonderbreker, die een segment kan isoleren bij overbelasting of kortsluiting. Dit beperkt het brandrisico en beschermt aangesloten apparaten.
-- **Toegankelijkheid** : Verdeelpanelen moeten goed toegankelijk zijn, geplaatst in open ruimtes, goed geventileerd en duidelijk gemarkeerd om snelle interventies en regelmatig onderhoud te vergemakkelijken.
+Het hoofdbord beschikt normaal over een algemene lastscheider. Huishoudelijk bedraagt de toegekende stroom minstens 40 A en is die geschikt voor de installatie. De beveiliging van de netbeheerder mag die functie vervullen als ze voor scheiding is ontworpen (§ 5.3.5.1(b)).
 
-   :::warning Gevaar! 🔥
-   Zorg ervoor dat de verdeelpanelen buiten bereik van kinderen zijn en zich in droge ruimtes bevinden om kortsluiting door vocht te voorkomen.
-   :::
+##### Toegang tot en plaatsing van het verdeelbord {#panel-placement}
 
-| **Kenmerk**         | **Details**                                                  |
-|---------------------|--------------------------------------------------------------|
-| **Veiligheid**      | Individuele bescherming voor elk circuit                     |
-| **Toegankelijkheid**| Open ruimte en duidelijke markering                          |
-| **Bescherming**     | Weerstand tegen externe invloeden (stof, vocht) voor betrouwbaarheid |
+Bediening, controle, onderhoud en toegang tot het materiaal moeten gemakkelijk zijn. Een huishoudelijk bord moet bovendien zonder bijzondere middelen bereikbaar zijn. Punt (c) legt geen algemene vrije zone van 60 cm op. [Bekijk het praktijkvoorbeeld met een meubel](/docs/checklist/acces-installation#21-minimale-vrije-ruimte-rond-de-elektrische-kast) · [Officiële tekst (FR)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=178).
 
 ---
 
