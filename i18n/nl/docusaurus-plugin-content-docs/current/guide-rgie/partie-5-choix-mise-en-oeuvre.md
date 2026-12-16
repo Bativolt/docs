@@ -509,6 +509,8 @@ De **spanningsval** is de vermindering van spanning in een elektrisch circuit, w
 
 ### Onderafdeling 5.2.7. Keuze en Installatie ter Beperking van Brandverspreiding 🔥
 
+<span id="materialen-en-installatie-" className="library-jump-target" />
+
 #### Eca-kabels: in en buiten het verdeelbord
 
 **Ja, Eca kan volstaan voor de interne bedrading van een verdeel- of schakelbord**, ook in bundel. § 5.2.7.3, punt 2, vereist daarvoor minstens F1 of Eca. Buiten het bord hangt de regel af van de plaatsingswijze.

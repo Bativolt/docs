@@ -506,6 +506,8 @@ Les **connexions électriques** constituent des points critiques dans une instal
 
 ### Section 5.2.7. Choix et Mise en Œuvre pour Limiter la Propagation du Feu 🔥
 
+<span id="matériaux-et-dispositions-" className="library-jump-target" />
+
 #### Câbles Eca : dans le tableau et en dehors
 
 **Oui, Eca peut convenir au câblage interne d’un tableau de répartition ou de manœuvre**, même en faisceau : le § 5.2.7.3, point 2, prévoit au minimum F1 ou Eca pour ce câblage. Pour le parcours extérieur au tableau, la règle dépend du mode de pose.

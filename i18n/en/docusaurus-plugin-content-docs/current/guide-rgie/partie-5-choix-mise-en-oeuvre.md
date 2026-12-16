@@ -507,6 +507,8 @@ Installations must minimize the risk of electric shocks for user safety:
 
 ### Section 5.2.7. Selection and Implementation to Limit Fire Spread 🔥
 
+<span id="materials-and-arrangements-" className="library-jump-target" />
+
 #### Eca cables: inside and outside the distribution board
 
 **Yes, Eca can be used for internal wiring within a distribution or control board**, even in a bundle. Belgian RGIE § 5.2.7.3, item 2, requires at least F1 or Eca for that internal wiring. Outside the board, the rule depends on how the wiring is installed.
