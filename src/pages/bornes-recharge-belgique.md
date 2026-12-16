@@ -24,6 +24,12 @@ Le **RGIE** traite de la sécurité électrique de l’installation ; **l’orga
 Le [§ 7.22.1 du guide RGIE](/docs/guide-rgie/partie-7-regles-installations-emplacements#section-7221-domaine-dapplication) vise les bornes conductives fixes et leurs circuits jusqu’au point de connexion. Une recharge sans borne fixe spécifique relève des prescriptions générales du Livre 1, avec d’éventuelles conditions locales. Cette distinction ne prouve pas qu’une prise ordinaire est adaptée. Évitez les rallonges, multiprises et adaptateurs improvisés ; faites vérifier le point prévu pour une charge prolongée.
 :::
 
+## Une borne qui renvoie du courant n’a pas le même dossier {#bidirectional-c10-26}
+
+Synergrid distingue une borne qui recharge seulement le véhicule d’une borne capable de fonctionner en sens inverse. La capacité bidirectionnelle fait entrer la borne dans le périmètre C10/11 et de l’homologation C10/26. Cela ne garantit ni la compatibilité avec votre voiture, ni l’alimentation de la maison en cas de panne, ni l’autorisation d’injecter. Vérifiez le modèle exact, le fonctionnement prévu et les exigences du gestionnaire. Une borne à sens unique reste soumise aux règles RGIE et aux démarches locales qui lui sont applicables.
+
+[Synergrid C10/11 et C10/26](https://www.synergrid.be/fr/homologation/electricite/unites-de-production-decentralisee).
+
 Sources : [SPF Économie, Livre 1, chapitre 7.22](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=260) ; [types de contrôle des installations domestiques](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations/types-de-controle-des). État des sources : **9 décembre 2026**.
 
 *Parcours pédagogique pour la Belgique, hors conception de la recharge rapide publique. Il ne valide ni une installation ni une configuration : le texte applicable, les prescriptions du GRD, les conditions locales et les notices restent à vérifier.*

@@ -1007,20 +1007,13 @@ Portable tools must be chosen and maintained carefully to ensure optimal safety.
 
 #### Subsection 5.3.5.1. Distribution and Control Panels
 
-**Distribution panels** are the central hubs of electrical installations, managing power distribution to various circuits while protecting each segment against electrical risks.
+A domestic board must be Class I or II, meet the applicable requirements and have a back and a door (§ 5.3.5.1(a)).
 
-- **Safety Devices**: Each circuit is protected by a circuit breaker, which isolates a segment in case of overload or short circuit, reducing fire risks and protecting connected devices.
-- **Accessibility**: Panels should be easily accessible, located in clear, well-ventilated, and labeled areas to facilitate emergency interventions and regular maintenance.
+A main distribution board normally has a main switch-disconnector. In domestic installations its rated current is at least 40 A and must suit the installation. The network operator’s protective device may perform this function if designed for isolation (§ 5.3.5.1(b)).
 
-   :::warning Danger! 🔥
-   Ensure panels are out of children's reach and located in dry areas to prevent moisture, which could cause short circuits.
-   :::
+##### Access to and location of the distribution board {#panel-placement}
 
-| **Feature**             | **Details**                                                                 |
-|-------------------------|-----------------------------------------------------------------------------|
-| **Safety**              | Individual protection for each circuit                                      |
-| **Accessibility**       | Clear and well-labeled location                                             |
-| **Protection**          | Resistant to external influences (dust, moisture) for reliable operation    |
+Operation, monitoring, maintenance and access to equipment must be easy. In a domestic installation, the board must also be readily accessible without special means. Point (c) does not impose a universal 60 cm zone. [See the furniture example](/docs/checklist/acces-installation#21-minimum-clearance-around-the-electrical-panel) · [Official text (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=178).
 
 ---
 

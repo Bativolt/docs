@@ -1006,20 +1006,13 @@ Les outils portatifs doivent être choisis et entretenus avec soin pour garantir
 
 #### Sous-section 5.3.5.1. Tableaux de répartition et de manœuvre
 
-Les **tableaux de répartition** sont les centres névralgiques des installations électriques, assurant la distribution de l'électricité vers différents circuits tout en protégeant chaque segment contre les risques électriques.
+Un coffret domestique est un tableau de classe I ou II conforme aux prescriptions applicables, doté d’une paroi arrière et d’une porte (§ 5.3.5.1(a)).
 
-- **Dispositifs de sécurité** : Chaque circuit est protégé par un disjoncteur, qui permet d’isoler un segment en cas de surcharge ou de court-circuit. Cela limite les risques d’incendie et protège les appareils connectés.
-- **Accessibilité** : Les tableaux doivent être facilement accessibles, placés dans des lieux dégagés, bien ventilés et signalés pour faciliter les interventions d'urgence et la maintenance régulière.
+Le tableau principal comporte normalement un interrupteur-sectionneur général. En domestique, son courant assigné est d’au moins 40 A et doit convenir à l’installation. Le texte permet au dispositif de protection du gestionnaire de remplir cette fonction s’il est conçu pour assurer le sectionnement (§ 5.3.5.1(b)).
 
-   :::warning Danger ! 🔥
-   Assurez-vous que les tableaux sont hors de portée des enfants et situés dans des endroits secs pour éviter tout risque d'humidité, qui pourrait entraîner des courts-circuits.
-   :::
+##### Accès et emplacement du tableau {#panel-placement}
 
-| **Caractéristique** | **Détails**                                                                               |
-|---------------------|-------------------------------------------------------------------------------------------|
-| **Sécurité**        | Protection individuelle pour chaque circuit                                              |
-| **Accessibilité**   | Emplacement dégagé et bien signalé                                                      |
-| **Protection**      | Résistance aux influences externes (poussière, humidité) pour un fonctionnement fiable   |
+Manœuvre, surveillance, entretien et accès au matériel doivent être aisés. Pour un tableau domestique, l’accès doit en plus être facile sans moyen spécial. Le point (c) ne crée pas une zone universelle de 60 cm. [Voir l’exemple avec un meuble](/docs/checklist/acces-installation#21-d%C3%A9gagement-minimum-autour-du-tableau-%C3%A9lectrique) · [Source officielle](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=178).
 
 ---
 

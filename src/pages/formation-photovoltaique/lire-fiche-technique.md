@@ -51,6 +51,14 @@ L’exercice ne prédit pas la puissance d’un toit à 45 °C d’air. Il isole
 **Réponse :** non. Le premier chiffre est une puissance de référence du matériel. La production quotidienne dépend notamment du rayonnement reçu, de la température, de l’orientation, des ombres et du fonctionnement du système.
 :::
 
+## Zéro injection : l’onduleur compte quand même {#zero-export-smax}
+
+Prenons un onduleur de **6 kVA** qui renvoie **0 W** vers le réseau à cet instant. Les 6 kVA décrivent sa puissance apparente maximale côté alternatif (Smax). Les 0 W décrivent la puissance active injectée à cet instant. Les kWh, eux, indiqueraient l’énergie injectée sur une période. Ces trois chiffres ne répondent pas à la même question.
+
+Un plafond d’injection réglé dans le système de gestion, ou imposé par un relais, ne diminue pas le Smax retenu par le gestionnaire de réseau. Pour préparer le dossier, relevez le modèle exact et son Smax dans la liste C10/26, puis vérifiez le raccordement et les équipements déjà installés. Une batterie côté courant continu derrière le même onduleur hybride n’est pas un deuxième onduleur côté alternatif ; un onduleur de batterie distinct côté alternatif se vérifie séparément. Pour la procédure simplifiée, consultez le tableau 2 : il distingue production, stockage et raccordement.
+
+[Synergrid C10/11, §§ 4.1.7–4.1.10](https://www.synergrid.be/images/downloads/Technical_prescription_C10-11_ed2-4_20251015_tekst_FR.pdf#page=19) · [Synergrid C10/26 – Smax FAQ](https://www.synergrid.be/fr/homologation/electricite/unites-de-production-decentralisee).
+
 **Suite :** [revoir les technologies de modules](/formation-photovoltaique/technologies) · [revenir au parcours de formation](/formation-photovoltaique) · [consulter la fiche dossier photovoltaïque et contrôle](/dossier-photovoltaique-rescert-controle).
 
 **Sources :** Jinko Solar Europe, [fiche 54HL4R-BDB, 425–450 W : STC, puissance et coefficients](https://jinkosolar.eu/wp-content/uploads/2024/10/Neo-Green-Bifacial-54R-HC-Transparent-Black-Dual-Glass.pdf#page=2) ; Commission européenne, JRC, [manuel PVGIS 5](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/using-pvgis-5/pvgis-5-user-manual_en) et [données et méthodes de calcul](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/general-information/data-sources-calculation-methods_en).
