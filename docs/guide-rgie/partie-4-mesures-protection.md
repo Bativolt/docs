@@ -36,32 +36,13 @@ La protection contre les chocs électriques est **primordiale** dans les install
 
 #### Sous-section 4.2.1.1. Courant de choc
 
-Le courant de choc désigne le flux électrique traversant le corps humain lors d’un contact avec une source de tension. Selon le **RGIE**, les effets de ce courant varient en fonction de plusieurs critères :
-
-- **L’intensité** : Les courants de faible intensité peuvent causer de simples picotements, tandis que les courants plus élevés peuvent être très dangereux.
-- **La durée de contact** : Plus le contact est long, plus les effets sont graves.
-- **Le chemin du courant dans le corps** : Un courant traversant des zones vitales, comme le cœur, augmente considérablement les risques.
-
-**Exemple :** Lors d’une exposition prolongée à un courant de 30 mA, une personne peut rapidement perdre conscience. C'est pourquoi les disjoncteurs différentiels de 30 mA sont indispensables dans les circuits sensibles.
-
-:::warning Danger ! ⚠️
-Assurez-vous que les installations électriques comprennent des dispositifs de coupure rapide pour minimiser les risques en cas de choc prolongé.
-:::
+Un choc dangereux peut se produire si le corps ferme un circuit entre deux points de potentiels différents. Ses effets dépendent notamment du courant qui traverse effectivement le corps, du trajet de ce courant et de la durée du contact. **Le marquage 30 mA d’un différentiel n’indique ni le courant qui traverse la personne ni un seuil de blessure.** [Livre 1 du RGIE](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=83)
 
 ---
 
 #### Sous-section 4.2.1.2. Domaines de tension autorisés
 
-Les domaines de tension définis dans le RGIE fixent les seuils de sécurité en fonction de la tension. Ils sont regroupés en deux catégories :
-
-- **Basse Tension (BT)** : En dessous de 1000 V AC ou 1500 V DC, utilisée dans la majorité des installations domestiques.
-- **Très Basse Tension (TBT)** : En dessous de 50 V AC ou 120 V DC, particulièrement appropriée dans des applications nécessitant une sécurité accrue (comme l'éclairage extérieur).
-
-Ces seuils garantissent que les installations restent dans des domaines de tension sécurisés pour limiter les risques de chocs électriques.
-
-:::info Note éducative 💡
-Les installations en **très basse tension** sont privilégiées dans des environnements à risques, comme les aires de jeux ou les espaces publics, afin de garantir une sécurité maximale.
-:::
+Dans les installations domestiques, le Livre 1 n’autorise pour l’alimentation que la très basse tension et la basse tension de première catégorie. Ce classement ne rend pas un contact sûr. Des limites et mesures spécifiques peuvent s’appliquer selon le lieu et l’usage. [Livre 1 du RGIE](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=83)
 
 ---
 
@@ -71,15 +52,7 @@ La **protection contre le contact direct** est essentielle pour prévenir les ac
 
 #### Sous-section 4.2.2.1. Lors de l’emploi de la basse tension
 
-Pour les installations en **basse tension**, voici les pratiques recommandées :
-
-1. **Isolation** : Recouvrez les parties sous tension avec des gaines isolantes pour éviter les contacts.
-2. **Disjoncteurs différentiels (DIF)** : Ces dispositifs coupent automatiquement le courant en cas de fuite, réduisant les risques.
-3. **Sécurisation des accès** : Utilisez des panneaux de protection ou des coffrets pour limiter l'accès aux parties actives.
-
-:::tip Astuce 💡
-**Formation des utilisateurs** : Un utilisateur informé est un utilisateur protégé. Informez sur les bonnes pratiques de sécurité en basse tension.
-:::
+La protection contre le contact direct vise à empêcher ou rendre difficile l’accès aux parties actives. En basse tension, le texte prévoit les enveloppes, l’isolation, l’éloignement ou les obstacles, avec les conditions détaillées de la sous-section. Un différentiel à haute ou très haute sensibilité peut fournir une **protection complémentaire** ; il ne remplace pas ces mesures. [Livre 1 du RGIE](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=83)
 
 ---
 
@@ -244,6 +217,8 @@ Les conditions environnementales peuvent affecter les systèmes de protection, e
 <span id="bativolt-rcd-protection" className="library-jump-target" />
 
 **30 Ω mesure la résistance de dispersion de la prise de terre. 30 mA désigne le courant différentiel de fonctionnement d’un dispositif.** Le nombre commun ne signifie pas que ces grandeurs se compensent ni que le différentiel dispense de la terre.
+
+**Appareils de classes I et II.** Les masses d’un appareil de classe I sont protégées par leur raccordement au conducteur de protection ; un appareil de classe II repose sur une isolation double ou renforcée. Les circuits soumis à 30 mA se déterminent d’après le RGIE applicable, pas en classant la cuisine entière comme « humide ».
 
 Dans la configuration de référence du **§ 4.2.4.3 b**, il y a au moins un différentiel de **maximum 300 mA à l’origine**. Les prises non destinées à alimenter des appareils fixes ou à poste fixe, l’éclairage, les circuits des lieux contenant une baignoire ou une douche, et le lave-linge, le sèche-linge et le lave-vaisselle entrent dans le groupe à protéger en aval par un ou plusieurs différentiels de haute ou très haute sensibilité (**30 mA au maximum** dans le cadre domestique en courant alternatif). Le plafond est de **huit circuits terminaux par différentiel concerné**.
 
@@ -564,91 +539,44 @@ Le principe de protection repose sur l’interruption du circuit électrique dè
 
 ---
 
-#### Sous-section 4.4.1.2. Types de surintensités et leurs causes
+#### Sous-section 4.4.1.2. Dispositif de protection commun
 
-Les surintensités peuvent être causées par plusieurs facteurs, notamment :
+<span id="sous-section-4412-types-de-surintensités-et-leurs-causes" className="library-jump-target" />
+<span id="sous-section-4413-dispositifs-de-protection-communs-contre-les-surintensités" className="library-jump-target" />
 
-- **Courants de court-circuit** : Causés par une connexion accidentelle entre conducteurs, générant des courants très élevés qui dépassent largement la capacité des circuits.
+Un même appareil peut assurer la protection contre les surcharges et les courts-circuits s’il remplit les conditions des §§ 4.4.2.1 et 4.4.3.2. La détection d’un déséquilibre de courant est une autre fonction.
 
-- **Surtensions** : Une **augmentation temporaire de la tension** due à des événements externes (comme la foudre) ou à des défauts de l’équipement peut également provoquer des surintensités.
+| Appareil | Courant différentiel | Surcharge et court-circuit |
+| --- | --- | --- |
+| Interrupteur différentiel (RCCB) | Oui | Non, pas de protection intégrée |
+| Disjoncteur magnétothermique ordinaire | Non | Oui |
+| Disjoncteur différentiel (RCBO) | Oui | Oui |
 
-- **Surcharges** : Lorsque des appareils consomment plus de courant que leur capacité nominale, cela peut entraîner une surintensité.
-
-   :::warning Attention aux surcharges ⚠️
-   Pour éviter les surcharges, vérifiez régulièrement la consommation des appareils connectés au même circuit et n'ajoutez pas trop d’appareils sur un seul point de branchement.
-   :::
-
----
-
-#### Sous-section 4.4.1.3. Dispositifs de protection communs contre les surintensités
-
-Les dispositifs de protection courants sont variés et permettent une protection adaptée à chaque type de surintensité :
-
-1. **Disjoncteurs à courant différentiel résiduel (DDR)** : Protègent contre les chocs électriques et les surintensités, en détectant les déséquilibres de courant entre les conducteurs.
-
-2. **Disjoncteurs magnéto-thermiques** : Assurent une protection contre les surcharges et les courts-circuits en combinant des mécanismes thermiques et magnétiques pour déclencher l'interruption.
-
-3. **Fusibles à courant élevé** : Conçus pour les applications haute puissance, ils fondent rapidement pour protéger le circuit en cas de surintensité extrême.
-
-| Type de Dispositif                  | Utilisation principale                                        |
-|-------------------------------------|----------------------------------------------------------------|
-| **Disjoncteurs différentiel (DDR)** | Protection des personnes contre les chocs électriques          |
-| **Disjoncteurs magnéto-thermiques** | Protection des équipements contre les courts-circuits et surcharges |
-| **Fusibles à courant élevé**        | Protection des circuits haute puissance                        |
-
-   :::tip Bonnes pratiques 🔌
-   Assurez-vous d’utiliser des dispositifs de protection adaptés aux besoins de chaque circuit pour optimiser la sécurité et prévenir les défaillances.
-   :::
+Un exemple : le marquage 40 A sur un RCCB indique son courant assigné ; il ne signifie pas que ce différentiel coupe une surcharge à 40 A. [Livre 1 du RGIE](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=128) · [IEC 61008-1](https://webstore.iec.ch/en/publication/67980) · [IEC 61009-1](https://webstore.iec.ch/en/publication/67981).
 
 ---
 
-#### Sous-section 4.4.1.4. Dispositifs de protection placés en série
+#### Sous-section 4.4.1.3. Coordination des protections en série
 
-Lorsque les dispositifs de protection sont installés **en série**, tout le courant passe par chacun d'eux. Cela garantit que si une surintensité est détectée, le circuit est immédiatement interrompu :
+<span id="sous-section-4414-dispositifs-de-protection-placés-en-série" className="library-jump-target" />
 
-- **Exemple** : Dans un tableau électrique, un disjoncteur principal peut être placé en série avec plusieurs disjoncteurs secondaires. Si un court-circuit se produit dans un circuit secondaire, le disjoncteur principal déclenche et protège l'ensemble de l'installation.
-
-   :::info Conseil pratique 🛠️
-   Dans les installations complexes, le placement en série de disjoncteurs permet une protection accrue à différents niveaux de l’installation.
-   :::
+Si la surcharge et le court-circuit sont confiés à deux appareils distincts, leurs caractéristiques doivent être coordonnées : l’énergie laissée passer doit rester supportable pour l’appareil de surcharge et la canalisation. Le texte définit également la protection d’accompagnement par un appareil amont, appelée **filiation** lorsque les deux appareils sont des disjoncteurs. Elle dépend des tableaux de filiation du fabricant. La filiation ne prouve pas la **sélectivité** : on ne peut pas savoir, du seul montage en série, quel appareil déclenchera. [Livre 1 du RGIE](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=128)
 
 ---
 
-#### Sous-section 4.4.1.5. Courant admissible dans les canalisations électriques
+#### Sous-section 4.4.1.4. Courant admissible dans les canalisations électriques
 
-Le **courant admissible** est la limite de courant qu’un conducteur peut transporter sans dépasser sa limite thermique. Cette valeur dépend de plusieurs facteurs :
+<span id="sous-section-4415-courant-admissible-dans-les-canalisations-électriques" className="library-jump-target" />
 
-1. **Section du conducteur** : Plus le conducteur est large, plus le courant admissible est élevé.
-   
-2. **Type d'isolant** : Les matériaux isolants ont des capacités de résistance thermique différentes, influençant le courant que le conducteur peut supporter.
-
-3. **Conditions d'installation** : Les méthodes d’installation (enfouissement, conduits, à l'air libre) influencent la capacité de dissipation thermique.
-
-| Facteur                   | Impact sur le courant admissible                         |
-|---------------------------|---------------------------------------------------------|
-| **Section du conducteur** | Section plus large = capacité de courant plus élevée    |
-| **Type d'isolant**        | Dépend de la température maximale supportée             |
-| **Conditions d'installation** | Facteurs comme l'air libre augmentent la dissipation |
-
-   :::warning Attention aux courants excessifs ⚠️
-   Veillez à bien dimensionner vos conducteurs selon le courant admissible pour éviter tout risque de surchauffe.
-   :::
+Le courant admissible **Iz** dépend notamment de la section, de l’isolation, de la constitution de la canalisation, du mode de pose, de l’environnement et de la température ambiante. Les limites domestiques de calibre du tableau 4.11 ne remplacent pas cette vérification. [Livre 1 du RGIE](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=128)
 
 ---
 
-#### Sous-section 4.4.1.6. Branchements des utilisateurs de réseau
+#### Sous-section 4.4.1.5. Branchements des utilisateurs de réseau
 
-Les branchements doivent être conçus pour garantir une **protection adéquate contre les surintensités** :
+<span id="sous-section-4416-branchements-des-utilisateurs-de-réseau" className="library-jump-target" />
 
-- **Points de connexion** : Les connexions doivent être soigneusement réalisées pour éviter tout risque de surintensité causée par des défauts de connexion.
-
-- **Matériaux de qualité** : Utilisez des câbles et connecteurs adaptés aux charges prévues et conformes aux normes en vigueur.
-
-- **Dispositifs de protection à proximité** : Chaque point de branchement doit inclure des dispositifs de protection pour interrompre rapidement le courant en cas de surintensité.
-
-   :::tip Note technique ⚙️
-   Effectuez une inspection régulière des points de branchement pour détecter tout signe d’usure ou de surintensité.
-   :::
+Le Livre 1 renvoie aux **règles de l’art** pour les branchements des utilisateurs du réseau. Cette sous-section ne fixe ni calibre unique ni exigence générale de placer un appareil de protection à chaque point de connexion. [Livre 1 du RGIE](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=129)
 
 ---
 
@@ -658,23 +586,7 @@ Les **courts-circuits** peuvent causer des courants très élevés, ce qui entra
 
 #### Sous-section 4.4.2.1. Dispositifs de protection contre les courts-circuits
 
-Les dispositifs de protection détectent les courants excessifs et interrompent le circuit pour éviter les dommages :
-
-| Type de Dispositif                  | Action                                       | Réinitialisation  |
-|-------------------------------------|----------------------------------------------|-------------------|
-| **Disjoncteur** ⚡                  | Interruption instantanée en cas de court-circuit | Oui               |
-| **Fusible** 💥                      | Fusion pour ouvrir le circuit                 | Non (remplacement)|
-| **Relais de protection** 🔒         | Déclenche un dispositif de coupure programmé  | Oui               |
-
-1. **Disjoncteurs** : Détectent les courts-circuits et se déclenchent instantanément pour protéger le circuit. Ils peuvent être magnéto-thermiques ou différentiel (DDR).
-
-2. **Fusibles** : En fondant, ils ouvrent le circuit lorsque le courant atteint un certain seuil, offrant une protection fiable mais nécessitant un remplacement après usage.
-
-3. **Relais de protection** : Utilisés dans les installations complexes, ils surveillent les courants et déclenchent les dispositifs de coupure si un court-circuit est détecté.
-
-   :::info Astuce pratique 📘
-   Préférez les disjoncteurs dans les installations résidentielles, car ils permettent un réarmement sans remplacement, contrairement aux fusibles.
-   :::
+Le pouvoir de coupure doit être au moins égal au courant de court-circuit présumé au point d’installation, sous réserve de la protection d’accompagnement admise au § 4.4.1.3. Le temps de coupure doit aussi rester compatible avec la tenue thermique des conducteurs. Un fusible, un disjoncteur, ou la fonction surintensité d’un **disjoncteur différentiel** peut remplir ce rôle si ses caractéristiques le permettent. Un **interrupteur différentiel** seul n’assure pas cette protection. [Livre 1 du RGIE](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=129)
 
 ---
 

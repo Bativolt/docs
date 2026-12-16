@@ -509,20 +509,20 @@ De **spanningsval** is de vermindering van spanning in een elektrisch circuit, w
 
 ### Onderafdeling 5.2.7. Keuze en Installatie ter Beperking van Brandverspreiding 🔥
 
-Bescherming tegen brandverspreiding is cruciaal bij het ontwerpen van elektrische installaties. Het gebruik van geschikte materialen en een zorgvuldige installatie helpen de brandrisico's te beperken.
+<span id="materialen-en-installatie-" className="library-jump-target" />
 
-#### Materialen en Installatie 🔥
-- **Gebruik van brandwerende materialen** : Kabels en leidingen moeten bestand zijn tegen vuur.
-- **Scheidingsmaatregelen** : Zorg voor voldoende afstand tussen elektrische installaties en brandbare materialen.
+#### Eca-kabels: in en buiten het verdeelbord
 
-| Maatregel                    | Doel                                           |
-|------------------------------|------------------------------------------------|
-| Brandwerende materialen      | Vertraagt of voorkomt de verspreiding van vuur |
-| Scheidingsmaatregelen        | Beperkt het risico op brandverspreiding        |
+**Ja, Eca kan volstaan voor de interne bedrading van een verdeel- of schakelbord**, ook in bundel. § 5.2.7.3, punt 2, vereist daarvoor minstens F1 of Eca. Buiten het bord hangt de regel af van de plaatsingswijze.
 
-   :::info Opmerking 🔍
-   Halogeenvrije materialen verminderen de uitstoot van giftige rook bij brand.
-   :::
+| Plaatsing | Algemeen minimum |
+| --- | --- |
+| Afzonderlijk geplaatste geïsoleerde geleiders of kabels | F1 of Eca (§ 5.2.7.2) |
+| Geïsoleerde geleiders of kabels in bundel of laag | F2 of Cca (§ 5.2.7.3), ook over een korte afstand |
+
+Het AREI bevat specifieke uitzonderingen, onder meer voor bepaalde plaatsingswijzen (§ 5.2.7.1). De brandreactieklasse volstaat niet voor de dimensionering of voor de overige eisen van de locatie.
+
+[AREI Boek 1 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=153).
 
 ---
 

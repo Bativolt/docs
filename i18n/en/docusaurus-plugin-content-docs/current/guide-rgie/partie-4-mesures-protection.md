@@ -36,32 +36,13 @@ Protection against electric shocks is **crucial** in installations. Shock risks 
 
 #### Sub-section 4.2.1.1. Shock current
 
-Shock current refers to the electrical flow through the human body when in contact with a voltage source. According to the **Belgian Electrical Regulations**, the effects of this current depend on several factors:
-
-- **Current intensity**: Low-intensity currents may cause tingling, while higher currents can be very dangerous.
-- **Duration of contact**: The longer the contact, the more severe the effects.
-- **Current path through the body**: A current passing through vital areas, like the heart, significantly increases the risks.
-
-**Example**: Prolonged exposure to a current of 30 mA can quickly lead to unconsciousness. This is why 30 mA residual current devices (RCDs) are essential in sensitive circuits.
-
-:::warning Danger! ⚠️
-Ensure that electrical installations include rapid disconnection devices to minimize risks in case of prolonged shocks.
-:::
+A dangerous shock can occur when the body completes a circuit between points at different potentials. The effects depend in part on the current through the body, its path and how long it flows. **An RCD marked 30 mA does not indicate the current through a person or an injury threshold.** [Belgian RGIE Book 1 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=83)
 
 ---
 
 #### Sub-section 4.2.1.2. Authorized voltage ranges
 
-The voltage ranges defined in the Belgian Electrical Regulations set safety thresholds based on the voltage level. They are grouped into two categories:
-
-- **Low Voltage (LV)**: Below 1000 V AC or 1500 V DC, used in most domestic installations.
-- **Extra Low Voltage (ELV)**: Below 50 V AC or 120 V DC, particularly suitable for applications requiring increased safety (such as outdoor lighting).
-
-These thresholds ensure that installations remain within safe voltage levels to limit the risks of electric shocks.
-
-:::info Educational Note 💡
-**Extra Low Voltage** installations are preferred in high-risk environments, such as playgrounds or public spaces, to ensure maximum safety.
-:::
+For the supply to domestic installations, Book 1 allows only extra-low voltage and first-category low voltage. These categories do not make contact safe. Specific limits and safeguards may apply depending on location and use. [Belgian RGIE Book 1 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=83)
 
 ---
 
@@ -71,15 +52,7 @@ These thresholds ensure that installations remain within safe voltage levels to 
 
 #### Sub-section 4.2.2.1. When using low voltage
 
-For **low voltage** installations, the following practices are recommended:
-
-1. **Insulation**: Cover live parts with insulating sleeves to prevent contact.
-2. **Residual Current Devices (RCDs)**: These devices automatically cut off the current in case of a fault, reducing risks.
-3. **Access security**: Use protective panels or enclosures to limit access to live parts.
-
-:::tip Tip 💡
-**User Training**: An informed user is a protected user. Provide information on good safety practices for low voltage.
-:::
+Protection against direct contact prevents or restricts access to live parts. For low voltage, the rules provide for enclosures, insulation, placing out of reach or obstacles, subject to the subsection’s conditions. A high- or very-high-sensitivity RCD may provide **additional protection**, not replace those measures. [Belgian RGIE Book 1 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=83)
 
 ---
 
@@ -244,6 +217,8 @@ Environmental conditions can affect protection systems, and the **Belgian Electr
 <span id="bativolt-rcd-protection" className="library-jump-target" />
 
 **30 Ω is resistance to earth. 30 mA is a device’s operating residual current.** The values are not interchangeable, and an RCD does not replace earthing.
+
+**Class I and Class II equipment.** Class I equipment protects exposed conductive parts through its protective conductor connection; Class II equipment relies on double or reinforced insulation. The applicable Belgian rules determine which circuits require 30 mA protection, not a blanket “damp kitchen” classification.
 
 In the reference arrangement under **§ 4.2.4.3(b)**, at least one RCD rated at **no more than 300 mA** is installed at the origin. Socket outlets not intended for fixed equipment, lighting, circuits for locations containing a bath or shower, and washing machines, tumble dryers and dishwashers are covered downstream by one or more high- or very-high-sensitivity RCDs (**30 mA or less** in domestic AC installations). Up to **eight final circuits** may be assigned to each RCD concerned.
 
@@ -560,91 +535,44 @@ The principle of protection is based on interrupting the electrical circuit as s
 
 ---
 
-#### Sub-section 4.4.1.2. Types of Overcurrents and Their Causes
+#### Sub-section 4.4.1.2. Common protective device
 
-Overcurrents can be caused by several factors, including:
+<span id="sub-section-4412-types-of-overcurrents-and-their-causes" className="library-jump-target" />
+<span id="sub-section-4413-common-overcurrent-protection-devices" className="library-jump-target" />
 
-- **Short-Circuit Currents**: Caused by accidental connections between conductors, generating very high currents that far exceed the circuit's capacity.
+One device can provide overload and short-circuit protection if it meets the requirements of §§ 4.4.2.1 and 4.4.3.2. Detecting residual current is a different function.
 
-- **Surges**: A **temporary increase in voltage** due to external events (such as lightning) or equipment faults can also lead to overcurrents.
+| Device | Residual current | Overload and short circuit |
+| --- | --- | --- |
+| Residual-current circuit-breaker (RCCB) | Yes | No integral protection |
+| Ordinary thermal-magnetic circuit-breaker | No | Yes |
+| Residual-current circuit-breaker with overcurrent protection (RCBO) | Yes | Yes |
 
-- **Overloads**: When devices draw more current than their rated capacity, this can result in an overcurrent.
-
-   :::warning Caution Against Overloads ⚠️
-   To prevent overloads, regularly check the power consumption of devices connected to the same circuit and avoid overloading a single power outlet.
-   :::
-
----
-
-#### Sub-section 4.4.1.3. Common Overcurrent Protection Devices
-
-There are various protection devices designed to offer suitable protection for each type of overcurrent:
-
-1. **Residual Current Devices (RCDs)**: Protect against electric shocks and overcurrents by detecting imbalances between conductors.
-
-2. **Magnetic-Thermal Circuit Breakers**: Provide protection against overloads and short circuits, using both thermal and magnetic mechanisms to trigger the interruption.
-
-3. **High-Current Fuses**: Designed for high-power applications, these fuses melt quickly to protect the circuit in case of extreme overcurrent.
-
-| Device Type                      | Main Use                                                      |
-|----------------------------------|---------------------------------------------------------------|
-| **Residual Current Devices (RCDs)** | Protect users against electric shocks                          |
-| **Magnetic-Thermal Circuit Breakers** | Protect equipment from short circuits and overloads          |
-| **High-Current Fuses**           | Protect high-power circuits                                   |
-
-   :::tip Best Practices 🔌
-   Ensure you use protection devices suited to each circuit’s needs to optimize safety and prevent failures.
-   :::
+For example, 40 A marked on an RCCB is its rated current, not a 40 A overload trip threshold. [Belgian RGIE Book 1 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=128) · [IEC 61008-1](https://webstore.iec.ch/en/publication/67980) · [IEC 61009-1](https://webstore.iec.ch/en/publication/67981).
 
 ---
 
-#### Sub-section 4.4.1.4. Series Protection Devices
+#### Sub-section 4.4.1.3. Coordination of protective devices in series
 
-When protection devices are installed **in series**, all current flows through each device. This ensures that if an overcurrent is detected, the circuit is immediately interrupted:
+<span id="sub-section-4414-series-protection-devices" className="library-jump-target" />
 
-- **Example**: In an electrical panel, a main circuit breaker can be placed in series with multiple secondary breakers. If a short circuit occurs in a secondary circuit, the main breaker trips and protects the entire installation.
-
-   :::info Practical Tip 🛠️
-   In complex installations, placing circuit breakers in series provides enhanced protection at different levels of the installation.
-   :::
+Separate overload and short-circuit protective devices must be coordinated so that the energy let through remains within the limits of the overload device and wiring. The rules also describe upstream backup protection, known as **cascading** when both devices are circuit-breakers. It depends on manufacturer combination tables. Cascading does not demonstrate **selectivity**: a series arrangement alone does not determine which device trips. [Belgian RGIE Book 1 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=128)
 
 ---
 
-#### Sub-section 4.4.1.5. Current-Carrying Capacity of Electrical Cables
+#### Sub-section 4.4.1.4. Current-carrying capacity of electrical wiring
 
-The **current-carrying capacity** is the maximum current a conductor can carry without exceeding its thermal limit. This value depends on several factors:
+<span id="sub-section-4415-current-carrying-capacity-of-electrical-cables" className="library-jump-target" />
 
-1. **Conductor Size**: The larger the conductor, the higher its current-carrying capacity.
-   
-2. **Type of Insulation**: Insulating materials have different thermal resistance capacities, affecting the current the conductor can handle.
-
-3. **Installation Conditions**: Installation methods (buried, conduits, open air) influence the heat dissipation capacity.
-
-| Factor                          | Impact on Current-Carrying Capacity                              |
-|---------------------------------|-----------------------------------------------------------------|
-| **Conductor Size**              | Larger size = higher current capacity                            |
-| **Type of Insulation**          | Depends on the maximum temperature supported                     |
-| **Installation Conditions**     | Factors like open air increase heat dissipation                  |
-
-   :::warning Caution About Excessive Current ⚠️
-   Ensure proper conductor sizing according to the current-carrying capacity to avoid overheating risks.
-   :::
+Current-carrying capacity **Iz** depends on conductor size, insulation, wiring construction, installation method, surroundings and ambient temperature. Domestic protective-device rating limits in Table 4.11 do not replace this assessment. [Belgian RGIE Book 1 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=128)
 
 ---
 
-#### Sub-section 4.4.1.6. User Network Connections
+#### Sub-section 4.4.1.5. Connections of network users
 
-Network connections must be designed to ensure **adequate protection against overcurrents**:
+<span id="sub-section-4416-user-network-connections" className="library-jump-target" />
 
-- **Connection Points**: Connections should be made carefully to avoid the risk of overcurrent due to connection faults.
-
-- **Quality Materials**: Use cables and connectors suitable for the expected loads and compliant with current standards.
-
-- **Nearby Protection Devices**: Each connection point should include protection devices to quickly interrupt the current in case of an overcurrent.
-
-   :::tip Technical Note ⚙️
-   Conduct regular inspections of connection points to detect any signs of wear or overcurrent.
-   :::
+Book 1 refers to **accepted engineering practice** for user connections to the network. This subsection does not prescribe a universal rating or a dedicated protective device at every connection point. [Belgian RGIE Book 1 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=129)
 
 ---
 
@@ -654,23 +582,7 @@ Network connections must be designed to ensure **adequate protection against ove
 
 #### Sub-section 4.4.2.1. Short-Circuit Protection Devices
 
-Protection devices detect excessive currents and interrupt the circuit to prevent damage:
-
-| Device Type                     | Action                                         | Resettable       |
-|---------------------------------|------------------------------------------------|------------------|
-| **Circuit Breaker** ⚡           | Instant interruption in case of short circuit  | Yes              |
-| **Fuse** 💥                      | Melts to open the circuit                      | No (replacement) |
-| **Protection Relay** 🔒         | Triggers a programmed cut-off device           | Yes              |
-
-1. **Circuit Breakers**: Detect short circuits and trip instantly to protect the circuit. They can be magnetic-thermal or residual current (RCD).
-
-2. **Fuses**: Melt when the current reaches a certain threshold, providing reliable protection but requiring replacement after use.
-
-3. **Protection Relays**: Used in complex installations, they monitor currents and trigger cut-off devices if a short circuit is detected.
-
-   :::info Practical Tip 📘
-   Choose circuit breakers for residential installations, as they can be reset without needing replacement, unlike fuses.
-   :::
+Breaking capacity must be at least the prospective short-circuit current at the installation point, subject to the backup protection permitted under § 4.4.1.3. Disconnection time must also remain within the conductors’ thermal withstand limit. A fuse, circuit-breaker or the overcurrent function of an **RCBO** can provide this protection if suitably rated. An **RCCB** alone cannot. [Belgian RGIE Book 1 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=129)
 
 ---
 

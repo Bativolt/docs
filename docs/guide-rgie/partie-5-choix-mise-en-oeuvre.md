@@ -506,20 +506,20 @@ Les **connexions électriques** constituent des points critiques dans une instal
 
 ### Section 5.2.7. Choix et Mise en Œuvre pour Limiter la Propagation du Feu 🔥
 
-La protection contre la propagation du feu est cruciale dans la conception des installations électriques. L’utilisation de matériaux adaptés et une installation soignée permettent de limiter les risques d’incendie.
+<span id="matériaux-et-dispositions-" className="library-jump-target" />
 
-#### Matériaux et Dispositions 🔥
-- **Utilisation de matériaux ignifuges** : Les câbles et conduits doivent être résistants au feu.
-- **Séparation des installations** : Assurer une distance suffisante entre les installations électriques et les matériaux combustibles.
+#### Câbles Eca : dans le tableau et en dehors
 
-| Mesure                       | Objectif                                      |
-|------------------------------|-----------------------------------------------|
-| Matériaux ignifuges          | Retarde ou empêche la propagation du feu      |
-| Séparation des installations | Limite les risques de propagation d’incendie  |
+**Oui, Eca peut convenir au câblage interne d’un tableau de répartition ou de manœuvre**, même en faisceau : le § 5.2.7.3, point 2, prévoit au minimum F1 ou Eca pour ce câblage. Pour le parcours extérieur au tableau, la règle dépend du mode de pose.
 
-   :::info Note 🔍
-   Les matériaux non halogénés réduisent l’émission de fumées toxiques en cas d’incendie.
-   :::
+| Pose | Minimum de la règle générale |
+| --- | --- |
+| Conducteurs isolés ou câbles installés séparément | F1 ou Eca (§ 5.2.7.2) |
+| Conducteurs isolés ou câbles en faisceau ou en nappe | F2 ou Cca (§ 5.2.7.3), même sur une courte distance |
+
+Le RGIE prévoit des exceptions précises, notamment pour certains modes de pose (§ 5.2.7.1). La classe de réaction au feu ne suffit pas à valider le dimensionnement du câble ni les autres exigences du lieu.
+
+[Livre 1 du RGIE](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=153).
 
 ---
 
