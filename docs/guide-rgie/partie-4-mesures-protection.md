@@ -58,19 +58,21 @@ La protection contre le contact direct vise à empêcher ou rendre difficile l�
 
 #### Sous-section 4.2.2.2. Lors de l’emploi de la très basse tension et de la très basse tension de sécurité
 
-La très basse tension (TBT) est privilégiée dans les zones où un risque de choc est possible. Utilisez des équipements conçus pour fonctionner avec des niveaux de tension bas et sécurisez les installations pour éviter les accidents.
+Le marquage « 12 V » ou « 24 V » ne prouve pas à lui seul que des parties nues accessibles sont protégées. Le § 4.2.2.2 renvoie aux conditions de la très basse tension de sécurité (TBTS) et au tableau 4.1 : entre deux parties actives nues accessibles en même temps, la limite en courant alternatif est de **25 V** avec la peau sèche ou humide par sueur (BB1), **12 V** avec la peau mouillée (BB2) et **6 V** avec la peau immergée (BB3). En courant continu, les valeurs ne sont pas les mêmes : lire la colonne correspondant à la forme du courant.
 
-**Exemple pratique** : Dans les salles de bain, privilégiez les dispositifs TBT pour éviter tout danger même en cas d’humidité élevée.
+Les piscines et les saunas relèvent de chapitres particuliers. Ces valeurs ne permettent pas, à elles seules, de déterminer quel matériel est admissible dans une [salle d’eau](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-volumes).
+
+[Livre 1 du RGIE, § 4.2.2.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=85).
 
 ---
 
 #### Sous-section 4.2.2.3. Dans les lieux ordinaires
 
-Dans les habitations et bureaux, la protection doit intégrer les équipements suivants :
+Dans les lieux ordinaires, le § 4.2.2.3 distingue la tension et l’accès du public. En très basse tension, les enveloppes et obstacles atteignent **au moins IPXX-B**. En basse tension, la protection se fait par enveloppe ou par isolation ; pour l’enveloppe, le minimum est **IPXX-D** dans un lieu accessible au public et **IPXX-B** ailleurs. Les ouvertures fonctionnelles ont une exception encadrée ; l’accès du public impose aussi des conditions de fermeture et de démontage.
 
-- **Prises protégées** : Surtout dans les zones humides comme les cuisines.
-- **Installation conforme** : Par un professionnel qualifié, pour garantir le respect des normes.
-- **Inspections régulières** : Pour assurer le bon fonctionnement des dispositifs de sécurité.
+Dans les lieux spécialement destinés aux enfants (BA2), les contacts des socles basse tension doivent être mis hors tension ou masqués par un écran lorsque la fiche est retirée. Ne pas confondre cette exigence de protection avec [les indices prescrits pour le socle lui-même au § 5.3.5.2.a](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#prises-ipxx-d).
+
+[Livre 1 du RGIE, § 4.2.2.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=85).
 
 ---
 
@@ -90,12 +92,11 @@ La **protection contre les chocs indirects** vise à empêcher les contacts avec
 
 #### Sous-section 4.2.3.1. Principes de la prévention des chocs électriques par contact indirect en basse tension
 
-| Principe de Prévention  | Description                                                  |
-|-------------------------|--------------------------------------------------------------|
-| **Isolation**           | Empêche le contact direct par des matériaux isolants.        |
-| **Équipement de protection** | Les disjoncteurs coupent en cas de défaut.             |
-| **Mise à la terre**     | Dissipe les courants de défaut pour éviter les électrocutions.|
-| **Formation**           | Sensibilisation aux dangers des installations électriques.    |
+Un contact indirect, c’est par exemple toucher la carcasse d’un appareil devenue dangereuse après un défaut d’isolement. Le règlement distingue d’abord la prévention du défaut (construction sûre, entretien), puis des mesures supplémentaires adaptées : isolation double ou renforcée, très basse tension de sécurité ou séparation dans les cas prévus, ou coupure automatique avec conducteur de protection. La mise à la terre seule ne garantit pas la coupure dans le temps requis.
+
+**Deux sources ne signifient pas deux fois la protection.** Si une installation peut être alimentée par deux sources en parallèle ou par l’une d’elles seule, le § 4.2.3.1 demande de vérifier la protection dans les deux situations. Les composantes continues de convertisseurs ou de filtres ne doivent pas compromettre les protections.
+
+[Livre 1 du RGIE, § 4.2.3.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=96).
 
 ---
 
@@ -127,19 +128,11 @@ Le § 4.2.3.2 demande une résistance de dispersion **aussi faible que possible*
 
 #### Sous-section 4.2.3.3. Protection passive en basse tension sans coupure automatique de l’alimentation
 
-La **protection passive en basse tension** vise à limiter les risques sans nécessiter de coupure automatique de l’alimentation. Cette approche repose sur des mesures de conception et d'isolation, permettant de protéger les utilisateurs tout en assurant la continuité de l’alimentation dans des installations où l'arrêt soudain pourrait causer des problèmes.
+La protection passive contre les **contacts indirects** ne dépend pas d’une coupure automatique. Le § 4.2.3.3 distingue notamment la TBTS (source, tension et installation conformes), l’isolation du matériel (par exemple un appareil de classe II) et la séparation de sécurité d’un circuit. Une enveloppe étanche n’apporte pas, à elle seule, une isolation double ou renforcée.
 
-**Exemples de Protection Passive :**
+La séparation de sécurité impose des conditions propres à la source, à l’étendue du circuit et aux masses. Elle n’est pas synonyme d’isolement par n’importe quel transformateur. Voir aussi la [différence entre appareils des classes I et II](#sous-section-4243-protection-contre-les-chocs-électriques-par-contacts-indirects-dans-les-installations-domestiques-).
 
-1. **Conception fermée** : Les parties actives sous tension doivent être enfermées dans des **coffrets sécurisés** et étanches, afin de minimiser tout risque de contact accidentel. Cela est particulièrement important dans les environnements publics ou industriels où le personnel non formé peut être présent.
-   
-2. **Isolation renforcée** : Tous les équipements sous tension doivent être recouverts de matériaux isolants de haute qualité, conçus pour empêcher les contacts directs. L'utilisation de gaines et de capots isolants est essentielle pour réduire le risque d'accident.
-
-3. **Matériaux résistants et durables** : Les installations doivent utiliser des matériaux résistants aux impacts, aux variations de température et à l'humidité. Cela limite le risque de dégradation des isolations qui pourraient exposer les parties sous tension.
-
-:::info Note Pratique 🛠️
-Dans les environnements industriels, les dispositifs passifs sont souvent préférés pour limiter les interruptions de production, mais ils nécessitent un entretien régulier pour garantir leur efficacité.
-:::
+[Livre 1 du RGIE, § 4.2.3.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=97).
 
 ---
 
@@ -149,31 +142,11 @@ Dans les environnements industriels, les dispositifs passifs sont souvent préf�
 
 **Liaison équipotentielle principale (§ 4.2.3.4.a.4).** Le Livre 1 prévoit une liaison principale dans chaque bâtiment. Pour identifier les éléments concernés, voir la [sous-section 4.2.3.2](/docs/guide-rgie/partie-4-mesures-protection#bonding-parts). La section du conducteur relève d’une règle distincte : [§ 5.4.4.1](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#bonding-main-sizing).
 
-La **protection active** repose sur des dispositifs de surveillance qui permettent de détecter les anomalies et de couper automatiquement l’alimentation en cas de défaillance, minimisant ainsi le risque de choc électrique. Cette méthode est particulièrement efficace dans les environnements à risques élevés, car elle réagit immédiatement en cas de défaut.
+**Une alarme ne remplace pas un dispositif de coupure.** Le § 4.2.3.4.a.1 associe le raccordement des masses au conducteur de protection et un dispositif permettant une coupure automatique dans les limites de la courbe de sécurité du tableau 2.4. Le choix dépend notamment du schéma de mise à la terre et de la boucle de défaut. Un appareil qui se limite à signaler le défaut ne constitue pas cette protection.
 
-**Principaux dispositifs de protection active :**
+Dans le non-domestique, si le temps de coupure requis ne peut pas être atteint par les dispositifs de protection, le texte prévoit des mesures complémentaires encadrées, comme la protection passive ou une liaison équipotentielle supplémentaire conçue à cette fin. Lire aussi [le cas domestique et les protections différentielles](#sous-section-4243-protection-contre-les-chocs-électriques-par-contacts-indirects-dans-les-installations-domestiques-).
 
-| Protection Active               | Description                                                                                          |
-|---------------------------------|------------------------------------------------------------------------------------------------------|
-| **Disjoncteurs différentiels**   | Ils détectent les fuites de courant et coupent l’alimentation pour éviter les risques de choc.       |
-| **Avertissements visuels et sonores** | Des alarmes visuelles et sonores informent immédiatement des anomalies détectées.            |
-| **Surveillance continue**        | Des systèmes de surveillance détectent les anomalies, avec des alertes pour une intervention rapide.|
-
-**Fonctionnement des Disjoncteurs Différentiels** : Lorsqu'un défaut est détecté (par exemple, une fuite de courant due à un contact avec une partie métallique), le disjoncteur coupe immédiatement le circuit. Cela permet d'éviter les électrocutions en éliminant rapidement le risque de contact prolongé.
-
-:::warning Attention ! ⚠️
-Les disjoncteurs différentiels doivent être testés régulièrement pour vérifier leur bon fonctionnement et assurer la sécurité continue de l'installation.
-:::
-
-**Exemples Concrets d’Application de la Protection Active :**
-
-1. **Appareils domestiques** : Dans les cuisines ou salles de bain, où le risque de contact avec l’eau est élevé, les disjoncteurs différentiels limitent les risques d'électrocution.
-
-2. **Environnements industriels** : Dans les zones où les équipements sont manipulés fréquemment, comme les chaînes de montage, les systèmes de surveillance continue permettent de réagir aux anomalies avant qu'elles ne causent des accidents.
-
-3. **Lieux publics** : Dans les installations publiques, comme les hôpitaux, les dispositifs de coupure automatique et les alarmes alertent le personnel en cas de problème, permettant une intervention rapide.
-
-En utilisant la **combinaison de protections passives et actives**, les installations peuvent maximiser la sécurité des utilisateurs et réduire les risques d’incidents électriques graves.
+[Livre 1 du RGIE, § 4.2.3.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=101).
 
 ---
 
@@ -181,16 +154,11 @@ En utilisant la **combinaison de protections passives et actives**, les installa
 
 #### Sous-section 4.2.4.1. Domaine d'application
 
-Les protections contre les chocs électriques par contact indirect s'appliquent aux installations fonctionnant en **basse tension** (BT) et **très basse tension** (TBT), couvrant ainsi une grande variété de secteurs et d'environnements.
+Sauf exceptions précisées au point b, la protection contre les contacts indirects est requise lorsqu’une personne peut toucher simultanément **deux masses**, ou une masse et un élément conducteur étranger, une paroi ou un sol non isolant, ou le potentiel de la terre. Ce critère vise des situations de contact, pas une liste de bâtiments « à risques ».
 
-| Type d'installation          | Description                                                                                                                                              | Exemples pratiques                  |
-|------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|
-| **Installations domestiques** 🏠 | Protéger les occupants dans les habitations, surtout dans les zones humides comme les salles de bain et les cuisines.                                    | Maisons, appartements               |
-| **Installations industrielles** 🏭 | Prévenir les risques dans les zones à forte puissance électrique, souvent impliquant des équipements de grande taille et de lourds besoins en énergie. | Usines, chaînes de montage          |
-| **Bâtiments commerciaux** 🏢 | Garantir la sécurité des clients et du personnel dans les lieux ouverts au public.                                                                      | Magasins, bureaux, centres commerciaux |
-| **Installations spécialisées** 🏥 | Assurer une protection optimale dans des environnements sensibles, comme les hôpitaux, où le moindre choc électrique pourrait être critique.         | Hôpitaux, laboratoires              |
+La règle à appliquer dépend ensuite du caractère [domestique](#sous-section-4243-protection-contre-les-chocs-électriques-par-contacts-indirects-dans-les-installations-domestiques-) ou non domestique de l’installation ; les lieux et installations particuliers relèvent de la partie 7. Un conduit métallique apparent n’est pas exempté du seul fait qu’il est en métal : le point b encadre cette exception par des conditions d’isolation et de classe.
 
-Ces domaines exigent des **normes de sécurité strictes**, avec des vérifications régulières pour s’assurer que les mesures de protection sont toujours efficaces.
+[Livre 1 du RGIE, § 4.2.4.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=112).
 
 ---
 
@@ -592,17 +560,11 @@ Le pouvoir de coupure doit être au moins égal au courant de court-circuit pré
 
 #### Sous-section 4.4.2.2. Emplacement des dispositifs de protection
 
-L’emplacement des dispositifs de protection est essentiel pour leur efficacité :
+On raisonne par **origine de circuit**, pas simplement par proximité du tableau. Le § 4.4.2.2 prévoit une protection contre les courts-circuits à l’origine d’un circuit constitué de canalisations aux caractéristiques équivalentes, sauf si l’appareil en amont remplit encore cette fonction ou si une exception précisément encadrée s’applique.
 
-1. **Proximité du tableau électrique** : Installez les dispositifs aussi près que possible des sources d'alimentation pour une intervention rapide en cas de surintensité.
+La règle des **3 m** n’est pas une autorisation générale : elle encadre un décalage du dispositif, notamment en excluant les connexions, dérivations et réductions de section susceptibles de provoquer un échauffement particulier, ainsi que la proximité de matières combustibles. L’éventuelle dispense totale vise d’autres cas limités par le texte.
 
-2. **Accessibilité** 🔑 : Les dispositifs doivent être accessibles pour permettre une intervention rapide en cas de panne. Prévoyez un espace autour des dispositifs pour faciliter leur entretien et manipulation.
-
-3. **Protection contre les influences externes** ☔ : Protégez les dispositifs des conditions environnementales comme l'humidité ou la chaleur excessive, qui pourraient affecter leur fonctionnement.
-
-   :::tip Bonnes pratiques de sécurité 🔒
-   Installez les disjoncteurs dans des boîtiers étanches dans les environnements humides pour préserver leur fiabilité.
-   :::
+[Livre 1 du RGIE, § 4.4.2.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=129).
 
 ## CHAPITRE 4.4. PROTECTION ÉLECTRIQUE CONTRE LES SURCHARGES ⚡
 
@@ -616,65 +578,35 @@ La **protection contre les surcharges** est essentielle pour prévenir la surcha
 
 #### Sous-section 4.4.3.1. Principe de protection contre les surcharges
 
-La protection repose sur la **surveillance constante du courant** circulant dans le circuit :
+En principe, la protection contre les surcharges se situe là où un changement de section, de nature, de mode de pose ou de constitution **réduit le courant admissible**. Une canalisation de même section peut donc changer de courant admissible sans que la section change. Voir [courant admissible et mode de pose](#sous-section-4414-courant-admissible-dans-les-canalisations-électriques).
 
-- **Surveillance continue** 🔍 : Les dispositifs de protection mesurent en continu le courant dans le circuit et déclenchent une coupure dès qu’une surcharge est détectée. Cela empêche la surchauffe des conducteurs et protège l’installation.
-
-   :::tip Note pratique 💡
-   Pour des installations résidentielles, utilisez des disjoncteurs thermiques qui offrent une protection efficace contre les surcharges tout en étant réinitialisables.
-   :::
+[Livre 1 du RGIE, § 4.4.3.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=130).
 
 ---
 
 #### Sous-section 4.4.3.2. Dispositifs de protection contre les surcharges
 
-Plusieurs dispositifs peuvent être utilisés pour détecter et interrompre le courant en cas de surcharge :
+Le calibre n’est pas le courant auquel un appareil doit couper instantanément. Le § 4.4.3.2 compare le courant d’emploi **IB**, le courant nominal de protection **In** et le courant admissible de la canalisation **IZ** : **IB ≤ In**, et **In inférieur à IZ** selon le libellé de la sous-section. Le texte encadre aussi les caractéristiques conventionnelles de fonctionnement **If ≤ 1,45 × IZ** et de non-fonctionnement **Inf ≤ 1,15 × IZ**. Ce sont des conditions de vérification, pas une équivalence automatique entre section et calibre.
 
-1. **Disjoncteurs thermiques** 🌡️ : Ces dispositifs possèdent un élément sensible à la chaleur qui réagit lorsque le courant dépasse le seuil nominal, déclenchant une coupure. Idéal pour les circuits à usage intensif, ils sont couramment utilisés dans les installations résidentielles et commerciales.
+Un [interrupteur différentiel sans protection intégrée](#sous-section-4412-dispositif-de-protection-commun) n’assure pas cette fonction, même si son marquage indique un courant nominal en ampères.
 
-2. **Fusibles à surcharge** 🔥 : Similaires aux fusibles pour courts-circuits, mais spécialement conçus pour fondre en cas de surcharge. Ils offrent une protection rapide mais doivent être remplacés après chaque utilisation.
-
-| Type de Dispositif         | Temps de réponse | Conditions d'utilisation                  |
-|----------------------------|-----------------|-------------------------------------------|
-| **Disjoncteur thermique**   | Variable        | Circuits sous tension fréquente           |
-| **Fusible à surcharge**     | Rapide          | Applications à faible consommation        |
-
-   :::warning Attention ! ⚠️
-   Assurez-vous de bien dimensionner le disjoncteur ou le fusible en fonction des besoins du circuit pour éviter les coupures inutiles ou les risques de surintensité.
-   :::
+[Livre 1 du RGIE, § 4.4.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=130).
 
 ---
 
 #### Sous-section 4.4.3.3. Dispenses
 
-Dans certaines situations, des **dispenses** de protection contre les surcharges peuvent être accordées. Ces dispenses sont généralement spécifiques et concernent des installations particulières :
+Une faible consommation ne donne pas une dispense générale. Le § 4.4.3.3 sépare **le déplacement d’une protection qui reste présente** et **la dispense de protection contre les surcharges** dans des cas définis. Il faut vérifier, selon le cas, la présence de dérivations ou de prises, la protection contre les courts-circuits, le schéma de mise à la terre et les influences externes. Par exemple, un dispositif intégré à une machine ne peut être retenu que s’il convient aussi à sa canalisation d’alimentation. Une dispense de surcharge ne dispense pas automatiquement de la protection contre les courts-circuits.
 
-- **Installations à faible puissance** : Lorsque la consommation reste toujours inférieure à un seuil critique, une protection spécifique contre les surcharges peut être jugée non nécessaire.
-
-- **Conception de circuit avec marges de sécurité** : Si l’installation est dimensionnée avec une marge de sécurité suffisante pour gérer les surcharges, des dispenses peuvent être envisagées. 
-
-   :::info À savoir 🔍
-   Les dispenses doivent être validées par un professionnel agréé pour s’assurer qu’elles n’affectent pas la sécurité de l’installation.
-   :::
+[Livre 1 du RGIE, § 4.4.3.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=130).
 
 ---
 
 #### Sous-section 4.4.3.4. Canalisations électriques raccordées en parallèle
 
-Dans les installations avec des **canalisations électriques en parallèle**, des précautions supplémentaires sont nécessaires pour répartir la charge uniformément entre les conducteurs.
+Une protection individuelle par canalisation n’est pas toujours obligatoire. Le § 4.4.3.4 permet **une protection commune** pour un circuit élémentaire formé de canalisations en parallèle, si elles présentent les mêmes caractéristiques (nature, mode de pose, longueur et section) et ne comportent aucune dérivation. Dans ce cas précis, le courant admissible retenu est la somme des courants admissibles de chaque canalisation. Le simple fait de réunir des conducteurs ne suffit pas à invoquer cette règle.
 
-1. **Équilibrage des charges** ⚖️ : Il est essentiel que les charges soient distribuées équitablement pour éviter la surcharge sur un conducteur particulier.
-
-2. **Protection individuelle** 🔌 : Chaque conducteur parallèle doit être protégé individuellement pour garantir une sécurité optimale en cas de surcharge. 
-
-| Type de Canalisation          | Protection requise            | Remarques                      |
-|-------------------------------|-------------------------------|--------------------------------|
-| **Canalisation unique**       | Disjoncteur ou fusible        | Protection standard            |
-| **Canalisation en parallèle** | Dispositifs individuels       | Équilibrage nécessaire         |
-
-   :::tip Bonnes pratiques 🔧
-   Assurez-vous d’utiliser des dispositifs de protection adaptés à chaque conducteur dans une configuration en parallèle pour éviter les risques de surcharge.
-   :::
+[Livre 1 du RGIE, § 4.4.3.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=131).
 
 ---
 
