@@ -166,40 +166,33 @@ Le **contrôle de conformité avant mise en usage** est essentiel pour vérifier
 
 ### Section 6.4.1. Généralités
 
-Les contrôles de conformité avant la première utilisation assurent que toutes les mesures de sécurité ont été mises en place. Ce processus comprend des vérifications **administratives**, **visuelles**, et **techniques**.
+**Avant la mise en usage, le contrôle ne se résume pas à un relevé de mesures.** Pour une installation dans son champ, le § 6.4.1 prévoit un contrôle sur place et hors tension par un organisme agréé (ou une autorité habilitée), avec quatre volets : documents, examen visuel, essais et mesures. L’alimentation par un groupe privé n’écarte pas, à elle seule, ce contrôle. Quelques installations à très basse tension continue alimentées exclusivement par les sources énumérées sont hors de ce champ. Pour des travaux sur une installation existante, consultez le [cas des modifications et extensions](#controle-modification-extension).
+
+[Livre 1 du RGIE, § 6.4.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=213).
 
 ---
 
 ### Section 6.4.2. Contrôles administratifs
 
-Les **contrôles administratifs** consistent à vérifier que toute la documentation relative à l'installation est complète et conforme. Cela inclut :
+Le § 6.4.2 prévoit que les modalités administratives peuvent être précisées par arrêté. Il ne contient pas une liste de certificats à fournir pour chaque appareil. Pour un logement après travaux, préparez un dossier correspondant au périmètre réellement contrôlé. Le [schéma unifilaire et le plan de position](/docs/checklist/plans-schemas-electriques#deux-documents) répondent à deux questions différentes : comment le circuit est protégé et où se trouvent les points.
 
-:::info 📄 Documentation requise
-- **Plans et schémas** : Schémas de câblage, mise à la terre, et plans d'installation, à jour et complets.
-- **Certificats** : Certificats de conformité antérieurs et documents attestant de la sécurité des équipements installés.
-:::
+[Livre 1 du RGIE, § 6.4.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=213).
 
 ---
 
 ### Section 6.4.3. Contrôles visuels
 
-Le contrôle visuel permet de détecter des anomalies évidentes dans l’installation :
+Le § 6.4.3 permet de préciser par arrêté la manière de réaliser les contrôles visuels. Pour préparer la visite, laissez les tableaux et équipements concernés accessibles et identifiables. Un tableau sans trace visible de dommage ne prouve ni la conformité du câblage, ni l’efficacité des protections. L’[accès au tableau et au matériel](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#panel-placement) est une question distincte de l’existence d’un dégagement fixe en centimètres.
 
-1. **Endommagements matériels** : Vérification de l'intégrité des câbles, des appareils et des dispositifs de protection.
-2. **Respect des distances de sécurité** : Vérifier que les distances réglementaires sont respectées pour éviter les risques de court-circuit ou de surchauffe.
-3. **Signalétique et marquage** : Assurer une signalétique claire et visible pour faciliter une manipulation en toute sécurité.
-
-> **Note** : Un contrôle visuel attentif peut révéler des problèmes potentiels avant qu'ils ne deviennent dangereux.
+[Livre 1 du RGIE, § 6.4.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=213).
 
 ---
 
 ### Section 6.4.4. Contrôles par essais
 
-Les essais permettent de tester l'installation dans des conditions contrôlées :
+Le § 6.4.4 autorise des modalités d’essai fixées par arrêté. Il ne prescrit pas à chaque visite une mise en surcharge ni un scénario de panne à reproduire. Le contrôle par essais appartient à la visite réglementaire ; l’absence de dommage apparent n’est pas un résultat d’essai. Distinguez aussi [la fonction différentielle de la protection contre les surintensités](/docs/guide-rgie/partie-4-mesures-protection#sous-section-4412-dispositif-de-protection-commun).
 
-- **Essais des dispositifs de sécurité** : Vérification du bon fonctionnement des disjoncteurs, fusibles, et autres dispositifs de protection.
-- **Test de continuité** : Assurer que toutes les connexions sont solides et que la continuité électrique est assurée.
-- **Simulation d'urgence** : Test des dispositifs dans des scénarios d'urgence pour évaluer leur réactivité.
+[Livre 1 du RGIE, § 6.4.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=213).
 
 ---
 
@@ -219,13 +212,11 @@ Une mesure de résistance d’isolement évalue l’isolement dans les condition
 
 #### Sous-section 6.4.5.2. Mesures de la résistance de dispersion des prises de terre
 
-Les **mesures de résistance de dispersion des prises de terre** assurent la sécurité en cas de défaut électrique.
+Le § 6.4.5.2 prévoit de mesurer la **résistance de dispersion** des prises de terre de l’installation avant mise en usage. Cette valeur en ohms ne renseigne pas, à elle seule, sur la continuité d’une prise ou d’une liaison équipotentielle. Un rapport qui indique 28 Ω ne confirme donc pas que chaque contact de terre est effectivement raccordé.
 
-:::tip 💡 Importance des mesures de dispersion
-- **Technique de mesure** : Réaliser la mesure avec un ohmmètre de terre et des piquets de mesure autour de la prise.
-- **Limite et seuil** : Le § 4.2.3.2 exige une résistance de dispersion aussi faible que possible et strictement inférieure à 100 Ω pour les installations domestiques et les parties communes des ensembles résidentiels. Au-dessus de 30 Ω, vérifier les mesures de protection supplémentaires applicables aux installations domestiques visées au § 4.2.4.3(b).
-- **Interprétation** : Des valeurs élevées indiquent un risque accru. Dans ce cas, renforcer la prise de terre avec des conducteurs supplémentaires peut être nécessaire.
-:::
+Les seuils dépendent du cas : voir [30 Ω, 100 Ω et la prise de terre commune](/docs/guide-rgie/partie-4-mesures-protection#dispersion-terre-limites-rgie).
+
+[Livre 1 du RGIE, § 6.4.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=214).
 
 ---
 
@@ -386,59 +377,33 @@ La périodicité ordinaire des communs classés non domestiques est de cinq ans.
 
 ### Section 6.5.3. Contrôles administratifs
 
-Lors des visites de contrôle, une vérification des **documents administratifs** s'impose pour s'assurer qu'ils sont à jour et complets. Ces documents sont cruciaux pour tracer l'historique et garantir la sécurité de l'installation.
+Les modalités du volet administratif peuvent être fixées par arrêté. Pour préparer une visite périodique, repérez le bon dossier par l’adresse et le périmètre de l’installation. Par exemple, dans un immeuble, le rapport de l’escalier relié au compteur des communs ne remplace pas celui d’un appartement. Rassemblez les schémas à jour et les rapports disponibles ; ne présentez pas un dossier de maintenance comme une exigence universelle de ce seul paragraphe. Voir [le dossier des parties communes](#dossier-communs-residentiels).
 
-- **Rapports des inspections précédentes** 📋 : Ils permettent une comparaison entre l'état actuel de l'installation et celui des inspections antérieures, facilitant la détection des dégradations progressives.
-- **Dossiers de maintenance** 🛠️ : Vérification que toutes les interventions de maintenance ont été réalisées selon les normes et correctement documentées.
-- **Plans de l’installation** 🗺️ : S'assurer que les schémas reflètent fidèlement l'installation actuelle, un élément essentiel pour toute intervention de mise à jour ou de réparation.
-
-> :::tip **Bonnes pratiques** 📝
-> Garder une documentation administrative bien organisée facilite les inspections futures et renforce la sécurité des installations.
-> :::
+[Livre 1 du RGIE, § 6.5.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=217).
 
 ---
 
 ### Section 6.5.4. Contrôles visuels
 
-Les contrôles visuels sont essentiels pour identifier rapidement des signes de défaillance visibles :
+Le § 6.5.4 permet de fixer par arrêté les modalités des contrôles visuels. Dans un rapport domestique relevant du § 6.5.7.2, l’état du matériel fixe et l’examen visuel du matériel mobile susceptible de présenter un danger sont distingués. Une remarque sur un appareil mobile n’est pas automatiquement une infraction de l’installation : lisez la rubrique que l’agent a utilisée. Voir [ce que le rapport domestique distingue](#sous-section-6572-contenu-du-rapport-de-visite-de-contrôle-concernant-les-installations-domestiques).
 
-- **Dommages physiques** 🛡️ : Fissures, dégradations ou signes d'usure sur les câbles, boîtiers ou dispositifs de protection.
-- **Signes de surchauffe** 🔥 : Décolorations ou odeurs de brûlé, indicateurs possibles de dysfonctionnements.
-- **Conformité de l’installation** ✅ : Vérification de l’installation correcte des équipements, respectant les normes en vigueur.
-
-> :::warning **Attention aux signaux d'alerte !** ⚠️
-> Ne négligez jamais les signes de surchauffe et les dommages visibles ; ils pourraient précéder des pannes critiques.
-> :::
+[Livre 1 du RGIE, § 6.5.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=217).
 
 ---
 
 ### Section 6.5.5. Contrôles par essais
 
-Les **essais** visent à tester le bon fonctionnement des dispositifs de protection et de coupure. Ils incluent :
+Le § 6.5.5 permet de préciser les modalités des essais par arrêté. Le test propre d’un différentiel, le contrôle des boucles de défaut et le contrôle de continuité ne répondent pas à la même question. Dans le rapport domestique, ce sont des vérifications distinctes : le déclenchement via le bouton ne suffit pas pour conclure sur le conducteur de protection. Voir [différentiel et continuité dans le rapport](#bativolt-rcd-inspection).
 
-1. **Essais de disjoncteurs et fusibles** 💥 : S'assurer qu'ils réagissent efficacement aux surcharges.
-2. **Essais de dispositifs de courant différentiel-résiduel (DDR)** 🛡️ : Vérifier qu’ils interrompent l’alimentation en cas de fuite pour éviter les chocs électriques.
-3. **Simulations de scénarios d'urgence** 🚨 : Pour les installations critiques, ces essais garantissent que tous les dispositifs de sécurité répondent correctement.
-
-> :::example **Exemple pratique** 🔧
-> Dans une salle des serveurs, simuler une panne pour vérifier la réactivité des disjoncteurs et des circuits de secours.
-> :::
+[Livre 1 du RGIE, § 6.5.5](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=217).
 
 ---
 
 ### Section 6.5.6. Contrôles par mesures
 
-Les contrôles par mesures offrent des valeurs quantitatives permettant d'évaluer l’état précis de l’installation.
+Une visite comprend au moins les mesures de la [section 6.4.5](#section-645-contrôles-par-mesures), dont l’isolement et la résistance de dispersion, dans les conditions fixées par le texte. Pour une installation d’une **zone dangereuse explosive**, la résistance d’isolement peut être mesurée tous les **cinq ans**. Cela ne transforme pas la visite annuelle de cette installation en visite quinquennale : la [périodicité des visites](#section-652-périodicité-des-visites-de-contrôle) et celle de cette mesure sont deux échéances différentes.
 
-| **Type de mesure**             | **Objectif**                                     |
-|--------------------------------|--------------------------------------------------|
-| **Mesure d'isolement** ⚡       | Vérifier l'isolation des conducteurs pour prévenir les fuites de courant. |
-| **Résistance de mise à la terre** 🌍 | S'assurer de l'efficacité de la prise de terre. |
-| **Continuité des conducteurs** 🔗 | Confirmer la continuité des circuits pour une sécurité optimale. |
-
-> :::info **Pourquoi ces mesures sont-elles importantes ?** 📊
-> Ces mesures offrent une évaluation précise de l’intégrité électrique, permettant d’identifier les risques invisibles à l’œil nu.
-> :::
+[Livre 1 du RGIE, § 6.5.6](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=217).
 
 ---
 
@@ -448,15 +413,9 @@ Les rapports de visite récapitulent les résultats des inspections et faciliten
 
 #### Sous-section 6.5.7.1. Généralités
 
-Les rapports de visite doivent contenir :
+Le rapport est transmis par écrit ou sous forme électronique au propriétaire, gestionnaire ou exploitant, qui le conserve dans le dossier. L’organisme agréé ou l’autorité ayant effectué la visite garde une copie pendant **au moins cinq ans**. Ce délai concerne leur copie : il ne fixe ni le délai de la prochaine visite, ni une date à laquelle le propriétaire peut retirer le rapport de son dossier.
 
-- **Résumé des inspections** 📝 : Types de contrôles effectués et leurs résultats.
-- **Observations et recommandations** 📌 : Identification des points nécessitant des actions correctives.
-- **Signatures des responsables** ✍️ : Assurant l'authenticité des inspections.
-
-> :::note **Conseil** 📃
-> Gardez les rapports archivés pour un accès facile lors des inspections futures et des interventions de maintenance.
-> :::
+[Livre 1 du RGIE, § 6.5.7.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=217).
 
 ---
 
@@ -476,15 +435,9 @@ Pour les installations domestiques, le rapport doit être concis mais complet, i
 
 #### Sous-section 6.5.7.3. Contenu du rapport de visite de contrôle concernant les installations non-domestiques
 
-Pour les installations non-domestiques, le rapport nécessite un niveau de détail plus poussé :
+Le § 6.5.7.3 prévoit que la forme et le contenu du rapport non domestique peuvent être précisés par arrêté. Il n’énumère pas une « analyse de sécurité fonctionnelle » obligatoire dans chaque rapport. Ne transposez pas non plus automatiquement le modèle domestique au commerce ou à l’atelier. Vérifiez le périmètre et la référence du contrôle dans le rapport. Pour des communs résidentiels, commencez par [déterminer le régime de la visite](#periodicite-communs-residentiels).
 
-- **Analyse de la sécurité fonctionnelle** 🔍 : Évaluation des dispositifs critiques et systèmes de secours.
-- **Mesures de protection pour circuits sensibles** ⚙️ : Vérification des protections dans les installations à risques (ex. : médicales, industrielles).
-- **Rapport sur les zones à risque** 🚨 : Détails sur les mesures pour zones explosives ou critiques.
-
-> :::caution **Attention pour les installations à risque** 🛠️
-> Les installations en zones critiques nécessitent une documentation exhaustive pour répondre aux exigences de sécurité renforcées.
-> :::
+[Livre 1 du RGIE, § 6.5.7.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=219).
 
 ---
 

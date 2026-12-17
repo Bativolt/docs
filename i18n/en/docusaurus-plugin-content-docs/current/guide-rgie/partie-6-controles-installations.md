@@ -165,42 +165,33 @@ The **compliance inspection before commissioning** is essential to verify that a
 
 ### Section 6.4.1. General Principles
 
-Compliance inspections before initial use ensure that all safety measures have been implemented. This process includes **administrative**, **visual**, and **technical** checks.
+**The pre-service conformity inspection is more than a set of readings.** Where § 6.4.1 applies, an approved inspection body (or authorized authority) inspects on site and with the installation de-energized. It covers documents, visual checks, tests and measurements. A private generator supply does not in itself remove this requirement. Certain DC extra-low-voltage installations supplied exclusively by the listed sources are outside the scope. For work on an existing installation, see [alterations and extensions](#controle-modification-extension).
+
+[Belgian RGIE Book 1 (French text), § 6.4.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=213).
 
 ---
 
 ### Section 6.4.2. Administrative Checks
 
-**Administrative checks** involve verifying that all documentation related to the installation is complete and compliant. This includes:
+§ 6.4.2 allows administrative procedures to be specified by order. It does not list a certificate for every installed appliance. After work on a dwelling, prepare the documents for the scope actually being inspected. The [single-line diagram and layout plan](/docs/checklist/plans-schemas-electriques#deux-documents) answer different questions: how a circuit is protected and where its points are located.
 
-:::info 📄 Required Documentation
-- **Plans and Schematics**: Up-to-date wiring diagrams, grounding plans, and installation layouts.
-- **Certificates**: Previous compliance certificates and documents confirming the safety of installed equipment.
-:::
+[Belgian RGIE Book 1 (French text), § 6.4.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=213).
 
 ---
 
 ### Section 6.4.3. Visual Inspections
 
-Visual inspections help detect obvious anomalies in the installation:
+§ 6.4.3 allows the visual inspection procedure to be specified by order. To prepare for the visit, make the relevant boards and equipment accessible and identifiable. A board with no visible damage is not proof of correct wiring or effective protection. [Access to boards and equipment](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#panel-placement) is a separate issue from a fixed clearance in centimetres.
 
-1. **Material Damage**: Checking the integrity of cables, devices, and protective equipment.
-2. **Safety Distance Compliance**: Ensuring that regulatory distances are maintained to prevent risks of short circuits or overheating.
-3. **Signage and Marking**: Verifying that clear and visible signage is in place for safe handling.
-
-> **Note**: A thorough visual inspection can reveal potential issues before they become hazardous.
+[Belgian RGIE Book 1 (French text), § 6.4.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=213).
 
 ---
 
 ### Section 6.4.4. Testing Procedures
 
-Testing procedures are conducted to evaluate the installation under controlled conditions:
+§ 6.4.4 allows test procedures to be specified by order. It does not call for a deliberate overload or a simulated fault every time. Testing is part of the regulatory inspection; no visible damage is not a test result. Also distinguish [residual-current protection from overcurrent protection](/docs/guide-rgie/partie-4-mesures-protection#sub-section-4412-common-protective-device).
 
-- **Safety Device Testing**: Verifying the proper functioning of circuit breakers, fuses, and other protective devices.
-- **Continuity Testing**: Ensuring that all connections are solid and electrical continuity is maintained.
-- **Emergency Simulations**: Testing devices under emergency scenarios to assess their responsiveness.
-
-These tests are crucial to ensure that the installation is ready for safe operation before being commissioned.
+[Belgian RGIE Book 1 (French text), § 6.4.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=213).
 
 ### Section 6.4.5. Measurement Inspections
 
@@ -218,13 +209,11 @@ An insulation resistance reading assesses the insulation under the test conditio
 
 #### Subsection 6.4.5.2. Earth Electrode Resistance Measurements
 
-**Earth electrode resistance measurements** are crucial for ensuring safety in the event of an electrical fault.
+§ 6.4.5.2 calls for measurement of the installation’s **earth electrode resistance** before use. This reading in ohms does not by itself establish the continuity of a socket or bonding connection. A report showing 28 Ω therefore does not confirm that every earth contact is connected.
 
-:::tip 💡 Importance of Earth Electrode Measurements
-- **Measurement technique**: Use an earth resistance meter and test stakes placed around the electrode.
-- **Limit and threshold**: § 4.2.3.2 requires the earth electrode resistance to be as low as possible and strictly below 100 Ω for domestic installations and common areas of residential complexes. Above 30 Ω, check the additional protection measures applicable to domestic installations covered by § 4.2.4.3(b).
-- **Interpretation**: High resistance values indicate an increased risk. In such cases, enhancing the earth electrode with additional conductors may be necessary.
-:::
+Limits depend on the case: see [30 Ω, 100 Ω and a shared earth electrode](/docs/guide-rgie/partie-4-mesures-protection#dispersion-terre-limites-rgie).
+
+[Belgian RGIE Book 1 (French text), § 6.4.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=214).
 
 ---
 
@@ -391,57 +380,31 @@ The usual interval for common areas classified as non-domestic is five years. A 
 
 ### Section 6.5.3. Administrative Checks
 
-During inspection visits, **administrative checks** are crucial to ensure that all documents are up-to-date and complete. These documents are essential for tracing the installation's history and ensuring its safety.
+An order may specify the procedure for administrative checks. For a periodic inspection, identify the correct dossier by address and installation scope. For instance, a report for the staircase supplied by a building’s common meter is not the report for a flat. Collect current diagrams and available reports; this section alone does not impose a universal maintenance-log requirement. See [the common-area dossier](#dossier-communs-residentiels).
 
-- **Previous Inspection Reports** 📋: These allow for a comparison between the current state of the installation and prior inspections, helping identify gradual deterioration.
-- **Maintenance Records** 🛠️: Verification that all maintenance activities have been carried out according to standards and properly documented.
-- **Installation Plans** 🗺️: Ensure that the schematics accurately reflect the current state of the installation, which is essential for any future updates or repairs.
-
-> :::tip **Best Practices** 📝
-> Keeping well-organized administrative documentation facilitates future inspections and strengthens installation safety.
-> :::
+[Belgian RGIE Book 1 (French text), § 6.5.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=217).
 
 ---
 
 ### Section 6.5.4. Visual Checks
 
-Visual checks are essential for quickly identifying visible signs of failure:
+§ 6.5.4 allows visual inspection procedures to be set by order. In a domestic report under § 6.5.7.2, the condition of fixed equipment and the visual check of movable equipment that might be hazardous are distinguished. A comment about a movable appliance is not automatically an infringement by the installation: check the report category. See [what the domestic report distinguishes](#subsection-6572-content-of-inspection-reports-for-residential-installations).
 
-- **Physical Damage** 🛡️: Cracks, wear, or signs of deterioration on cables, enclosures, or protective devices.
-- **Signs of Overheating** 🔥: Discoloration or burnt odors, which may indicate potential malfunctions.
-- **Installation Compliance** ✅: Ensuring that equipment is correctly installed according to current standards.
-
-> :::warning **Watch for Warning Signs!** ⚠️
-> Never ignore signs of overheating or visible damage; these may precede critical failures.
-> :::
+[Belgian RGIE Book 1 (French text), § 6.5.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=217).
 
 ### Section 6.5.5. Functional Testing
 
-**Functional tests** are designed to assess the correct operation of protective and disconnecting devices. These tests include:
+§ 6.5.5 allows test procedures to be specified by order. An RCD’s built-in test, fault-loop checks and continuity checks answer different questions. They are separate checks in the domestic report: tripping via the test button does not establish protective-conductor continuity. See [RCD and continuity in the report](#bativolt-rcd-inspection).
 
-1. **Circuit Breaker and Fuse Testing** 💥: Ensure that they effectively respond to overloads.
-2. **Residual Current Device (RCD) Testing** 🛡️: Verify that they cut off the power supply in case of leakage to prevent electric shocks.
-3. **Emergency Scenario Simulations** 🚨: For critical installations, these tests ensure that all safety devices respond appropriately.
-
-> :::example **Practical Example** 🔧
-> In a server room, simulate a power failure to check the responsiveness of circuit breakers and backup systems.
-> :::
+[Belgian RGIE Book 1 (French text), § 6.5.5](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=217).
 
 ---
 
 ### Section 6.5.6. Measurement Testing
 
-Measurement testing provides quantitative data to evaluate the precise condition of the installation.
+An inspection visit includes at least the measurements in [§ 6.4.5](#section-645-measurement-inspections), including insulation and earth electrode resistance, subject to the conditions in the text. In a **hazardous explosive area**, insulation resistance may be measured every **five years**. That does not change the installation’s annual inspection into a five-yearly visit: the [visit interval](#section-652-frequency-of-inspection-visits) and the interval for this measurement are different.
 
-| **Type of Measurement**           | **Purpose**                                          |
-|-----------------------------------|------------------------------------------------------|
-| **Insulation Resistance** ⚡       | Verify conductor insulation to prevent current leaks.|
-| **Earth Electrode Resistance** 🌍 | Ensure the effectiveness of the grounding system.    |
-| **Conductor Continuity** 🔗       | Confirm circuit continuity for optimal safety.       |
-
-> :::info **Why Are These Measurements Important?** 📊
-> These measurements provide a precise assessment of electrical integrity, identifying risks not visible to the naked eye.
-> :::
+[Belgian RGIE Book 1 (French text), § 6.5.6](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=217).
 
 ---
 
@@ -451,15 +414,9 @@ Inspection reports summarize the results of the visits and facilitate tracking t
 
 #### Subsection 6.5.7.1. General Requirements
 
-Inspection reports must include:
+The report is sent in writing or electronically to the owner, manager or operator, who keeps it in the installation dossier. The approved inspection body or authority that made the visit retains a copy for **at least five years**. That period concerns their copy; it does not set the next inspection date or a date when the owner can discard the report.
 
-- **Inspection Summary** 📝: Types of checks conducted and their results.
-- **Observations and Recommendations** 📌: Identification of areas needing corrective actions.
-- **Responsible Signatures** ✍️: Ensuring the authenticity of the inspections.
-
-> :::note **Advice** 📃
-> Keep archived reports accessible for future inspections and maintenance interventions.
-> :::
+[Belgian RGIE Book 1 (French text), § 6.5.7.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=217).
 
 ---
 
@@ -479,15 +436,9 @@ For residential installations, the report should be concise yet comprehensive, i
 
 #### Subsection 6.5.7.3. Content of Inspection Reports for Non-Residential Installations
 
-For non-residential installations, the report requires a higher level of detail:
+§ 6.5.7.3 allows rules for the form and contents of a non-domestic report to be specified by order. It does not list a mandatory functional safety analysis in every report. Nor should a shop or workshop automatically be assessed using the domestic report template. Check the scope and inspection reference on the report. For common areas of a residential complex, first [identify the inspection regime](#periodicite-communs-residentiels).
 
-- **Functional Safety Analysis** 🔍: Evaluation of critical devices and backup systems.
-- **Protection Measures for Sensitive Circuits** ⚙️: Verification of safeguards in high-risk installations (e.g., medical, industrial).
-- **Risk Area Report** 🚨: Details on measures for explosive or critical zones.
-
-> :::caution **Attention for High-Risk Installations** 🛠️
-> Critical installations require exhaustive documentation to meet reinforced safety standards.
-> :::
+[Belgian RGIE Book 1 (French text), § 6.5.7.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=219).
 
 ---
 

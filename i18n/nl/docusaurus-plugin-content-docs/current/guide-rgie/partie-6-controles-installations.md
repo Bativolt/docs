@@ -164,40 +164,33 @@ De **conformiteitscontrole vóór ingebruikname** is essentieel om te verifiëre
 
 ### Sectie 6.4.1. Algemeen
 
-De conformiteitscontroles vóór eerste gebruik zorgen ervoor dat alle veiligheidsmaatregelen zijn geïmplementeerd. Dit proces omvat **administratieve**, **visuele**, en **technische** controles.
+**De gelijkvormigheidscontrole vóór ingebruikname is meer dan een reeks meetwaarden.** Waar § 6.4.1 van toepassing is, controleert een erkend organisme (of een bevoegde overheid) ter plaatse en spanningsloos. De controle omvat documenten, visuele controles, beproevingen en metingen. Voeding via een privéaggregaat sluit de keuring niet op zich uit. Bepaalde gelijkspanningsinstallaties op zeer lage spanning die uitsluitend door de vermelde bronnen worden gevoed, vallen buiten dit bereik. Voor werken aan een bestaande installatie: zie [wijziging en uitbreiding](#controle-modification-extension).
+
+[AREI Boek 1, § 6.4.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=209).
 
 ---
 
 ### Sectie 6.4.2. Administratieve controles
 
-De **administratieve controles** omvatten de verificatie dat alle documentatie met betrekking tot de installatie compleet en conform is. Dit omvat:
+Volgens § 6.4.2 kunnen de administratieve modaliteiten bij besluit worden vastgelegd. De bepaling somt niet voor elk geplaatst toestel een certificaat op. Leg na werken in een woning de documenten klaar voor het deel dat werkelijk wordt gekeurd. Het [eendraadschema en het situatieschema](/docs/checklist/plans-schemas-electriques#deux-documents) beantwoorden twee verschillende vragen: hoe een stroombaan beveiligd is en waar de punten liggen.
 
-:::info 📄 Vereiste documentatie
-- **Plannen en schema's**: Up-to-date schema's voor bedrading, aarding en installatieplannen.
-- **Certificaten**: Vorige conformiteitscertificaten en documenten die de veiligheid van de geïnstalleerde apparatuur bevestigen.
-:::
+[AREI Boek 1, § 6.4.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=210).
 
 ---
 
 ### Sectie 6.4.3. Visuele controles
 
-De visuele controle maakt het mogelijk om duidelijke afwijkingen in de installatie te detecteren:
+§ 6.4.3 laat toe de werkwijze voor visuele controles bij besluit vast te leggen. Zorg vóór het bezoek dat de betrokken borden en het materieel toegankelijk en herkenbaar zijn. Een bord zonder zichtbare schade bewijst niet dat de bedrading of de beveiliging in orde is. [Toegang tot bord en materieel](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#panel-placement) is iets anders dan een vaste vrije afstand in centimeter.
 
-1. **Materiële beschadigingen**: Controle van de integriteit van kabels, apparaten en beschermingsmiddelen.
-2. **Naleving van de veiligheidsafstanden**: Verificatie dat de voorgeschreven afstanden zijn nageleefd om kortsluitings- of oververhittingsrisico's te vermijden.
-3. **Signalisatie en markering**: Zorgen voor duidelijke en zichtbare signalisatie voor veilig gebruik en onderhoud.
-
-> **Opmerking**: Een zorgvuldige visuele controle kan potentiële problemen opsporen voordat ze gevaarlijk worden.
+[AREI Boek 1, § 6.4.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=210).
 
 ---
 
 ### Sectie 6.4.4. Testcontroles
 
-De testcontroles omvatten het testen van de installatie onder gecontroleerde omstandigheden:
+§ 6.4.4 laat toe de uitvoering van proeven bij besluit te regelen. De bepaling schrijft geen opzettelijke overbelasting of nagebootste storing voor bij elke controle. De proeven behoren tot de reglementaire controle; geen zichtbare schade is geen proefresultaat. Maak ook onderscheid tussen [differentieelbeveiliging en overstroombeveiliging](/docs/guide-rgie/partie-4-mesures-protection#ondersectie-4412-gemeenschappelijke-beveiligingsinrichting).
 
-- **Testen van beveiligingsapparaten**: Verificatie van de correcte werking van zekeringen, schakelaars en andere beschermingsmiddelen.
-- **Continuïteitstest**: Verzekeren dat alle verbindingen stevig zijn en dat elektrische continuïteit gewaarborgd is.
-- **Noodsimulaties**: Testen van apparatuur in noodscenario's om hun responsiviteit te evalueren.
+[AREI Boek 1, § 6.4.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=210).
 
 ---
 ### Sectie 6.4.5. Metingen tijdens controles
@@ -216,13 +209,11 @@ Een isolatieweerstandsmeting beoordeelt de isolatie onder de testomstandigheden.
 
 #### Subsectie 6.4.5.2. Metingen van de aardingsweerstand
 
-De **metingen van de aardingsweerstand** garanderen de veiligheid bij een elektrisch defect.
+Volgens § 6.4.5.2 wordt de **spreidingsweerstand** van de aardverbindingen vóór ingebruikname gemeten. Die waarde in ohm bewijst op zich niet de continuïteit van een contactdoos of een equipotentiale verbinding. Een verslag met 28 Ω bevestigt dus niet dat elk aardcontact aangesloten is.
 
-:::tip 💡 Belang van aardingsmetingen
-- **Meetmethode**: Voer de meting uit met een aardingsweerstandsmeter en meetpennen rond de aardelektrode.
-- **Grens en drempel**: § 4.2.3.2 vereist een zo laag mogelijke spreidingsweerstand, strikt lager dan 100 Ω, voor huishoudelijke installaties en gemeenschappelijke delen van residentiële gehelen. Controleer boven 30 Ω de bijkomende beschermingsmaatregelen die gelden voor de huishoudelijke installaties bedoeld in § 4.2.4.3(b).
-- **Interpretatie**: Hoge waarden wijzen op een verhoogd risico. In dit geval kan het nodig zijn om de aarding te versterken met extra geleiders.
-:::
+De grens hangt af van de situatie: zie [30 Ω, 100 Ω en een gemeenschappelijke aardverbinding](/docs/guide-rgie/partie-4-mesures-protection#dispersion-terre-limites-rgie).
+
+[AREI Boek 1, § 6.4.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=210).
 
 ---
 
@@ -382,58 +373,32 @@ De normale periodiciteit van gemeenschappelijke delen die als niet-huishoudelijk
 
 ### Sectie 6.5.3. Administratieve controles
 
-Tijdens de controlebezoeken is een controle van de **administratieve documenten** vereist om te verifiëren dat ze up-to-date en compleet zijn. Deze documenten zijn cruciaal voor het traceren van de geschiedenis en het waarborgen van de veiligheid van de installatie.
+De administratieve werkwijze kan bij besluit worden vastgelegd. Zoek voor een periodiek controlebezoek het juiste dossier aan de hand van het adres en het deel van de installatie. Het verslag van een trappenhal op de gemeenschappelijke meter vervangt bijvoorbeeld niet dat van een appartement. Leg de actuele schema’s en beschikbare verslagen klaar; dit onderdeel legt op zich geen universeel onderhoudslogboek op. Zie [het dossier van de gemeenschappelijke delen](#dossier-communs-residentiels).
 
-- **Rapporten van eerdere inspecties** 📋: Hiermee kan de huidige staat van de installatie worden vergeleken met eerdere inspecties, waardoor progressieve degradatie kan worden opgespoord.
-- **Onderhoudsdossiers** 🛠️: Controleer of alle onderhoudswerkzaamheden volgens de normen zijn uitgevoerd en correct zijn gedocumenteerd.
-- **Installatieschema's** 🗺️: Controleer of de schema’s nauwkeurig overeenkomen met de huidige installatie, een essentieel onderdeel voor updates of reparaties.
-
-> :::tip **Goede praktijken** 📝
-> Een goed georganiseerde administratie vergemakkelijkt toekomstige inspecties en verhoogt de veiligheid van de installaties.
-> :::
+[AREI Boek 1, § 6.5.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=214).
 
 ---
 
 ### Sectie 6.5.4. Visuele controles
 
-Visuele controles zijn essentieel om snel zichtbare defecten te identificeren:
+Volgens § 6.5.4 kunnen de modaliteiten voor visuele controles bij besluit worden vastgelegd. Een huishoudelijk verslag volgens § 6.5.7.2 maakt onderscheid tussen de toestand van vast materieel en de visuele controle van verplaatsbaar materieel dat gevaar kan opleveren. Een opmerking over een verplaatsbaar toestel is niet automatisch een inbreuk van de installatie: kijk in welke rubriek de agent ze vermeldt. Zie [wat het huishoudelijk verslag onderscheidt](#subsectie-6572-inhoud-van-het-rapport-van-inspectiebezoek-voor-huishoudelijke-installaties).
 
-- **Fysieke schade** 🛡️: Barsten, degradatie of slijtage van kabels, behuizingen of beveiligingsapparatuur.
-- **Tekenen van oververhitting** 🔥: Verkleuringen of brandgeuren die mogelijke storingen aangeven.
-- **Conformiteit van de installatie** ✅: Controle of de apparatuur correct is geïnstalleerd volgens de geldende normen.
-
-> :::warning **Let op waarschuwingssignalen!** ⚠️
-> Negeer nooit tekenen van oververhitting of zichtbare schade; dit kan leiden tot ernstige storingen.
-> :::
+[AREI Boek 1, § 6.5.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=214).
 
 ---
 
 ### Sectie 6.5.5. Testcontroles
 
-De **tests** zijn bedoeld om de werking van de beveiligings- en uitschakelsystemen te verifiëren. Dit omvat:
+§ 6.5.5 laat toe de modaliteiten van de proeven bij besluit vast te leggen. De eigen test van een differentieelschakelaar, de controle van foutlussen en de continuïteitscontrole beantwoorden verschillende vragen. In het huishoudelijk verslag staan ze apart: uitschakelen via de testknop bewijst de continuïteit van de beschermingsgeleider niet. Zie [differentieel en continuïteit in het verslag](#bativolt-rcd-inspection).
 
-1. **Testen van aardlekschakelaars en zekeringen** 💥: Verifiëren dat ze effectief reageren op overbelasting.
-2. **Testen van differentieelschakelaars (RCD’s)** 🛡️: Controleren of ze de voeding onderbreken bij lekstromen om elektrische schokken te voorkomen.
-3. **Simulatie van noodscenario's** 🚨: Voor kritieke installaties garanderen deze tests dat alle beveiligingsapparaten correct reageren.
-
-> :::example **Praktisch voorbeeld** 🔧
-> In een serverruimte, simuleer een stroomuitval om de respons van de zekeringen en noodcircuits te testen.
-> :::
+[AREI Boek 1, § 6.5.5](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=214).
 
 ---
 ### Sectie 6.5.6. Metingen tijdens inspecties
 
-Metingen tijdens inspecties leveren kwantitatieve gegevens die de nauwkeurige status van de installatie evalueren.
+Een controlebezoek omvat minstens de metingen van [§ 6.4.5](#sectie-645-metingen-tijdens-controles), waaronder isolatie en spreidingsweerstand, onder de voorwaarden van de tekst. In een **ontploffingsgevaarlijke zone** mag de isolatieweerstand om de **vijf jaar** worden gemeten. Het jaarlijkse controlebezoek wordt daardoor niet vijfjaarlijks: de [termijn van het bezoek](#sectie-652-frequentie-van-controlebezoeken) en die van de meting zijn verschillend.
 
-| **Type meting**                 | **Doelstelling**                                 |
-|---------------------------------|--------------------------------------------------|
-| **Isolatiemeting** ⚡           | Controleren van de isolatie van de geleiders om lekstromen te voorkomen. |
-| **Aardingsweerstand** 🌍        | Zekerstellen van de effectiviteit van de aardingsinstallatie. |
-| **Continuïteit van geleiders** 🔗 | Bevestigen van de continuïteit van de circuits voor optimale veiligheid. |
-
-> :::info **Waarom zijn deze metingen belangrijk?** 📊
-> Deze metingen geven een nauwkeurige beoordeling van de elektrische integriteit en helpen onzichtbare risico's te identificeren.
-> :::
+[AREI Boek 1, § 6.5.6](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=214).
 
 ---
 
@@ -443,15 +408,9 @@ Rapporten van inspectiebezoeken bevatten de resultaten van de controles en onder
 
 #### Subsectie 6.5.7.1. Algemeen
 
-De rapporten van inspectiebezoeken moeten het volgende bevatten:
+Het verslag gaat schriftelijk of elektronisch naar de eigenaar, beheerder of uitbater en blijft in het dossier van de installatie. Het erkende organisme of de bevoegde overheid die het bezoek uitvoerde, bewaart minstens **vijf jaar** een kopie. Die termijn geldt voor hun kopie en bepaalt niet wanneer het volgende bezoek plaatsvindt of wanneer de eigenaar het verslag uit het dossier mag verwijderen.
 
-- **Samenvatting van de inspecties** 📝: De uitgevoerde controles en hun resultaten.
-- **Waarnemingen en aanbevelingen** 📌: Identificatie van aandachtspunten die corrigerende maatregelen vereisen.
-- **Handtekeningen van verantwoordelijken** ✍️: Voor de authenticiteit van de inspecties.
-
-> :::note **Aanbeveling** 📃
-> Bewaar de rapporten gearchiveerd voor eenvoudig toegang tijdens toekomstige inspecties en onderhoudswerkzaamheden.
-> :::
+[AREI Boek 1, § 6.5.7.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=214).
 
 ---
 
@@ -471,15 +430,9 @@ Voor huishoudelijke installaties moet het rapport bondig maar volledig zijn en o
 
 #### Subsectie 6.5.7.3. Inhoud van het rapport van inspectiebezoek voor niet-huishoudelijke installaties
 
-Voor niet-huishoudelijke installaties vereist het rapport meer gedetailleerde informatie:
+§ 6.5.7.3 laat toe vorm en inhoud van een niet-huishoudelijk verslag bij besluit te regelen. Het artikel noemt geen verplichte functionele veiligheidsanalyse in elk verslag. Gebruik het model voor een woning ook niet automatisch voor een winkel of werkplaats. Kijk in het verslag welk deel is gekeurd en op welke basis. Bepaal voor [gemeenschappelijke delen van een wooncomplex eerst het toepasselijke regime](#periodicite-communs-residentiels).
 
-- **Analyse van functionele veiligheid** 🔍: Evaluatie van kritische apparaten en noodsystemen.
-- **Beschermingsmaatregelen voor gevoelige circuits** ⚙️: Controle van beveiligingen in risicovolle installaties (bijv. medische, industriële).
-- **Verslag van risicovolle zones** 🚨: Gedetailleerde informatie over maatregelen voor explosiegevaarlijke of kritieke zones.
-
-> :::caution **Let op voor risicovolle installaties** 🛠️
-> Installaties in kritieke zones vereisen een uitgebreide documentatie om te voldoen aan de strenge veiligheidseisen.
-> :::
+[AREI Boek 1, § 6.5.7.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=216).
 
 ---
 
