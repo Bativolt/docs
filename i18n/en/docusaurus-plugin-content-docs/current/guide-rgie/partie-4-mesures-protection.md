@@ -58,19 +58,21 @@ Protection against direct contact prevents or restricts access to live parts. Fo
 
 #### Sub-section 4.2.2.2. When using extra low voltage and safety extra low voltage
 
-Extra low voltage (ELV) is preferred in areas where shock risks are possible. Use equipment designed to operate at low voltage levels and secure installations to prevent accidents.
+“12 V” or “24 V” on a label does not by itself show that accessible bare parts are protected. § 4.2.2.2 refers to the conditions for safety extra-low voltage (SELV) and Table 4.1. Between two bare live parts accessible at the same time, the AC limit is **25 V** for dry or sweat-dampened skin (BB1), **12 V** for wet skin (BB2), and **6 V** for immersed skin (BB3). The DC limits differ: use the column for the relevant waveform.
 
-**Practical example**: In bathrooms, prioritize ELV devices to avoid any danger even in case of high humidity.
+Swimming pools and saunas have their own chapters. These limits alone do not tell you what equipment is permitted in a [location with a bath or shower](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-volumes).
+
+[Belgian RGIE Book 1 (French text), § 4.2.2.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=85).
 
 ---
 
 #### Sub-section 4.2.2.3. In ordinary locations
 
-In homes and offices, protection must include the following equipment:
+In ordinary locations, § 4.2.2.3 distinguishes voltage range and public access. At extra-low voltage, enclosures and barriers must be at least **IPXX-B**. At low voltage, protection is by enclosure or insulation. The minimum for an enclosure is **IPXX-D** where the public has access and **IPXX-B** elsewhere. Functional openings have a conditional exception, and public access also affects closure and dismantling requirements.
 
-- **Protected outlets**: Especially in damp areas like kitchens.
-- **Compliant installation**: By a qualified professional, to ensure compliance with standards.
-- **Regular inspections**: To verify the proper functioning of safety devices.
+Low-voltage socket contacts in places specifically intended for children (BA2) must be de-energized or screened once the plug is removed. This is separate from [the socket-outlet ratings in § 5.3.5.2(a)](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#sockets-ipxx-d).
+
+[Belgian RGIE Book 1 (French text), § 4.2.2.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=85).
 
 ---
 
@@ -90,12 +92,11 @@ Electrical cabinets and service areas require increased vigilance:
 
 #### Sub-section 4.2.3.1. Principles of Preventing Electric Shocks by Indirect Contact in Low Voltage
 
-| Prevention Principle   | Description                                                      |
-|------------------------|------------------------------------------------------------------|
-| **Insulation**         | Prevents direct contact using insulating materials.             |
-| **Protective Equipment** | Circuit breakers cut off the power in case of a fault.       |
-| **Earthing**           | Discharges fault currents to prevent electrocution.             |
-| **Training**           | Raises awareness of electrical installation hazards.            |
+An indirect contact might occur when someone touches an appliance casing made hazardous by an insulation fault. The regulation distinguishes fault prevention (safe construction and maintenance) from additional measures: double or reinforced insulation, SELV or separation where permitted, or automatic disconnection with a protective conductor. Earthing alone does not ensure disconnection within the required time.
+
+**Two supplies do not mean twice the protection.** If the installation can be supplied by two sources in parallel or by one alone, § 4.2.3.1 requires protection in both situations. DC components from converters or filters must not impair the protective devices.
+
+[Belgian RGIE Book 1 (French text), § 4.2.3.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=96).
 
 ---
 
@@ -127,19 +128,11 @@ Under § 4.2.3.2 the resistance to earth must be **as low as possible**. For dom
 
 #### Sub-section 4.2.3.3. Passive Protection in Low Voltage Without Automatic Power Shutdown
 
-**Passive protection in low voltage** aims to limit risks without requiring automatic power shutdown. This approach relies on design and insulation measures to protect users while ensuring power continuity in installations where sudden shutdowns could cause issues.
+Passive protection against **indirect contact** does not rely on automatic disconnection. § 4.2.3.3 distinguishes, among other measures, SELV (compliant source, voltage and installation), insulation of equipment (for example Class II), and electrical separation. A watertight enclosure does not by itself provide double or reinforced insulation.
 
-**Examples of Passive Protection:**
+Electrical separation has its own requirements for the source, circuit extent and exposed conductive parts. It is not achieved just by fitting any transformer. See also [the difference between Class I and Class II equipment](#sub-section-4243-protection-against-electric-shocks-by-indirect-contact-in-domestic-installations-).
 
-1. **Enclosed Design**: Live parts must be enclosed in **secure and waterproof cabinets** to minimize risks of accidental contact, especially in public or industrial environments where untrained personnel may be present.
-   
-2. **Enhanced Insulation**: All live equipment should be covered with high-quality insulating materials designed to prevent direct contact. The use of sleeves and insulating covers is essential to reduce the risk of accidents.
-
-3. **Durable and Resistant Materials**: Installations must use materials resistant to impacts, temperature variations, and humidity. This reduces the risk of insulation degradation that could expose live parts.
-
-:::info Practical Note 🛠️
-In industrial environments, passive devices are often preferred to limit production interruptions, but regular maintenance is required to ensure their effectiveness.
-:::
+[Belgian RGIE Book 1 (French text), § 4.2.3.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=97).
 
 ---
 
@@ -149,31 +142,11 @@ In industrial environments, passive devices are often preferred to limit product
 
 **Main equipotential bonding (§ 4.2.3.4.a.4).** Book 1 requires main bonding in each building. See [subsection 4.2.3.2](/docs/guide-rgie/partie-4-mesures-protection#bonding-parts) for the parts concerned. The conductor cross-section is covered separately in [§ 5.4.4.1](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#bonding-main-sizing).
 
-**Active protection** relies on monitoring devices that detect anomalies and automatically cut off the power in case of a fault, thus minimizing the risk of electric shock. This method is particularly effective in high-risk environments as it responds immediately to faults.
+**An alarm does not replace a disconnection device.** Under § 4.2.3.4(a.1), exposed conductive parts are connected to the protective conductor and a protective device provides automatic disconnection within the limits of the safety curve in Table 2.4. The choice depends in part on the earthing system and fault loop. A device that only signals a fault is not this protection.
 
-**Key Active Protection Devices:**
+In non-domestic installations, if protective devices cannot meet the required disconnection time, the text provides for conditional supplementary measures such as passive protection or supplementary equipotential bonding designed for that purpose. See also [the domestic case and RCD protection](#sub-section-4243-protection-against-electric-shocks-by-indirect-contact-in-domestic-installations-).
 
-| Active Protection             | Description                                                                                              |
-|-------------------------------|----------------------------------------------------------------------------------------------------------|
-| **Residual Current Devices (RCDs)** | Detect current leaks and cut off power to prevent shock risks.                                      |
-| **Visual and Audible Alerts** | Visual and audible alarms immediately notify about detected anomalies.                                   |
-| **Continuous Monitoring**     | Surveillance systems detect anomalies, with alerts for rapid intervention.                              |
-
-**How Residual Current Devices Work**: When a fault is detected (e.g., a current leak due to contact with a metal part), the RCD immediately cuts off the circuit. This prevents electrocution by quickly eliminating the risk of prolonged contact.
-
-:::warning Attention! ⚠️
-Residual Current Devices must be tested regularly to ensure they function correctly and provide continuous safety for the installation.
-:::
-
-**Concrete Examples of Active Protection Application:**
-
-1. **Domestic Appliances**: In kitchens or bathrooms, where the risk of contact with water is high, RCDs help reduce electrocution risks.
-
-2. **Industrial Environments**: In areas where equipment is frequently handled, such as assembly lines, continuous monitoring systems help detect anomalies before they cause accidents.
-
-3. **Public Places**: In public installations, such as hospitals, automatic shutdown devices and alarms alert staff in case of a problem, allowing for quick intervention.
-
-By combining **passive and active protections**, installations can maximize user safety and reduce the risk of serious electrical incidents.
+[Belgian RGIE Book 1 (French text), § 4.2.3.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=101).
 
 ---
 
@@ -181,16 +154,11 @@ By combining **passive and active protections**, installations can maximize user
 
 #### Sub-section 4.2.4.1. Scope of Application
 
-Protection against indirect electric shocks applies to installations operating at **low voltage** (LV) and **extra low voltage** (ELV), covering a wide variety of sectors and environments.
+Subject to the exceptions in point (b), protection against indirect contact is required when a person can touch **two exposed conductive parts** at once, or one such part and an extraneous conductive part, a non-insulating floor or wall, or earth potential. It is a contact criterion, not a list of high-risk buildings.
 
-| Installation Type             | Description                                                                                                                            | Practical Examples                    |
-|-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|
-| **Domestic Installations** 🏠  | Protecting occupants in homes, especially in damp areas like bathrooms and kitchens.                                                  | Houses, apartments                    |
-| **Industrial Installations** 🏭 | Preventing risks in high-power areas, often involving large equipment with high energy needs.                                          | Factories, assembly lines             |
-| **Commercial Buildings** 🏢    | Ensuring the safety of customers and staff in publicly accessible places.                                                             | Shops, offices, shopping centers      |
-| **Specialized Installations** 🏥 | Providing optimal protection in sensitive environments, such as hospitals, where even a minor electric shock could be critical.       | Hospitals, laboratories               |
+The applicable rules then depend on whether the installation is [domestic](#sub-section-4243-protection-against-electric-shocks-by-indirect-contact-in-domestic-installations-) or non-domestic; special locations and installations are covered in Part 7. Exposed metal conduit is not exempt merely because it is metal: the exemption in point (b) depends on insulation and cable classification.
 
-These areas require **strict safety standards**, with regular inspections to ensure that protection measures remain effective.
+[Belgian RGIE Book 1 (French text), § 4.2.4.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=112).
 
 ---
 
@@ -588,17 +556,11 @@ Breaking capacity must be at least the prospective short-circuit current at the 
 
 #### Sub-section 4.4.2.2. Placement of Protection Devices
 
-The placement of protection devices is key to their effectiveness:
+Start with the **origin of the circuit**, not simply proximity to a distribution board. § 4.4.2.2 requires short-circuit protection at the origin of a circuit made up of wiring with equivalent characteristics unless upstream protection still performs that function or a defined exception applies.
 
-1. **Proximity to the Electrical Panel**: Install devices as close as possible to the power sources for a rapid response in case of overcurrent.
+The **3 m** provision is not general permission: it conditionally allows the device to be positioned further along the wiring, subject to restrictions including no connections, branches or reductions in cross-section that could cause particular heating, and no proximity to combustible material. The provision for omitting protection entirely applies to separate limited cases.
 
-2. **Accessibility** 🔑: Devices must be easily accessible to allow for quick intervention in case of a fault. Provide space around devices for easy maintenance and handling.
-
-3. **Protection Against External Influences** ☔: Shield devices from environmental conditions like humidity or excessive heat, which may affect their operation.
-
-   :::tip Safety Best Practices 🔒
-   Install circuit breakers in waterproof enclosures in damp environments to maintain their reliability.
-   :::
+[Belgian RGIE Book 1 (French text), § 4.4.2.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=129).
 
 ---
 
@@ -614,65 +576,35 @@ The placement of protection devices is key to their effectiveness:
 
 #### Sub-section 4.4.3.1. Principle of Overload Protection
 
-Overload protection relies on the **continuous monitoring of current** flowing through the circuit:
+In principle, overload protection is positioned where a change in cross-section, material, installation method or construction **reduces current-carrying capacity**. Thus, capacity can change even when the conductor cross-section does not. See [current-carrying capacity and installation method](#sub-section-4414-current-carrying-capacity-of-electrical-wiring).
 
-- **Continuous Monitoring** 🔍: Protection devices constantly measure the current in the circuit and trigger a cut-off as soon as an overload is detected. This prevents conductor overheating and safeguards the installation.
-
-   :::tip Practical Note 💡
-   For residential installations, use thermal circuit breakers that provide effective overload protection and can be reset after tripping.
-   :::
+[Belgian RGIE Book 1 (French text), § 4.4.3.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=130).
 
 ---
 
 #### Sub-section 4.4.3.2. Overload Protection Devices
 
-Various devices can be used to detect and interrupt the current in case of an overload:
+The device rating does not tell you the current at which it instantly trips. § 4.4.3.2 compares the design current **IB**, device rated current **In** and wiring current-carrying capacity **IZ**: **IB ≤ In**, with **In lower than IZ** in the text of this subsection. It also limits the conventional operating current to **If ≤ 1.45 × IZ** and conventional non-operating current to **Inf ≤ 1.15 × IZ**. These are checks, not an automatic conversion between conductor cross-section and device rating.
 
-1. **Thermal Circuit Breakers** 🌡️: These devices contain a heat-sensitive element that reacts when the current exceeds the rated threshold, triggering a cut-off. Ideal for high-usage circuits, they are commonly used in residential and commercial installations.
+An [RCCB without integral overcurrent protection](#sub-section-4412-common-protective-device) does not perform this function, even if it is marked with a rated current in amperes.
 
-2. **Overload Fuses** 🔥: Similar to short-circuit fuses, but designed to melt in case of an overload. They provide rapid protection but must be replaced after use.
-
-| Device Type                   | Response Time | Application Conditions               |
-|-------------------------------|---------------|--------------------------------------|
-| **Thermal Circuit Breaker**   | Variable      | Frequently loaded circuits           |
-| **Overload Fuse**             | Fast          | Low-consumption applications         |
-
-   :::warning Caution! ⚠️
-   Ensure that the circuit breaker or fuse is correctly sized for the circuit’s requirements to avoid unnecessary tripping or overcurrent risks.
-   :::
+[Belgian RGIE Book 1 (French text), § 4.4.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=130).
 
 ---
 
 #### Sub-section 4.4.3.3. Exemptions
 
-In certain situations, **exemptions** from overload protection may be granted. These exemptions are typically specific and apply to particular installations:
+Low consumption alone is not an exemption. § 4.4.3.3 distinguishes **moving protection that remains in place** from **omitting overload protection** in defined cases. Depending on the case, check for branches or socket outlets, short-circuit protection, the earthing system and external influences. For example, protection built into a machine qualifies only if it is also suitable for its supply wiring. An overload exemption does not automatically remove the need for short-circuit protection.
 
-- **Low-Power Installations**: When the power consumption remains consistently below a critical threshold, specific overload protection may be deemed unnecessary.
-
-- **Circuit Design with Safety Margins**: If the installation is designed with a sufficient safety margin to handle overloads, exemptions may be considered.
-
-   :::info Did You Know? 🔍
-   Exemptions must be validated by a certified professional to ensure they do not compromise the safety of the installation.
-   :::
+[Belgian RGIE Book 1 (French text), § 4.4.3.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=130).
 
 ---
 
 #### Sub-section 4.4.3.4. Parallel Electrical Cables
 
-In installations with **parallel electrical cables**, additional precautions are necessary to ensure the load is evenly distributed across conductors.
+Separate protection for each cable is not invariably required. § 4.4.3.4 permits **one common protective device** for an elementary circuit made up of parallel wiring, if all runs have the same type, installation method, length and cross-section and there are no branches. In that case, the current-carrying capacity used is the sum of the individual capacities. Merely putting conductors in parallel does not meet these conditions.
 
-1. **Load Balancing** ⚖️: It is crucial to distribute loads evenly to prevent overloading a specific conductor.
-
-2. **Individual Protection** 🔌: Each parallel conductor must be individually protected to ensure optimal safety in case of an overload.
-
-| Cable Type                    | Required Protection         | Notes                          |
-|-------------------------------|-----------------------------|--------------------------------|
-| **Single Cable**              | Circuit breaker or fuse     | Standard protection            |
-| **Parallel Cables**           | Individual protection devices| Load balancing needed          |
-
-   :::tip Best Practices 🔧
-   Ensure that each conductor in a parallel configuration is equipped with appropriate protection devices to prevent overload risks.
-   :::
+[Belgian RGIE Book 1 (French text), § 4.4.3.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=131).
 
 ### Section 4.4.4. Overcurrent Protection for Phase and Neutral Conductors 🌍
 

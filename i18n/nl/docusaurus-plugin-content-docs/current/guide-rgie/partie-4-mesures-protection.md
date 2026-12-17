@@ -58,19 +58,21 @@ Bescherming tegen rechtstreekse aanraking maakt toegang tot actieve delen onmoge
 
 #### Ondersectie 4.2.2.2. Bij gebruik van zeer laagspanning en veiligheidslaagspanning
 
-Zeer laagspanning (ZLV) wordt gebruikt in zones waar een schokrisico bestaat. Gebruik apparatuur die is ontworpen om te werken bij lage spanningsniveaus en beveilig de installaties om ongevallen te voorkomen.
+Een opschrift ‘12 V’ of ‘24 V’ bewijst op zich niet dat bereikbare blanke delen afdoende beschermd zijn. § 4.2.2.2 verwijst naar de voorwaarden voor zeer lage veiligheidsspanning (ZLVS) en tabel 4.1. Tussen twee gelijktijdig bereikbare blanke actieve delen bedraagt de grens bij wisselspanning **25 V** bij een droge of bezwete huid (BB1), **12 V** bij een natte huid (BB2) en **6 V** bij een ondergedompelde huid (BB3). Voor gelijkspanning gelden andere waarden: gebruik de kolom voor de betrokken stroomvorm.
 
-**Praktisch voorbeeld**: In badkamers heeft ZLV-apparatuur de voorkeur om gevaren te vermijden, zelfs bij hoge luchtvochtigheid.
+Voor zwembaden en sauna’s gelden afzonderlijke hoofdstukken. Deze waarden zeggen op zich niet welk materieel in een [ruimte met bad of douche](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-volumes) is toegestaan.
+
+[AREI Boek 1, § 4.2.2.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=82).
 
 ---
 
 #### Ondersectie 4.2.2.3. In gewone ruimtes
 
-In woningen en kantoren moet de bescherming de volgende voorzieningen omvatten:
+Voor gewone ruimten onderscheidt § 4.2.2.3 het spanningsgebied en de toegankelijkheid voor het publiek. Bij zeer lage spanning voldoen omhulsels en hindernissen minstens aan **IPXX-B**. Bij laagspanning geldt bescherming door omhulsel of isolatie. Een omhulsel voldoet minstens aan **IPXX-D** waar het publiek toegang heeft en aan **IPXX-B** elders. Voor functionele openingen geldt een voorwaardelijke uitzondering; publieke toegang brengt ook eisen mee voor sluiting en demontage.
 
-- **Beveiligde stopcontacten**: Vooral in vochtige ruimtes zoals keukens.
-- **Conforme installatie**: Door een gekwalificeerde professional, om naleving van de normen te waarborgen.
-- **Regelmatige inspecties**: Om de werking van de beveiligingsapparatuur te controleren.
+Op plaatsen die speciaal voor kinderen bestemd zijn (BA2) moeten contacten van laagspanningscontactdozen spanningsloos worden of volledig afgeschermd zijn zodra de stekker eruit is. Dit staat los van [de beschermingsgraden voor de contactdoos zelf in § 5.3.5.2.a](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#stopcontacten-ipxx-d).
+
+[AREI Boek 1, § 4.2.2.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=82).
 
 ---
 
@@ -90,12 +92,11 @@ De **bescherming tegen indirect contact** richt zich op het voorkomen van aanrak
 
 #### Ondersectie 4.2.3.1. Principes voor preventie van elektrische schokken door indirect contact bij laagspanning
 
-| Preventieprincipe        | Beschrijving                                                    |
-|--------------------------|-----------------------------------------------------------------|
-| **Isolatie**             | Voorkomt direct contact door isolatiematerialen.                |
-| **Beschermingsapparatuur** | Automatische uitschakeling door aardlekschakelaars.           |
-| **Aarding**              | Voert foutstromen af om elektrocutie te voorkomen.             |
-| **Training**             | Bewustmaking over de gevaren van elektrische installaties.     |
+Een voorbeeld van onrechtstreekse aanraking is het aanraken van een toestelbehuizing die door een isolatiefout gevaarlijk onder spanning staat. Het reglement onderscheidt het voorkomen van fouten (veilige constructie en onderhoud) van aanvullende maatregelen: dubbele of versterkte isolatie, zeer lage veiligheidsspanning of veiligheidsscheiding waar toegestaan, of automatische uitschakeling met een beschermingsgeleider. Aarding alleen waarborgt geen uitschakeling binnen de vereiste tijd.
+
+**Twee voedingsbronnen betekenen niet dubbel zoveel bescherming.** Als twee bronnen parallel kunnen voeden, of één bron alleen, vereist § 4.2.3.1 bescherming in beide situaties. Gelijkstroomcomponenten van omvormers of filters mogen de beveiliging niet verstoren.
+
+[AREI Boek 1, § 4.2.3.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=93).
 
 ---
 
@@ -127,19 +128,11 @@ Volgens § 4.2.3.2 moet de spreidingsweerstand **zo laag mogelijk** zijn. Voor e
 
 #### Ondersectie 4.2.3.3. Passieve bescherming bij laagspanning zonder automatische uitschakeling
 
-De **passieve bescherming bij laagspanning** richt zich op het beperken van risico's zonder dat er een automatische uitschakeling van de stroom nodig is. Deze aanpak maakt gebruik van ontwerp- en isolatiemaatregelen die gebruikers beschermen en tegelijkertijd de continuïteit van de stroomvoorziening handhaven.
+Passieve bescherming tegen **onrechtstreekse aanraking** berust niet op automatische uitschakeling. § 4.2.3.3 onderscheidt onder meer zeer lage veiligheidsspanning (geschikte bron, spanning en installatie), isolatie van materieel (bijvoorbeeld klasse II) en veiligheidsscheiding. Een waterdicht omhulsel biedt op zich geen dubbele of versterkte isolatie.
 
-**Voorbeelden van passieve bescherming:**
+Veiligheidsscheiding stelt eigen eisen aan de voedingsbron, de omvang van de stroombaan en de massa’s. Een willekeurige transformator volstaat niet. Zie ook [het verschil tussen toestellen van klasse I en II](#ondersectie-4243-bescherming-tegen-indirecte-elektrische-schokken-in-huishoudelijke-installaties-).
 
-1. **Gesloten ontwerp**: Onder spanning staande delen moeten worden omsloten in **veilige en waterdichte kasten** om accidenteel contact te voorkomen, vooral in industriële en openbare ruimtes.
-   
-2. **Versterkte isolatie**: Alle onder spanning staande apparatuur moet worden bedekt met hoogwaardige isolatiematerialen om direct contact te voorkomen. Het gebruik van geïsoleerde buizen en afdekkappen is essentieel om het risico op ongevallen te verminderen.
-
-3. **Duurzame materialen**: Gebruik materialen die bestand zijn tegen schokken, temperatuurschommelingen en vochtigheid om slijtage van de isolatie te voorkomen.
-
-:::info Praktische tip 🛠️
-In industriële omgevingen wordt passieve bescherming vaak verkozen om onderbrekingen van de productie te beperken, maar regelmatige inspectie is vereist om de effectiviteit te waarborgen.
-:::
+[AREI Boek 1, § 4.2.3.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=94).
 
 ---
 
@@ -149,31 +142,11 @@ In industriële omgevingen wordt passieve bescherming vaak verkozen om onderbrek
 
 **Hoofdequipotentiaalverbinding (§ 4.2.3.4.a.4).** Boek 1 voorziet een hoofdequipotentiaalverbinding in elk gebouw. Zie [onderafdeling 4.2.3.2](/docs/guide-rgie/partie-4-mesures-protection#bonding-parts) voor de betrokken delen. Voor de doorsnede van de geleider geldt een aparte regel: [§ 5.4.4.1](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#bonding-main-sizing).
 
-De **actieve bescherming** maakt gebruik van bewakingssystemen die afwijkingen detecteren en automatisch de stroom uitschakelen bij storingen, waardoor het risico op een elektrische schok wordt geminimaliseerd. Deze methode is bijzonder effectief in risicovolle omgevingen omdat deze onmiddellijk reageert op fouten.
+**Een alarm vervangt geen uitschakelbeveiliging.** Volgens § 4.2.3.4.a.1 worden de massa’s met de beschermingsgeleider verbonden en zorgt een beveiliging voor automatische uitschakeling binnen de grenzen van de veiligheidscurve in tabel 2.4. De keuze hangt onder meer af van het aardingssysteem en de foutlus. Een toestel dat alleen een fout signaleert, biedt die bescherming niet.
 
-**Belangrijkste actieve beschermingsapparaten:**
+Kan in een niet-huishoudelijke installatie de vereiste uitschakeltijd niet met de beveiliging worden bereikt, dan voorziet de tekst in aanvullende maatregelen onder voorwaarden, zoals passieve bescherming of een daarvoor ontworpen bijkomende equipotentiale verbinding. Zie ook [de huishoudelijke toepassing en de differentieelbeveiliging](#ondersectie-4243-bescherming-tegen-indirecte-elektrische-schokken-in-huishoudelijke-installaties-).
 
-| Actieve Bescherming                | Beschrijving                                                                                             |
-|------------------------------------|---------------------------------------------------------------------------------------------------------|
-| **Aardlekschakelaars**             | Detecteren lekstromen en schakelen de stroom uit om elektrocutie te voorkomen.                          |
-| **Visuele en hoorbare waarschuwingen** | Alarmsignalen waarschuwen direct bij gedetecteerde afwijkingen.                                        |
-| **Continue monitoring**            | Systemen voor bewaking detecteren afwijkingen en geven direct meldingen voor snelle interventie.        |
-
-**Werking van aardlekschakelaars**: Wanneer een fout wordt gedetecteerd (bijvoorbeeld een lekstroom naar een metalen onderdeel), schakelt de aardlekschakelaar onmiddellijk het circuit uit. Dit voorkomt elektrocutie door het risico op langdurig contact te elimineren.
-
-:::warning Let op! ⚠️
-Aardlekschakelaars moeten regelmatig worden getest om te controleren of ze correct functioneren en om de continue veiligheid van de installatie te waarborgen.
-:::
-
-**Voorbeelden van actieve bescherming in de praktijk:**
-
-1. **Huishoudelijke apparaten**: In keukens en badkamers, waar het risico op contact met water hoog is, beperken aardlekschakelaars de kans op elektrocutie.
-
-2. **Industriële omgevingen**: In gebieden waar vaak apparatuur wordt gehanteerd, zoals productielijnen, zorgen bewakingssystemen voor tijdige reacties op afwijkingen voordat deze ongelukken veroorzaken.
-
-3. **Openbare plaatsen**: In installaties zoals ziekenhuizen waarschuwen automatische uitschakelingssystemen en alarmen het personeel bij problemen, zodat er snel ingegrepen kan worden.
-
-Door een **combinatie van passieve en actieve beschermingsmaatregelen** toe te passen, kunnen installaties de veiligheid van gebruikers maximaliseren en de risico's op ernstige elektrische incidenten verminderen.
+[AREI Boek 1, § 4.2.3.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=98).
 
 ---
 
@@ -181,16 +154,11 @@ Door een **combinatie van passieve en actieve beschermingsmaatregelen** toe te p
 
 #### Ondersectie 4.2.4.1. Toepassingsgebied
 
-De beschermingsmaatregelen tegen elektrische schokken door indirect contact zijn van toepassing op installaties die werken op **laagspanning** (LS) en **zeer laagspanning** (ZLS), en bestrijken daarmee een breed scala aan sectoren en omgevingen.
+Behoudens de uitzonderingen onder punt b is bescherming tegen onrechtstreekse aanraking vereist als iemand gelijktijdig **twee massa’s** kan aanraken, of een massa en een vreemd geleidend deel, een niet-isolerende vloer of wand, of het aardpotentiaal. Het gaat om mogelijke aanrakingen, niet om een lijst met risicogebouwen.
 
-| Type installatie             | Beschrijving                                                                                                                                                 | Praktische voorbeelden                 |
-|------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------|
-| **Huishoudelijke installaties** 🏠 | Bescherming van bewoners, vooral in vochtige ruimtes zoals badkamers en keukens.                                                                           | Huizen, appartementen                  |
-| **Industriële installaties** 🏭 | Risicobeheersing in gebieden met hoge elektrische belasting, vaak met grote apparatuur en zware energiebehoeften.                                            | Fabrieken, productielijnen             |
-| **Commerciële gebouwen** 🏢   | Veiligheid van klanten en personeel in openbare ruimten waar veel mensen aanwezig zijn.                                                                      | Winkels, kantoren, winkelcentra        |
-| **Speciale installaties** 🏥  | Optimale bescherming in gevoelige omgevingen, zoals ziekenhuizen, waar zelfs een kleine elektrische schok kritieke gevolgen kan hebben.                      | Ziekenhuizen, laboratoria              |
+Welke regels vervolgens gelden, hangt af van het [huishoudelijke](#ondersectie-4243-bescherming-tegen-indirecte-elektrische-schokken-in-huishoudelijke-installaties-) of niet-huishoudelijke karakter van de installatie; deel 7 behandelt bijzondere ruimten en installaties. Een zichtbare metalen buis is niet vrijgesteld omdat ze van metaal is: punt b koppelt die uitzondering aan isolatie en classificatie.
 
-Deze toepassingen vereisen **strenge veiligheidsnormen**, met regelmatige inspecties om ervoor te zorgen dat de beschermingsmaatregelen altijd effectief blijven.
+[AREI Boek 1, § 4.2.4.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=109).
 
 ---
 
@@ -587,17 +555,11 @@ Het afschakelvermogen moet minstens gelijk zijn aan de te verwachten kortsluitst
 
 #### Ondersectie 4.4.2.2. Locatie van beschermingsapparaten
 
-De locatie van beschermingsapparaten is cruciaal voor hun effectiviteit:
+Het uitgangspunt is de **oorsprong van de stroombaan**, niet louter de afstand tot het bord. Volgens § 4.4.2.2 is kortsluitbeveiliging vereist aan de oorsprong van een stroombaan met leidingen met gelijkwaardige kenmerken, tenzij een stroomopwaarts toestel die functie nog verzekert of een nauw omschreven uitzondering geldt.
 
-1. **Dicht bij het verdeelbord**: Installeer de apparaten zo dicht mogelijk bij de stroombron voor een snelle interventie bij overstromen.
+De bepaling van **3 m** is geen algemene toestemming. Ze bepaalt onder welke voorwaarden het toestel verderop mag staan: onder meer geen verbindingen, aftakkingen of geleidervernauwingen die bijzondere opwarming kunnen veroorzaken en geen brandbaar materiaal in de nabijheid. Volledige vrijstelling is een andere bepaling voor beperkte gevallen.
 
-2. **Toegankelijkheid** 🔑: De apparaten moeten toegankelijk zijn voor snelle interventie bij storingen. Zorg voor voldoende ruimte rondom de apparaten voor eenvoudig onderhoud.
-
-3. **Bescherming tegen externe invloeden** ☔: Bescherm de apparaten tegen omgevingsfactoren zoals vocht en overmatige hitte, die hun werking kunnen beïnvloeden.
-
-   :::tip Veiligheidspraktijken 🔒
-   Installeer schakelaars in waterdichte kasten in vochtige omgevingen om hun betrouwbaarheid te waarborgen.
-   :::
+[AREI Boek 1, § 4.4.2.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=127).
 
 ## HOOFDSTUK 4.4. ELEKTRISCHE BESCHERMING TEGEN OVERBELASTING ⚡
 
@@ -611,65 +573,35 @@ Bescherming tegen **overbelasting** is essentieel om oververhitting van geleider
 
 #### Ondersectie 4.4.3.1. Principe van overbelastingsbeveiliging
 
-De beveiliging berust op de **continue bewaking van de stroom** die door het circuit stroomt:
+Overbelastingsbeveiliging bevindt zich in beginsel op de plaats waar een andere doorsnede, aard, plaatsingswijze of samenstelling **de toelaatbare stroom verlaagt**. De stroomcapaciteit kan dus wijzigen zonder verandering van geleiderdoorsnede. Zie [toelaatbare stroom en plaatsingswijze](#ondersectie-4414-toelaatbare-stroom-in-elektrische-leidingen).
 
-- **Continue bewaking** 🔍: Beschermingsapparaten meten constant de stroom in het circuit en schakelen uit zodra een overbelasting wordt gedetecteerd. Dit voorkomt oververhitting van de geleiders en beschermt de installatie.
-
-   :::tip Praktische tip 💡
-   Gebruik thermische schakelaars in residentiële installaties voor een effectieve bescherming tegen overbelasting en de mogelijkheid om opnieuw in te schakelen.
-   :::
+[AREI Boek 1, § 4.4.3.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=127).
 
 ---
 
 #### Ondersectie 4.4.3.2. Apparaten voor overbelastingsbeveiliging
 
-Verschillende apparaten kunnen worden gebruikt om de stroom te detecteren en te onderbreken bij overbelasting:
+De nominale stroom zegt niet bij welke stroom het toestel onmiddellijk uitschakelt. § 4.4.3.2 vergelijkt de bedrijfsstroom **IB**, de nominale stroom van de beveiliging **In** en de toelaatbare stroom van de leiding **IZ**: **IB ≤ In**, waarbij volgens de tekst van deze onderafdeling **In kleiner dan IZ** is. Daarnaast begrenst de tekst de conventionele aanspreekstroom tot **If ≤ 1,45 × IZ** en de conventionele niet-aanspreekstroom tot **Inf ≤ 1,15 × IZ**. Dit zijn controlevoorwaarden, geen automatische omzetting van doorsnede naar nominale stroom.
 
-1. **Thermische schakelaars** 🌡️: Deze apparaten bevatten een hittegevoelig element dat reageert wanneer de stroom boven de nominale waarde komt, waardoor de stroom wordt onderbroken. Ze worden veel gebruikt in residentiële en commerciële installaties.
+Een [differentieelschakelaar zonder ingebouwde overstroombeveiliging](#ondersectie-4412-gemeenschappelijke-beveiligingsinrichting) heeft deze functie niet, ook niet als er een nominale stroom in ampère op staat.
 
-2. **Overbelastingszekeringen** 🔥: Vergelijkbaar met kortsluitzekeringen, maar ontworpen om te smelten bij overbelasting. Ze bieden snelle bescherming maar moeten na gebruik worden vervangen.
-
-| Type apparaat            | Reactietijd        | Gebruikstoepassing                      |
-|--------------------------|-------------------|-----------------------------------------|
-| **Thermische schakelaar**| Variabel          | Circuits met frequente spanning         |
-| **Overbelastingszekering** | Snel             | Toepassingen met lage belasting         |
-
-   :::warning Let op! ⚠️
-   Zorg ervoor dat de schakelaar of zekering correct is gedimensioneerd voor het circuit om ongewenste uitschakelingen of risico's op overstromen te voorkomen.
-   :::
+[AREI Boek 1, § 4.4.3.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=127).
 
 ---
 
 #### Ondersectie 4.4.3.3. Uitzonderingen
 
-In sommige gevallen kunnen er **uitzonderingen** worden gemaakt op de overbelastingsbeveiliging. Deze uitzonderingen zijn meestal specifiek en van toepassing op bijzondere installaties:
+Een laag verbruik geeft geen algemene vrijstelling. § 4.4.3.3 maakt onderscheid tussen **het verplaatsen van een beveiliging die behouden blijft** en **het weglaten van overbelastingsbeveiliging** in omschreven gevallen. Afhankelijk van het geval moet men onder meer aftakkingen en contactdozen, kortsluitbeveiliging, het aardingssysteem en de uitwendige invloeden nagaan. Een in een machine ingebouwde beveiliging telt bijvoorbeeld enkel mee als ze ook voor de voedingsleiding geschikt is. Een vrijstelling voor overbelasting is niet automatisch een vrijstelling voor kortsluiting.
 
-- **Installaties met lage belasting**: Wanneer het stroomverbruik altijd onder een kritisch niveau blijft, kan specifieke overbelastingsbeveiliging als niet nodig worden beschouwd.
-
-- **Ontwerp met veiligheidsmarges**: Als de installatie met voldoende veiligheidsmarges is gedimensioneerd om overbelastingen op te vangen, kunnen uitzonderingen worden overwogen.
-
-   :::info Weetje 🔍
-   Uitzonderingen moeten worden gevalideerd door een erkende professional om ervoor te zorgen dat de veiligheid van de installatie niet in gevaar komt.
-   :::
+[AREI Boek 1, § 4.4.3.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=127).
 
 ---
 
 #### Ondersectie 4.4.3.4. Parallelle elektrische leidingen
 
-Bij installaties met **parallelle elektrische leidingen** zijn extra voorzorgsmaatregelen nodig om de belasting gelijkmatig over de geleiders te verdelen.
+Afzonderlijke beveiliging per leiding is niet altijd verplicht. § 4.4.3.4 laat **één gemeenschappelijke beveiliging** toe voor een elementaire stroombaan met parallelle leidingen, als alle leidingen dezelfde aard, plaatsingswijze, lengte en doorsnede hebben en geen aftakkingen bevatten. In dat geval gebruikt men de som van de toelaatbare stromen van de afzonderlijke leidingen. Alleen geleiders parallel verbinden volstaat niet om aan deze voorwaarden te voldoen.
 
-1. **Belastingverdeling** ⚖️: Het is essentieel dat de belasting gelijkmatig wordt verdeeld om overbelasting van een specifieke geleider te voorkomen.
-
-2. **Individuele bescherming** 🔌: Elke parallelle geleider moet individueel worden beschermd om optimale veiligheid te garanderen bij overbelasting.
-
-| Type leiding                | Vereiste bescherming         | Opmerkingen                       |
-|-----------------------------|------------------------------|-----------------------------------|
-| **Enkele leiding**          | Schakelaar of zekering       | Standaardbescherming              |
-| **Parallelle leiding**      | Individuele apparaten        | Belastingverdeling vereist        |
-
-   :::tip Beste praktijken 🔧
-   Zorg ervoor dat de beschermingsapparaten geschikt zijn voor elke geleider in een parallelle configuratie om risico's op overbelasting te vermijden.
-   :::
+[AREI Boek 1, § 4.4.3.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=128).
 
 ---
 ### Sectie 4.4.4. Bescherming tegen overstroom van fase- en neutrale geleiders 🌍
