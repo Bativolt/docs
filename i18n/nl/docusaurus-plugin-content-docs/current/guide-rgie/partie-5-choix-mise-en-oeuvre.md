@@ -1227,27 +1227,25 @@ Tussen **een massa en een vreemd geleidend deel** geldt minstens de helft van de
 
 ### Afdeling 5.5.1. Algemeenheden
 
-Veiligheidsinstallaties moeten zorgen voor een **continue voeding** van kritieke apparaten, met name in openbare en industriële gebouwen. Belangrijke voorzieningen omvatten: **noodverlichting**, **brandalarmen**, en **ventilatiesystemen**.
+Een noodvoeding alleen maakt nog geen veiligheidsinstallatie. De uitbater of zijn afgevaardigde analyseert de risico’s: welke functies behouden moeten blijven, hoe lang en met welke bronkenmerken. De analyse en de lijst met maatregelen blijven beschikbaar voor controle. Bij een ander toegelaten referentiekader blijven de voorschriften van dit hoofdstuk die het niet behandelt en de wettelijke verplichtingen gelden.
+
+[AREI Boek 1, § 5.5.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=190).
 
 ---
 
 ### Afdeling 5.5.2. Doelstellingen
 
-De belangrijkste doelstellingen van veiligheidsinstallaties zijn:
+Het reglement onderscheidt **uitval van de normale bron, brand en een elektrische fout**. Een batterij die bij stroomuitval overneemt, bewijst op zich niet dat de functie in beide andere situaties behouden blijft. Ook uitwendige invloeden die de werking kunnen verstoren tellen mee. [Bekijk hoe de gebruiksduur wordt bepaald](#afdeling-554-bepaling-van-de-bedrijfstijd-van-veiligheidsvoorzieningen).
 
-- **Veiligheid van bewoners**: Het waarborgen van de werking van noodapparatuur.
-- **Vergemakkelijking van evacuatie**: Optimale omstandigheden creëren voor een snelle en veilige evacuatie.
-- **Preventie van ongevallen**: Risico's verminderen bij elektrische storingen.
-
-> **Veiligheidstip** 🚨: Overweeg bij het ontwerpen van een veiligheidsinstallatie een redundantie van kritieke systemen om uitval van de hoofdvoeding op te vangen.
+[AREI Boek 1, § 5.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=191).
 
 ---
 
 ### Afdeling 5.5.3. Bepaling van veiligheidsinstallaties
 
-De keuze van veiligheidsinstallaties hangt af van het **type gebouw**, het **aantal bewoners**, en de **aanwezige risico's**.
+§ 5.5.3 betreft installaties die een wettelijke eis voorschrijft of die de risicoanalyse van de uitbater of zijn afgevaardigde aanwijst. Verbruikers met positieve veiligheid vallen hier volgens dit hoofdstuk niet onder. De lijst vermeldt voor elke installatie de grondslag. De uitbater of zijn afgevaardigde parafeert de plannen vóór ontwerp en uitvoering; het erkend organisme parafeert voor ontvangst en controleert of de installatie overeenstemt met de plannen. Zie [een voorbeeld met veiligheidsverlichting](/docs/checklist/luminaires-de-secours#1-belang-van-noodverlichting).
 
-> **Praktisch voorbeeld** 🏥: In een ziekenhuis is een betrouwbare noodvoeding van vitaal belang voor levensondersteunende apparaten. Noodaggregaten worden vaak gebruikt om de continuïteit van zorg te waarborgen bij stroomuitval.
+[AREI Boek 1, § 5.5.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=192).
 
 ---
 
@@ -1269,11 +1267,15 @@ Veiligheidsvoorzieningen kunnen al dan niet een eigen noodvoeding bevatten. Er z
 
 #### Onderafdeling 5.5.5.1. Veiligheidsverbruikers met geïntegreerde noodvoeding
 
-Een ingebouwde batterij moet automatisch inschakelen wanneer de normale bron uitvalt en minstens de duur uit §5.5.4 halen. Een laadindicator bewijst niet hoelang ze werkelijk werkt.
+Een geïntegreerde bron neemt automatisch over wanneer de normale bron uitvalt en moet de voorziene functiebehoudtijd halen. Een laadlampje bewijst die duur niet. Het referentiekader of de risicoanalyse bepaalt onder meer de testfrequentie; de uitbater zorgt voor onderhoud en regelmatige proeven, en de interventies worden gedocumenteerd. [Vergelijk autonome en centrale voeding](/docs/checklist/luminaires-de-secours#2-soorten-noodverlichting).
+
+[AREI Boek 1, § 5.5.5.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=192).
 
 #### Onderafdeling 5.5.5.2. Veiligheidsverbruikers met externe noodvoeding
 
-Controleer bij een afzonderlijke bron de automatische voeding van de betrokken toestellen bij uitval, de duur en de projecteisen voor omschakeling en testen.
+Twee afzonderlijke aansluitingen op het distributienet vormen geen veiligheidsbron in de zin van dit onderdeel. De risicoanalyse bepaalt onder meer de termijn en de volgorde van de automatische omschakeling. De afzonderlijke bron moet de aangesloten functies gedurende de vereiste tijd behouden. Er zijn regelmatige omschakelproeven nodig, **waarvan minstens één per jaar onder belasting**, met registratie van de interventies. [Zie testen en onderhoud van verlichting](/docs/checklist/luminaires-de-secours#4-controle-en-onderhoud-van-noodverlichting).
+
+[AREI Boek 1, § 5.5.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=192).
 
 ---
 
@@ -1283,28 +1285,27 @@ Bij brand moeten bepaalde veiligheidsinstallaties operationeel blijven om evacua
 
 #### Onderafdeling 5.5.6.1. Algemeenheden
 
-Veiligheidsinstallaties moeten bestand zijn tegen de effecten van brand en moeten de **kritieke circuits** lang genoeg operationeel houden om de veiligheid van de bewoners te waarborgen.
+Niet elk toestel moet dezelfde brandweerstand hebben. Bij een geïntegreerde bron vereist § 5.5.6.1 geen brandweerstand voor het toestel of zijn voedingskring. Andere voorschriften kunnen dit wel vereisen; beoordeel ook besturings-, signalisatie- en communicatiekabels volgens hun invloed op de werking. Bij een afzonderlijke bron gelden de volgende bepalingen voor de bron en de veiligheidsstroombanen.
+
+[AREI Boek 1, § 5.5.6.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=193).
 
 #### Onderafdeling 5.5.6.2. Externe noodvoeding
 
-Externe noodvoedingen, zoals noodaggregaten, moeten **ver van risicogebieden** worden geplaatst om blootstelling aan vlammen te voorkomen.
+De tekst legt geen algemene afstand op tussen een generator en het gebouw. Bij een afzonderlijke bron moet het lokaal tegenover aangrenzende lokalen minstens zo lang brandwerend zijn als vereist voor elk gevoed toestel. Rookafvoer- en ventilatieleidingen die door andere lokalen lopen moeten eveneens voldoen aan de vereiste duur van het bronlokaal.
 
-> **Belangrijk punt** 🔥: Externe noodaggregaten moeten op veilige afstand van gebouwen worden geplaatst om storingen te voorkomen bij branduitbreiding.
+[AREI Boek 1, § 5.5.6.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=193).
 
 #### Onderafdeling 5.5.6.3. Verdeel- en schakelkasten van veiligheidsvoorzieningen
 
-**Veiligheidskasten** centraliseren het beheer van de veiligheidsvoorzieningen en bieden extra bescherming voor kritieke apparatuur.
+Een veiligheidsbord bevindt zich normaal in een apart brandwerend lokaal of is zelf met toebehoren brandwerend voor de vereiste duur van elk gevoed toestel. Toegang is voor BA4/BA5, behoudens de genoemde uitzonderingen, onder meer bepaalde bedienings- en signalisatiepanelen die om veiligheidsredenen toegankelijk blijven. Een automaat bewijst de brandweerstand niet.
 
-| **Element**             | **Functie**                                       |
-|-------------------------|---------------------------------------------------|
-| **Veiligheidskast**     | Centraliseert en beveiligt noodcircuits          |
-| **Stroomonderbrekers**  | Beschermt tegen overbelasting en kortsluiting     |
+[AREI Boek 1, § 5.5.6.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=194).
 
 #### Onderafdeling 5.5.6.4. Elektrische leidingen van veiligheidscircuits
 
-De leidingen van veiligheidscircuits moeten worden beschermd tegen hoge temperaturen en brandrisico's.
+Een metalen buis bewijst geen functiebehoud. § 5.5.6.4 maakt onderscheid tussen een niet-redundante brandwerende leiding en redundantie onder voorwaarden. Beoordeel het geheel, ook de dragers en gebruikte aftakdozen. De uitzonderingen van **10 m** gelden alleen in de beschreven gevallen; niet elk traject van 10 m is vrijgesteld. Zie ook [het verschil tussen brandreactie en functiebehoud](/docs/guide-rgie/partie-4-mesures-protection#ondersectie-4334-classificatie-van-geïsoleerde-geleiders-en-kabels).
 
-> **Technische opmerking** 🔧: Gebruik **metalen buizen** of **geïsoleerde leidingen** om de integriteit van veiligheidskabels te waarborgen bij blootstelling aan vlammen.
+[AREI Boek 1, § 5.5.6.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=194).
 
 ---
 
@@ -1331,30 +1332,23 @@ Veiligheidsapparaten hebben specifieke beschermingen nodig om fouten te beheren 
 
 #### Onderafdeling 5.5.7.3. Bescherming tegen overbelasting in veiligheidscircuits
 
-Om de veiligheid te waarborgen, zijn veiligheidscircuits voorzien van **overbelastingsbeveiligingen** die zijn afgestemd op de capaciteit van elk apparaat. Deze apparaten voorkomen dat circuits hun maximale belasting overschrijden, waardoor de betrouwbaarheid wordt gemaximaliseerd.
+Overbelastingsbeveiliging blijft de regel. Weglaten kan enkel in een omschreven geval van § 5.5.7.3. Bij bepaalde veiligheidsmotoren met beperkte bedrijfstijd moet onder meer vaststaan waarom de werking bij een fout behouden moet blijven, moet overbelasting worden bewaakt en moet de leiding met apparatuur daartegen bestand zijn. Een motor op de kring is op zich geen vrijstelling.
 
-> **Toepassingsvoorbeeld** 🔋: Noodverlichting met overbelastingsbeveiliging blijft beschikbaar tijdens een evacuatie, zelfs bij stroomuitval.
+[AREI Boek 1, § 5.5.7.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=196).
 
 #### Onderafdeling 5.5.7.4. Bescherming tegen kortsluiting in veiligheidscircuits
 
-**Kortsluitingen** vormen een van de grootste bedreigingen voor veiligheidscircuits. Bij een kortsluiting moet de **schakelaar** onmiddellijk reageren om het beschadigde deel te isoleren zonder de rest van de installatie te beïnvloeden. Een snelle reactie vermindert niet alleen de kans op materiële schade, maar garandeert ook de veiligheid van andere actieve circuits.
+Kortsluitbeveiliging is de regel, met omschreven uitzonderingen. Als meerdere veiligheidsverbruikers dezelfde stroombaan delen, voorziet de bepaling een kortsluitisolator bij elke verbruiker, opdat één fout niet alle verbruikers spanningsloos maakt. Een louter ‘snelle’ automaat dekt die eis niet af.
 
-| **Circuittype**           | **Aanbevolen bescherming**                               |
-|---------------------------|-----------------------------------------------------------|
-| **Verlichtingscircuits**  | Gebruik een snelle schakelaar met hoge breekcapaciteit    |
-| **Ventilatiesystemen**    | Gebruik een hooggevoelige zekering om foutpropagatie te voorkomen |
-
-> **Tip voor installateurs** ⚙️: Gebruik snelle schakelaars in kritieke circuits waar een minimale onderbrekingstijd essentieel is. Dit minimaliseert storingen in de veiligheidsfuncties.
+[AREI Boek 1, § 5.5.7.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=196).
 
 ---
 
 #### Onderafdeling 5.5.7.5. Bescherming tegen aardfouten in veiligheidscircuits
 
-**Aardfouten** veroorzaken gevaarlijke lekstromen, wat kan leiden tot storingen in veiligheidscircuits. Het is essentieel om **aardlekschakelaars (ALS)** te installeren die lekstromen naar aarde snel detecteren en isoleren, zodat zowel de installatie als de gebruikers beschermd worden.
+Beveiliging tegen aardfouten blijft vereist, maar het hoofdstuk legt niet overal een differentieel van 30 mA op. In het bedoelde algemene geval mag een eerste aardfout in een eindstroombaan de functie niet onderbreken, noch op de normale bron, noch op de veiligheidsbron. De tekst voorziet passende maatregelen en een uitzondering op functiebehoud voor wooneenheden die onder § 4.2.4.3 b vallen. Bescherming tegen onrechtstreekse aanraking blijft vereist.
 
-*Technische opmerking* 🔍: Veiligheidscircuits uitgerust met ALS moeten regelmatig worden getest om hun effectiviteit te waarborgen bij een storing. Een periodieke controle zorgt ervoor dat ze correct reageren tijdens een incident.
-
-> **Praktisch voorbeeld** 🛠️: In een risicovolle ruimte, zoals een technische ruimte, kan de installatie van een hooggevoelige ALS (bijvoorbeeld 30 mA) het risico op elektrische schokken verminderen bij lekstromen, waardoor de veiligheid wordt versterkt.
+[AREI Boek 1, § 5.5.7.5](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=197).
 
 ---
 
