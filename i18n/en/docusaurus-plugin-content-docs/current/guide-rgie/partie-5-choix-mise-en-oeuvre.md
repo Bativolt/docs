@@ -1228,27 +1228,25 @@ Between **an exposed conductive part and an extraneous conductive part**, use at
 
 ### Section 5.5.1. General Overview
 
-Safety installations must ensure **continuous power supply** to critical devices, particularly in public and industrial buildings. Key equipment includes **emergency lighting**, **fire alarms**, and **ventilation systems**.
+A backup supply alone does not define a safety installation. The operator or their representative assesses which functions must remain available, for how long and with what supply characteristics. The assessment and list of measures remain available for inspection. If another permitted framework applies, the legal obligations and any requirements of this chapter not covered by that framework still apply.
+
+[Belgian RGIE Book 1 (French text), § 5.5.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=193).
 
 ---
 
 ### Section 5.5.2. Objectives
 
-The primary objectives of safety installations include:
+The regulation distinguishes **loss of the normal supply, fire and electrical faults**. A battery that takes over during an outage does not by itself establish that the function will survive the other two events. External influences that could disrupt the function also matter. [See how the operating duration is determined](#section-554-determining-the-duration-of-safety-equipment-operation).
 
-- **Occupant Safety**: Maintain operational safety equipment.
-- **Facilitating Evacuation**: Ensure optimal conditions for a quick and safe evacuation.
-- **Accident Prevention**: Reduce risks in case of electrical failure.
-
-> **Safety Tip** 🚨: When designing a safety installation, consider redundancy for critical systems to mitigate any failure of the main power source.
+[Belgian RGIE Book 1 (French text), § 5.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=194).
 
 ---
 
 ### Section 5.5.3. Determining Safety Installations
 
-The choice of safety installations depends on the **building type**, **number of occupants**, and **existing risks**.
+§ 5.5.3 covers installations designated by a legal requirement or the operator’s risk assessment. Fail-safe loads are not part of this category as defined by the chapter. The list records the basis for each installation. The operator or their representative initials the plans before design and installation; the approved body acknowledges receipt by initialling them and checks them against the installation. See [an emergency lighting example](/docs/checklist/luminaires-de-secours#1-importance-of-emergency-lighting).
 
-> **Practical Example** 🏥: In a hospital, a reliable backup power supply is critical for life-support equipment. Backup generators are typically used to ensure continuity of care during a power outage.
+[Belgian RGIE Book 1 (French text), § 5.5.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=194).
 
 ---
 
@@ -1270,11 +1268,15 @@ Safety devices may include or exclude a backup power source. Two types of safety
 
 #### Subsection 5.5.5.1. Safety Consumers with Integrated Backup Source
 
-An integrated battery must start automatically when the normal supply fails and last at least as long as specified under §5.5.4. A charge indicator does not establish actual run time.
+An integrated source takes over automatically when the normal supply fails and must last for the specified operating period. A charge indicator does not demonstrate that duration. The applicable framework or risk assessment determines the changeover test interval; the operator arranges maintenance and regular tests, and interventions are recorded. [Compare self-contained and centrally supplied lights](/docs/checklist/luminaires-de-secours#2-types-of-emergency-lighting).
+
+[Belgian RGIE Book 1 (French text), § 5.5.5.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=195).
 
 #### Subsection 5.5.5.2. Safety Consumers with Non-Integrated Backup Source
 
-For a separate supply, verify automatic supply to the relevant devices when the normal supply fails, its duration, and the project requirements for changeover and testing.
+Two separate connections to the distribution network are not a safety source under this subsection. The risk assessment specifies the automatic changeover time and sequence, among other items. The separate source must maintain the connected functions for the specified duration. Changeover must be tested regularly, **at least once annually under load**, and interventions documented. [See emergency lighting tests and maintenance](/docs/checklist/luminaires-de-secours#4-emergency-lighting-checks-and-maintenance).
+
+[Belgian RGIE Book 1 (French text), § 5.5.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=195).
 
 ---
 
@@ -1284,28 +1286,27 @@ During a fire, certain safety installations must remain operational to facilitat
 
 #### Subsection 5.5.6.1. General Overview
 
-Safety installations must withstand the effects of fire, ensuring the **functioning of critical circuits** for a sufficient duration to guarantee occupant safety.
+Fire resistance is not a blanket requirement for every device. With an integrated source, § 5.5.6.1 does not require the device or its supply circuit to be fire-resistant. Other provisions may still require it; control, signalling and communication cables are assessed for their effect on the function. With a separate source, the following provisions apply to the source and safety circuits.
+
+[Belgian RGIE Book 1 (French text), § 5.5.6.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=196).
 
 #### Subsection 5.5.6.2. Non-Integrated Backup Source
 
-Non-integrated backup sources, such as remote generators, must be **positioned away from high-risk areas** to avoid direct exposure to flames.
+The text does not state a generic distance between a generator and a building. With a separate source, the room must resist fire from adjoining rooms for at least the required operating time of each load it supplies. Exhaust and ventilation ducts crossing other rooms must also satisfy the source room’s required duration.
 
-> **Key Point** 🔥: External generators should be installed at a safe distance from buildings to prevent failure in the event of fire spread.
+[Belgian RGIE Book 1 (French text), § 5.5.6.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=196).
 
 #### Subsection 5.5.6.3. Distribution and Control Panels for Safety Circuits
 
-**Safety panels** centralize the management of safety circuits, providing enhanced protection for critical equipment.
+A safety board is normally either in a dedicated fire-resistant room or fire-resistant itself, including accessories, for the duration required by each supplied load. Access is for BA4/BA5 personnel, subject to the specified exceptions, including certain control and signalling panels required to remain accessible for safety. A circuit-breaker does not establish fire resistance.
 
-| **Component**             | **Function**                                      |
-|---------------------------|---------------------------------------------------|
-| **Safety Panel**          | Centralizes and secures backup circuits           |
-| **Circuit Breakers**      | Protect against overloads and short circuits      |
+[Belgian RGIE Book 1 (French text), § 5.5.6.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=197).
 
 #### Subsection 5.5.6.4. Electrical Conduits for Safety Circuits
 
-Safety conduits must be protected against high temperatures and fire risks.
+A metal conduit does not establish continued operation. § 5.5.6.4 distinguishes non-redundant fire-resistant wiring from redundancy meeting the stated conditions. Assess the assembly, including supports and any junction boxes. The **10 m** provisions are limited to the cases defined; not every length of 10 m is exempt. See also [reaction to fire versus continued operation](/docs/guide-rgie/partie-4-mesures-protection#sub-section-4334-classification-of-insulated-conductors-and-cables).
 
-> **Technical Note** 🔧: Use **metallic conduits** or **insulated ducts** to maintain the integrity of safety cables when exposed to flames.
+[Belgian RGIE Book 1 (French text), § 5.5.6.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=197).
 
 ---
 
@@ -1332,30 +1333,23 @@ Safety devices require specific protections to manage and isolate faults without
 
 #### Subsection 5.5.7.3. Overload Protection in Safety Circuits
 
-To safeguard safety equipment, safety circuits are equipped with **anti-overload devices** tailored to the power requirements of each appliance. These devices prevent circuits from exceeding their capacity, ensuring maximum reliability.
+Overload protection remains the default. Omission requires one of the defined cases in § 5.5.7.3. For certain intermittently operated safety motors, this includes establishing why operation must continue during a fault, monitoring overload and checking that wiring and equipment can withstand it. Merely supplying a motor does not qualify.
 
-> **Application Example** 🔋: Emergency lighting protected against overload will remain available during evacuation, even if the main power source fails.
+[Belgian RGIE Book 1 (French text), § 5.5.7.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=199).
 
 #### Subsection 5.5.7.4. Short Circuit Protection in Safety Circuits
 
-**Short circuits** are one of the main threats to safety circuits. When a short circuit occurs, it is critical for the **circuit breaker** to respond immediately, isolating the damaged section without affecting the rest of the installation. A rapid response not only minimizes material damage but also ensures the safety of all other active circuits.
+Short-circuit protection is the default, with defined exceptions. If several safety loads share a circuit, the provision calls for a short-circuit isolator at each load so one fault does not remove power from all of them. A “fast” breaker alone is not the requirement.
 
-| **Circuit Type**       | **Recommended Protection**                                           |
-|------------------------|----------------------------------------------------------------------|
-| **Lighting Circuits**  | Use a fast-acting circuit breaker with high breaking capacity        |
-| **Ventilation Systems**| Prefer a high-sensitivity fuse to prevent fault propagation          |
-
-> **Installer Tip** ⚙️: Choose fast-reacting circuit breakers in critical circuits where minimal disconnection time is essential. This minimizes disruptions to safety functions.
+[Belgian RGIE Book 1 (French text), § 5.5.7.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=199).
 
 ---
 
 #### Subsection 5.5.7.5. Ground Fault Protection in Safety Circuits
 
-**Ground faults** create potentially dangerous leakage currents, risking malfunction in safety circuits. To counter this, it is essential to install **residual current devices (RCDs)** that quickly detect and isolate current leakage to ground, thereby protecting the installation and occupants.
+Earth-fault protection is required, but the chapter does not prescribe a 30 mA RCD everywhere. In the general case covered, a first earth fault in a final circuit must not interrupt the function on either the normal supply or the safety supply. The text provides suitable measures and an exception to that continuity requirement for residential units under § 4.2.4.3(b). Protection against indirect contact still applies.
 
-> **Technical Note** 🔍: RCD-equipped safety circuits should undergo regular testing to ensure they function correctly in the event of a fault. Periodic checks confirm their ability to respond appropriately during an incident.
-
-> **Practical Example** 🛠️: In high-risk areas, such as technical rooms, installing high-sensitivity RCDs (e.g., 30 mA) reduces the risk of electric shock in the event of leakage current, enhancing safety.
+[Belgian RGIE Book 1 (French text), § 5.5.7.5](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=200).
 
 ---
 

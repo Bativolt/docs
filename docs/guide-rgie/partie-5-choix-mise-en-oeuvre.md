@@ -1227,27 +1227,25 @@ Les **installations de sécurité** sont vitales pour maintenir des services ess
 
 ### Section 5.5.1. Généralités
 
-Les installations de sécurité doivent assurer une **alimentation continue** aux dispositifs critiques, notamment dans les bâtiments publics et industriels. Parmi les équipements clés : **éclairage de secours**, **alarmes incendie**, et **systèmes de ventilation**.
+Une alimentation de secours ne suffit pas à définir une installation de sécurité. L’exploitant ou son délégué analyse les risques : quelles fonctions doivent être assurées, pendant combien de temps et avec quelles caractéristiques de source. L’analyse et la liste des mesures restent à la disposition du contrôle. Si un autre référentiel admis s’applique, les prescriptions du chapitre qu’il ne couvre pas restent applicables, ainsi que les obligations légales.
+
+[Livre 1 du RGIE, § 5.5.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=193).
 
 ---
 
 ### Section 5.5.2. Objectifs
 
-Les objectifs principaux des installations de sécurité incluent :
+Le règlement distingue **la perte de la source normale, l’incendie et le défaut électrique**. Une batterie qui prend le relais en cas de panne ne démontre pas à elle seule le maintien de la fonction dans les deux autres situations. Les influences externes qui peuvent perturber cette fonction entrent aussi en compte. [Voir comment la durée est déterminée](#section-554-détermination-du-temps-de-maintien-de-la-fonction-des-consommateurs-de-sécurité).
 
-- **Sécurité des occupants** : Maintenir les équipements de secours en état de marche.
-- **Facilitation de l’évacuation** : Assurer des conditions optimales pour une évacuation rapide et sécurisée.
-- **Prévention des accidents** : Réduire les risques en cas de défaillance électrique.
-
-> **Astuce sécurité** 🚨 : Lors de la conception d'une installation de sécurité, envisagez une redondance des systèmes critiques pour pallier toute défaillance de la source principale d’alimentation.
+[Livre 1 du RGIE, § 5.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=194).
 
 ---
 
 ### Section 5.5.3. Détermination des installations de sécurité
 
-Le choix des installations de sécurité dépend du **type de bâtiment**, du **nombre d’occupants**, et des **risques présents**.
+Le § 5.5.3 vise les installations désignées par une exigence légale ou par l’analyse des risques de l’exploitant ou de son délégué. Les consommateurs à sécurité positive ne font pas partie de cette catégorie au sens du chapitre. La liste précise, pour chaque installation, sa référence. L’exploitant ou son délégué paraphe les plans avant conception et réalisation ; l’organisme agréé les paraphe pour réception et vérifie leur correspondance avec l’installation. Voir [un exemple d’éclairage de sécurité](/docs/checklist/luminaires-de-secours#1-importance-des-luminaires-de-secours).
 
-> **Exemple pratique** 🏥 : Dans un hôpital, une alimentation de secours fiable est cruciale pour les dispositifs médicaux vitaux. Les générateurs de secours sont généralement utilisés pour garantir la continuité des soins en cas de coupure de courant.
+[Livre 1 du RGIE, § 5.5.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=194).
 
 ---
 
@@ -1269,11 +1267,15 @@ Les dispositifs de sécurité peuvent intégrer ou non une source de secours. De
 
 #### Sous-section 5.5.5.1. Consommateurs de sécurité avec source de sécurité intégrée
 
-Une batterie intégrée doit se mettre en service automatiquement à la perte de la source normale et tenir au moins la durée retenue en §5.5.4. Un voyant de charge ne prouve pas l’autonomie réelle.
+Avec une source intégrée, le basculement lors de la perte de la source normale est automatique, et la source doit tenir la durée prévue. Un voyant de charge ne démontre pas cette durée. Le référentiel ou l’analyse détermine notamment la fréquence des essais de basculement ; l’exploitant assure l’entretien et les essais réguliers, et les interventions sont documentées. [Comparer bloc autonome et source centrale](/docs/checklist/luminaires-de-secours#2-types-de-luminaires-de-secours).
+
+[Livre 1 du RGIE, § 5.5.5.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=195).
 
 #### Sous-section 5.5.5.2. Consommateurs de sécurité avec source de sécurité non-intégrée
 
-Avec une source séparée, vérifiez l’alimentation automatique des appareils concernés à la perte de la source normale, sa durée et les exigences du projet sur la commutation et les essais.
+Deux branchements séparés du réseau de distribution ne constituent pas une source de sécurité au sens de cette sous-section. L’analyse précise notamment le délai et la séquence de commutation automatiques. Une source séparée doit pouvoir maintenir les fonctions raccordées pour la durée prévue. Le texte demande des essais de basculement réguliers, **dont au moins un sur charge par an**, avec documentation des interventions. [Voir les essais et l’entretien des luminaires](/docs/checklist/luminaires-de-secours#4-vérifications-et-entretien-des-luminaires-de-secours).
+
+[Livre 1 du RGIE, § 5.5.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=195).
 
 ---
 
@@ -1283,28 +1285,27 @@ Lors d’un incendie, certaines installations de sécurité doivent rester activ
 
 #### Sous-section 5.5.6.1. Généralités
 
-Les installations de sécurité doivent résister aux effets de l’incendie, garantissant le **fonctionnement des circuits critiques** pendant un temps suffisant pour assurer la sécurité des occupants.
+La résistance au feu n’est pas uniformément exigée pour tous les appareils. Avec une source intégrée, le § 5.5.6.1 n’impose pas cette résistance à l’appareil ni à son circuit d’alimentation. D’autres prescriptions peuvent toutefois l’exiger ; les câbles de commande, signalisation ou communication restent à apprécier selon leur influence sur la fonction. Avec une source séparée, les dispositions suivantes s’appliquent à la source et aux circuits de sécurité.
+
+[Livre 1 du RGIE, § 5.5.6.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=196).
 
 #### Sous-section 5.5.6.2. Source de sécurité non-intégrée
 
-Les sources de sécurité non intégrées, comme les groupes électrogènes distants, doivent être **positionnées loin des zones à risque** pour éviter toute exposition directe aux flammes.
+Le texte ne fixe pas une distance générique entre un groupe et le bâtiment. Pour une source séparée, le local doit résister au feu par rapport aux locaux adjacents au moins pendant la durée requise pour chaque appareil desservi. Les conduites d’évacuation des fumées et d’aération qui traversent d’autres locaux doivent aussi satisfaire à la durée prescrite pour le local source.
 
-> **Point clé** 🔥 : Les groupes électrogènes externes doivent être installés à une distance sécurisée des bâtiments pour éviter leur défaillance en cas de propagation de l’incendie.
+[Livre 1 du RGIE, § 5.5.6.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=196).
 
 #### Sous-section 5.5.6.3. Tableaux de répartition et de manœuvre des circuits de sécurité
 
-Les **tableaux de sécurité** centralisent la gestion des circuits de sécurité, assurant une protection renforcée pour les équipements critiques.
+Le tableau de sécurité est normalement soit dans un local dédié résistant au feu, soit lui-même résistant au feu avec ses accessoires, pour la durée nécessaire à chaque appareil desservi. L’accès est réservé aux BA4/BA5 sous réserve des exceptions prévues, notamment pour certains panneaux de commande et de signalisation accessibles pour des raisons de sécurité. La présence d’un disjoncteur ne justifie pas cette résistance.
 
-| **Élément**             | **Fonction**                                       |
-|-------------------------|----------------------------------------------------|
-| **Tableau de sécurité** | Centralise et sécurise les circuits de secours     |
-| **Disjoncteurs**        | Protègent contre les surintensités et court-circuits |
+[Livre 1 du RGIE, § 5.5.6.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=197).
 
 #### Sous-section 5.5.6.4. Canalisations électriques des circuits de sécurité
 
-Les canalisations de sécurité doivent être protégées contre les hautes températures et les risques d’incendie. 
+Une gaine métallique ne prouve pas le maintien de fonction. Le § 5.5.6.4 distingue la canalisation non redondante résistante au feu et la redondance répondant aux conditions du texte. Il faut apprécier l’ensemble, y compris les supports et les boîtes de dérivation utilisées. Les tolérances de **10 m** sont limitées aux cas précisés ; elles ne rendent pas n’importe quel tronçon de 10 m exempt. Voir aussi la [différence entre réaction au feu et maintien de fonction](/docs/guide-rgie/partie-4-mesures-protection#sous-section-4334-classification-des-conducteurs-isolés-et-des-câbles).
 
-> *Note technique* 🔧 : Utilisez des **gaines métalliques** ou des **conduits isolés** pour préserver l'intégrité des câbles de sécurité en cas d'exposition aux flammes.
+[Livre 1 du RGIE, § 5.5.6.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=197).
 
 ---
 
@@ -1331,30 +1332,23 @@ Les dispositifs de sécurité nécessitent des protections spécifiques pour gé
 
 #### Sous-section 5.5.7.3. Protection contre les surcharges dans les circuits de sécurité
 
-Pour protéger les équipements de sécurité, les circuits de sécurité sont dotés de **dispositifs anti-surcharge** ajustés à la puissance de chaque appareil. Ces dispositifs empêchent les circuits de dépasser leur capacité, garantissant ainsi une fiabilité maximale.
+La protection contre la surcharge reste la règle. Une omission éventuelle exige un cas précis du § 5.5.7.3 ; pour certains moteurs de sécurité à fonctionnement limité, il faut notamment établir pourquoi leur service doit continuer malgré un défaut, surveiller la surcharge et vérifier la tenue de la canalisation et de l’appareillage. On ne déduit pas la dispense du seul fait qu’un circuit alimente un moteur.
 
-> **Exemple d'application** 🔋 : Un éclairage de secours protégé contre les surcharges assurera sa disponibilité durant une évacuation, même en cas de panne de la source principale.
+[Livre 1 du RGIE, § 5.5.7.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=199).
 
 #### Sous-section 5.5.7.4. Protection contre les courts-circuits dans les circuits de sécurité
 
-Les **courts-circuits** sont l'une des principales menaces pour les circuits de sécurité. Lorsqu'un court-circuit se produit, il est crucial que le **disjoncteur** réagisse immédiatement pour isoler la partie endommagée sans impacter le reste de l'installation. Une réponse rapide réduit non seulement les risques de dommages matériels mais assure également la sécurité de tous les autres circuits actifs.
+La protection contre les courts-circuits est la règle, avec des dispenses définies. Quand plusieurs appareils de sécurité partagent un circuit, la disposition prévoit un module isolateur contre le court-circuit à chaque appareil pour éviter que le défaut d’un seul prive tous les autres d’alimentation. Un disjoncteur simplement « rapide » ne résume pas cette exigence.
 
-| **Type de circuit**       | **Protection recommandée**                                           |
-|---------------------------|----------------------------------------------------------------------|
-| **Circuits d’éclairage**  | Utilisation d’un disjoncteur rapide avec une capacité de rupture élevée. |
-| **Systèmes de ventilation** | Préférer un fusible à haute sensibilité pour éviter la propagation du défaut. |
-
-> **Astuce pour les installateurs** ⚙️ : Optez pour des disjoncteurs à réaction rapide dans les circuits critiques où un temps de coupure minimal est essentiel. Cela minimise les interruptions des fonctions de sécurité.
+[Livre 1 du RGIE, § 5.5.7.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=199).
 
 ---
 
 #### Sous-section 5.5.7.5. Protection contre les défauts à la terre dans les circuits de sécurité
 
-Les **défauts à la terre** provoquent des courants de fuite potentiellement dangereux, entraînant des risques de dysfonctionnement dans les circuits de sécurité. Pour contrer cela, il est indispensable d'installer des **dispositifs de protection à courant différentiel (DDR)** qui détectent et isolent rapidement les fuites de courant vers la terre, protégeant ainsi l’installation et les occupants.
+La protection contre les défauts à la terre est requise, mais le chapitre n’impose pas un différentiel de 30 mA partout. Dans le cas général visé, un premier défaut à la terre d’un circuit terminal ne doit pas faire perdre la fonction sur la source normale ni sur la source de sécurité. Le texte prévoit des mesures adaptées et une exception à cette exigence de maintien pour les unités d’habitation relevant du § 4.2.4.3 b. Les mesures de protection contre les contacts indirects restent à respecter.
 
-*Note technique* 🔍 : Les circuits de sécurité équipés de DDR doivent faire l'objet de tests réguliers pour garantir leur efficacité en cas de défaut. Une vérification périodique assure qu'ils réagiront correctement lors d’un incident.
-
-> **Exemple pratique** 🛠️ : Dans une zone à haut risque, comme une salle technique, l'installation de DDR haute sensibilité (par exemple, 30 mA) réduit le risque de choc électrique en cas de fuite de courant, renforçant la sécurité.
+[Livre 1 du RGIE, § 5.5.7.5](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=200).
 
 ---
 
