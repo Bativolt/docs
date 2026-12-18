@@ -1,157 +1,77 @@
 ---
-title: "Circuits Not Protected by a 30mA Residual Current Circuit Breaker - Safety Compliance Guide"
+title: "30 mA RCDs: which circuits need this protection?"
 sidebar_label: Unprotected Circuits
-description: "Understand the importance of 30mA residual current circuit breakers in electrical circuits to ensure safety according to Belgian regulations. A guide on standards, exceptions, and how to avoid violations."
+description: "Belgium’s RGIE does not require a 30 mA RCD on every circuit in a home. The circuit’s purpose, the installation history and the earth electrode resistance determine which rules apply."
 ---
 
-# Circuits Not Protected by a 30mA Residual Current Circuit Breaker
+# 30 mA RCDs: which circuits need this protection?
 
-## Introduction
+## In brief {#introduction}
 
-**30mA residual current circuit breakers** are essential safety devices that protect users against the risk of electrocution by detecting current leaks. Since the regulatory updates of July 2023, these breakers are required for all circuits, with some exceptions. This page provides an in-depth look at the role of these devices, new requirements, exceptions, and the implications of non-compliance.
+Belgium’s RGIE does not require a 30 mA RCD on every circuit in a home. The circuit’s purpose, the installation history and the earth electrode resistance determine which rules apply.
 
----
+## Principle of protection {#1-importance-of-protection-by-residual-current-circuit-breakers}
 
-## 1. Importance of Protection by Residual Current Circuit Breakers
+### RCCB or RCBO? {#11-role-of-residual-current-circuit-breakers}
 
-### 1.1. Role of Residual Current Circuit Breakers
+An RCCB detects a residual current imbalance. An RCBO adds overcurrent protection. An RCCB alone does not replace a circuit-breaker or fuse. [Compare the devices](/docs/guide-rgie/partie-4-mesures-protection#sub-section-4412-common-protective-device).
 
-A **30mA residual current circuit breaker** detects current leaks exceeding 30mA and immediately cuts off the power, reducing the risk of electrocution. This device is particularly crucial in wet areas or environments where the risk of contact with water is high.
+<span id="6-consequences-of-not-using-residual-current-circuit-breakers" className="library-jump-target" />
 
-> **Did You Know?** Most electrocution accidents occur when insulation is faulty. 30mA residual current circuit breakers provide an additional layer of protection by interrupting the circuit as soon as a current leak is detected.
+<span id="61-risk-of-electrocution" className="library-jump-target" />
 
-### 1.2. Circuit Safety
+### Additional protection, not immunity {#12-circuit-safety}
 
-Protecting circuits with residual current breakers is critical in areas like bathrooms, kitchens, and technical rooms, where humidity increases the risk of electric shock.
+30 mA is the device’s rated residual operating current, not the current through a person. It does not replace insulation against direct contact or the other required protective measures. [Understand shock current](/docs/guide-rgie/partie-4-mesures-protection#sub-section-4211-shock-current).
 
-:::info Example Image 📸
+## Effective date and reference arrangement {#2-regulatory-changes-in-july-2023}
 
-An illustrative photo will be added here soon. If you wish to contribute a relevant photo for this section, please send it to [docs@bativolt.com](mailto:docs@bativolt.com). Your name will be credited as a contributor.
+### 1 June 2023: not a blanket rule {#21-new-rgie-regulation}
 
-:::
+The 2023 changes took effect on 1 June. A FAQ answer added in July is not the effective date. Under the reference arrangement in § 4.2.4.3(b), the origin RCD is rated at **no more than 300 mA**. Certain circuits have additional downstream protection at a different sensitivity. [Official FAQ (French)](https://economie.fgov.be/sites/default/files/Files/Energy/rgie-faq.pdf#page=5).
 
----
+### Existing installation: check the relevant part {#22-previous-obligations}
 
-## 2. Regulatory Changes in July 2023
+For certain parts started before 1 June 2023 and covered by § 6.5.8.1, the text allows relevant socket outlets and lighting to remain without this additional protection. A separate provision allows more than eight circuits to remain behind one device. Check the original inspection, dates and conditions of each derogation. [Rules for existing installations](/docs/guide-rgie/partie-6-controles-installations#subsection-6581-existing-parts-of-residential-installations-built-after-june-1-2020).
 
-### 2.1. New RGIE Regulation
+## Circuits covered and bathrooms {#3-exceptions-to-the-regulation}
 
-Since July 2023, the **General Regulations on Electrical Installations (RGIE)** require the presence of 30mA residual current circuit breakers for all circuits, except for a few specific exemptions. This change aims to enhance the safety of electrical installations by reducing the number of accidents caused by insulation faults.
+### Which circuits need 30 mA protection? {#31-unprotected-electrical-circuits}
 
-> **RGIE Tip:** Residual current circuit breakers should be installed in easily accessible locations to allow for regular testing.
+Under the domestic reference arrangement, § 4.2.4.3(b) requires **no more than 30 mA** for socket outlets not intended for fixed or stationary equipment, lighting, circuits for locations with a bath or shower, and washing machines, tumble dryers and dishwashers. A socket serving fixed equipment is not on that basis exempt from all RCD protection. Check the circuit’s purpose and earth electrode resistance as well.
 
-### 2.2. Previous Obligations
+### Bathrooms and kitchens are not the same {#32-requirements-for-wet-areas}
 
-Before this regulation, certain circuits were exempt, except for wet areas, which have always required 30mA protection to prevent the risk of electrocution in the event of contact with water.
+A bath or shower triggers a rule for that location. “Wet room” by itself does not establish a kitchen’s regime: ordinary socket outlets, lighting and the dishwasher already fall into their respective categories. [See the zones for a bath or shower](/docs/guide-rgie/partie-7-regles-installations-emplacements#bath-volumes).
 
----
+## Count circuits and read an earth measurement {#4-regulatory-obligations-and-responsibilities}
 
-## 3. Exceptions to the Regulation
+### Eight final circuits per device, not per phase {#41-compliance-with-rgie-standards}
 
-### 3.1. Unprotected Electrical Circuits
+The ordinary limit for the relevant group is **eight final circuits per device**. A four-pole RCD does not allow eight circuits on each phase. An exception for certain existing parts does not establish the rule for new circuits. [See the official example (French)](https://economie.fgov.be/sites/default/files/Files/Energy/rgie-faq.pdf#page=13).
 
-Despite the new rules, some circuits may not require a 30mA residual current circuit breaker, such as:
+### Above 30 Ω, extra conditions apply {#42-electricians-responsibility}
 
-- **External Lighting Circuits**: Under specific conditions, like compliance with safety standards, these circuits may be exempt.
-  
-- **Circuits for Non-Sensitive Electrical Devices**: Certain circuits for external appliances, rarely handled, may be exempt.
+In the reference arrangement, above **30 Ω**, the covered group needs **at least two** high- or very-high-sensitivity RCDs. The limit of **sixteen single, multiple or equivalent socket outlets per device concerned** is additional to the eight-circuit limit. Other circuits identified by the text follow a separate **100 mA maximum** rule. A 46 Ω reading alone is therefore inconclusive: [see the example and conditions](/docs/guide-rgie/partie-4-mesures-protection#sub-section-4243-protection-against-electric-shocks-by-indirect-contact-in-domestic-installations-).
 
-> **💡 Tip:** If in doubt, consult a professional to confirm whether your installation requires 30mA differential protection.
+<span id="7-testing-and-verification-procedures" className="library-jump-target" />
 
-### 3.2. Requirements for Wet Areas
+## Markings, upkeep and verification {#5-protective-equipment-selection-and-installation}
 
-Bathrooms, kitchens, and other wet zones absolutely require protection by a 30mA residual current circuit breaker to comply with RGIE safety standards.
+### What do 40 A and 30 mA mean? {#51-30ma-residual-current-circuit-breakers-choice-and-cost}
 
----
+On an RCCB, 40 A is the device’s current rating; 30 mA is its rated residual operating current. These numbers are not added together. The 40 A marking is not an overload trip threshold on an RCCB that has no such function. [Read the label and understand the T button](/docs/infractions/disjoncteur-differentiel-non-fonctionnel#bativolt-rcd-button).
 
-## 4. Regulatory Obligations and Responsibilities
+<span id="62-risk-of-fire" className="library-jump-target" />
 
-### 4.1. Compliance with RGIE Standards
+<span id="71-recommended-monthly-test" className="library-jump-target" />
 
-Failure to meet the protection requirements may lead to penalties and endanger users. Therefore, it is essential that all installations are checked for RGIE compliance.
+### Test button and installation inspection {#52-installation-and-maintenance}
 
-### 4.2. Electricians' Responsibility
+Follow the manufacturer’s interval; this section sets no blanket monthly test. The T button exercises the device’s built-in test function, not socket earth continuity or every fault loop. [See what the inspection report distinguishes](/docs/guide-rgie/partie-6-controles-installations#bativolt-rcd-inspection).
 
-Electricians must ensure that all installations are secure and compliant. New installations and renovations must include the required protection devices to avoid any risk of accidents.
+<span id="conclusion" className="library-jump-target" />
 
----
+## Read the infringement on the report {#72-professional-verification}
 
-## 5. Protective Equipment: Selection and Installation
-
-### 5.1. 30mA Residual Current Circuit Breakers: Choice and Cost
-
-30mA circuit breakers are widely available in stores and typically cost between €30 and €100, depending on the model and capacity.
-
-| **Model**                | **Estimated Price**  | **Common Usage**                            |
-|--------------------------|----------------------|---------------------------------------------|
-| Standard 30mA            | €30 - €50            | Bathrooms, kitchens                         |
-| High-capacity 30mA       | €60 - €100           | Technical rooms, commercial installations   |
-
-> **Info:** High-capacity circuit breakers are ideal for installations with high consumption or those exposed to harsh conditions.
-
-### 5.2. Installation and Maintenance
-
-To ensure proper functionality, it is recommended to have residual current circuit breakers installed by a qualified electrician. Monthly testing is advised: press the test button to verify the circuit breaker’s response.
-
-:::info Example Image 📸
-
-An example of a correct installation of a residual current circuit breaker. Contact [docs@bativolt.com](mailto:docs@bativolt.com) to contribute an educational image.
-
-:::
-
----
-
-## 6. Consequences of Not Using Residual Current Circuit Breakers
-
-### 6.1. Risk of Electrocution
-
-Unprotected circuits increase the risk of electrocution, especially in high-risk areas. In the event of insulation failure, the absence of a residual current circuit breaker prevents the power from being cut, putting users in danger.
-
-:::danger
-**Safety Warning:** A 30mA residual current circuit breaker can save lives by detecting current leaks. Ensure your installation is properly protected!
-:::
-
----
-
-### 6.2. Risk of Fire
-
-Unprotected circuits are also more prone to short circuits, which can lead to fires. The residual current circuit breaker reduces this risk by detecting and interrupting current leaks.
-
-> **Safety Tip:** Unprotected circuits exposed to moisture are particularly vulnerable to short circuits. Make sure they are covered by a 30mA circuit breaker.
-
----
-
-## 7. Testing and Verification Procedures
-
-### 7.1. Recommended Monthly Test
-
-It is advised to test the 30mA residual current circuit breaker at least once a month using the integrated test button. If the circuit breaker does not respond, it may require maintenance or replacement.
-
-### 7.2. Professional Verification
-
-Hiring a professional for an annual check ensures that the circuit breakers are functioning correctly and helps prevent potential failures.
-
-| **Action**                | **Frequency**       | **Tips**                                       |
-|---------------------------|---------------------|------------------------------------------------|
-| Manual test of the circuit breaker | Monthly            | Press the test button for verification         |
-| Professional check        | Annual             | Ensures compliance and installation safety     |
-
----
-
-## Conclusion
-
-30mA residual current circuit breakers are essential for electrical circuit safety. They protect users against electric shocks by detecting current leaks. With the new RGIE regulations of 2023, it is crucial to ensure all installations are compliant and perform regular tests to guarantee proper functioning. Be sure to consult a professional if in doubt and adhere to safety standards for a secure and compliant installation.
-
-:::tip
-**Let’s Ensure Electrical Safety Together!** Regularly check your circuit breakers and consult a professional for installations and maintenance.
-:::
-
----
-
-**Disclaimer:**  
-The contents of this site, docs.bativolt.com, are provided by Bativolt, a licensed electrical company. Intended for educational purposes, they are based on our interpretation and experience with the Belgian Electrical Regulations. Bativolt cannot be held responsible for any misuse or misinterpretation of the regulations or our documentation.
-
-**Copyright © {new Date().getFullYear()} Bativolt. All rights reserved.**  
-Reproduction of the content on this site, even partially, is prohibited without prior authorization.
-
----
+Identify the circuit and regulatory reference on the report before buying a device or assuming that a derogation applies. Compare it with [official Book 1, § 4.2.4.3(b) (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=113) and [the domestic conditions](/docs/guide-rgie/partie-4-mesures-protection#sub-section-4243-protection-against-electric-shocks-by-indirect-contact-in-domestic-installations-). Do not dismantle a distribution board to trace a conductor.
