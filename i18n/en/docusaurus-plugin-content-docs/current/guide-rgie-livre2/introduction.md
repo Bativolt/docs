@@ -18,7 +18,7 @@ description: "Distinguish high-voltage RGIE Book 2 from low-voltage Book 1 and t
 
 ## Example: different sections on the same site {#exemple-site-mixte}
 
-A commercial building gets power through a private substation that steps high voltage down to low voltage. The substation does not bring the workshop’s 230/400 V board under Book 2. Start by identifying the high-voltage section, the low-voltage section and the network connection in the diagrams and reports. If the boundary is unclear, have it confirmed by the operator and the inspection body before applying a chapter.
+Worked example: a private transformer receives **15 kV AC** and supplies the workshop at **400 V AC**. Book 2 generally governs the high-voltage side; Book 1 generally governs the downstream 230/400 V board. Under § 1.5 the **transformer’s low-voltage terminals** mark the limit of the high-voltage installation. That is not the network operator’s operational boundary. [Official text (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf#page=14).
 
 <span id="under-construction-" />
 <span id="contribute-to-the-development-of-this-guide" />

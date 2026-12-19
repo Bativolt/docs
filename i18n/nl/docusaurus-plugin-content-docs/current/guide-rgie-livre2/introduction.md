@@ -18,7 +18,7 @@ description: "Onderscheid AREI Boek 2 voor hoogspanning van Boek 1 voor laagspan
 
 ## Voorbeeld: verschillende gedeelten op één locatie {#exemple-site-mixte}
 
-Een bedrijfsgebouw krijgt stroom via een private cabine die hoogspanning omzet naar laagspanning. Daardoor valt het 230/400 V-verdeelbord van de werkplaats niet automatisch onder Boek 2. Zoek in de schema’s en verslagen welke delen bij de hoogspanning, de laagspanning en de netaansluiting horen. Laat de afbakening bij twijfel bevestigen door de exploitant en het keuringsorganisme voordat je een hoofdstuk toepast.
+Fictief voorbeeld: een private transformator krijgt **15 kV wisselspanning** en levert **400 V wisselspanning** aan de werkplaats. De hoogspanningszijde valt in beginsel onder Boek 2; het 230/400 V-bord stroomafwaarts in beginsel onder Boek 1. Volgens § 1.5 vormen de **laagspanningsklemmen van de transformator** de grens van de hoogspanningsinstallatie. Verwar dit niet met de exploitatiegrens van het net. [Officiële tekst (Frans)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf#page=14).
 
 <span id="in-aanbouw-" />
 <span id="draag-bij-aan-de-ontwikkeling-van-deze-gids" />

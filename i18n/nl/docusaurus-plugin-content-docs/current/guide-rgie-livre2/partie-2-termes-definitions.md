@@ -22,4 +22,8 @@ Begin bij de [afbakeningsvragen voor de installatie](/docs/guide-rgie-livre2/par
 
 Lees daarna [welke kenmerken en documenten in het hoogspanningsdossier horen](./partie-3-determination-caracteristiques.md).
 
+Op basis van de nominale spanning tussen actieve geleiders begint hoogspanning **boven 1.000 V wisselspanning** (effectieve waarde) of **boven 1.500 V gelijkspanning** (gemiddelde waarde). **1.000 V AC en 1.500 V DC** behoren nog tot de hoogste laagspanningscategorie. Bij wisselspanning behoort **15 kV** tot de eerste hoogspanningscategorie (boven 1 kV tot en met 50 kV). [Officiële tekst (Frans)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf#page=19).
+
+Tabellen 2.1 en 2.2 houden ook rekening met de spanning tussen een actieve geleider en een vreemd geleidend deel als ze de tabelwaarden overschrijdt. **24 kV toegekend** op een toestel vervangt niet de **15 kV nominale netspanning** in het cabinevoorbeeld en bewijst op zich geen geschiktheid. [Officiële tekst (Frans)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf#page=19).
+
 **Bron:** [AREI Boek 2, afdeling 2.2.2 en hoofdstuk 2.3, FOD Economie](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-2-installaties-op-hoogspanning-2026.pdf). De voorbeelden vervangen de officiële voorschriften of de documentatie van de fabrikant niet.
