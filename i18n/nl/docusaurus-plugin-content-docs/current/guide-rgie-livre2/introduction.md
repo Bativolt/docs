@@ -29,6 +29,8 @@ Fictief voorbeeld: een private transformator krijgt **15 kV wisselspanning** en 
 
 Lees ook [de afbakening van de installatie](/docs/guide-rgie-livre2/partie-1-prescriptions-generales) en [de begrippen over spanning](/docs/guide-rgie-livre2/partie-2-termes-definitions).
 
+Maak bij een private cabine onderscheid tussen [de gelijkvormigheidscontrole vóór ingebruikname (afd. 6.4.1)](/docs/guide-rgie-livre2/partie-6-controles-installations#controle-avant-mise-en-usage) en [het jaarlijkse controlebezoek (afd. 6.5.2)](/docs/guide-rgie-livre2/partie-6-controles-installations#visite-annuelle). Voor [een controle volgens het oude AREI (afd. 8.1.2)](/docs/guide-rgie-livre2/partie-6-controles-installations#premiere-visite-ancien-rgie) geldt een afzonderlijke regel.
+
 **Officiële bron:** [AREI Boek 2, delen 1 en 2, FOD Economie](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-2-installaties-op-hoogspanning-2026.pdf).
 
 **Opmerking:** Deze pagina helpt je het juiste boek te vinden. Ze vervangt de officiële tekst, een studie of de keuring van een hoogspanningsinstallatie niet.

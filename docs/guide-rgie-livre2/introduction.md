@@ -29,6 +29,8 @@ Le **chapitre 1.2** définit le domaine d’application et ses exceptions. Le **
 
 Lisez aussi [la délimitation de l’installation](/docs/guide-rgie-livre2/partie-1-prescriptions-generales) et [les notions de tension](/docs/guide-rgie-livre2/partie-2-termes-definitions).
 
+Pour une cabine privée, distinguez [le contrôle avant mise en usage (§ 6.4.1)](/docs/guide-rgie-livre2/partie-6-controles-installations#controle-avant-mise-en-usage) de [la visite annuelle (§ 6.5.2)](/docs/guide-rgie-livre2/partie-6-controles-installations#visite-annuelle). La première échéance peut différer après [un contrôle sous l’ancien RGIE (§ 8.1.2)](/docs/guide-rgie-livre2/partie-6-controles-installations#premiere-visite-ancien-rgie).
+
 **Source officielle :** [RGIE Livre 2, parties 1 et 2, SPF Économie](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf).
 
 **Note :** Cette page explique comment repérer le bon livre. Elle ne remplace ni le texte officiel, ni l’étude, ni le contrôle d’une installation haute tension.
