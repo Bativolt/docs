@@ -22,4 +22,8 @@ If the relevant section is unclear, begin by [defining installation boundaries](
 
 Next, see [the characteristics and documents in a high-voltage installation file](./partie-3-determination-caracteristiques.md).
 
+On the basis of nominal voltage between live conductors, high voltage starts **above 1,000 V AC** (RMS) or **above 1,500 V DC** (mean). **1,000 V AC and 1,500 V DC** remain in the upper low-voltage category. In AC, **15 kV** is in the first high-voltage category (above 1 kV up to and including 50 kV). [Official text (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf#page=19).
+
+Tables 2.1 and 2.2 also account for voltage between a live conductor and an extraneous conductive part when it exceeds the table values. A **24 kV equipment rating** does not replace the **15 kV nominal network voltage** in the example, nor does it alone prove compatibility. [Official text (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf#page=19).
+
 **Source (FR):** [RGIE Book 2, section 2.2.2 and chapter 2.3, FPS Economy](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf). The examples do not replace the official rules or the manufacturer’s documents.

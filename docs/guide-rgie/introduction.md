@@ -6,6 +6,8 @@ description: Guide complet du RGIE pour électriciens, particuliers, notaires, e
 
 # Introduction au Guide RGIE
 
+Le **Livre 1** concerne la basse et très basse tension, dans les logements **et** les sites professionnels ou industriels. Une alimentation en haute tension ne reclassifie pas la partie basse tension d’un site. Pour délimiter une cabine privée ou un ouvrage d’un gestionnaire de réseau, voir le [Livre 2](/docs/guide-rgie-livre2/introduction) et le [Livre 3](/docs/guide-rgie-livre3/introduction).
+
 Bienvenue dans le **Guide RGIE**, une ressource complète et pédagogique dédiée à tous ceux qui souhaitent maîtriser les règles et normes des installations électriques en Belgique. Que vous soyez un professionnel chevronné ou un particulier débutant, ce guide est conçu pour vous accompagner à chaque étape de votre compréhension du Règlement Général sur les Installations Électriques (RGIE).
 
 ## Pourquoi un guide RGIE ?
@@ -20,25 +22,25 @@ Nous voulons devenir LA référence du RGIE en Belgique, en offrant un support �
 
 Ce guide est divisé en neuf parties principales, qui couvrent chaque aspect du RGIE pour offrir une vision complète et didactique. Chaque partie comprend des explications détaillées, des exemples pratiques et, si nécessaire, des avertissements ou astuces spécifiques pour vous guider.
 
-1. **[Partie 1 - Prescriptions Générales](https://docs.bativolt.com/docs/guide-rgie/partie-1-prescriptions-generales)** : Les bases et principes fondamentaux des installations électriques, incluant les limites et prescriptions générales.
+1. **[Partie 1 - Prescriptions Générales](/docs/guide-rgie/partie-1-prescriptions-generales)** : Les bases et principes fondamentaux des installations électriques, incluant les limites et prescriptions générales.
 
-2. **[Partie 2 - Termes et Définitions](https://docs.bativolt.com/docs/guide-rgie/partie-2-termes-definitions)** : Un glossaire des termes essentiels et des caractéristiques propres aux installations électriques.
+2. **[Partie 2 - Termes et Définitions](/docs/guide-rgie/partie-2-termes-definitions)** : Un glossaire des termes essentiels et des caractéristiques propres aux installations électriques.
 
-3. **[Partie 3 - Détermination des Caractéristiques](https://docs.bativolt.com/docs/guide-rgie/partie-3-determination-caracteristiques)** : Guide pour évaluer les caractéristiques techniques des installations.
+3. **[Partie 3 - Détermination des Caractéristiques](/docs/guide-rgie/partie-3-determination-caracteristiques)** : Guide pour évaluer les caractéristiques techniques des installations.
 
-4. **[Partie 4 - Mesures de Protection](https://docs.bativolt.com/docs/guide-rgie/partie-4-mesures-protection)** : Une explication des protections nécessaires pour garantir la sécurité.
+4. **[Partie 4 - Mesures de Protection](/docs/guide-rgie/partie-4-mesures-protection)** : Une explication des protections nécessaires pour garantir la sécurité.
 
-5. **[Partie 5 - Choix et Mise en Œuvre](https://docs.bativolt.com/docs/guide-rgie/partie-5-choix-mise-en-oeuvre)** : Les meilleures pratiques pour choisir et installer le matériel électrique.
+5. **[Partie 5 - Choix et Mise en Œuvre](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre)** : Les meilleures pratiques pour choisir et installer le matériel électrique.
 
-6. **[Partie 6 - Contrôles des Installations](https://docs.bativolt.com/docs/guide-rgie/partie-6-controles-installations)** : Les procédures de contrôle avant mise en service pour garantir la conformité.
+6. **[Partie 6 - Contrôles des Installations](/docs/guide-rgie/partie-6-controles-installations)** : Les procédures de contrôle avant mise en service pour garantir la conformité.
 
-7. **[Partie 7 - Règles pour les Installations et Emplacements Spéciaux](https://docs.bativolt.com/docs/guide-rgie/partie-7-regles-installations-emplacements)** : Les règles spécifiques pour les environnements particuliers.
+7. **[Partie 7 - Règles pour les Installations et Emplacements Spéciaux](/docs/guide-rgie/partie-7-regles-installations-emplacements)** : Les règles spécifiques pour les environnements particuliers.
 
-8. **[Partie 8 - Prescriptions pour Installations Existantes](https://docs.bativolt.com/docs/guide-rgie/partie-8-prescriptions-installations-existantes)** : Les directives pour les installations déjà en place.
+8. **[Partie 8 - Prescriptions pour Installations Existantes](/docs/guide-rgie/partie-8-prescriptions-installations-existantes)** : Les directives pour les installations déjà en place.
 
-9. **[Partie 9 - Prescriptions Générales à Observer](https://docs.bativolt.com/docs/guide-rgie/partie-9-prescriptions-personnes)** : Les responsabilités générales des personnes en charge des installations.
+9. **[Partie 9 - Prescriptions Générales à Observer](/docs/guide-rgie/partie-9-prescriptions-personnes)** : Les responsabilités générales des personnes en charge des installations.
 
-**[Conclusion](https://docs.bativolt.com/docs/guide-rgie/conclusion)** : Un récapitulatif final avec des conseils pratiques.
+**[Conclusion](/docs/guide-rgie/conclusion)** : Un récapitulatif final avec des conseils pratiques.
 
 :::warning Attention 🛑
 Ce guide ne remplace pas le RGIE officiel. Il est conçu comme un support éducatif pour vous aider à mieux comprendre et appliquer les normes. Pour des informations juridiques officielles, référez-vous toujours au texte du RGIE disponible via le SPF Économie.

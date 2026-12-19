@@ -20,4 +20,10 @@ A site has an inspection report for its 230/400 V boards and a separate file for
 
 Read the [introduction to Book 2](/docs/guide-rgie-livre2/introduction) for the distinction between Books 1, 2 and 3, then the [voltage terminology](/docs/guide-rgie-livre2/partie-2-termes-definitions) to make sense of the records.
 
+§ 1.2.1 covers HV installations producing, transforming, distributing or using electricity, up to a nominal frequency of **10,000 Hz**. § 1.2.2 excludes, among other installations, transport and distribution facilities operated by network operators; voltage alone does not classify a substation. [Official text (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf#page=13).
+
+HV equipment supplied from an LV network can remain in the LV regime. § 1.2.2 looks at the power of the **high-voltage part**: no more than **500 VA** in general, or **200 VA** for discharge lamps in illuminated signs. These are not substation power limits. [Official text (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf#page=13).
+
+For the network boundary, read the **connection contract or connection regulations**, subject to the regional technical rules. The operational boundary of the network and the transformer’s LV terminals answer different questions. [Official text (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf#page=14).
+
 **Source (FR):** [RGIE Book 2, Part 1, FPS Economy](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf). This reading guide does not replace the official text, engineering assessment or inspection by a competent professional.

@@ -6,6 +6,8 @@ description: Comprehensive guide on Belgian Electrical Standards for electrician
 
 # Introduction to the Guide on Belgian Electrical Standards
 
+**Book 1** covers low- and extra-low-voltage installations in homes **and** professional or industrial premises. A high-voltage supply does not reclassify the low-voltage part of a site. For a private substation or a network operator’s installation, see [Book 2](/docs/guide-rgie-livre2/introduction) and [Book 3](/docs/guide-rgie-livre3/introduction).
+
 Welcome to the **Guide on Belgian Electrical Standards**, an extensive and educational resource designed to help everyone master the rules and standards of electrical installations in Belgium. Whether you are an experienced professional or just starting, this guide is crafted to assist you at every step in understanding the **Belgian Electrical Code**.
 
 ## Why a Guide on Belgian Electrical Standards?

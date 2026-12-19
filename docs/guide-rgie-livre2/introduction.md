@@ -18,7 +18,7 @@ Le **Livre 2** vise les **installations électriques à haute tension**. Il ne s
 
 ## Exemple : un même site, des périmètres différents {#exemple-site-mixte}
 
-Un bâtiment professionnel est desservi par une cabine privée qui transforme la haute tension en basse tension. La présence de cette cabine ne fait pas basculer le tableau 230/400 V de l’atelier dans le Livre 2. Commencez par repérer, sur les schémas et les rapports, ce qui concerne la partie haute tension, la partie basse tension et le raccordement. Si leur frontière n’est pas claire, faites-la confirmer par l’exploitant et l’organisme de contrôle avant d’appliquer un chapitre.
+Exemple fictif : un transformateur privé est alimenté en **15 kV alternatif** et délivre du **400 V alternatif** à l’atelier. Le côté haute tension relève en principe du Livre 2 ; le tableau 230/400 V en aval relève en principe du Livre 1. Le § 1.5 situe la limite de la partie haute tension aux **bornes basse tension du transformateur**. Ne confondez pas cette limite avec la frontière d’exploitation du réseau. [Texte officiel](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf#page=14).
 
 <span id="en-cours-de-construction-" />
 <span id="participez-au-développement-de-ce-guide-" />

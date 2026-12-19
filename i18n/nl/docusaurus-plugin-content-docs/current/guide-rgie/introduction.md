@@ -6,6 +6,8 @@ description: Volledige gids van het AREI voor elektriciens, particulieren, notar
 
 # Introductie tot de AREI-gids
 
+Het **Boek 1** geldt voor laagspanning en zeer lage spanning, zowel in woningen **als** op professionele of industriële sites. Een hoogspanningsvoeding herklasseert het laagspanningsgedeelte niet. Om een private cabine of netinstallatie af te bakenen, zie het [Boek 2](/docs/guide-rgie-livre2/introduction) en [Boek 3](/docs/guide-rgie-livre3/introduction).
+
 Welkom bij de **AREI-gids**, een uitgebreide en educatieve bron voor iedereen die de regels en normen van elektrische installaties in België wil beheersen. Of u nu een ervaren professional bent of een beginnende particulier, deze gids is ontworpen om u stap voor stap door het Algemeen Reglement op de Elektrische Installaties (AREI) te begeleiden.
 
 ## Waarom een AREI-gids?

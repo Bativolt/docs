@@ -1,62 +1,27 @@
 ---
-title: Introduction au Guide RGIE - Livre 3
+title: "Livre 3 : les ouvrages de transport et de distribution"
 sidebar_label: Introduction au Livre 3
-description: Guide RGIE - Livre 3, dédié aux installations spéciales et à la conformité avancée pour les installations de haute exigence en Belgique. Actuellement en préparation pour répondre aux besoins des professionnels.
+description: "Le **Livre 3** du RGIE concerne les installations de transport et de distribution de l’énergie électrique gérées par des gestionnaires de réseaux. Ce n’est pas un livre pour tous les sites à risques : un hôpital ou un centre de données n’y relève pas du seul fait de son activité."
 ---
 
-# Introduction au Guide RGIE - Livre 3
+# Livre 3 : les ouvrages de transport et de distribution
 
-:::important Note Importante ⚠️
-Le **Livre 3 du Guide RGIE** est destiné à un niveau avancé de conformité électrique, spécialement conçu pour les installations **spéciales et de haute exigence**. Ce volume s'adresse aux installations critiques et à risque, telles que les hôpitaux, centres de données et infrastructures industrielles. **Ce guide ne s'applique pas aux installations domestiques ni aux environnements classiques de travail.**
-:::
-
-Bienvenue dans le **Livre 3 du Guide RGIE**, une extension pour les professionnels travaillant avec des **installations électriques de haute complexité et haute exigence**. Suite aux retours positifs sur les **Livre 1 et Livre 2**, ce troisième volume se concentre sur les besoins de conformité pour les installations critiques, où la sécurité et la précision sont cruciales. 
-
-Chez **Bativolt**, nous avons conçu ce guide pour que les techniciens, ingénieurs et installateurs puissent accéder facilement aux informations et techniques spécifiques pour les installations de haute exigence, garantissant un standard élevé de sécurité.
+Le **Livre 3** du RGIE concerne les installations de transport et de distribution de l’énergie électrique gérées par des gestionnaires de réseaux. Ce n’est pas un livre pour tous les sites à risques : un hôpital ou un centre de données n’y relève pas du seul fait de son activité. [Texte officiel](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-3-Installations-pour-le-transport-et-la-distribution-de-l-energie-electrique-2026.pdf#page=15).
 
 ## Pourquoi un Livre 3 ? 🔍
 
-Le **Livre 3** du Guide RGIE est en cours de développement en réponse à une forte demande de la part des professionnels spécialisés. En abordant les installations critiques, ce guide fournit des **outils avancés** pour gérer des infrastructures où la sécurité électrique ne peut tolérer aucun compromis.
+Le régime général vise les ouvrages des gestionnaires de réseaux **publics**, dans la limite de 10 000 Hz de fréquence nominale. Pour les autres gestionnaires de réseaux, l’application est déterminée par le Roi ; vérifiez le régime plutôt que de présumer que tout réseau privé relève du Livre 3.
 
-:::tip Contenu à venir 🎯
-- **Installations en milieux critiques** : Exigences et normes spécifiques pour des environnements tels que les hôpitaux, laboratoires, et centres de données.
-- **Maintenance prédictive et préventive avancée** : Techniques pour garantir un fonctionnement continu et sécuritaire des équipements critiques.
-- **Exigences de sécurité renforcées** : Conseils pour la sécurité électrique dans des infrastructures sensibles.
-:::
+Le périmètre inclut aussi les auxiliaires du réseau visé, ainsi que le raccordement à ce réseau et le comptage associé. Ce n’est pas une classification par tension : un élément BT peut relever du Livre 3 dans ce périmètre, alors qu’un tableau privé BT relève en principe du Livre 1. [Texte officiel](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-3-Installations-pour-le-transport-et-la-distribution-de-l-energie-electrique-2026.pdf#page=15).
 
 ## Structure du Livre 3
 
-Le **Livre 3** sera structuré en chapitres dédiés aux installations de haute exigence, incluant des conseils pratiques, des exemples avancés, et des avertissements spécifiques. Voici un aperçu des sections à venir :
-
-1. **Installations critiques et infrastructures sensibles** : Guide des exigences de conformité pour les installations en environnements critiques.
-2. **Sécurité électrique renforcée** : Normes pour la protection avancée des infrastructures sensibles.
-3. **Maintenance et surveillance** : Techniques de surveillance pour éviter les interruptions dans des environnements à haute exigence.
-4. **Nouveautés et mises à jour réglementaires** : Adaptations aux normes évolutives pour les installations critiques.
-
-Nous nous efforçons de publier ces sections dès que possible pour aider les professionnels à maintenir des installations sécurisées et conformes aux normes les plus strictes.
-
----
+Le chapitre 1.2 précise le champ et les exceptions. Le chapitre 1.5 situe les limites. Les fiches plus détaillées de BATIVOLT ne remplacent pas le texte officiel ni le dossier propre à l’ouvrage. [Texte officiel](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-3-Installations-pour-le-transport-et-la-distribution-de-l-energie-electrique-2026.pdf#page=14).
 
 ### En cours de construction 🚧
 
-![Page en construction](/img/bativolt_under_construction.svg)
-
-Ce **Livre 3** est en cours de développement pour satisfaire les exigences des **professionnels du secteur électrique en milieux critiques**. Nous vous invitons à revenir bientôt pour découvrir un contenu rigoureux et complet sur les installations de haute exigence.
-
-:::warning Attention ⚠️
-Les informations de ce Livre 3 sont conçues pour servir de guide éducatif aux professionnels des installations critiques. Elles ne remplacent pas le RGIE officiel et sont orientées vers des environnements à haut risque ou haute criticité.
-:::
+Vérifiez la limite d’exploitation décrite au contrat ou règlement de raccordement et les règles techniques régionales. Pour un site privé raccordé au réseau, distinguez la [cabine HT et son départ BT](/docs/guide-rgie-livre2/introduction#exemple-site-mixte) avant de comparer les rapports. [Texte officiel](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-3-Installations-pour-le-transport-et-la-distribution-de-l-energie-electrique-2026.pdf#page=16).
 
 ## Participez à l'enrichissement de ce guide !
 
-Nous croyons en une démarche de co-construction avec les professionnels du secteur. Si vous avez des suggestions ou des besoins spécifiques pour ce **Livre 3**, n’hésitez pas à nous contacter via [docs@bativolt.com](mailto:docs@bativolt.com). Ensemble, nous pourrons adapter ce guide aux besoins uniques des installations critiques.
-
----
-
-**Disclaimer :**  
-Les contenus de ce site, docs.bativolt.com, sont fournis par Bativolt, entreprise d'électricité agréée. Destinés à un usage éducatif, ils reposent sur notre interprétation et notre expérience avec le Règlement Général sur les Installations Électriques (RGIE). Bativolt ne peut être tenu responsable d'un mauvais usage ou d'une interprétation erronée du RGIE ou de notre documentation.
-
-**Copyright © {new Date().getFullYear()} Bativolt. Tous droits réservés.**  
-La reproduction, même partielle, du contenu de ce site est interdite sans autorisation préalable.
-
----
+[Partie 1 du Livre 2](/docs/guide-rgie-livre2/partie-1-prescriptions-generales) · [Introduction au Livre 1](/docs/guide-rgie/introduction)
