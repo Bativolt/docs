@@ -29,6 +29,8 @@ Worked example: a private transformer receives **15 kV AC** and supplies the wor
 
 Also read [how to define installation boundaries](/docs/guide-rgie-livre2/partie-1-prescriptions-generales) and [the voltage terminology](/docs/guide-rgie-livre2/partie-2-termes-definitions).
 
+For a private substation, distinguish [the conformity inspection before use (§ 6.4.1)](/docs/guide-rgie-livre2/partie-6-controles-installations#controle-avant-mise-en-usage) from [annual visits (§ 6.5.2)](/docs/guide-rgie-livre2/partie-6-controles-installations#visite-annuelle). See the separate rule for [installations last inspected under the former RGIE (§ 8.1.2)](/docs/guide-rgie-livre2/partie-6-controles-installations#premiere-visite-ancien-rgie).
+
 **Official source (FR):** [RGIE Book 2, Parts 1 and 2, FPS Economy](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf).
 
 **Note:** This page helps identify the relevant book. It does not replace the official text, engineering assessment or inspection of a high-voltage installation.
