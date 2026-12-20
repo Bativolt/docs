@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { prepare, find } from '../components/find.mjs';
+import SearchFeedback from '../components/SearchFeedback';
 import { primarySourcesFor } from '../components/primarySources.mjs';
 import {
   extractAnswers,
@@ -94,6 +95,7 @@ const labels = {
 export default function SearchBar({ hero = false }) {
   const {
       i18n: { currentLocale },
+      siteConfig: { customFields },
     } = useDocusaurusContext(),
     t = copy[currentLocale];
   const a = labels[currentLocale],
@@ -378,6 +380,10 @@ export default function SearchBar({ hero = false }) {
                   <p>{a[8]}</p>
                 ) : null}
               </article>
+              {customFields?.searchFeedbackEnabled && !answer?.loading && (references.length > 0 || (answer && q.trim())) && (
+                <SearchFeedback key={q + ':' + (references[0]?.url || '')} locale={currentLocale}
+                  url={references[0]?.url} question={q} examples={customFields.searchExamplesEnabled} />
+              )}
               {related.length > 0 && <strong>{a[5]}</strong>}
               <nav ref={list}>
                 {related.map(({ title, url, h }, i) => (
