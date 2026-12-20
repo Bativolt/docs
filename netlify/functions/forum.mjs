@@ -2,6 +2,24 @@ import { getStore } from '@netlify/blobs';
 import { createHash, randomBytes, scrypt, timingSafeEqual } from 'node:crypto';
 import { promisify } from 'node:util';
 import review from '../../src/data/forum.json' with { type: 'json' };
+import examples from '../../src/data/examples.json' with { type: 'json' };
+const intakeKey = 'moderation/pending-v1';
+const decisionKey = (id) => 'moderation/decisions-v1/' + id;
+const canReference = (id, lang) => [...examples, ...review.answers].some(
+  (item) => item.id === id && item.lang === lang && !review.hidden.includes(id) && !Object.hasOwn(review.duplicates, id),
+);
+const disposition = (row, reviewDecision) => {
+  if (row.status === 'withdrawn') return 'withdrawn';
+  const {status, canonicalId, audit} = reviewDecision || {};
+  if (typeof audit?.reviewer !== 'string' || !audit.reviewer.trim() ||
+      typeof audit.reason !== 'string' || !audit.reason.trim() ||
+      !Number.isFinite(audit.at) || audit.at < row.at) return 'pending';
+  if (status === 'rejected') return 'rejected';
+  if (status === 'duplicate' && canReference(canonicalId, row.lang)) return 'duplicate';
+  if (status === 'approved' && canReference(canonicalId, row.lang) &&
+      review.answers.some((item) => item.id === canonicalId && item.lang === row.lang)) return 'approved';
+  return 'pending';
+};
 export const config = {
   path: '/api/forum',
   rateLimit: { windowLimit: 25, windowSize: 60, aggregateBy: ['ip', 'domain'] },
@@ -141,6 +159,11 @@ export async function serve(req, store) {
             : fail(401),
         );
         if (action === 'erase') {
+          const mine = ((await store.get(intakeKey, {type:'json'})) || []).filter((r) => r.owner === uid);
+          await change(store, intakeKey, (rows = []) => rows.filter((r) => r.owner !== uid));
+          await Promise.all(mine.map((r) => store.delete(decisionKey(r.id))));
+          // Historical data remains untouched except for an authenticated
+          // request by its owner to erase their existing account and posts.
           await change(store, 'posts', (rows = []) => {
             const removed = rows
               .filter((r) => r.author.id === uid)
@@ -154,9 +177,11 @@ export async function serve(req, store) {
         user = null;
         token = '';
       } else if (action === 'remove') {
-        await change(store, 'posts', (rows = []) => {
-          if (!rows.some((r) => r.id === id && r.author.id === uid)) fail(403);
-          return rows.filter((r) => r.id !== id && r.parent !== id);
+        await change(store, intakeKey, (rows = []) => {
+          if (!rows.some((r) => r.id === id && r.owner === uid && r.status === 'pending')) fail(403);
+          return rows.map((r) =>
+            r.id === id ? { id: r.id, owner: uid, lang: r.lang, at: r.at, status: 'withdrawn' } : r,
+          );
         });
       } else if (action === 'post') {
         if (
@@ -165,68 +190,41 @@ export async function serve(req, store) {
           text.length > 1100 ||
           bad(text) ||
           !['fr', 'nl', 'en'].includes(lang) ||
-          b.accept !== 'v1'
-        )
-          fail();
-        await change(store, 'posts', (rows = []) => {
-          if (
-            parent &&
-            ![
-              'lampe-qui-clignote',
-              'mise-en-conformite-appartement-bruxelles',
-              'schema-electriques-absents',
-            ].includes(parent) &&
-            !rows.some(
-              (r) =>
-                r.id === parent &&
-                !r.parent &&
-                r.lang === lang &&
-                !review.hidden.includes(r.id) &&
-                !review.duplicates[r.id],
-            )
-          )
-            fail();
-          if (
-            rows.some(
-              (r) =>
-                r.parent === (parent || null) && fold(r.text) === fold(text),
-            )
-          )
-            fail(409);
-          if (
-            rows.length >= 3000 ||
-            rows.some((r) => r.author.id === uid && now - r.at < 15000)
-          )
-            fail(429);
-          return [
-            {
-              id: random(),
-              author: user.profile,
-              text: text.trim(),
-              parent: parent || null,
-              lang,
-              at: now,
-            },
-            ...rows,
-          ];
+          b.accept !== 'v1' ||
+          (parent != null && (typeof parent !== 'string' || !canReference(parent, lang)))
+        ) fail();
+        await change(store, intakeKey, (rows = []) => {
+          const own = rows.filter((r) => r.owner === uid);
+          if (own.some((r) => r.status === 'pending' && r.parent === (parent || null) && fold(r.text) === fold(text))) fail(409);
+          if (rows.length >= 3000 || own.some((r) => now - r.at < 15000)) fail(429);
+          return [{
+            id: random(),
+            owner: uid,
+            parent: parent || null,
+            lang,
+            text: text.trim(),
+            terms: 'v1',
+            status: 'pending',
+            at: now,
+          }, ...rows];
         });
       } else fail();
     }
-    const rows = (await store.get('posts', { type: 'json' })) || [];
-    const visible = rows.filter(
-      (r) => !review.hidden.includes(r.id) && !review.hidden.includes(r.parent),
-    );
-    const posts = visible.map((r) => {
-      const answer = review.answers.find((a) => a.id === r.id);
+    // The site is sourced exclusively from checked-in editorial records.
+    // Do not serve legacy or queued content, even if a status was edited.
+    const ownership = user
+      ? ((await store.get(intakeKey, { type: 'json' })) || [])
+          .filter((row) => row.owner === user.profile.id).slice(0, 30)
+      : [];
+    const mine = await Promise.all(ownership.map(async (row) => {
+      const decision = row.status === 'withdrawn' ? null : await store.get(decisionKey(row.id), {type:'json'});
+      const status = disposition(row, decision);
       return {
-        ...r,
-        text: answer?.question || r.text,
-        ...(review.duplicates[r.id]
-          ? { duplicate: review.duplicates[r.id], text: '' }
-          : {}),
+        id: row.id, lang: row.lang, at: row.at, status,
+        ...(['approved','duplicate'].includes(status) ? { canonicalId: decision.canonicalId } : {}),
       };
-    });
-    return json({ viewer: user?.profile || null, posts }, 200, token);
+    }));
+    return json({ readOnly: false, viewer: user?.profile || null, posts: [], mine }, 200, token);
   } catch (e) {
     return json(
       {},
@@ -238,5 +236,12 @@ export async function serve(req, store) {
     );
   }
 }
-export default (req) =>
-  serve(req, getStore({ name: 'bv-forum-v1', consistency: 'strong' }));
+export default function forum(req) {
+  // Activate this only after the authorised moderator workflow is verified.
+  if (process.env.BATIVOLT_FORUM_INTAKE !== 'private') {
+    if (req.method === 'GET') return json({ readOnly: true, viewer: null, posts: [], mine: [] });
+    if (req.method === 'POST') return json({ readOnly: true, error: 'read_only' }, 403);
+    return json({ readOnly: true }, 405);
+  }
+  return serve(req, getStore({ name: 'bv-forum-v1', consistency: 'strong' }));
+}
