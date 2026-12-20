@@ -212,3 +212,13 @@
     clear: both;
   }
 }
+
+/* Allow the search capsule and neighbouring content to shrink on narrow phones. */
+@media (max-width:760px) {
+  .home header .wrap, .books { grid-template-columns: minmax(0,1fr); }
+  .home header .wrap > *, .books > * { min-width: 0; }
+  .home h1 { overflow-wrap: anywhere; }
+}
+@media (max-width:560px) {
+  .groups { grid-template-columns: minmax(0,1fr); }
+}

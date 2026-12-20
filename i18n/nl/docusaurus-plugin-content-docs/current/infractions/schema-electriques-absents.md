@@ -110,6 +110,10 @@ Zijn de stukken onvindbaar of achterhaald? Vraag om afzonderlijk te ramen wat he
 
 [Het geïllustreerde dossier](/dossier-electrique-exemple) · [Checklist bij oplevering van de werken](/docs/checklist/fin-travaux-electriques) · [Een keuringsverslag lezen](/docs/checklist/rapport-conformite).
 
+## Lees ook bij Bativolt {#bativolt-a-lire}
+
+[Opleveringschecklist: vraag schema’s die overeenstemmen met de werken](https://www.bativolt.com/nl/post/elektriciteitswerken-checklist-oplevering-belgie).
+
 ## Officiële bronnen {#sources}
 
 - [AREI Boek 1: documenten voor huishoudelijke installaties, §§ 3.1.2.1–3.1.2.3 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73)
