@@ -8,13 +8,14 @@ import styles from './forum.module.css';
 
 export default function Forum() {
   const { lang, t, prefix } = useText();
-  const [data, set] = useState({ posts: [] }),
+  const [data, set] = useState({ posts: [], readOnly: true }),
     [mode, show] = useState('login'),
     [busy, wait] = useState(false),
     [error, warn] = useState(''),
     [filter, search] = useState(''),
     [reply, respond] = useState(null);
   const me = data.viewer,
+    readOnly = data.readOnly !== false,
     signup = mode === 'signup';
   const title = t(
     'Forum électricité',
@@ -22,9 +23,9 @@ export default function Forum() {
     'Electrical forum',
   );
   const desc = t(
-    'Posez votre question sur l’électricité en Belgique. Comparez les réponses des membres avec les guides Bativolt.',
-    'Stel uw vraag over elektriciteit in België. Vergelijk reacties van leden met de gidsen van Bativolt.',
-    'Ask about electricity in Belgium. Compare member replies with Bativolt guides.',
+    'Consultez les réponses éditoriales sur l’électricité en Belgique. Les inscriptions et contributions sont temporairement suspendues.',
+    'Lees redactionele antwoorden over elektriciteit in België. Registratie en bijdragen zijn tijdelijk gesloten.',
+    'Read editorial answers about electricity in Belgium. Sign-up and new contributions are temporarily paused.',
   );
   const rules = (
     <Link to={prefix + '/regles-forum'} target="_blank">
@@ -163,7 +164,7 @@ export default function Forum() {
       </div>
     );
   }
-  const rows = data.posts.filter((r) => r.lang === lang);
+  const rows = (readOnly ? [] : data.posts).filter((r) => r.lang === lang);
   const editorial = [...examples, ...review.answers].filter(
     (x) => x.lang === lang && !review.hidden.includes(x.id),
   );
@@ -193,7 +194,17 @@ export default function Forum() {
           </header>
           <div className={styles.grid}>
             <aside className="community" id="account">
-              {me ? (
+              {readOnly ? (
+                <>
+                  <strong>{t('Lecture seule', 'Alleen lezen', 'Read only')}</strong>
+                  <p>{t(
+                    'Les réponses vérifiées restent consultables. Les comptes et les nouvelles contributions sont en pause.',
+                    'Gecontroleerde antwoorden blijven beschikbaar. Accounts en nieuwe bijdragen zijn tijdelijk gesloten.',
+                    'Reviewed answers remain available. Accounts and new contributions are paused.',
+                  )}</p>
+                  <Link to={prefix + '/policy'}>{t('Confidentialité et demandes de suppression', 'Privacy en verzoeken om verwijdering', 'Privacy and deletion requests')}</Link>
+                </>
+              ) : me ? (
                 <>
                   <strong>{me.name}</strong>
                   {questionForm(null)}
@@ -368,7 +379,7 @@ export default function Forum() {
                           <p>{x.text}</p>
                         </div>
                       ))}
-                    {!r.duplicate &&
+                    {!readOnly && !r.duplicate &&
                       (me ? (
                         reply === r.id ? (
                           questionForm(r.id)
