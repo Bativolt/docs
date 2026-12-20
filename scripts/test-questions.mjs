@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { prepare, find } from '../src/components/find.mjs';
+import {extractAnswers} from '../src/components/answers.mjs';
 import ask from '../netlify/functions/ask.mjs';
 const question = 'Quel distance je peux placer ma prise du sol?';
 const cases = [
@@ -43,6 +44,7 @@ for (const [lang, q, target] of cases) {
   const hit = find(index, q)[0];
   assert.ok(hit?.url.includes(target), q + ' ' + hit?.url);
   assert.ok(hit.excerpt);
+  assert.ok(extractAnswers([hit],q)[0].answer.length>45);
 }
 assert.equal(find(prepare(JSON.parse(readFileSync('build/guides.json'))), 'Quelle est la météo à Bangkok ?').length,0);
 const call = (lang = 'fr') =>

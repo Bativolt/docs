@@ -8,7 +8,7 @@ Dit Privacybeleid beschrijft hoe Bativolt, een erkend elektriciteitsbedrijf, uw 
 
 ## Vragen aan de assistent
 
-Tijdens het typen zoekt u lokaal in uw browser. Bij een AI-vraag gaan uw vraag en taal naar onze Netlify-server. Voor het antwoord kunnen ze samen met openbare gidsfragmenten aan OpenAI worden doorgegeven. Voer geen persoonsgegevens, adressen of klantgegevens in.
+Tijdens het typen zoekt u lokaal in uw browser. De lokale modus selecteert fragmenten of gebruikt een model op uw apparaat. Bij een AI-vraag in servermodus gaan uw vraag en taal naar onze Netlify-server. Voor het antwoord kunnen ze samen met openbare gidsfragmenten aan OpenAI worden doorgegeven. Voer geen persoonsgegevens, adressen of klantgegevens in.
 
 ## 1. Informatie die we verzamelen
 

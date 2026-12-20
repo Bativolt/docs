@@ -8,7 +8,7 @@ Cette Politique de Confidentialité décrit comment Bativolt, une entreprise d'�
 
 ## Questions à l’assistant
 
-La recherche pendant la frappe reste dans votre navigateur. Si vous demandez une réponse IA, la question et la langue sont envoyées à notre serveur Netlify. Pour générer la réponse, elles peuvent être transmises à OpenAI avec des extraits publics de nos guides. Ne saisissez aucune donnée personnelle, adresse ou référence client.
+La recherche pendant la frappe reste dans votre navigateur. Le mode local sélectionne des extraits ou utilise un modèle déjà disponible sur votre appareil. Si vous demandez une réponse IA en mode serveur, la question et la langue sont envoyées à notre serveur Netlify. Pour générer la réponse, elles peuvent être transmises à OpenAI avec des extraits publics de nos guides. Ne saisissez aucune donnée personnelle, adresse ou référence client.
 
 ## 1. Informations que nous collectons
 

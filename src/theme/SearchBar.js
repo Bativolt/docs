@@ -3,6 +3,11 @@ import { createPortal } from 'react-dom';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { prepare, find } from '../components/find.mjs';
+import {
+  extractAnswers,
+  deviceAnswer,
+  deviceAvailable,
+} from '../components/answers.mjs';
 const copy = {
   fr: [
     'Rechercher',
@@ -112,6 +117,15 @@ export default function SearchBar({ hero = false }) {
     setAnswer({ loading: true });
     const timer = setTimeout(() => request.abort(), 15000);
     try {
+      if (engine !== 'cloud') {
+        const result =
+          engine === 'device'
+            ? await deviceAnswer(currentLocale, question, hits, request.signal)
+            : null;
+        if (controller.current === request)
+          setAnswer(result || { mode: 'guides' });
+        return;
+      }
       const r = await fetch('/api/ask', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
@@ -127,6 +141,12 @@ export default function SearchBar({ hero = false }) {
       clearTimeout(timer);
     }
   }
+  const [engine, setEngine] = useState('guides');
+  const localLabel = {
+    fr: 'Obtenir une réponse',
+    nl: 'Antwoord zoeken',
+    en: 'Get an answer',
+  }[currentLocale];
   const dialog = useRef(),
     input = useRef(),
     list = useRef();
@@ -140,14 +160,16 @@ export default function SearchBar({ hero = false }) {
     () => (pages && q.trim() ? find(pages, q) : []),
     [pages, q],
   );
-  const direct = hits[0]?.priority && q.trim().split(/\s+/).length >= 2;
-  const excerpt = hits[0]?.excerpt;
   const generated = answer?.mode === 'ai';
-  const showExcerpt =
-    !generated &&
-    excerpt &&
-    (direct || (answer?.mode === 'guides' && hits[0].matched >= 2));
-  const references = generated ? answer.sources : showExcerpt ? [hits[0]] : [];
+  const extracts = useMemo(
+    () =>
+      answer?.mode === 'guides' ||
+      (!answer && hits[0]?.priority && q.trim().split(/\s+/).length >= 2)
+        ? extractAnswers(hits, q)
+        : [],
+    [answer, hits, q],
+  );
+  const references = generated ? answer.sources : extracts;
   const related = hits.filter(
     (item) => !references.some((source) => source.url === item.url),
   );
@@ -173,6 +195,18 @@ export default function SearchBar({ hero = false }) {
   useEffect(() => {
     if (!open) return;
     dialog.current.showModal();
+    fetch('/api/ask')
+      .then((r) => r.json())
+      .then(async (status) => {
+        setEngine(
+          status.mode === 'configured'
+            ? 'cloud'
+            : (await deviceAvailable(currentLocale))
+              ? 'device'
+              : 'guides',
+        );
+      })
+      .catch(() => setEngine('guides'));
     input.current.focus();
     if (!pages)
       fetch(src)
@@ -292,39 +326,45 @@ export default function SearchBar({ hero = false }) {
                     disabled={q.trim().length < 4 || answer?.loading}
                     onClick={ask}
                   >
-                    {answer?.loading ? a[1] : a[0] + ' →'}
+                    {answer?.loading
+                      ? a[1]
+                      : (engine === 'guides' ? localLabel : a[0]) + ' →'}
                   </button>
                   <small className="bv-privacy">
-                    {a[6]} <a href={policy}>{a[7]}</a>
+                    {engine === 'cloud'
+                      ? a[6]
+                      : {
+                          fr: 'Recherche sur cet appareil · Guides belges',
+                          nl: 'Op dit apparaat · Belgische gidsen',
+                          en: 'On this device · Belgian guides',
+                        }[currentLocale]}{' '}
+                    · <a href={policy}>{a[7]}</a>
                   </small>
                 </>
               )}
               <article aria-live="polite">
-                {answer?.mode === 'guides' && <small>{a[10]}</small>}
-                {!answer?.loading && (generated || showExcerpt) ? (
+                {!answer?.loading && references.length > 0 && (
                   <div className="bv-answer">
                     <strong>{generated ? a[2] : a[3]}</strong>
-                    <p>{generated ? answer.answer : excerpt}</p>
-                    <b>{a[4]}</b>
-                    {references.map(({ url, title, h }) => (
-                      <a
-                        key={url}
-                        href={url}
-                        onClick={() => dialog.current.close()}
-                      >
-                        {title}
-                        {h ? ' · ' + h : ''} →
-                      </a>
+                    {generated && <p>{answer.answer}</p>}
+                    {references.map(({ title, url, h, answer: text }) => (
+                      <React.Fragment key={url}>
+                        {!generated && <p>{text}</p>}
+                        <a href={url} onClick={() => dialog.current.close()}>
+                          {title}
+                          {h ? ' · ' + h : ''} →
+                        </a>
+                      </React.Fragment>
                     ))}
                     {generated && <small>{a[9]}</small>}
                   </div>
-                ) : null}
+                )}
                 {pages === undefined ? (
                   t[8]
                 ) : !answer?.loading &&
-                  !generated &&
+                  !references.length &&
                   q.trim() &&
-                  !hits.length ? (
+                  (!hits.length || answer) ? (
                   <p>{a[8]}</p>
                 ) : null}
               </article>

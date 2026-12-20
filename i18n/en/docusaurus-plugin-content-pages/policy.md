@@ -8,7 +8,7 @@ This Privacy Policy describes how Bativolt, a certified electrical company, coll
 
 ## Questions to the assistant
 
-Search runs in your browser while you type. Requesting an AI answer sends your question and language to our Netlify server. They may be sent to OpenAI with public guide excerpts to generate the answer. Do not include personal information, addresses or customer references.
+Search runs in your browser while you type. Local mode selects excerpts or uses an existing model on your device. Requesting an AI answer in server mode sends your question and language to our Netlify server. They may be sent to OpenAI with public guide excerpts to generate the answer. Do not include personal information, addresses or customer references.
 
 ## 1. Information We Collect
 

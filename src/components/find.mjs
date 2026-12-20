@@ -48,7 +48,7 @@ const aliases = [
 ];
 const normalize = (s) =>
   s
-    .toLowerCase()
+    .toLowerCase().replace(/(\d)\s*[x×]\s*(?=\d)/g,'$1x')
     .normalize('NFD')
     .replace(/\p{M}/gu, '')
     .replace(/[^a-z0-9]+/g, ' ')
@@ -109,7 +109,7 @@ export function find(pages, query) {
     socket &&
     /combien|nombre|hoeveel|how many|maximum/.test(q) &&
     /circuit|kring|groupe|group/.test(q);
-  const primary = count
+  const primary = /3x230/.test(q)&&/3x400/.test(q)?'types-raccordement-electrique-belgique': count
     ? 'prise-belge-type-e'
     : ungrounded
       ? 'questions-controle-electrique'
