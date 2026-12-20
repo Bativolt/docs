@@ -39,7 +39,7 @@ const topics = [
     'Find your supply type in the site records and check the car’s AC charging limit.',
   ],
   [
-    /lux|lumen|spots|couleur/,
+    /lampe-qui-clignote|lux|lumen|spots|couleur/,
     'light lux spots plans',
     'installations-renovations',
     'Comparez deux éclairages à la même hauteur et au même endroit sur le plan de travail.',
@@ -101,7 +101,7 @@ export default function MDXContent(props) {
   const content = <Original {...props} />;
   if (
     !path ||
-    /^\/(policy|disclaimer|blog(\/page\/.*|\/tags.*|\/authors.*)?)$/.test(path)
+    /^\/(policy|regles-forum|disclaimer|blog(\/page\/.*|\/tags.*|\/authors.*)?)$/.test(path)
   )
     return content;
   const [, keys, service, ...question] = topics.find(([rx]) => rx.test(path));

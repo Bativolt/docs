@@ -6,6 +6,8 @@ title: "Privacy Policy"
 
 This Privacy Policy describes how Bativolt, a certified electrical company, collects, uses, and protects your personal information when you use our site [docs.bativolt.com](https://docs.bativolt.com).
 
+[Forum · Bativolt forum rules](/en/regles-forum)
+
 ## Questions to the assistant
 
 Search runs in your browser while you type. Local mode selects excerpts or uses an existing model on your device. Requesting an AI answer in server mode sends your question and language to our Netlify server. They may be sent to OpenAI with public guide excerpts to generate the answer. Do not include personal information, addresses or customer references.

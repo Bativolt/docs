@@ -1,10 +1,43 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { prepare, find } from '../src/components/find.mjs';
-import {extractAnswers} from '../src/components/answers.mjs';
+import { extractAnswers } from '../src/components/answers.mjs';
 import ask from '../netlify/functions/ask.mjs';
 const question = 'Quel distance je peux placer ma prise du sol?';
 const cases = [
+  ['fr', 'Que dois-je faire si ma lampe clignote ?', 'lampe-qui-clignote'],
+  [
+    'fr',
+    'Que dois-je faire pour mettre en conformité mon appartement à Bruxelles ?',
+    'mise-en-conformite-appartement-bruxelles',
+  ],
+  [
+    'fr',
+    'Que veut dire le contrôleur quand il dit que les schémas électriques ne sont pas en ordre ?',
+    'schema-electriques-absents',
+  ],
+  [
+    'nl',
+    'De keurder zegt dat de schema’s niet in orde zijn',
+    'schema-electriques-absents',
+  ],
+  [
+    'en',
+    'The inspector says my drawings are missing',
+    'schema-electriques-absents',
+  ],
+  ['en', 'What if my lights flicker?', 'lampe-qui-clignote'],
+  ['nl', 'Mijn lamp knippert', 'lampe-qui-clignote'],
+  [
+    'en',
+    'How can I make my apartment compliant in Brussels?',
+    'mise-en-conformite-appartement-bruxelles',
+  ],
+  [
+    'nl',
+    'Hoe krijg ik mijn appartement in Brussel in orde?',
+    'mise-en-conformite-appartement-bruxelles',
+  ],
   ['fr', question, 'hauteur-prise-sol-belgique'],
   [
     'nl',
@@ -44,9 +77,15 @@ for (const [lang, q, target] of cases) {
   const hit = find(index, q)[0];
   assert.ok(hit?.url.includes(target), q + ' ' + hit?.url);
   assert.ok(hit.excerpt);
-  assert.ok(extractAnswers([hit],q)[0].answer.length>45);
+  assert.ok(extractAnswers([hit], q)[0].answer.length > 45);
 }
-assert.equal(find(prepare(JSON.parse(readFileSync('build/guides.json'))), 'Quelle est la météo à Bangkok ?').length,0);
+assert.equal(
+  find(
+    prepare(JSON.parse(readFileSync('build/guides.json'))),
+    'Quelle est la météo à Bangkok ?',
+  ).length,
+  0,
+);
 const call = (lang = 'fr') =>
   ask(
     new Request('https://docs.bativolt.com/api/ask', {

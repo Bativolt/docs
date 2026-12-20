@@ -1,10 +1,18 @@
 ---
-title: "Missing or Non-Compliant Electrical Diagrams - Safety and Compliance"
+title: "Electrical drawings not in order: what does the inspector mean?"
 sidebar_label: Electrical Diagrams
-description: "Missing electrical diagrams in Belgium? Identify the missing document, ask for a copy and know what to prepare for a sale or electrical work."
+description: "The single-line diagram or layout plan may be missing, incomplete or inconsistent with the installation."
 ---
 
-# Missing or Non-Compliant Electrical Diagrams
+# Electrical drawings not in order: what does the inspector mean?
+
+The single-line diagram or layout plan may be missing, incomplete or inconsistent with the installation. Read the exact finding and compare circuit labels on the board and both drawings with the actual points. Have discrepancies corrected. This remark alone does not mean a full rewire is needed.
+
+## Example: office socket C2 {#c2}
+
+The layout shows C2 in the office, but circuit C ends at C1 on the single-line drawing. Check any change records and have the actual circuit identified. If the socket belongs to D, copying C2 onto both drawings would hide the discrepancy.
+
+For a minor change or extension, a dated, signed description with the names, addresses and roles of those responsible may suffice for the single-line record. The layout must show the current situation. [§ 3.1.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [Worked example](/dossier-electrique-exemple)
 
 <span id="1-why-are-electrical-diagrams-necessary" aria-hidden="true"></span>
 

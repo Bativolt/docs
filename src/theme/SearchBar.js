@@ -155,6 +155,7 @@ export default function SearchBar({ hero = false }) {
     [active, setActive] = useState(-1),
     [open, setOpen] = useState(false);
   const src = useBaseUrl('/guides.json'),
+    forum = useBaseUrl('/forum'),
     library = useBaseUrl('/bibliotheque-electricite');
   const hits = useMemo(
     () => (pages && q.trim() ? find(pages, q) : []),
@@ -382,7 +383,7 @@ export default function SearchBar({ hero = false }) {
                   </a>
                 ))}
               </nav>
-              <a href={library}>{t[3]} →</a>
+              <a href={forum}>Forum →</a> · <a href={library}>{t[3]} →</a>
             </section>
           </dialog>,
           document.body,

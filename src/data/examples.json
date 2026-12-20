@@ -1,0 +1,65 @@
+[
+  {
+    "lang": "fr",
+    "id": "lampe-qui-clignote",
+    "question": "Que faire si ma lampe clignote ?",
+    "answer": "Si une lampe clignote, éteignez-la si vous pouvez le faire sans danger. En cas d’odeur de brûlé, de grésillement ou de chaleur anormale, ne la rallumez pas et appelez un électricien. En cas de fumée ou de feu, sortez et appelez le 112. Sans signe de danger, regardez si une seule lampe ou plusieurs pièces sont touchées.",
+    "guide": "/lampe-qui-clignote"
+  },
+  {
+    "lang": "fr",
+    "id": "mise-en-conformite-appartement-bruxelles",
+    "question": "Comment mettre mon appartement en conformité électrique à Bruxelles ?",
+    "answer": "À Bruxelles, commencez par le dernier rapport de contrôle, le schéma unifilaire et le plan de position de votre appartement. Sans rapport, demandez un état des lieux électrique. Faites chiffrer et corriger les infractions, associez le syndic pour les éléments communs, actualisez les plans et organisez le contrôle requis avec un organisme agréé.",
+    "guide": "/mise-en-conformite-appartement-bruxelles"
+  },
+  {
+    "lang": "fr",
+    "id": "schema-electriques-absents",
+    "question": "Schémas électriques « pas en ordre » : que veut dire le contrôleur ?",
+    "answer": "Le contrôleur peut signaler un schéma unifilaire ou un plan de position absent, incomplet ou différent de l’installation réelle. Relevez la phrase exacte du rapport. Comparez les repères du tableau, des deux plans et des points concernés, puis faites corriger les écarts. Cette remarque seule ne signifie pas qu’il faut refaire toute l’électricité.",
+    "guide": "/docs/infractions/schema-electriques-absents"
+  },
+  {
+    "lang": "nl",
+    "id": "lampe-qui-clignote",
+    "question": "Wat moet ik doen als mijn lamp knippert?",
+    "answer": "Schakel de knipperende lamp uit als dat veilig kan. Bij brandlucht, geknetter of abnormale warmte laat u ze uit en belt u een elektricien. Verlaat bij rook of brand het gebouw en bel 112. Zijn er geen alarmsignalen? Kijk of één lamp of meerdere kamers getroffen zijn.",
+    "guide": "/lampe-qui-clignote"
+  },
+  {
+    "lang": "nl",
+    "id": "mise-en-conformite-appartement-bruxelles",
+    "question": "Hoe maak ik de elektriciteit in mijn appartement in Brussel conform?",
+    "answer": "Begin in Brussel met het laatste keuringsverslag, het eendraadsschema en het situatieplan van uw appartement. Ontbreekt het verslag? Laat de installatie in kaart brengen. Vraag een offerte per inbreuk, laat de gebreken herstellen, betrek de syndicus voor de gemeenschappelijke delen en regel met bijgewerkte schema’s de vereiste keuring door een erkend organisme.",
+    "guide": "/mise-en-conformite-appartement-bruxelles"
+  },
+  {
+    "lang": "nl",
+    "id": "schema-electriques-absents",
+    "question": "Elektrische schema’s niet in orde: wat bedoelt de keurder?",
+    "answer": "De keurder kan bedoelen dat het eendraadsschema of situatieplan ontbreekt, onvolledig is of afwijkt van de installatie. Lees de exacte opmerking en vergelijk de aanduidingen op het bord, de schema’s en de betrokken punten. Laat verschillen corrigeren. Deze opmerking alleen betekent niet dat alles vernieuwd moet worden.",
+    "guide": "/docs/infractions/schema-electriques-absents"
+  },
+  {
+    "lang": "en",
+    "id": "lampe-qui-clignote",
+    "question": "What should I do if my light flickers?",
+    "answer": "Switch off the flickering light if safe. If you notice a burning smell, crackling or unusual heat, leave it off and call an electrician. If there is smoke or fire, leave and call 112. Otherwise, check whether one bulb or several rooms are affected.",
+    "guide": "/lampe-qui-clignote"
+  },
+  {
+    "lang": "en",
+    "id": "mise-en-conformite-appartement-bruxelles",
+    "question": "How do I bring my Brussels apartment up to electrical standards?",
+    "answer": "Start with the apartment’s latest report, single-line diagram and layout plan. If the report is missing, arrange an electrical survey. Obtain an itemised quote, correct the defects, involve the building manager for shared equipment, update the plans and arrange the required inspection with an approved body.",
+    "guide": "/mise-en-conformite-appartement-bruxelles"
+  },
+  {
+    "lang": "en",
+    "id": "schema-electriques-absents",
+    "question": "Electrical drawings not in order: what does the inspector mean?",
+    "answer": "The single-line diagram or layout plan may be missing, incomplete or inconsistent with the installation. Read the exact finding and compare circuit labels on the board and both drawings with the actual points. Have discrepancies corrected. This remark alone does not mean a full rewire is needed.",
+    "guide": "/docs/infractions/schema-electriques-absents"
+  }
+]

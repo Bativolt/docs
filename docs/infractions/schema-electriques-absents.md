@@ -1,10 +1,18 @@
 ---
-title: "Schémas Électriques Absents ou Non Conformes - Sécurité et Conformité Électrique"
+title: "Schémas électriques « pas en ordre » : que veut dire le contrôleur ?"
 sidebar_label: Schémas Électriques
-description: "Schémas électriques perdus en Belgique ? Identifiez la pièce manquante, demandez un duplicata ou préparez le bon dossier selon la vente ou les travaux."
+description: "Le contrôleur peut signaler un schéma unifilaire ou un plan de position absent, incomplet ou différent de l’installation réelle."
 ---
 
-# Schémas Électriques Absents ou Non Conformes
+# Schémas électriques « pas en ordre » : que veut dire le contrôleur ?
+
+Le contrôleur peut signaler un schéma unifilaire ou un plan de position absent, incomplet ou différent de l’installation réelle. Relevez la phrase exacte du rapport. Comparez les repères du tableau, des deux plans et des points concernés, puis faites corriger les écarts. Cette remarque seule ne signifie pas qu’il faut refaire toute l’électricité.
+
+## Exemple : la prise C2 du bureau {#c2}
+
+Le plan de position montre C2 dans le bureau. Sur l’unifilaire, le circuit C s’arrête à C1. Avant d’ajouter un symbole, faites vérifier quel circuit alimente réellement cette prise et cherchez une éventuelle description de modification. Si elle appartient au circuit D, recopier C2 sur les deux plans masquerait l’écart.
+
+Pour une modification ou extension non importante, une description datée et signée avec les coordonnées et la qualité des intervenants peut suffire pour l’unifilaire. Le plan de position doit refléter la situation réelle. [§ 3.1.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [Dossier illustré](/dossier-electrique-exemple)
 
 <span id="1-pourquoi-les-schémas-électriques-sont-ils-nécessaires-" aria-hidden="true"></span>
 

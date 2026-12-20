@@ -48,14 +48,15 @@ const aliases = [
 ];
 const normalize = (s) =>
   s
-    .toLowerCase().replace(/(\d)\s*[x×]\s*(?=\d)/g,'$1x')
+    .toLowerCase()
+    .replace(/(\d)\s*[x×]\s*(?=\d)/g, '$1x')
     .normalize('NFD')
     .replace(/\p{M}/gu, '')
     .replace(/[^a-z0-9]+/g, ' ')
     .trim();
 const groups = aliases.map((group) => group.map(normalize));
 const stop = new Set(
-  'le la les un une de des du en pour avec sur het een van voor op the of for and in to quel quels quelle quelles a au aux ma mes mon je j tu il peut peux puis on doit dois faire faut place placer mettre installer est ce que qu dans si par comment pourquoi ou y a t combien l d moi ses son sa c ca vous votre avons quoi difference entre wat mag ik mijn hoe kan moet boven er bij is het aan plaatsen waar hoeveel do i what how can should it be above from put install my why are there many this which does is an at'.split(
+  'veut dire quand dit dois faire svp bonjour merci aider please does mean says le la les un une de des du en pour avec sur het een van voor op the of for and in to quel quels quelle quelles a au aux ma mes mon je j tu il peut peux puis on doit dois faire faut place placer mettre installer est ce que qu dans si par comment pourquoi ou y a t combien l d moi ses son sa c ca vous votre avons quoi difference entre wat mag ik mijn hoe kan moet boven er bij is het aan plaatsen waar hoeveel do i what how can should it be above from put install my why are there many this which does is an at'.split(
     ' ',
   ),
 );
@@ -109,24 +110,56 @@ export function find(pages, query) {
     socket &&
     /combien|nombre|hoeveel|how many|maximum/.test(q) &&
     /circuit|kring|groupe|group/.test(q);
-  const primary = /3x230/.test(q)&&/3x400/.test(q)?'types-raccordement-electrique-belgique': count
-    ? 'prise-belge-type-e'
-    : ungrounded
-      ? 'questions-controle-electrique'
-      : /unifilaire|eendraad|single line/.test(q) &&
-          /position|situatie|layout/.test(q)
-        ? 'dossier-electrique-exemple'
-        : /lumen/.test(q) && /lux/.test(q)
-          ? 'lumens-lux-watts'
-          : wet && socket
-            ? 'blog/rgie-salle-de-bains-cables-prises'
-            : height
-              ? 'hauteur-prise-sol-belgique'
-              : Object.hasOwn(featured, q)
-                ? featured[q]
-                : null;
+  const route =
+    /clignot|scintill|vacill|papillot|flikker|knipper|flicker|blink/.test(q) &&
+    /lamp|spot|led|ampoul|eclair|licht|light|bulb|luminaire/.test(q)
+      ? ['lampe-qui-clignote', 'compatibilite-spots-led', 'lumens-lux-watts']
+      : /schema|plans?\b|eendraad|tekening|diagram|drawing/.test(q) &&
+          /ordre|controleur|rapport|controle|incomplet|absent|manqu|conform|perdu|keurd|keuring|ontbre|orde|verslag|inspec|missing|incorrect|wrong|order|rejected/.test(
+            q,
+          )
+        ? [
+            'docs/infractions/schema-electriques-absents',
+            'dossier-electrique-exemple',
+            'docs/checklist/plans-schemas-electriques',
+          ]
+        : /appart|apartment|flat|logement|woning|studio/.test(q) &&
+            /conform|norme|en ordre|keuring|in orde|compli|inspection|code/.test(
+              q,
+            ) &&
+            !/solair|certificat|photovolt|zonne|solar/.test(q)
+          ? [
+              /bruxel|brussel|bxl/.test(q)
+                ? 'mise-en-conformite-appartement-bruxelles'
+                : 'questions-controle-electrique',
+              'docs/checklist/dossier-electrique',
+              'agences-agreees',
+            ]
+          : null;
+  const primary = route
+    ? route[0]
+    : /3x230/.test(q) && /3x400/.test(q)
+      ? 'types-raccordement-electrique-belgique'
+      : count
+        ? 'prise-belge-type-e'
+        : ungrounded
+          ? 'questions-controle-electrique'
+          : /unifilaire|eendraad|single line/.test(q) &&
+              /position|situatie|layout/.test(q)
+            ? 'dossier-electrique-exemple'
+            : /lumen/.test(q) && /lux/.test(q)
+              ? 'lumens-lux-watts'
+              : wet && socket
+                ? 'blog/rgie-salle-de-bains-cables-prises'
+                : height
+                  ? 'hauteur-prise-sol-belgique'
+                  : Object.hasOwn(featured, q)
+                    ? featured[q]
+                    : null;
   const results = [];
   for (const { title, name, url, parts } of pages) {
+    const order = route?.findIndex((x) => url.endsWith('/' + x));
+    if (order === -1) continue;
     let best;
     for (const { id, h, heading, body, text } of parts) {
       if (!text) continue;
@@ -158,17 +191,24 @@ export function find(pages, query) {
           matched++;
         }
       }
-      const target = count
-        ? id === 'nombre'
-        : ungrounded
-          ? /sans-terre|zonder-aarding|without-earth/.test(id)
-          : wet && socket
-            ? id.startsWith('4-')
-            : !id;
+      const target = route
+        ? !id
+        : count
+          ? id === 'nombre'
+          : ungrounded
+            ? /sans-terre|zonder-aarding|without-earth/.test(id)
+            : wet && socket
+              ? id.startsWith('4-')
+              : !id;
       const priority = target && primary && url.endsWith('/' + primary);
-      if (!priority && matched < Math.max(1, Math.ceil(terms.length * 0.55)))
+      if (route && !id) score += 2000 - order * 500;
+      else if (
+        !priority &&
+        matched < Math.max(1, Math.ceil(terms.length * 0.55))
+      )
         continue;
-      if (priority) score += 200;
+      if (priority) score += 500;
+      if (url.endsWith('/forum') && id && heading === q) score += 400;
       if (name.includes(q)) score += id ? 15 : 24;
       if (heading.includes(q)) score += 24;
       if (body.includes(q)) score += 5;

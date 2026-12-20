@@ -22,6 +22,7 @@
     "@docusaurus/theme-classic": "^3.6.3",
     "@docusaurus/theme-search-algolia": "^3.6.3",
     "@mdx-js/react": "^3.0.0",
+    "@netlify/blobs": "11.1.15",
     "cheerio": "1.0.0-rc.12",
     "clsx": "^2.0.0",
     "i": "^0.3.7",

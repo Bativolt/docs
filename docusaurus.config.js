@@ -131,6 +131,7 @@ const config = {
           position: 'left',
           className: 'bativolt-doc-nav',
           items: [
+            { to: '/forum', label: 'Forum' },
             { to: '/blog', label: 'Articles et décryptages' },
             { to: '/dernieres-mises-a-jour', label: 'Chronologie des changements' },
           ],

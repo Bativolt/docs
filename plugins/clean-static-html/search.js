@@ -11,7 +11,7 @@ function extract(html, locale) {
   const url = new URL(canonical).pathname;
   const article = $('main article');
   article
-    .find('.hash-link,.bv-related,nav,footer,script,style,button')
+    .find('.hash-link,.community,.bv-figure,.bv-related,nav,footer,script,style,button')
     .remove();
   const clean = (node) => $(node).text().replace(/\s+/g, ' ').trim();
   const title = clean(article.find('h1').first());

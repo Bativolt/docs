@@ -23,6 +23,8 @@ Vous ne connaissez pas le terme technique ? [Choisissez un parcours selon votre 
 
 ## Éclairage {#choisir-eclairage}
 
+- [Que faire si ma lampe clignote ?](/lampe-qui-clignote)
+
 **Quel est votre problème ?** [Un spot LED doit remplacer un halogène](/compatibilite-spots-led#lire-matrice) · [L’étiquette est difficile à comparer](/lumens-lux-watts#classe-efficacite-ue) · [Le plan paraît trop sombre malgré le remplacement](/mesurer-eclairement-lux#avant-apres).
 
 - [Lumens, lux et watts : lire la fiche d’un spot](/lumens-lux-watts). Un calcul illustré pour comprendre ce qu’un spot annonce et ce que reçoit une surface.
@@ -59,6 +61,9 @@ Vous ne connaissez pas le terme technique ? [Choisissez un parcours selon votre 
 <span id="normes-accréditation-et-contrôle" className="library-jump-target" />
 
 ## Normes, accréditation et contrôle {#choisir-controles}
+
+- [Comment mettre mon appartement en conformité électrique à Bruxelles ?](/mise-en-conformite-appartement-bruxelles)
+- [Schémas électriques « pas en ordre » : que veut dire le contrôleur ?](/docs/infractions/schema-electriques-absents)
 
 - [Qui contrôle les parties communes d’un immeuble ?](/docs/checklist/controle-parties-communes) Checklist et repères pour préparer le contrôle.
 

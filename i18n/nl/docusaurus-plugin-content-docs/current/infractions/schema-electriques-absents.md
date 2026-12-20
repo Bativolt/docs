@@ -1,10 +1,18 @@
 ---
-title: "Ontbrekende of Niet-Conforme Elektrische Schema's - Veiligheid en Conformiteit"
+title: "Elektrische schema’s niet in orde: wat bedoelt de keurder?"
 sidebar_label: Elektrische Schema's
-description: "Elektrische schema’s kwijt in België? Zoek uit welk document ontbreekt, vraag een duplicaat en bereid het dossier voor bij verkoop of na werken."
+description: "De keurder kan bedoelen dat het eendraadsschema of situatieplan ontbreekt, onvolledig is of afwijkt van de installatie."
 ---
 
-# Ontbrekende of Niet-Conforme Elektrische Schema's
+# Elektrische schema’s niet in orde: wat bedoelt de keurder?
+
+De keurder kan bedoelen dat het eendraadsschema of situatieplan ontbreekt, onvolledig is of afwijkt van de installatie. Lees de exacte opmerking en vergelijk de aanduidingen op het bord, de schema’s en de betrokken punten. Laat verschillen corrigeren. Deze opmerking alleen betekent niet dat alles vernieuwd moet worden.
+
+## Voorbeeld: stopcontact C2 in het bureau {#c2}
+
+Het situatieplan toont C2 in het bureau. Het eendraadsschema stopt bij C1. Laat eerst nagaan welke kring het stopcontact werkelijk voedt en zoek een eventuele beschrijving van de wijziging. Hoort het punt bij D, dan zou C2 op beide plannen de fout verbergen.
+
+Bij een niet-belangrijke wijziging of uitbreiding kan een gedateerde en ondertekende beschrijving met naam, adres en hoedanigheid van de uitvoerders volstaan voor het eendraadsschema. Het situatieplan moet de werkelijke toestand tonen. [§ 3.1.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [Voorbeelddossier](/dossier-electrique-exemple)
 
 <span id="inleiding" aria-hidden="true"></span>
 

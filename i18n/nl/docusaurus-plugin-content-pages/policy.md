@@ -6,6 +6,8 @@ title: "Privacybeleid"
 
 Dit Privacybeleid beschrijft hoe Bativolt, een erkend elektriciteitsbedrijf, uw persoonlijke gegevens verzamelt, gebruikt en beschermt wanneer u onze site [docs.bativolt.com](https://docs.bativolt.com) bezoekt.
 
+[Forum · Forumregels van Bativolt](/nl/regles-forum)
+
 ## Vragen aan de assistent
 
 Tijdens het typen zoekt u lokaal in uw browser. De lokale modus selecteert fragmenten of gebruikt een model op uw apparaat. Bij een AI-vraag in servermodus gaan uw vraag en taal naar onze Netlify-server. Voor het antwoord kunnen ze samen met openbare gidsfragmenten aan OpenAI worden doorgegeven. Voer geen persoonsgegevens, adressen of klantgegevens in.

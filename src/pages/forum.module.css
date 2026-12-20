@@ -1,0 +1,147 @@
+.wrap {
+  width: min(1150px, 94%);
+  margin: 2rem auto 5rem;
+  overflow-wrap: anywhere;
+}
+.wrap header {
+  padding: clamp(1.2rem, 4vw, 3.5rem);
+  background: linear-gradient(120deg, #09213b, #04506b);
+  color: white;
+  border-radius: 24px;
+  margin-bottom: 2rem;
+}
+.wrap header a,
+.wrap header small {
+  color: #ffcb5e;
+  font-weight: bold;
+}
+.wrap h1 {
+  margin: 0.6rem 0;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: white;
+}
+.grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(290px, 32%);
+  gap: 2rem;
+}
+.grid aside {
+  order: 2;
+  align-self: start;
+  padding: 1.2rem;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 18px;
+  scroll-margin-top: 90px;
+}
+.grid form {
+  display: grid;
+  gap: 0.8rem;
+  margin: 1rem 0;
+}
+.grid button,
+.grid input,
+.grid textarea,
+.grid select {
+  font: inherit;
+  border-radius: 10px;
+  border: 1px solid var(--ifm-color-emphasis-400);
+  background: var(--ifm-background-surface-color);
+  color: inherit;
+  padding: 0.55rem;
+  max-width: 100%;
+}
+.grid input:not([type='checkbox']),
+.grid textarea,
+.grid select {
+  width: 100%;
+  display: block;
+}
+.grid textarea {
+  min-height: 9rem;
+}
+.grid button {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.86rem;
+}
+.grid button:hover,
+.grid button[aria-pressed='true'],
+.grid form button {
+  background: #ffc345;
+  color: #10273c;
+}
+.grid section {
+  margin: 1.6rem 0 2.4rem;
+}
+.q,
+.a {
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 0.8rem;
+}
+.q {
+  margin-right: 6%;
+  border-radius: 22px 22px 22px 3px;
+  background: #0b3954;
+  color: white;
+}
+.q h2 {
+  font-size: 1.12rem;
+  line-height: 1.46;
+  margin: 0;
+  color: inherit;
+  scroll-margin-top: 140px;
+}
+.q a {
+  color: #ffd16b;
+}
+.a {
+  margin-left: 6%;
+  border-radius: 22px 22px 3px 22px;
+  background: var(--ifm-color-emphasis-100);
+  border-top: 3px solid #ffbf39;
+}
+.a p {
+  margin: 0.6rem 0;
+}
+.by {
+  display: flex;
+  gap: 0.4rem;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 0.84rem;
+  margin-bottom: 0.5rem;
+}
+.by b {
+  background: #ffbf39;
+  color: #09213b;
+  padding: 0.4rem;
+  border-radius: 50%;
+}
+.grid [role='alert'] {
+  position: fixed;
+  bottom: 1rem;
+  left: 5%;
+  max-width: 90%;
+  padding: 1rem;
+  background: #912b24;
+  color: white;
+  z-index: 20;
+  border-radius: 10px;
+}
+@media (max-width: 800px) {
+  .grid {
+    display: flex;
+    flex-direction: column;
+  }
+  .grid aside {
+    order: 0;
+    width: 100%;
+  }
+  .wrap {
+    margin-top: 1rem;
+  }
+  .q,
+  .a {
+    padding: 1rem;
+  }
+}

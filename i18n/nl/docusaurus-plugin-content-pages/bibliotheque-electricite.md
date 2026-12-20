@@ -23,6 +23,8 @@ Kent u de technische term niet? [Kies een route volgens uw situatie](/parcours-e
 
 ## Verlichting {#choisir-eclairage}
 
+- [Wat moet ik doen als mijn lamp knippert?](/lampe-qui-clignote)
+
 **Welke vraag heb je?** [Een halogeenspot door led vervangen](/compatibilite-spots-led#lire-matrice) · [Energielabels vergelijken](/lumens-lux-watts#classe-efficacite-ue) · [Het werkblad blijft donker na vervanging](/mesurer-eclairement-lux#avant-apres).
 
 - [Lumen, lux en watt op de fiche van een ledspot](/lumens-lux-watts). Een berekening toont het verschil tussen lichtstroom en licht op een oppervlak.
@@ -59,6 +61,9 @@ Kent u de technische term niet? [Kies een route volgens uw situatie](/parcours-e
 <span id="normen-accreditatie-en-keuring" className="library-jump-target" />
 
 ## Normen, accreditatie en keuring {#choisir-controles}
+
+- [Hoe maak ik de elektriciteit in mijn appartement in Brussel conform?](/mise-en-conformite-appartement-bruxelles)
+- [Elektrische schema’s niet in orde: wat bedoelt de keurder?](/docs/infractions/schema-electriques-absents)
 
 - [Wie keurt de gemeenschappelijke delen van een gebouw?](/docs/checklist/controle-parties-communes) Checklist en aandachtspunten vóór de keuring.
 

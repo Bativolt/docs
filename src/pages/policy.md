@@ -6,6 +6,8 @@ title: "Politique de Confidentialité"
 
 Cette Politique de Confidentialité décrit comment Bativolt, une entreprise d'électricité agréée, collecte, utilise et protège vos informations personnelles lorsque vous utilisez notre site [docs.bativolt.com](https://docs.bativolt.com).
 
+[Forum · Règles du forum Bativolt](/regles-forum)
+
 ## Questions à l’assistant
 
 La recherche pendant la frappe reste dans votre navigateur. Le mode local sélectionne des extraits ou utilise un modèle déjà disponible sur votre appareil. Si vous demandez une réponse IA en mode serveur, la question et la langue sont envoyées à notre serveur Netlify. Pour générer la réponse, elles peuvent être transmises à OpenAI avec des extraits publics de nos guides. Ne saisissez aucune donnée personnelle, adresse ou référence client.

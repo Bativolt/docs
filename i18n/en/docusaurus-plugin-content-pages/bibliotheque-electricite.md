@@ -23,6 +23,8 @@ Not sure what the technical term is? [Choose a route by situation](/parcours-ele
 
 ## Lighting {#choisir-eclairage}
 
+- [What should I do if my light flickers?](/lampe-qui-clignote)
+
 **What are you trying to solve?** [Replacing a halogen spotlight with LED](/compatibilite-spots-led#lire-matrice) · [Comparing energy labels](/lumens-lux-watts#classe-efficacite-ue) · [The worktop is still dark after replacement](/mesurer-eclairement-lux#avant-apres).
 
 - [Lumens, lux and watts on an LED spotlight specification](/lumens-lux-watts). A worked calculation explains the difference between light output and light arriving at a surface.
@@ -59,6 +61,9 @@ Not sure what the technical term is? [Choose a route by situation](/parcours-ele
 <span id="standards-accreditation-and-inspection" className="library-jump-target" />
 
 ## Standards, accreditation and inspection {#choisir-controles}
+
+- [How do I bring my Brussels apartment up to electrical standards?](/mise-en-conformite-appartement-bruxelles)
+- [Electrical drawings not in order: what does the inspector mean?](/docs/infractions/schema-electriques-absents)
 
 - [Who inspects a building’s common areas?](/docs/checklist/controle-parties-communes) A checklist and useful points to review before inspection.
 
