@@ -40,4 +40,6 @@ The conformity report and subsequent visit reports are sent to the owner, manage
 
 Where an installation is in an area with an explosion risk, Chapter 7.1 sets out specific provisions for the conformity report. The **zoning report** explains the basis for the zone boundaries; the **zoning plan** shows their location. The documents must be cross-referenced and updated if a parameter that determines the classification changes. A zoning report and an inspection report serve different purposes. [Book 2, subsection 6.4.6.3 and section 7.1.6](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf#page=115).
 
+Between inspections, see [three-monthly routine visits and their register (§ 9.1.2)](/docs/guide-rgie-livre2/partie-9-prescriptions-personnelles#visite-routine-ht) and [what to do after an adverse report (§ 9.1.3)](/docs/guide-rgie-livre2/partie-9-prescriptions-personnelles#infractions-ht).
+
 **Source:** [RGIE Book 2, FPS Economy, Part 6 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf#page=103). This guide helps you read the installation file. It is not a procedure for working on high-voltage equipment or taking measurements.

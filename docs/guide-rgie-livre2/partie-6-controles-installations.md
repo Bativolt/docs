@@ -40,4 +40,6 @@ Le rapport de conformité et les rapports des visites sont transmis au propriét
 
 En présence d’une zone à risque d’explosion, des dispositions spécifiques s’appliquent au rapport de conformité, comme le prévoit le chapitre 7.1. Le **rapport de zonage** justifie la délimitation ; le **plan de zonage** montre où elle se trouve. Les documents doivent se référencer mutuellement et être actualisés si un paramètre de classement change. Le rapport de zonage et le rapport de contrôle ne remplissent pas la même fonction. [Livre 2, §§ 6.4.6.3 et 7.1.6](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf#page=115).
 
+Entre deux visites de contrôle, voyez aussi [les visites de routine tous les trois mois et leur registre (§ 9.1.2)](/docs/guide-rgie-livre2/partie-9-prescriptions-personnelles#visite-routine-ht) et [le suivi d’un rapport défavorable (§ 9.1.3)](/docs/guide-rgie-livre2/partie-9-prescriptions-personnelles#infractions-ht).
+
 **Source :** [Livre 2 du RGIE, SPF Économie, partie 6](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-2-Installations-a-haute-tension-2026.pdf#page=103). Ce guide aide à lire le dossier ; il ne décrit ni comment intervenir sur une installation HT ni comment exécuter les mesures.
