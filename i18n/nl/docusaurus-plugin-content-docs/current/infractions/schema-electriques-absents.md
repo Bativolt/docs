@@ -119,6 +119,6 @@ Zijn de stukken onvindbaar of achterhaald? Vraag om afzonderlijk te ramen wat he
 - [AREI Boek 1: documenten voor huishoudelijke installaties, §§ 3.1.2.1–3.1.2.3 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73)
 - [AREI Boek 1: controle bij verkoop, § 8.4.2.2 d (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=295)
 - [AREI Boek 1: installatiedossier, § 9.1.2 (Franstalige tekst)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=301)
-- [FOD Economie: wijzigingen en uitbreidingen van een installatie, p. 8 (Franstalige tekst)](https://economie.fgov.be/fr/file/378267/download?token=Be3tOFTh#page=8)
+- [FOD Economie, fiche 003: ondertekening van schema’s en plannen na een gunstige controle, p. 8 (Franse tekst)](https://economie.fgov.be/fr/file/378267/download?token=Be3tOFTh#page=8)
 
 *Deze gids is informatief. Hij vervangt de regelgeving of het advies van een vakman of erkend organisme over uw installatie niet.*

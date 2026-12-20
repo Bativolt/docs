@@ -119,6 +119,6 @@ Si le dossier est introuvable ou dépassé, demandez à un professionnel de dist
 - [Livre 1 du RGIE : documents domestiques, §§ 3.1.2.1 à 3.1.2.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73)
 - [Livre 1 du RGIE : contrôle de vente, § 8.4.2.2 d](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=295)
 - [Livre 1 du RGIE : dossier de l’installation, § 9.1.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=301)
-- [Fiche SPF Économie : modifications et extensions d’une installation, p. 8](https://economie.fgov.be/fr/file/378267/download?token=Be3tOFTh#page=8)
+- [SPF Économie, fiche 003 : signatures des schémas et plans après contrôle conforme, p. 8](https://economie.fgov.be/fr/file/378267/download?token=Be3tOFTh#page=8)
 
 *Ce guide est informatif. Il ne remplace ni le texte réglementaire ni l’avis d’un professionnel ou d’un organisme agréé sur votre installation.*
