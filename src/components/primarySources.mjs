@@ -1,6 +1,7 @@
 // Human-reviewed public references. A match is exact and local to the site;
 // never accept links supplied by a model, a query, or a forum post.
 const references = {
+  "/questions-controle-electrique#quand-controle-electrique": {"fr": [["Types de contrôles domestiques · SPF Économie", "https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations/types-de-controle-des"]], "nl": [["Soorten huishoudelijke controles · FOD Economie", "https://economie.fgov.be/nl/themas/energie/bronnen-en-dragers-van-energie/elektriciteit/veiligheid-en-controle-van/controle-van-huishoudelijke/soorten-controles-van"]], "en": [["Types of household inspections · FPS Economy (French)", "https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations/types-de-controle-des"]]},
   "/hauteur-prise-sol-belgique": {
     "fr": [
       [
@@ -95,7 +96,7 @@ const references = {
   }
 };
 export function primarySourcesFor(locale, url) {
-  if (!['fr', 'nl', 'en'].includes(locale) || typeof url !== 'string' || !/^\/(?!\/)/.test(url) || /[#?]/.test(url)) return [];
+  if (!['fr', 'nl', 'en'].includes(locale) || typeof url !== 'string' || !/^\/(?!\/)/.test(url) || /[?]/.test(url)) return [];
   const prefix = locale === 'fr' ? '' : '/' + locale;
   if (prefix && !url.startsWith(prefix + '/')) return [];
   const route = url.slice(prefix.length).replace(/\/$/, '');

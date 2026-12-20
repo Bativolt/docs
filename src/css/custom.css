@@ -413,3 +413,9 @@ body:has(.bv-dialog[open]){overflow:hidden}
 @media(max-width:600px){.bv-dialog section{padding:.8rem;max-height:88dvh}.bv-dialog section>div:first-child{position:sticky;top:-.8rem;padding-block:.6rem;background:var(--ifm-background-color);z-index:1}.bv-query{font-size:.95rem}.bv-query kbd{display:none}}
 
 .bv-answer-primary{border-top:1px solid var(--ifm-color-emphasis-300);margin-top:.65rem;padding-top:.65rem}
+
+/* Search preview status, visible without taking room from the query itself. */
+.bv-search-beta{flex:none;display:inline-block;border:1px solid currentColor;border-radius:999px;padding:.12rem .36rem;font-size:.68rem;font-weight:700;line-height:1.25;letter-spacing:.025em;white-space:nowrap}
+.bv-search-beta-notice{display:flex;align-items:center;gap:.45rem;font-size:.78rem;line-height:1.35;margin:.4rem 0 .85rem}
+.bv-query:not(.bv-trigger) > span:first-of-type{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@media(max-width:1250px){.bv-trigger .bv-search-beta{display:inline-block}}

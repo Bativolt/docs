@@ -14,6 +14,16 @@ description: "Unearthed sockets, insulation readings, failed inspections after p
 | A failed inspection after purchase | Identify the deadline that applies to your report. |
 | A missing diagram | Check which document or floor sheet is missing. |
 
+## When is a Belgian electrical inspection due? {#quand-controle-electrique}
+
+For a home in Belgium, have a new installation or a major alteration or extension inspected before it goes into use. After a satisfactory first inspection, the periodic visit is generally every 25 years. A sale, an upgrade to the grid connection or an adverse report follows different rules. Check the reason, date and scope of the last report: 25 years is not a deadline for correcting faults.
+
+Works and grid connections. Adding a circuit at the distribution board can be a major change. Minor work does not automatically mean a new inspection; keep the installation records up to date. A request to upgrade the supply is a separate trigger.
+
+Sale and follow-up. For a sale inspection, check when the installation was built and whether a relevant full conformity inspection already took place. After an adverse report, the inspection type and the report determine what comes next; there is no universal follow-up deadline.
+
+[Types of household inspections · FPS Economy (French)](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations/types-de-controle-des) · [Book 1 (French), § 6.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=213) · [Book 1 (French), § 6.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=217) · [Records for a sale](/vente-logement-dossier-electrique).
+
 ## Is a socket without earth allowed in Belgium?
 
 **It depends on the installation and the socket.** A socket without an earth contact is not the same as a socket with an earth contact that is not connected. You cannot confirm the connection from the appearance alone. Special provisions can apply to older installations.

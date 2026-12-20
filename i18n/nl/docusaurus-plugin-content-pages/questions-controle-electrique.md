@@ -14,6 +14,16 @@ description: "Stopcontact zonder aarding, isolatieweerstand, afgekeurde keuring 
 | Negatieve keuring na aankoop | Controleer welke termijn bij jouw verslag hoort. |
 | Ontbrekend schema | Ga na welk document of welke verdieping ontbreekt. |
 
+## Wanneer laat je je elektrische installatie keuren? {#quand-controle-electrique}
+
+Voor een woning in België: laat een nieuwe installatie of belangrijke wijziging of uitbreiding keuren vóór ingebruikname. Na een gunstige eerste controle volgt de periodieke controle in principe om de 25 jaar. Verkoop, verzwaring van de aansluiting of een ongunstig verslag volgen eigen regels. Kijk naar de reden, datum en reikwijdte van het laatste verslag: 25 jaar is geen hersteltermijn.
+
+Werken en aansluiting. Een extra stroombaan aan het verdeelbord kan een belangrijke wijziging zijn. Kleine werken vragen niet automatisch een nieuwe controle; houd het dossier actueel. Een verzwaring bij de netbeheerder is een aparte aanleiding.
+
+Verkoop en hercontrole. Kijk bij verkoop naar de uitvoeringsdatum en naar een toepasselijk volledig gelijkvormigheidsonderzoek. Bij een ongunstig verslag hangen de volgende stappen af van de soort controle en de aanwijzingen in het verslag; gebruik geen vaste termijn voor alle gevallen.
+
+[Soorten huishoudelijke controles · FOD Economie](https://economie.fgov.be/nl/themas/energie/bronnen-en-dragers-van-energie/elektriciteit/veiligheid-en-controle-van/controle-van-huishoudelijke/soorten-controles-van) · [Boek 1, § 6.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=209) · [Boek 1, § 6.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=214) · [Verkoopdossier](/vente-logement-dossier-electrique).
+
 ## Is een stopcontact zonder aarding toegelaten in België?
 
 **Dat hangt af van de installatie en het stopcontact.** Een stopcontact zonder aardingscontact is niet hetzelfde als een stopcontact met een aardingscontact dat niet is aangesloten. Aan de buitenkant alleen kun je die aansluiting niet beoordelen. Voor oudere installaties kunnen bijzondere bepalingen gelden.

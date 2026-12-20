@@ -68,6 +68,13 @@ const cases = [
   ],
 ];
 const exactCases = cases.slice(0,12);
+const timing = [
+  ['fr','Quand dois je passer le contrôle de conformité électrique','questions-controle-electrique#quand-controle-electrique'],
+  ['nl','Wanneer moet ik mijn elektrische installatie laten keuren?','questions-controle-electrique#quand-controle-electrique'],
+  ['en','When do I need an electrical conformity inspection?','questions-controle-electrique#quand-controle-electrique'],
+];
+cases.push(...timing);
+exactCases.push(...timing);
 for (const [lang, q, target] of cases) {
   const index = prepare(
     JSON.parse(
@@ -86,6 +93,10 @@ for (const [lang, q, target] of cases) {
     assert.ok(official.length > 0, `Missing checked sources: ${q}`);
     assert.ok(official.every(({href}) =>
       ['economie.fgov.be','112.be','www.ores.be'].includes(new URL(href).hostname)));
+    if (target.includes('#quand-controle-electrique')) {
+      assert.match(extract.answer, /25/);
+      assert.doesNotMatch(extract.answer, /Bruxelles|Brussel|Brussels/);
+    }
     if (target === 'lampe-qui-clignote') assert.match(extract.answer, /112/);
     if (target === 'hauteur-prise-sol-belgique') assert.match(extract.answer, /2025/);
   }
