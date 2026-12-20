@@ -1,4 +1,3 @@
-import { getStore } from '@netlify/blobs';
 import { createHash, randomBytes, scrypt, timingSafeEqual } from 'node:crypto';
 import { promisify } from 'node:util';
 import review from '../../src/data/forum.json' with { type: 'json' };
@@ -238,5 +237,11 @@ export async function serve(req, store) {
     );
   }
 }
-export default (req) =>
-  serve(req, getStore({ name: 'bv-forum-v1', consistency: 'strong' }));
+// Public launch gate: the editorial examples remain available on the static
+// page. Until submission and approval are separated, never load the live store
+// here, even for reads. The existing data is left intact.
+export default function publicForum(req) {
+  if (req.method === 'GET') return json({ readOnly: true, viewer: null, posts: [] });
+  if (req.method === 'POST') return json({ readOnly: true, error: 'read_only' }, 403);
+  return json({ readOnly: true }, 405);
+}
