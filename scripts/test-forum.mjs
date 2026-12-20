@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { serve } from '../netlify/functions/forum.mjs';
+import publicForum, { serve } from '../netlify/functions/forum.mjs';
 const db = new Map();
 const store = {
   get: async (k) => db.get(k)?.data,
@@ -46,20 +46,54 @@ const post = {
   lang: 'fr',
   accept: 'v1',
 };
-const q = (await call(post, author.cookie)).posts[0];
-await call({ ...post, action: 'remove', id: q.id }, '', 401);
-const b = await call({ ...a, email: 'b@example.org', pro: false, name: 'Two' });
-await call({ action: 'remove', id: q.id }, b.cookie, 403);
-await call({ ...post, text: 'hello@example.org' }, b.cookie, 400);
-await call(
-  { ...post, text: 'Réponse concernant une lampe', parent: q.id },
-  b.cookie,
-);
-assert.equal((await call()).posts.length, 2);
-await call({ action: 'erase' }, b.cookie);
-await call({ action: 'logout' }, author.cookie);
-assert.equal((await call(null, author.cookie)).viewer, null);
-const c = await call({ ...a, action: 'login' });
-await call({ action: 'erase' }, c.cookie);
-assert.equal((await call()).posts.length, 0);
-console.log('Forum OK');
+const intake = 'moderation/pending-v1';
+const legacy = {data:[{id:'legacy', author:{id:'unrelated'}, text:'historical private fixture'}], etag:1};
+db.set('posts', legacy);
+const submission = await call(post, author.cookie);
+assert.deepEqual(submission.posts, []);
+const q = submission.mine[0];
+assert.equal(q.status, 'pending');
+assert.deepEqual(Object.keys(q).sort(), ['at','id','lang','status']);
+assert.equal(db.get(intake).data[0].text, post.text);
+assert.deepEqual((await call()).posts, []);
+assert.deepEqual((await call()).mine, []);
+assert.deepEqual(db.get('posts'), legacy);
+await call({ action:'remove', id:q.id }, '', 401);
+const b = await call({ ...a, email:'b@example.org', pro:false, name:'Two' });
+await call({ action:'remove', id:q.id }, b.cookie, 403);
+assert.deepEqual((await call(null,b.cookie)).mine, []);
+await call({ ...post, text:'hello@example.org' }, b.cookie, 400);
+await call({ ...post, parent:q.id }, b.cookie, 400);
+const reply = await call({ ...post, parent:'lampe-qui-clignote', text:'Retour au sujet de la lampe' }, b.cookie);
+const rb = reply.mine[0];
+assert.equal(rb.status, 'pending');
+for (const [status,canonicalId,expected] of [
+  ['approved','unknown-editorial-id','pending'],
+  ['duplicate','lampe-qui-clignote','duplicate'],
+  ['rejected',null,'rejected'],
+]) {
+  db.set('moderation/decisions-v1/'+rb.id,{data:{status,canonicalId,audit:{reviewer:'operator-fixture',reason:'unit test',at:rb.at+1}},etag:1});
+  const mine=(await call(null,b.cookie)).mine[0];
+  assert.equal(mine.status,expected);
+  assert.ok(!('audit' in mine) && !('text' in mine));
+  assert.deepEqual((await call()).mine,[]);
+}
+await call({ action:'remove', id:q.id }, author.cookie);
+assert.equal((await call(null,author.cookie)).mine[0].status,'withdrawn');
+assert.ok(!('text' in db.get(intake).data.find(r=>r.id===q.id)));
+await call({ action:'erase' }, b.cookie);
+assert.ok(!db.get(intake).data.some(r=>r.id===rb.id));
+assert.ok(!db.has('moderation/decisions-v1/'+rb.id));
+await call({ action:'logout' }, author.cookie);
+assert.equal((await call(null, author.cookie)).viewer,null);
+const c=await call({ ...a, action:'login' });
+await call({ action:'erase' }, c.cookie);
+assert.equal(db.get(intake).data.length,0);
+assert.deepEqual(db.get('posts').data, legacy.data);
+assert.deepEqual((await call()).posts,[]);
+delete process.env.BATIVOLT_FORUM_INTAKE;
+const off=await publicForum(new Request(origin+'/api/forum'));
+assert.deepEqual(await off.json(), {readOnly:true,viewer:null,posts:[],mine:[]});
+const denied=await publicForum(new Request(origin+'/api/forum',{method:'POST'}));
+assert.equal(denied.status,403);
+console.log('Private moderation: anonymous, owners, withdrawal, rejection, duplicate, default gate and legacy preservation OK');

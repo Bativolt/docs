@@ -8,13 +8,21 @@ import styles from './forum.module.css';
 
 export default function Forum() {
   const { lang, t, prefix } = useText();
-  const [data, set] = useState({ posts: [] }),
+  const [data, set] = useState({ posts: [], mine: [], readOnly: true }),
     [mode, show] = useState('login'),
     [busy, wait] = useState(false),
     [error, warn] = useState(''),
     [filter, search] = useState(''),
     [reply, respond] = useState(null);
+  const statusLabel = {
+    pending: t('En attente', 'In behandeling', 'Awaiting review'),
+    rejected: t('Refusé', 'Geweigerd', 'Declined'),
+    duplicate: t('Doublon', 'Dubbel', 'Duplicate'),
+    approved: t('Vérifié', 'Goedgekeurd', 'Approved'),
+    withdrawn: t('Retiré', 'Ingetrokken', 'Withdrawn'),
+  };
   const me = data.viewer,
+    readOnly = data.readOnly !== false,
     signup = mode === 'signup';
   const title = t(
     'Forum électricité',
@@ -22,9 +30,9 @@ export default function Forum() {
     'Electrical forum',
   );
   const desc = t(
-    'Posez votre question sur l’électricité en Belgique. Comparez les réponses des membres avec les guides Bativolt.',
-    'Stel uw vraag over elektriciteit in België. Vergelijk reacties van leden met de gidsen van Bativolt.',
-    'Ask about electricity in Belgium. Compare member replies with Bativolt guides.',
+    'Questions et réponses vérifiées sur l’électricité en Belgique. Les contributions inédites font l’objet d’une modération avant publication.',
+    'Gecontroleerde vragen en antwoorden over elektriciteit in België. Nieuwe bijdragen worden vóór publicatie beoordeeld.',
+    'Reviewed questions and answers about electricity in Belgium. New contributions are checked before publication.',
   );
   const rules = (
     <Link to={prefix + '/regles-forum'} target="_blank">
@@ -35,9 +43,9 @@ export default function Forum() {
     <label>
       <input type="checkbox" name="accept" value="v1" required />{' '}
       {t(
-        'J’accepte les règles et la reformulation, la fusion ou le retrait de mes contributions.',
-        'Ik aanvaard de regels en het herformuleren, samenvoegen of verwijderen van mijn berichten.',
-        'I accept the rules and allow edits, merging or removal of my posts.',
+        'J’accepte les règles. Ma contribution est d’abord privée ; elle peut être refusée, reformulée, fusionnée ou retirée.',
+        'Ik aanvaard de regels. Mijn bijdrage blijft eerst privé en kan worden geweigerd, aangepast, samengevoegd of verwijderd.',
+        'I accept the rules. My contribution is initially private and can be declined, edited, merged or removed.',
       )}{' '}
       {rules}
     </label>
@@ -133,7 +141,7 @@ export default function Forum() {
         />
       </label>
       {accepted}
-      <button disabled={busy}>{t('Publier', 'Publiceren', 'Publish')}</button>
+      <button disabled={busy}>{t('Soumettre à la modération', 'Indienen voor moderatie', 'Submit for review')}</button>
     </form>
   );
   const remove = t('Supprimer', 'Verwijderen', 'Delete');
@@ -163,7 +171,7 @@ export default function Forum() {
       </div>
     );
   }
-  const rows = data.posts.filter((r) => r.lang === lang);
+  const rows = []; // Community drafts never belong in a public response.
   const editorial = [...examples, ...review.answers].filter(
     (x) => x.lang === lang && !review.hidden.includes(x.id),
   );
@@ -193,10 +201,35 @@ export default function Forum() {
           </header>
           <div className={styles.grid}>
             <aside className="community" id="account">
-              {me ? (
+              {readOnly ? (
+                <>
+                  <strong>{t('Lecture seule', 'Alleen lezen', 'Read only')}</strong>
+                  <p>{t(
+                    'Les réponses vérifiées restent consultables. Les comptes et les contributions sont temporairement en pause.',
+                    'Goedgekeurde antwoorden blijven beschikbaar. Accounts en bijdragen zijn tijdelijk gesloten.',
+                    'Reviewed answers remain available. Accounts and contributions are temporarily paused.',
+                  )}</p>
+                  <Link to={prefix + '/policy'}>{t('Confidentialité et demandes de suppression', 'Privacy en verzoeken om verwijdering', 'Privacy and deletion requests')}</Link>
+                </>
+              ) : me ? (
                 <>
                   <strong>{me.name}</strong>
                   {questionForm(null)}
+                  {data.mine?.some((item) => item.lang === lang) && (
+                    <ul aria-label={t('Mes envois', 'Mijn bijdragen', 'My submissions')}>
+                      {data.mine.filter((item) => item.lang === lang).map((item) => (
+                        <li key={item.id}>
+                          {new Date(item.at).toLocaleDateString(lang)} · {statusLabel[item.status]}
+                          {item.canonicalId && <a href={'#q-' + item.canonicalId}> {t('Voir', 'Bekijk', 'Open')}</a>}
+                          {item.status === 'pending' && (
+                            <button disabled={busy} onClick={() => send({action: 'remove', id: item.id})}>
+                              {t('Retirer', 'Intrekken', 'Withdraw')}
+                            </button>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                   <button onClick={() => send({ action: 'logout' })}>
                     {t('Déconnexion', 'Afmelden', 'Sign out')}
                   </button>{' '}
@@ -368,7 +401,7 @@ export default function Forum() {
                           <p>{x.text}</p>
                         </div>
                       ))}
-                    {!r.duplicate &&
+                    {!readOnly && !r.duplicate &&
                       (me ? (
                         reply === r.id ? (
                           questionForm(r.id)
