@@ -300,10 +300,6 @@ const ElectricianSearch = () => {
                                     />
                                     <div className={styles.infoContainer}>
                                         <h3 className={styles.companyName}>{electrician.company}</h3>
-                                        <p className={styles.tvaInfo}>
-                                            {translate({ id: 'search.tva', message: '🔍 n° TVA' })} : {electrician.tva} ✅ <br />
-                                            {translate({ id: 'search.registeredSince', message: '📅 Agréé depuis' })} : {electrician.registeredSince}
-                                        </p>
                                     </div>
                                 </div>
                                 <hr className={styles.separator} />
@@ -312,7 +308,6 @@ const ElectricianSearch = () => {
                                 <p>📞 <strong>{translate({ id: 'search.phone', message: 'Téléphone' })}</strong> <a href={`tel:${electrician.phone}`}>{electrician.phone}</a></p>
                                 <p>✉️ <strong>{translate({ id: 'search.email', message: 'Email' })}</strong> <a href={`mailto:${electrician.email}`}>{electrician.email}</a></p>
                                 <p>🌐 <strong>{translate({ id: 'search.website', message: 'Site Internet' })}</strong> <a href={electrician.website} target="_blank" rel="noopener noreferrer">{electrician.website}</a></p>
-                                <p>⭐ <strong>Note :</strong> {renderStars(electrician.rating)} ({electrician.rating}/5)</p>
                             </li>
                         ))}
                     </ul>

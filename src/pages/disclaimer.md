@@ -1,5 +1,5 @@
 ---
-title: "Disclaimer"
+title: "Limites du guide et responsabilité de Bativolt"
 ---
 
 # Disclaimer

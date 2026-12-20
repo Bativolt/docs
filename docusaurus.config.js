@@ -78,17 +78,8 @@ const config = {
   
 
   themeConfig: {
-    algolia: {
-      apiKey: '3a9b2a5eac5a7c54b6b472e1689a4e69',
-      indexName: 'bativolt',
-      appId: 'WZYHMO3A0N',
-      contextualSearch: true,
-    },
-    image: 'img/bativolt-social-card.jpg',
-    metadata: [
-      { name: 'keywords', content: 'RGIE, conformité électrique, Bativolt, documentation, Belgique, ingénieur électricien, étudiant en électricité' },
-      { name: 'description', content: 'Bativolt est la plateforme documentaire de référence en Belgique pour la conformité électrique selon le RGIE, destinée aux électriciens, ingénieurs, étudiants et particuliers.' },
-    ],
+    image: 'img/bativolt-exemple-disjoncteurs.jpg',
+    metadata: [{name: 'robots', content: 'max-image-preview:large'}],
     navbar: {
       title: 'docs.bativolt',
       logo: {

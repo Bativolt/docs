@@ -54,7 +54,16 @@ const sidebars = {
           label: 'Livre 2',
           items: [
             { type: 'doc', id: 'guide-rgie-livre2/introduction', label: 'Introduction au Livre 2' },
-            // Ajoutez les autres documents du Livre 2 ici
+            'guide-rgie-livre2/partie-1-prescriptions-generales',
+            'guide-rgie-livre2/partie-2-termes-definitions',
+            'guide-rgie-livre2/partie-3-determination-caracteristiques',
+            'guide-rgie-livre2/partie-4-mesures-protection',
+            'guide-rgie-livre2/partie-5-choix-mise-en-oeuvre',
+            'guide-rgie-livre2/partie-6-controles-installations',
+            'guide-rgie-livre2/partie-7-regles-installations',
+            'guide-rgie-livre2/partie-8-prescriptions-installations',
+            'guide-rgie-livre2/partie-9-prescriptions-personnelles',
+            'guide-rgie-livre2/conclusion',
           ],
         },
         {
