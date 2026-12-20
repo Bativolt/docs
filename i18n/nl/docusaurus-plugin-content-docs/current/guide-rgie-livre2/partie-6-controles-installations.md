@@ -40,4 +40,6 @@ Het gelijkvormigheidsverslag en de verslagen van de controlebezoeken gaan naar d
 
 Voor installaties in zones met ontploffingsgevaar gelden de bijzondere bepalingen van hoofdstuk 7.1. Het **zoneringsverslag** onderbouwt de indeling; het **zoneringsplan** toont de ligging van de zones. Beide documenten moeten naar elkaar verwijzen en bij een wijziging van een bepalende parameter worden bijgewerkt. Het zoneringsverslag en het controleverslag hebben dus een andere functie. [Boek 2, onderafd. 6.4.6.3 en afd. 7.1.6](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-2-installaties-op-hoogspanning-2026.pdf#page=122).
 
+Tussen twee controlebezoeken gelden ook [de routinebezoeken om de drie maanden en het register (afd. 9.1.2)](/docs/guide-rgie-livre2/partie-9-prescriptions-personnelles#visite-routine-ht) en [de opvolging van een ongunstig verslag (afd. 9.1.3)](/docs/guide-rgie-livre2/partie-9-prescriptions-personnelles#infractions-ht).
+
 **Bron:** [AREI Boek 2, FOD Economie, deel 6](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-2-installaties-op-hoogspanning-2026.pdf#page=109). Deze gids helpt je het dossier te lezen; hij beschrijft niet hoe je aan een hoogspanningsinstallatie werkt of metingen uitvoert.
