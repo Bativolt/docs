@@ -6,6 +6,10 @@ title: "Privacy Policy"
 
 This Privacy Policy describes how Bativolt, a certified electrical company, collects, uses, and protects your personal information when you use our site [docs.bativolt.com](https://docs.bativolt.com).
 
+## Questions to the assistant
+
+Search runs in your browser while you type. Requesting an AI answer sends your question and language to our Netlify server. They may be sent to OpenAI with public guide excerpts to generate the answer. Do not include personal information, addresses or customer references.
+
 ## 1. Information We Collect
 
 We may collect identifiable personal information such as your name, email address, and any other information you choose to provide. The data collected may vary based on your interactions with our site.

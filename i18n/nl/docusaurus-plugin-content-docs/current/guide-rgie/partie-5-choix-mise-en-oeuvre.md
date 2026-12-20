@@ -927,11 +927,11 @@ Gelijktijdige functies zijn essentieel voor het beheren van meerdere operaties t
 
 #### Onderafdeling 5.3.3.4. Voorschriften voor Stopcontacten 🔌
 
-Stopcontacten moeten voldoen aan strenge normen om de veiligheid te garanderen. Dit omvat een **geschikte installatiehoogte** en een **versterkte afdichting** in vochtige omgevingen, zoals badkamers en keukens. Elk stopcontact moet voldoen aan de geldende normen om duurzaamheid te garanderen en ongevallen te voorkomen.
+Deze onderafdeling gaat onder meer over het uitschakelvermogen of de vergrendeling van bepaalde contactdozen. Zie voor de montagehoogte § 5.3.5.2 en de FAQ van de FOD Economie.
 
-   :::info Installatie in Vochtige Zones 🌊
-   Gebruik waterdichte stopcontacten (minimaal IP44) in badkamers om elektrische schokken te voorkomen.
-   :::
+[Hoe hoog moet een stopcontact boven de vloer zitten in België?](/hauteur-prise-sol-belgique)
+
+Sinds 1 maart 2025 legt het AREI in België geen algemene minimumhoogte van 15 of 25 cm meer op voor een gewoon huishoudelijk wandstopcontact. Houd rekening met de omgeving, de risico’s en de instructies van de fabrikant. Controleer in de badkamer ook de beschermingsvolumes.
 
 ---
 

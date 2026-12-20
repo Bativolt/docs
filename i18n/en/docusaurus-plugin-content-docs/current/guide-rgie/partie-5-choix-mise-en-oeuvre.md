@@ -927,11 +927,11 @@ Simultaneous operations are essential for managing multiple devices without comp
 
 #### Subsection 5.3.3.4. Requirements for Power Outlet Sockets 🔌
 
-Power outlet sockets must meet strict standards to ensure safety. This includes an **appropriate installation height** and **enhanced waterproofing** in humid environments such as bathrooms and kitchens. Additionally, each socket must comply with current standards to ensure durability and prevent accidents.
+This subsection covers breaking capacity or interlocking for specific socket outlets. For mounting height, see § 5.3.5.2 and the FPS Economy FAQ.
 
-   :::info Installation in Humid Areas 🌊
-   Use waterproof sockets (minimum IP44) in bathrooms to prevent electric shocks.
-   :::
+[How high above the floor should a socket be in Belgium?](/hauteur-prise-sol-belgique)
+
+Since 1 March 2025, the Belgian RGIE no longer sets a general minimum height of 15 or 25 cm for an ordinary domestic wall socket. Consider site conditions, risks and the manufacturer’s instructions. Bathroom protection zones also apply.
 
 ---
 

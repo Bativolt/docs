@@ -42,6 +42,7 @@ Not sure what the technical term is? [Choose a route by situation](/parcours-ele
 
 ### Sockets and connections
 
+- [How high above the floor should a socket be in Belgium?](/hauteur-prise-sol-belgique)
 - [Belgian Type E sockets: the earth pin explained](/prise-belge-type-e). A plug that fits does not prove that the earth connection works.
 - [Single-phase, 3 × 230 V or 3 × 400 V + N: which supply?](/types-raccordement-electrique-belgique) Compare neutral availability, capacity at 25 A and equipment compatibility.
 

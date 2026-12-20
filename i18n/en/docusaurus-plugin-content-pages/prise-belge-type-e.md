@@ -7,6 +7,14 @@ description: "Recognise the Franco-Belgian socket design and distinguish plug fi
 
 On a domestic **Type E** socket, the protruding pin is the **earth contact**. The two round openings accept the plug’s power pins. This layout is typical of the Franco-Belgian system. It is not a third supply conductor and does not prove that the socket is actually earthed behind the wall.
 
+[How high above the floor should a socket be in Belgium?](/hauteur-prise-sol-belgique)
+
+## How many sockets can one circuit have in Belgium? {#nombre}
+
+The general limit for a new domestic final socket circuit is **eight single or multiple socket outlets**. Points treated as sockets also count on a mixed circuit. Check dedicated circuit requirements and any exceptions for existing installations separately.
+
+[RGIE, Book 1 (FR), § 5.3.5.2 b](https://economie.fgov.be/fr/publications/reglement-general-sur-les)
+
 ## Two similar-looking sockets
 
 Type E provides an earth pin on the wall socket. Type F, also called Schuko, uses side earthing contacts. A combined E/F plug can be designed for both. A plug that appears to fit is not, on its own, evidence of compatibility or continuity of the earth connection.

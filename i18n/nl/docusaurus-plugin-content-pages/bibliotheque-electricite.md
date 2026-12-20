@@ -42,6 +42,7 @@ Kent u de technische term niet? [Kies een route volgens uw situatie](/parcours-e
 
 ### Stopcontacten en aansluitingen
 
+- [Hoe hoog moet een stopcontact boven de vloer zitten in België?](/hauteur-prise-sol-belgique)
 - [Belgisch type E-stopcontact: de rol van de aardingspen](/prise-belge-type-e). Dat een stekker past bewijst geen werkende aarding.
 - [Eenfasig, 3 × 230 V of 3 × 400 V + N: welke aansluiting?](/types-raccordement-electrique-belgique) Vergelijk de nulgeleider, het vermogen bij 25 A en de geschikte toestellen.
 

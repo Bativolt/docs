@@ -30,7 +30,20 @@ const aliases = [
   ['ev', 've', 'borne', 'wallbox', 'laadpaal', 'charging'],
   ['schéma', 'plan', 'schema', 'diagram'],
   ['contrôle', 'keuring', 'inspection'],
-  ['prise', 'stopcontact', 'socket'],
+  [
+    'prise',
+    'prises',
+    'stopcontact',
+    'stopcontacten',
+    'socket',
+    'outlet',
+    'contactdoos',
+  ],
+  ['hauteur', 'hoogte', 'haut', 'hoog', 'high', 'height'],
+  ['sol', 'vloer', 'grond', 'floor'],
+  ['douche', 'shower', 'bad', 'baignoire'],
+  ['schakelkast', 'tableau', 'board', 'verdeelkast'],
+  ['rapport', 'verslag', 'report'],
   ['sdb', 'bains', 'badkamer', 'bathroom'],
 ];
 const normalize = (s) =>
@@ -42,7 +55,7 @@ const normalize = (s) =>
     .trim();
 const groups = aliases.map((group) => group.map(normalize));
 const stop = new Set(
-  'le la les un une de des du en pour avec sur het een van voor op the of for and in to'.split(
+  'le la les un une de des du en pour avec sur het een van voor op the of for and in to quel quels quelle quelles a au aux ma mes mon je j tu il peut peux puis on doit dois faire faut place placer mettre installer est ce que qu dans si par comment pourquoi ou y a t combien l d moi ses son sa c ca vous votre avons quoi difference entre wat mag ik mijn hoe kan moet boven er bij is het aan plaatsen waar hoeveel do i what how can should it be above from put install my why are there many this which does is an at'.split(
     ' ',
   ),
 );
@@ -56,6 +69,7 @@ export function prepare(pages) {
       h,
       heading: normalize(h),
       body: normalize(p),
+      text: p.trim(),
     })),
   }));
 }
@@ -75,61 +89,124 @@ export function find(pages, query) {
   ].slice(0, 8);
   if (!terms.length) return [];
   const keys = terms.map((t) => groups.find((g) => g.includes(t)) || [t]);
-  return pages
-    .flatMap(({ title, name, url, parts }) => {
-      let best = 0,
-        hit;
-      for (const { id, h, heading, body } of parts) {
-        let score = 0;
-        for (let i = 0; i < terms.length; i++) {
-          const t = terms[i],
-            alts = keys[i];
-          const value = name.includes(t)
-            ? 15
-            : heading.includes(t)
-              ? 12
-              : alts.some((a) => name.includes(a) || heading.includes(a))
-                ? 9
-                : body.includes(t)
-                  ? 4
-                  : alts.some((a) => body.includes(a))
+  const socket =
+    /\b(prises?|stopcontacten|stopcontact|contactdoos|sockets?|outlets?)\b/.test(
+      q,
+    );
+  const wet =
+    /\b(douche|bain[s]?|sdb|shower|bathroom|badkamer|bad|baignoire)\b/.test(q);
+  const height =
+    socket &&
+    /\b(hauteur|hoogte|hoog|high|height|sol|vloer|grond|floor|15 cm|25 cm)\b/.test(
+      q,
+    );
+  const ungrounded =
+    socket &&
+    /sans terre|zonder aarding|without earth|ungrounded|sans mise a la terre/.test(
+      q,
+    );
+  const count =
+    socket &&
+    /combien|nombre|hoeveel|how many|maximum/.test(q) &&
+    /circuit|kring|groupe|group/.test(q);
+  const primary = count
+    ? 'prise-belge-type-e'
+    : ungrounded
+      ? 'questions-controle-electrique'
+      : /unifilaire|eendraad|single line/.test(q) &&
+          /position|situatie|layout/.test(q)
+        ? 'dossier-electrique-exemple'
+        : /lumen/.test(q) && /lux/.test(q)
+          ? 'lumens-lux-watts'
+          : wet && socket
+            ? 'blog/rgie-salle-de-bains-cables-prises'
+            : height
+              ? 'hauteur-prise-sol-belgique'
+              : Object.hasOwn(featured, q)
+                ? featured[q]
+                : null;
+  const results = [];
+  for (const { title, name, url, parts } of pages) {
+    let best;
+    for (const { id, h, heading, body, text } of parts) {
+      if (!text) continue;
+      let matched = 0,
+        score = 0;
+      for (let i = 0; i < terms.length; i++) {
+        const term = terms[i];
+        const value = name.includes(term)
+          ? 15
+          : heading.includes(term)
+            ? 13
+            : keys[i].some(
+                  (a) =>
+                    a.length > 2 && (name.includes(a) || heading.includes(a)),
+                )
+              ? 10
+              : body.includes(term)
+                ? 5
+                : keys[i].some((a) => a.length > 2 && body.includes(a))
+                  ? 3
+                  : term.length >= 5 &&
+                      (name + ' ' + heading)
+                        .split(' ')
+                        .some((w) => near(term, w))
                     ? 2
-                    : t.length >= 5 &&
-                        (name + ' ' + heading)
-                          .split(' ')
-                          .some((w) => near(t, w))
-                      ? 1
-                      : 0;
-          if (!value) {
-            score = 0;
-            break;
-          }
+                    : 0;
+        if (value) {
           score += value;
-        }
-        if (!score) continue;
-        if (name.includes(q)) score += 18;
-        if (heading.includes(q)) score += 15;
-        if (!id && name.includes(q)) score += 5;
-        if (body.includes(q)) score += 3;
-
-        if (
-          !id &&
-          Object.hasOwn(featured, q) &&
-          url.endsWith('/' + featured[q])
-        )
-          score += 60;
-        if (score > best) {
-          best = score;
-          hit = {
-            title,
-            h,
-            url: url + (id ? '#' + encodeURIComponent(id) : ''),
-            score,
-          };
+          matched++;
         }
       }
-      return hit ? [hit] : [];
-    })
+      const target = count
+        ? id === 'nombre'
+        : ungrounded
+          ? /sans-terre|zonder-aarding|without-earth/.test(id)
+          : wet && socket
+            ? id.startsWith('4-')
+            : !id;
+      const priority = target && primary && url.endsWith('/' + primary);
+      if (!priority && matched < Math.max(1, Math.ceil(terms.length * 0.55)))
+        continue;
+      if (priority) score += 200;
+      if (name.includes(q)) score += id ? 15 : 24;
+      if (heading.includes(q)) score += 24;
+      if (body.includes(q)) score += 5;
+      score += matched * matched * 3;
+      if (!best || score > best.score)
+        best = {
+          title,
+          h,
+          url: url + (id ? '#' + encodeURIComponent(id) : ''),
+          score,
+          text,
+          matched,
+          priority,
+        };
+    }
+    if (best) results.push(best);
+  }
+  return results
     .sort((a, b) => b.score - a.score)
-    .slice(0, 12);
+    .slice(0, 12)
+    .map((hit) => {
+      const paragraphs = hit.text.split('\n').filter((p) => p.length >= 45);
+      const rank = (p) => {
+        const line = normalize(p);
+        return keys.reduce(
+          (n, g) => n + Number(g.some((k) => line.includes(k))),
+          0,
+        );
+      };
+      const excerpt = paragraphs
+        .filter((p) => p.length <= 650)
+        .sort((a, b) => rank(b) - rank(a))[0];
+      return {
+        ...hit,
+        excerpt:
+          hit.priority && paragraphs[0]?.length <= 650
+            ? paragraphs[0]
+            : excerpt,
+      };
+    });
 }

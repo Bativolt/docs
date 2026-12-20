@@ -7,6 +7,14 @@ description: "Reconnaître la prise franco-belge, comprendre le rôle de sa broc
 
 Sur une prise domestique **type E**, la broche qui dépasse est le **contact de terre**. Les deux ouvertures rondes reçoivent les broches d’alimentation de la fiche. Cette disposition est caractéristique du système franco-belge : elle n’est ni un troisième conducteur d’alimentation, ni une preuve que la terre est raccordée derrière la prise.
 
+[À quelle hauteur placer une prise par rapport au sol en Belgique ?](/hauteur-prise-sol-belgique)
+
+## Combien de prises par circuit en Belgique ? {#nombre}
+
+Pour un nouveau circuit terminal domestique de prises, la règle générale est de **huit socles simples ou multiples au maximum**. Sur un circuit mixte, il faut aussi compter les points assimilés à un socle. Vérifiez séparément les appareils qui nécessitent un circuit dédié et les éventuelles dérogations pour l’existant.
+
+[RGIE, Livre 1, § 5.3.5.2 b](https://economie.fgov.be/fr/publications/reglement-general-sur-les)
+
 ## Deux prises qui se ressemblent
 
 Type E : le contact de terre est une broche sur la prise. Type F, souvent appelé Schuko : la terre se fait par des contacts latéraux. Une fiche combinée E/F peut être conçue pour les deux systèmes. Une fiche qui semble entrer n’assure pas à elle seule la compatibilité ou la continuité de la terre.

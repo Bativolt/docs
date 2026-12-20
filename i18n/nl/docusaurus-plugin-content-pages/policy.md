@@ -6,6 +6,10 @@ title: "Privacybeleid"
 
 Dit Privacybeleid beschrijft hoe Bativolt, een erkend elektriciteitsbedrijf, uw persoonlijke gegevens verzamelt, gebruikt en beschermt wanneer u onze site [docs.bativolt.com](https://docs.bativolt.com) bezoekt.
 
+## Vragen aan de assistent
+
+Tijdens het typen zoekt u lokaal in uw browser. Bij een AI-vraag gaan uw vraag en taal naar onze Netlify-server. Voor het antwoord kunnen ze samen met openbare gidsfragmenten aan OpenAI worden doorgegeven. Voer geen persoonsgegevens, adressen of klantgegevens in.
+
 ## 1. Informatie die we verzamelen
 
 We kunnen persoonlijk identificeerbare informatie verzamelen, zoals uw naam, e-mailadres en andere informatie die u verstrekt. De verzamelde informatie kan variëren op basis van uw interacties met onze site.

@@ -16,15 +16,13 @@ function extract(html, locale) {
   const clean = (node) => $(node).text().replace(/\s+/g, ' ').trim();
   const title = clean(article.find('h1').first());
   if (!title) return;
-  const sections = [
-    ['', '', $('meta[name=description]').attr('content') || ''],
-  ];
+  const sections = [['', '', '']];
   article.find('h2,h3,p,li,tr,dd,dt').each((_, node) => {
     const el = $(node);
     if (el.is('h2,h3') && el.attr('id'))
       sections.push([el.attr('id'), clean(node), '']);
     else if (!el.parents('li,tr,dd').length)
-      sections.at(-1)[2] += ' ' + clean(node);
+      sections.at(-1)[2] += '\n' + clean(node);
   });
   return { title, url, sections };
 }

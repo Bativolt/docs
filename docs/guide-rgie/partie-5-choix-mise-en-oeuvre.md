@@ -926,11 +926,11 @@ Les fonctions simultanées sont essentielles pour gérer plusieurs opérations �
 
 #### Sous-section 5.3.3.4. Prescriptions applicables aux socles de prise de courant 🔌
 
-Les socles de prise de courant doivent répondre à des normes rigoureuses pour garantir la sécurité. Cela inclut une **hauteur appropriée d’installation** et une **étanchéité renforcée** dans les environnements humides, tels que les salles de bain et cuisines. De plus, chaque socle doit être conforme aux normes en vigueur pour assurer sa durabilité et prévenir les accidents.
+Cette sous-section traite notamment du pouvoir de coupure ou du verrouillage de certains socles. Pour la hauteur de pose, consultez le § 5.3.5.2 et la FAQ du SPF Économie.
 
-   :::info Installation dans les zones humides 🌊
-   Utilisez des prises étanches (IP44 minimum) dans les salles de bain pour prévenir les chocs électriques.
-   :::
+[À quelle hauteur placer une prise par rapport au sol en Belgique ?](/hauteur-prise-sol-belgique)
+
+Depuis le 1er mars 2025, le RGIE ne fixe plus de hauteur minimale générale de 15 ou 25 cm pour une prise murale domestique ordinaire en Belgique. La hauteur dépend du lieu, des risques et des instructions du fabricant. Dans une salle de bains, vérifiez aussi les volumes de protection.
 
 ---
 

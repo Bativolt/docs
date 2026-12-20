@@ -7,6 +7,14 @@ description: "Herken het Frans-Belgische stopcontact en maak onderscheid tussen 
 
 Bij een huishoudelijk **type E-stopcontact** is de uitstekende pen het **aardingscontact**. De twee ronde openingen zijn voor de voedingspennen van de stekker. Deze opbouw kenmerkt het Frans-Belgische systeem. De pen is geen derde voedingsgeleider en bewijst niet dat de aarde achter het stopcontact aangesloten is.
 
+[Hoe hoog moet een stopcontact boven de vloer zitten in België?](/hauteur-prise-sol-belgique)
+
+## Hoeveel stopcontacten mogen op één kring? {#nombre}
+
+Voor een nieuwe huishoudelijke eindstroombaan voor stopcontacten geldt in het algemeen een maximum van **acht enkelvoudige of meervoudige contactdozen**. Tel bij een gemengde kring ook de gelijkgestelde punten mee. Ga apart na welke toestellen een eigen kring vragen en welke afwijkingen voor bestaande installaties gelden.
+
+[AREI, Boek 1, § 5.3.5.2 b](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de)
+
 ## Twee stopcontacten die op elkaar lijken
 
 Type E gebruikt een pen op het stopcontact als aardingscontact. Type F, ook Schuko genoemd, gebruikt aardingscontacten aan de zijkant. Een gecombineerde E/F-stekker kan voor beide systemen ontworpen zijn. Dat een stekker lijkt te passen bewijst op zich geen compatibiliteit of aardingscontinuïteit.
