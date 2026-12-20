@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { prepare, find } from '../src/components/find.mjs';
 import { extractAnswers } from '../src/components/answers.mjs';
 import ask from '../netlify/functions/ask.mjs';
+import { primarySourcesFor } from '../src/components/primarySources.mjs';
 const question = 'Quel distance je peux placer ma prise du sol?';
 const cases = [
   ['fr', 'Que dois-je faire si ma lampe clignote ?', 'lampe-qui-clignote'],
@@ -66,6 +67,7 @@ const cases = [
     'rgie-salle-de-bains-cables-prises#4-',
   ],
 ];
+const exactCases = cases.slice(0,12);
 for (const [lang, q, target] of cases) {
   const index = prepare(
     JSON.parse(
@@ -77,7 +79,16 @@ for (const [lang, q, target] of cases) {
   const hit = find(index, q)[0];
   assert.ok(hit?.url.includes(target), q + ' ' + hit?.url);
   assert.ok(hit.excerpt);
-  assert.ok(extractAnswers([hit], q)[0].answer.length > 45);
+  const extract = extractAnswers([hit], q)[0];
+  assert.ok(extract.answer.length > 45);
+  if (exactCases.some(([l, question]) => l === lang && question === q)) {
+    const official = primarySourcesFor(lang, extract.url);
+    assert.ok(official.length > 0, `Missing checked sources: ${q}`);
+    assert.ok(official.every(({href}) =>
+      ['economie.fgov.be','112.be','www.ores.be'].includes(new URL(href).hostname)));
+    if (target === 'lampe-qui-clignote') assert.match(extract.answer, /112/);
+    if (target === 'hauteur-prise-sol-belgique') assert.match(extract.answer, /2025/);
+  }
 }
 assert.equal(
   find(
@@ -86,6 +97,11 @@ assert.equal(
   ).length,
   0,
 );
+for (const bad of [
+  'https://docs.bativolt.com/hauteur-prise-sol-belgique',
+  '/forum', '/nl/hauteur-prise-sol-belgique',
+  '/hauteur-prise-sol-belgique#douche',
+]) assert.deepEqual(primarySourcesFor('fr', bad), []);
 const call = (lang = 'fr') =>
   ask(
     new Request('https://docs.bativolt.com/api/ask', {

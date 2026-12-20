@@ -1,0 +1,104 @@
+// Human-reviewed public references. A match is exact and local to the site;
+// never accept links supplied by a model, a query, or a forum post.
+const references = {
+  "/hauteur-prise-sol-belgique": {
+    "fr": [
+      [
+        "SPF Économie · FAQ prises, p. 4",
+        "https://economie.fgov.be/fr/file/7470860/download?token=FeyIj_I1#page=4"
+      ]
+    ],
+    "nl": [
+      [
+        "FOD Economie · FAQ contactdozen, p. 4",
+        "https://economie.fgov.be/nl/file/7470859/download?token=n9nGe5_v#page=4"
+      ]
+    ],
+    "en": [
+      [
+        "FPS Economy · socket height FAQ, p. 4 (French)",
+        "https://economie.fgov.be/fr/file/7470860/download?token=FeyIj_I1#page=4"
+      ]
+    ]
+  },
+  "/lampe-qui-clignote": {
+    "fr": [
+      [
+        "112 Belgique · qui et quand appeler",
+        "https://112.be/fr/qui-et-quand-appeler"
+      ],
+      [
+        "ORES · problèmes de tension (réseau ORES)",
+        "https://www.ores.be/pannes-et-interruptions"
+      ]
+    ],
+    "nl": [
+      [
+        "112 België · wie en wanneer bellen",
+        "https://112.be/nl/wie-en-wanneer-bellen"
+      ],
+      [
+        "ORES · spanningsproblemen (ORES-net, Frans)",
+        "https://www.ores.be/pannes-et-interruptions"
+      ]
+    ],
+    "en": [
+      [
+        "112 Belgium · who to call and when",
+        "https://112.be/en/who-and-how-call"
+      ],
+      [
+        "ORES · voltage problems (ORES network, French)",
+        "https://www.ores.be/pannes-et-interruptions"
+      ]
+    ]
+  },
+  "/mise-en-conformite-appartement-bruxelles": {
+    "fr": [
+      [
+        "SPF Économie · types de contrôles domestiques",
+        "https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations/types-de-controle-des"
+      ]
+    ],
+    "nl": [
+      [
+        "FOD Economie · soorten huishoudelijke controles",
+        "https://economie.fgov.be/nl/themas/energie/bronnen-en-dragers-van-energie/elektriciteit/veiligheid-en-controle-van/controle-van-huishoudelijke/soorten-controles-van"
+      ]
+    ],
+    "en": [
+      [
+        "FPS Economy · types of household inspections (French)",
+        "https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations/types-de-controle-des"
+      ]
+    ]
+  },
+  "/docs/infractions/schema-electriques-absents": {
+    "fr": [
+      [
+        "SPF Économie · schéma, plan et dossier",
+        "https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations"
+      ]
+    ],
+    "nl": [
+      [
+        "FOD Economie · schema, plan en dossier",
+        "https://economie.fgov.be/nl/themas/energie/bronnen-en-dragers-van-energie/elektriciteit/veiligheid-en-controle-van/controle-van-huishoudelijke"
+      ]
+    ],
+    "en": [
+      [
+        "FPS Economy · diagrams, plans and records (French)",
+        "https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations"
+      ]
+    ]
+  }
+};
+export function primarySourcesFor(locale, url) {
+  if (!['fr', 'nl', 'en'].includes(locale) || typeof url !== 'string' || !/^\/(?!\/)/.test(url) || /[#?]/.test(url)) return [];
+  const prefix = locale === 'fr' ? '' : '/' + locale;
+  if (prefix && !url.startsWith(prefix + '/')) return [];
+  const route = url.slice(prefix.length).replace(/\/$/, '');
+  const entries = Object.hasOwn(references, route) ? references[route][locale] : [];
+  return entries.map(([title, href]) => ({ title, href }));
+}
