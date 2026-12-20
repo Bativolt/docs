@@ -411,3 +411,5 @@ body:has(.bv-dialog[open]){overflow:hidden}
 .bv-dialog nav a{font-size:.95rem}
 .bv-dialog article>small{display:block;margin-bottom:.5rem}
 @media(max-width:600px){.bv-dialog section{padding:.8rem;max-height:88dvh}.bv-dialog section>div:first-child{position:sticky;top:-.8rem;padding-block:.6rem;background:var(--ifm-background-color);z-index:1}.bv-query{font-size:.95rem}.bv-query kbd{display:none}}
+
+.bv-answer-primary{border-top:1px solid var(--ifm-color-emphasis-300);margin-top:.65rem;padding-top:.65rem}

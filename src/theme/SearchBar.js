@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { prepare, find } from '../components/find.mjs';
+import { primarySourcesFor } from '../components/primarySources.mjs';
 import {
   extractAnswers,
   deviceAnswer,
@@ -171,6 +172,8 @@ export default function SearchBar({ hero = false }) {
     [answer, hits, q],
   );
   const references = generated ? answer.sources : extracts;
+  const primaryLabel = {fr: 'Références à consulter', nl: 'Naslagbronnen', en: 'References to check'}[currentLocale];
+  const primary = [...new Map(references.flatMap(({url}) => primarySourcesFor(currentLocale, url)).map(source => [source.href, source])).values()];
   const related = hits.filter(
     (item) => !references.some((source) => source.url === item.url),
   );
@@ -357,6 +360,12 @@ export default function SearchBar({ hero = false }) {
                         </a>
                       </React.Fragment>
                     ))}
+                    {primary.length > 0 && (
+                      <aside className="bv-answer-primary" aria-label={primaryLabel}>
+                        <strong>{primaryLabel}</strong>
+                        {primary.map(({ title, href }) => <a href={href} key={href}>{title} ↗</a>)}
+                      </aside>
+                    )}
                     {generated && <small>{a[9]}</small>}
                   </div>
                 )}
