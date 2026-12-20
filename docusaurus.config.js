@@ -34,12 +34,13 @@ const config = {
     },
   },  
 
-  plugins: ['./plugins/clean-static-html'],
+  plugins: ['./plugins/clean-static-html', './plugins/verified-sitemap'],
 
   presets: [
     [
       'classic',
       {
+        sitemap: false,
         docs: {
           sidebarPath: './sidebars.js',
         },
