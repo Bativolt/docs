@@ -14,6 +14,16 @@ description: "Prise sans terre, mesure d’isolement, contrôle négatif après 
 | Un contrôle négatif après un achat | Vérifier le délai qui correspond à votre rapport |
 | Un schéma ou un plan manquant | Vérifier quelle pièce manque au dossier |
 
+## Quand faut-il faire contrôler l’installation électrique ? {#quand-controle-electrique}
+
+Pour un logement en Belgique : faites contrôler une installation neuve ou une modification ou extension importante avant sa mise en usage. Après un contrôle favorable, la visite périodique est en principe tous les 25 ans. Une vente, un renforcement du raccordement ou un rapport négatif suivent leurs propres règles. Vérifiez le motif, la date et le périmètre du dernier rapport : les 25 ans ne sont pas un délai de remise en ordre.
+
+Travaux et raccordement. L’ajout d’un circuit au tableau peut constituer une modification importante. Une intervention mineure ne déclenche pas automatiquement un nouveau contrôle ; le dossier doit rester à jour. Un renforcement demandé au gestionnaire du réseau est un motif distinct.
+
+Vente et recontrôle. Pour la visite « vente », vérifiez la date de réalisation et l’existence d’un examen de conformité complet applicable. Après un rapport défavorable, le type de contrôle et les indications du rapport déterminent la suite : n’appliquez pas un délai unique.
+
+[Types de contrôles domestiques · SPF Économie](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations/types-de-controle-des) · [Livre 1, § 6.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=213) · [Livre 1, § 6.5.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=217) · [Dossier de vente](/vente-logement-dossier-electrique).
+
 ## Une prise sans terre est-elle autorisée en Belgique ?
 
 **Ça dépend de l’installation et de la prise.** Ne confondez pas une prise conçue sans contact de terre avec une prise dont le contact de terre existe mais n’est pas raccordé. L’aspect de la prise ne suffit pas à vérifier son raccordement. Le contrôle doit aussi tenir compte des dispositions éventuellement applicables aux installations anciennes.

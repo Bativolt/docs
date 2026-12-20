@@ -110,11 +110,15 @@ If the records cannot be recovered or no longer match, ask for a quote that sepa
 
 [Read the illustrated dossier](/dossier-electrique-exemple) · [Check the handover after electrical work](/docs/checklist/fin-travaux-electriques) · [Read an inspection report](/docs/checklist/rapport-conformite).
 
+## Read more from Bativolt {#bativolt-a-lire}
+
+[Handover checklist: ask for drawings that match the work](https://www.bativolt.com/en/post/electrical-work-handover-checklist-belgium).
+
 ## Official sources {#sources}
 
 - [RGIE Book 1: domestic documents, §§ 3.1.2.1–3.1.2.3 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73)
 - [RGIE Book 1: sale inspection, § 8.4.2.2(d) (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=295)
 - [RGIE Book 1: installation dossier, § 9.1.2 (French text)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=301)
-- [FPS Economy: alterations and extensions to an installation, p. 8 (French text)](https://economie.fgov.be/fr/file/378267/download?token=Be3tOFTh#page=8)
+- [FPS Economy, note 003: signing diagrams and plans after a satisfactory inspection, p. 8 (French text)](https://economie.fgov.be/fr/file/378267/download?token=Be3tOFTh#page=8)
 
 *This guide is for information. It does not replace the regulations or advice from a professional or recognised body about your installation.*

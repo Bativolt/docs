@@ -96,6 +96,8 @@ export default function SearchBar({ hero = false }) {
       i18n: { currentLocale },
     } = useDocusaurusContext(),
     t = copy[currentLocale];
+  const beta = {fr: 'Bêta', nl: 'Bèta', en: 'Beta'}[currentLocale];
+  const betaLabel = t[0] + ' · ' + beta;
   const a = labels[currentLocale],
     policy = useBaseUrl('/policy');
   const [answer, setAnswer] = useState(null),
@@ -252,7 +254,7 @@ export default function SearchBar({ hero = false }) {
     <>
       <button
         type="button"
-        aria-label={t[0]}
+        aria-label={betaLabel}
         className={hero ? 'bv-query' : 'bv-trigger'}
         onClick={show}
       >
@@ -269,6 +271,7 @@ export default function SearchBar({ hero = false }) {
           <path d="m15 15 6 6" />
         </svg>
         <span>{hero ? t[1] : t[0]}</span>
+        <span className="bv-search-beta" aria-hidden="true">{beta}</span>
         <kbd>{hero ? '↵' : '⌘ K'}</kbd>
       </button>
       {open &&
@@ -276,7 +279,7 @@ export default function SearchBar({ hero = false }) {
           <dialog
             className="bv-dialog"
             ref={dialog}
-            aria-label={t[0]}
+            aria-label={betaLabel}
             onClose={() => {
               controller.current?.abort();
               controller.current = null;
@@ -309,6 +312,9 @@ export default function SearchBar({ hero = false }) {
                   ×
                 </button>
               </div>
+              <p className="bv-search-beta-notice"><span className="bv-search-beta">{beta}</span> {
+                {fr: 'Vérifiez les conditions dans les sources.', nl: 'Controleer de voorwaarden in de bronnen.', en: 'Check the conditions in the sources.'}[currentLocale]
+              }</p>
               {!q.trim() ? (
                 <>
                   <div>

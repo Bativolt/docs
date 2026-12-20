@@ -136,7 +136,15 @@ export function find(pages, query) {
               'agences-agreees',
             ]
           : null;
-  const primary = route
+  // A timing question is not a request to diagnose a dwelling or a report.
+  // Specific negative-report or high-voltage cases retain their own routing.
+  const inspectionTiming =
+    /\b(quand|wanneer|when|how often|hoe vaak|periodicite|frequence)\b/.test(q) &&
+    /\b(controle|keuring|keuren|inspection|conformity check|gelijkvormigheidscontrole|controlebezoek)\b/.test(q) &&
+    !/negati|defavor|ongunst|afgekeur|fail|high voltage|haute tension|hoogspanning|non domest|non domestic|niet huishoud|industri/.test(q);
+  const primary = inspectionTiming
+    ? 'questions-controle-electrique'
+    : route
     ? route[0]
     : /3x230/.test(q) && /3x400/.test(q)
       ? 'types-raccordement-electrique-belgique'
@@ -158,7 +166,7 @@ export function find(pages, query) {
                     : null;
   const results = [];
   for (const { title, name, url, parts } of pages) {
-    const order = route?.findIndex((x) => url.endsWith('/' + x));
+    const order = inspectionTiming ? undefined : route?.findIndex((x) => url.endsWith('/' + x));
     if (order === -1) continue;
     let best;
     for (const { id, h, heading, body, text } of parts) {
@@ -191,7 +199,9 @@ export function find(pages, query) {
           matched++;
         }
       }
-      const target = route
+      const target = inspectionTiming
+        ? id === 'quand-controle-electrique'
+        : route
         ? !id
         : count
           ? id === 'nombre'
@@ -201,7 +211,7 @@ export function find(pages, query) {
               ? id.startsWith('4-')
               : !id;
       const priority = target && primary && url.endsWith('/' + primary);
-      if (route && !id) score += 2000 - order * 500;
+      if (route && !inspectionTiming && !id) score += 2000 - order * 500;
       else if (
         !priority &&
         matched < Math.max(1, Math.ceil(terms.length * 0.55))
