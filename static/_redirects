@@ -1,2 +1,5 @@
+# Serve the vetted sitemap index on the legacy URL even when the hosting sitemap plugin writes a file there.
+/sitemap.xml /sitemap-index.xml 200!
+
 # Legacy URL reported in Google Search Console.
 /docs/checklist/luminaires-secours /docs/checklist/luminaires-de-secours 301
