@@ -1,0 +1,6 @@
+.label { display: grid; gap: .3rem; font-size: .92rem; font-weight: 650; margin-block: .5rem .9rem; }
+.fields { display: grid; gap: .6rem 1rem; grid-template-columns: repeat(auto-fit,minmax(min(100%,11rem),1fr)); }
+.label input,.label select { width: 100%; min-width: 0; min-height: 44px; padding: .42rem .65rem; font: inherit; font-size: 16px; color: var(--ifm-font-color-base); background: var(--ifm-background-color); border: 1px solid var(--ifm-color-emphasis-600); border-radius: .5rem; }
+.label :focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
+.result { padding: .8rem 1rem; border-inline-start: 4px solid #ffc346; border-radius: .4rem; background: var(--ifm-color-emphasis-100); }
+.result p:last-child { margin-bottom: 0; }

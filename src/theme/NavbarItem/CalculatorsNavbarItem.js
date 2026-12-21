@@ -3,6 +3,7 @@ import Link from '@docusaurus/Link';
 import { useLocation } from '@docusaurus/router';
 import { useText } from '../../components/atlas';
 import { tools } from '../../components/energy.mjs';
+import { hobTool } from '../../components/hob.mjs';
 import styles from './calculators.module.css';
 
 export default function CalculatorsNavbarItem({ mobile = false, onClick }) {
@@ -76,7 +77,7 @@ export default function CalculatorsNavbarItem({ mobile = false, onClick }) {
         </button>
       </div>
       <ul className={styles.links} id={id} hidden={!open}>
-        {tools.map(([anchor, name]) => (
+        {[...tools, hobTool].map(([anchor, name]) => (
           <li key={anchor}>
             <a
               href={href + '#' + anchor}

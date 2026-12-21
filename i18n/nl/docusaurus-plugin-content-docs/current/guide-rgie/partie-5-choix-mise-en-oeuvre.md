@@ -173,19 +173,10 @@ Elektrische leidingen moeten worden gekozen en geïnstalleerd volgens strenge cr
 
 #### Onderafdeling 5.2.1.1. Identificatiecode van Elektrische Leidingen 📋
 
-Een identificatiecode helpt bij het eenvoudig herkennen van de verschillende soorten leidingen in een installatie. Elke code geeft het materiaal, de functie en de locatie aan, wat het onderhoud vergemakkelijkt en het risico op fouten vermindert.
+**ALU, PVC of ‘geïsoleerd’ zijn niet de reglementaire identificatiecode van een elektrische leiding.** Onderafdeling 5.2.1.1 verwijst naar een toepasselijke door de Koning gehomologeerde of door NBN geregistreerde norm, of een minstens gelijkwaardig veiligheidsniveau. Een werflabel helpt een kring vinden maar vervangt het productopschrift of de technische fiche niet.
 
-| Code   | Beschrijving                            |
-|--------|-----------------------------------------|
-| **ALU**  | Leiding van aluminium                    |
-| **CU**   | Leiding van koper                        |
-| **PVC**  | Leiding van PVC                          |
-| **STAAL**| Leiding van staal                        |
-| **ISOL** | Geïsoleerde leiding voor extra veiligheid |
+[Markering en prestatieverklaring van een kabel lezen](/cables-electriques-belgique#lire-marquage) · [Boek 1, § 5.2.1.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=138).
 
-   :::info Gebruik van Identificatiecode 🗂️
-   Breng labels of markeringen aan op elke leiding om het type leiding duidelijk aan te geven. Dit helpt om snel de juiste leiding te vinden bij interventies.
-   :::
 
 ---
 
@@ -197,6 +188,8 @@ Voor huishoudelijke installaties volgens § 5.2.1.2 krijgt elk vast opgesteld to
 
 **Voorbeeld:** een elektrische oven van 2 400 W staat nog steeds op de lijst. Een stopcontact dat gereserveerd lijkt, kan toch een stroombaan delen met andere stopcontacten. De handleiding bepaalt de aansluiting; het begrip toegekend zegt iets over het gebruik van de stroombaan. De regel staat al in de eerste uitgave van Boek 1 die sinds 1 juni 2020 geldt. Het besluit van 10 juli 2022 verduidelijkte de terminologie, niet de lijst. Voor behoud van bestaande delen hebben mogelijke afwijkingen in §§ 8.2.1 en 8.2.2 een eigen toepassingsgebied.
 
+[Praktijkvoorbeeld: aparte kringen voor kookplaat en oven](/taque-electrique-raccordement-belgique#sections-taque).
+
 ##### Een minimumdoorsnede is geen dimensionering {#section-minimum-dimensionnement}
 
 § 5.2.1.2 bepaalt in beginsel minstens 2,5 mm² voor geïsoleerde geleiders die geen onderdeel zijn van een toestel. Tabel 5.1 vermeldt uitzonderingen, waaronder een minimum van 1,5 mm² voor stroombanen zonder stopcontact, met het bijzondere geval in de tabel. **Een minimum bewijst niet dat de doorsnede voor elk project volstaat.** Onder meer gebruik, stroom, lengte, spanningsval, plaatsingswijze, uitwendige invloeden en beveiliging tellen mee.
@@ -207,43 +200,38 @@ Voor huishoudelijke installaties volgens § 5.2.1.2 krijgt elk vast opgesteld to
 
 #### Onderafdeling 5.2.1.3. Leggen van Geleiders 🛠️
 
-Bij het leggen van geleiders is het belangrijk om de veiligheidsvoorschriften te respecteren en toegankelijkheid te garanderen. Zorg ervoor dat de minimale afstanden tussen geleiders worden aangehouden om interferentie te voorkomen.
+##### Kringen met verschillende spanningen {#tensions-multiples}
 
-| Legcriterium                | Aanbevolen Maatregel                                                   |
-|-----------------------------|------------------------------------------------------------------------|
-| **Minimale afstand**        | Houd voldoende afstand om kortsluiting te voorkomen                    |
-| **Bescherming van geleiders** | Gebruik beschermbuizen om de kabels te beschermen tegen mechanische schade |
-| **Toegankelijkheid**        | Zorg voor eenvoudige toegang voor reparaties en inspecties             |
+Volgens § 5.2.1.3 mogen kringen met verschillende spanningen samen in een meeraderige kabel of een bundel als de individuele of gezamenlijke isolatie geschikt is voor de hoogste spanning en maatregelen een gevaarlijk galvanisch contact tussen kringen verhinderen. Dat laat niet algemeen toe netspanning en ZLVS te mengen: controleer de aparte regels voor elektrische scheiding.
 
-   :::tip Beste Praktijken voor Kabellegging 🔧
-   Leg de leidingen zo dat ze eenvoudig toegankelijk zijn voor toekomstige interventies. Zorg ervoor dat de kabels stevig zijn bevestigd en beschermd tegen trillingen.
-   :::
+##### Geleiders van dezelfde kring {#trajet-conducteurs-pe}
+
+Geïsoleerde geleiders of eenaderige kabels van dezelfde kring liggen onmiddellijk bij elkaar, inclusief de bijbehorende beschermingsgeleider. Dit is geen algemene minimale tussenafstand.
+
+[Boek 1, § 5.2.1.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=139).
+
 
 ---
 
 #### Onderafdeling 5.2.1.4. Isolatie van Geleiders 🛡️
 
-De isolatie van geleiders is essentieel om kortsluiting en elektrische schokken te voorkomen.
+Binnen in gewone ruimten hebben actieve geleiders in beginsel **een veilige, duurzame en doorlopende isolatielaag**. § 5.2.1.4 geeft geen regel ‘PVC is geschikt voor vocht’. Controleer de eigenschappen van het exacte product voor water, temperatuur en andere invloeden. Voor geprefabriceerde leidingen geldt de toepasselijke norm of gelijkwaardige veiligheid.
 
-- **Isolatiematerialen**: Kies materialen die geschikt zijn voor de installatieomstandigheden, zoals PVC voor vochtige omgevingen of hittebestendig rubber.
-- **Regelmatige tests**: Voer periodieke controles uit om ervoor te zorgen dat de isolatie effectief blijft.
+Blanke actieve geleiders kunnen alleen in uitdrukkelijk geregelde gevallen, bijvoorbeeld met de voorziene gedeeltelijke bescherming tegen rechtstreekse aanraking. Voor ZLVS en ZLBS gelden ook specifieke bepalingen; pas die uitzonderingen niet zomaar toe in een gewone woningkring.
 
-   :::info Isolatie: Belangrijke Informatie 🛡️
-   Een goede isolatie vermindert het risico op elektrocutie en verhoogt de duurzaamheid van de geleiders.
-   :::
+[Boek 1, § 5.2.1.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=139).
+
 
 ---
 
 #### Onderafdeling 5.2.1.5. Mechanische Weerstand - Doorvoeringen 🚧
 
-Doorvoeringen door muren, plafonds of vloeren moeten zorgvuldig worden uitgevoerd om de integriteit van de leidingen te waarborgen.
+Bij een doorvoering met bijzonder risico op mechanische schade is een gewapende leiding of bijzondere bescherming nodig. Bij groot vochtverschil tussen ruimten of een doorvoering naar buiten vraagt § 5.2.1.5 maatregelen tegen binnendringen en condenseren van water. Een niet-afgedichte buis is niet automatisch verboden: in dat geval voorziet de tekst afschot naar de vochtigste zijde en vrije ventilatie. Naar een lokaal met BE2 en/of AF4 wordt aan die zijde afgedicht.
 
-- **Mechanische bescherming**: Gebruik beschermbuizen of metalen leidingen om te voorkomen dat kabels worden beschadigd tijdens de doorvoering.
-- **Waterdichtheid**: Zorg voor afdichtingen om vocht of verontreinigingen buiten te houden.
+Bij vloerdoorvoeringen worden de leidingen bij de afgewerkte vloer tegen mechanische schade en gemorste vloeistof beschermd. Met geleiders in buizen moeten die dicht zijn; het boveneinde steekt minstens 10 cm en minstens tot de hoogte van eventuele plinten uit. Dit is geen algemene stopcontacthoogte.
 
-   :::tip Herinnering bij Doorvoeringen 🌧️
-   Zorg ervoor dat de isolatie intact blijft door vochtinfiltratie te vermijden en de kabels te beschermen tegen beschadigingen bij doorvoeringen.
-   :::
+[Boek 1, § 5.2.1.5](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=139).
+
 
 ---
 
@@ -488,22 +476,14 @@ De **spanningsval** is de vermindering van spanning in een elektrisch circuit, w
 
 ### Onderafdeling 5.2.6. Verbindingen 🔗
 
-**Elektrische verbindingen** zijn kritieke punten in een installatie. Een slecht uitgevoerde verbinding kan leiden tot storingen, energieverlies of zelfs brandgevaar.
-
 #### Beste Praktijken voor Verbindingen 🔧
-- **Gebruik van geschikte connectoren** : Kies connectoren op basis van de materialen en de omgeving.
-- **Verbindingsmethoden** : Geef de voorkeur aan methoden zoals krimpen of solderen voor meer betrouwbaarheid.
-- **Regelmatige controles** : Inspecteer de verbindingen regelmatig om slijtage te detecteren.
 
-| Verbindingsmethode           | Beschrijving                                     |
-|------------------------------|--------------------------------------------------|
-| Geschikte connectoren        | Kies connectoren die passen bij de geleiders     |
-| Solderen of krimpen          | Zorgt voor een duurzame en betrouwbare verbinding|
-| Regelmatige controles        | Inspectie om slijtage en corrosie te voorkomen   |
+Maak verbindingen en aftakkingen in de voorziene omhulsels of plaatsen met voldoende ruimte en bescherming (§ 5.2.6.1). Solderen of krimpen vervangt de juiste keuze van connector en montage niet. De bescherming loopt door tot aan de toestelinvoer; waar een wartel voor afdichting zorgt, klemt die op de beschermende kabelmantel, niet op de geïsoleerde aders.
 
-   :::tip Tip 🛠️
-   Inspecteer de verbindingen regelmatig, vooral in vochtige of corrosieve omgevingen, om contactproblemen te voorkomen.
-   :::
+**Toestelaansluiting:** een vaste aansluiting mag geen trek of wringing op de verbinding overbrengen. Een soepele leiding wordt volgens gebruik, omgeving en bescherming tegen onrechtstreekse aanraking gekozen. Een verbinding tussen ondergrondse kabels moet minstens even goed isoleren en afdichten als de kabel zelf; een label op een lege doos bewijst dat niet.
+
+[Boek 1, §§ 5.2.6.1 en 5.2.6.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=148) · [Kookplaat: toestelsnoer of vaste leiding](/taque-electrique-raccordement-belgique#sections-taque).
+
 
 ---
 
@@ -557,19 +537,13 @@ Bovengrondse leidingen vereisen specifieke maatregelen voor hun veiligheid:
 | Isolatie                      | Bestand tegen weersinvloeden                     |
 
 #### Onderafdeling 5.2.9.2. Ondergrondse Elektrische Leidingen 🌍
-Ondergrondse leidingen moeten zorgvuldig worden geïnstalleerd om bestand te zijn tegen bodemomstandigheden en eventuele druk.
 
-- **Diepte van installatie** : Volg de normen om schade door graafwerkzaamheden te voorkomen.
-- **Vochtbescherming** : Gebruik materialen die bestand zijn tegen corrosie.
+**De diepte bedraagt in beginsel minstens 0,60 m vanaf het grondoppervlak**, ook als dat het bovenoppervlak van bestrating of wegdek is. Is dat technisch onmogelijk, dan vraagt § 5.2.9.2 a een duurzame en sterke doorlopende of voorgeschreven gekoppelde wachtbuis, of een gelijkwaardig systeem met voldoende mechanische bescherming. Ondieper leggen zonder bescherming is geen vrij te kiezen alternatief.
 
-| Criterium                     | Aanbevolen Maatregel                             |
-|-------------------------------|--------------------------------------------------|
-| Diepte van installatie        | Voorkomt externe schade                          |
-| Vochtbescherming              | Materialen die bestand zijn tegen corrosie       |
+In de grond of in ontoegankelijke ondergrondse kokers zijn enkel kabels geschikt volgens een toepasselijke norm of gelijkwaardig veiligheidsniveau, behoudens de uitzondering voor afzonderlijke PE. Het AREI omschrijft verschillende beschermingswijzen: geaard scherm met wapening of versterkte mantel en gecoördineerde bescherming; stootvaste buitenmantel plus beschermende afdekking over het hele traject; of mechanisch beschermende buis of gelijkwaardig systeem. Een buis maakt de kabel niet geschikt voor water; markering en plannen zijn afzonderlijke voorschriften.
 
-   :::tip Tip 🛠️
-   Regelmatige inspectie van ondergrondse leidingen is essentieel om infiltraties te voorkomen en optimale isolatie te waarborgen.
-   :::
+[Boek 1, § 5.2.9.2 a](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=151) · [Kabels vergelijken: in een buis of in volle grond](/cables-electriques-belgique#pose-enterree).
+
 
 ---
 ### Onderafdeling 5.2.9.3. Installatie onder Leidingen 📏
