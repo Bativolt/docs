@@ -20,3 +20,5 @@ Allow room for the plug and cable above the skirting board. Check furniture clea
 A height of 30 cm alone cannot establish that a socket beside a shower is permitted. Mark the bath or shower and fixed partitions, then check the [bathroom rules](/blog/rgie-salle-de-bains-cables-prises). An IP rating alone cannot establish compliance.
 
 [What is the earth pin for?](/prise-belge-type-e)
+
+[See the full table for living areas, kitchens, bathrooms and accessibility](/hauteur-prises-interrupteurs-appliques-cuisine-salle-de-bain#tableau-hauteurs)

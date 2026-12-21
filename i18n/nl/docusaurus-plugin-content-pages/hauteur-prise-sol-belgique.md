@@ -20,3 +20,5 @@ Controleer de vrije ruimte voor stekker en snoer boven de plint, de bereikbaarhe
 Een hoogte van 30 cm volstaat niet om een stopcontact naast de douche goed te keuren. Duid douche of bad en vaste wanden aan en raadpleeg de [badkamerregels](/blog/rgie-salle-de-bains-cables-prises). De IP-graad alleen maakt een plaats niet geschikt.
 
 [Waarvoor dient de aardingspen?](/prise-belge-type-e)
+
+[Bekijk de volledige tabel voor leefruimten, keuken, badkamer en toegankelijkheid](/hauteur-prises-interrupteurs-appliques-cuisine-salle-de-bain#tableau-hauteurs)
