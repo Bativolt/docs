@@ -56,9 +56,9 @@
 }
 .page button[aria-pressed='true'],
 .map button[aria-pressed='true'] {
-  background: #ffbf38;
+  background: #ffaa00;
   color: #102940;
-  border-color: #ffbf38;
+  border-color: #ffaa00;
 }
 .map button {
   position: absolute;
@@ -67,7 +67,7 @@
   border-radius: 50%;
   width: 44px;
   padding: 0;
-  background: #102e49;
+  background: #121212;
   color: white;
   box-shadow: 0 3px 9px #1236;
   margin: 0;
@@ -87,7 +87,7 @@
   border-radius: 20px;
 }
 .panel {
-  background: #102b43;
+  background: #1e1e1e;
   color: white;
 }
 .panel a,

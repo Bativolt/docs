@@ -222,3 +222,44 @@
 @media (max-width:560px) {
   .groups { grid-template-columns: minmax(0,1fr); }
 }
+
+.home header {
+  background:radial-gradient(ellipse at 82% 46%,#372c18 0,transparent 45%),
+    linear-gradient(110deg,#121212 24%,#1e1e1e);
+  border-bottom:1px solid #ffaa0060;
+}
+.home header .wrap {gap:5%;grid-template-columns:1.04fr 1fr}
+.home header .tag {color:#f0f0f0}
+.home header h1 {letter-spacing:-.06em}
+.home em,.board a {color:#ffaa00}
+.home p {color:inherit}
+.home header p {color:#dadada}
+.home header .quick {gap:.4rem; margin-top:1.2rem}
+.quick a {
+  color:#f0f0f0;background:#1e1e1e;border:1px solid #464646;padding:.42rem .82rem;
+  font-size:.86rem;border-radius:999px;text-decoration:none;font-weight:550
+}
+.quick a:first-child {color:#ffbd3d;border-color:#9e7429}
+.board {padding:clamp(.8rem,1.5vw,1.6rem);border-radius:24px;background:linear-gradient(135deg,#252525,#161616);border:1px solid #49443a;box-shadow:0 18px 55px #0003}
+.board svg {border-radius:12px}
+.board button {border-color:#565656;background:#2e2e2e;border-radius:10px}
+.board button[aria-pressed=true] {color:#121212;background:#ffaa00;border-color:#ffaa00}
+.board p {min-height:2.8em;margin-bottom:0}
+.home header :is(button,a):focus-visible {outline:3px solid #ffaa00;outline-offset:4px}
+.groups section {background:var(--bv-surface);box-shadow:0 8px 28px #00000006}
+.groups svg {background:var(--bv-wash);color:var(--bv-link)}
+.groups section:focus-within {border-color:#ffaa00}
+@media(hover:hover) {
+  .quick a:hover {color:white;border-color:#ffaa00;box-shadow:0 0 10px #ffaa0070}
+  .groups section:hover {border-color:#ffaa00;box-shadow:0 6px 26px #ffaa001e}
+  .groups a:hover,.books a:hover,.row a:hover {color:var(--bv-link)}
+}
+.quick a:active {background:#ffaa00;color:#121212}
+@media(prefers-reduced-motion:no-preference) {
+  .quick a,.groups section {transition:box-shadow .2s,border-color .2s}
+}
+@media(max-width:760px) {
+  .home header .wrap {grid-template-columns:minmax(0,1fr);gap:1.6rem}
+  .board {width:100%;max-width:450px}
+  .quick a {padding:.55rem .73rem}
+}

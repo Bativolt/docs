@@ -25,19 +25,23 @@ function House({ t, prefix }) {
         )}
       >
         <defs>
+          <radialGradient id="light">
+            <stop stopColor="#ffaa00" stopOpacity=".6"/>
+            <stop offset="1" stopColor="#ffaa00" stopOpacity="0"/>
+          </radialGradient>
           <pattern
             id="dots"
             width="14"
             height="14"
             patternUnits="userSpaceOnUse"
           >
-            <circle cx="1" cy="1" r="1" fill="#486175" />
+            <circle cx="1" cy="1" r="1" fill="#454545" />
           </pattern>
         </defs>
         <rect width="420" height="248" fill="url(#dots)" />
         <g
-          stroke="#b3c9da"
-          fill="#102b41"
+          stroke="#e0e0e0"
+          fill="#1e1e1e"
           strokeWidth="2"
           strokeLinejoin="round"
         >
@@ -47,11 +51,20 @@ function House({ t, prefix }) {
           <path d="M141 216v-29q0-10 10-10h79q10 0 10 10v29M141 197h99M191 177v20M139 216v14m103-14v14M130 216v-24h17v24h86v-24h17v24Z" />
           <path d="M109 230v-43m-18 0h36l-9-21h-18zM96 230h26" />
         </g>
-        <g stroke="#ffbd39" strokeWidth="3" fill="none">
-          <path d="M45 200H82V220H284V132H316M284 205H316" />
-          <rect x="26" y="182" width="28" height="36" rx="3" fill="#112739" />
+        <g stroke="#d8d8d8" strokeWidth="1.7" fill="none" strokeLinejoin="round">
+          <path d="M250 43V22H274V55M85 85L210 22L338 85M210 24v29m-13 12 6-12h14l6 12Z"/>
+          <path d="M204 73l-4 6m10-6v9m6-9 4 6M190 124h67m-32 6v10m-12 0h24"/>
+          <path d="M277 148v-22l-5-9h17l-5 9v22M280 117q-15-15-6-21q9 1 6 21q4-21 14-18q2 10-14 18Z"/>
+          <path d="M325 92h-20V78h20Zm-15-5 4-4 4 3 3-4M161 159h62m-51 1v8m42-8v8"/>
+          <path d="M86 236h240M19 175v-9h9M402 175v-9h-9M19 41v9h9M402 41v9h-9" opacity=".45"/>
         </g>
-        <g fill="#ffcd64" fontSize="15" fontWeight="700">
+        <circle cx="316" cy={point===1?205:132} r="46" fill="url(#light)"/>
+        <g stroke="#ffaa00" strokeWidth="3" fill="none">
+          <path d="M45 200H82V220H284V132H316M284 205H316" opacity=".34"/>
+          <path d={point===1?'M45 200H82V220H284V205H316':'M45 200H82V220H284V132H316'} />
+          <rect x="26" y="182" width="28" height="36" rx="3" fill="#121212" />
+        </g>
+        <g fill="#ffbd3d" fontSize="15" fontWeight="700">
           <text x="34" y="206">
             C
           </text>
@@ -67,9 +80,9 @@ function House({ t, prefix }) {
                 cx="316"
                 cy={y}
                 r="8"
-                stroke="#ffbd39"
+                stroke="#ffaa00"
                 strokeWidth="2"
-                fill={point === i + 1 ? '#ffbd39' : '#102b41'}
+                fill={point === i + 1 ? '#ffaa00' : '#1e1e1e'}
               />
               <text x="361" y={y + 5}>
                 C{i + 1}

@@ -23,8 +23,8 @@
   cursor: pointer;
 }
 .tabs button[aria-pressed='true'] {
-  background: #ffc348;
-  color: #10253a;
+  background: #ffaa00;
+  color: #121212;
 }
 .body {
   display: grid;
@@ -32,9 +32,9 @@
 }
 .art {
   background:
-    radial-gradient(#3c617c 0.9px, transparent 1px) 0 0/17px 17px,
-    #0b2942;
-  color: #b7dae9;
+    radial-gradient(#474747 0.9px, transparent 1px) 0 0/17px 17px,
+    #1e1e1e;
+  color: #f0f0f0;
   display: grid;
   align-items: center;
 }
@@ -43,7 +43,7 @@
 }
 .art text {
   font: bold 20px system-ui;
-  fill: #ffce62;
+  fill: #ffbd3d;
   stroke: none;
   text-anchor: middle;
 }
@@ -62,7 +62,7 @@
 .controls input {
   display: block;
   width: 100%;
-  accent-color: #05718d;
+  accent-color: var(--ifm-color-primary);
   cursor: pointer;
   margin: 0.6rem 0;
 }
