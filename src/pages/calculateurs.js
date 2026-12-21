@@ -14,9 +14,9 @@ export default function Page() {
     'Energy calculators',
   );
   const desc = t(
-    'Estimez votre consommation et comparez deux scénarios pour le chauffage, le boiler, la pompe à chaleur et les panneaux solaires en Belgique.',
-    'Bereken uw verbruik en vergelijk twee scenario’s voor verwarming, boiler, warmtepomp en zonnepanelen in België.',
-    'Estimate consumption and compare heating, hot water, heat pump and solar scenarios in Belgium.',
+    'Estimez votre consommation et comparez deux scénarios pour la recharge, le chauffage, le boiler, la PAC et le solaire en Belgique.',
+    'Bereken uw verbruik en vergelijk twee scenario’s voor thuisladen, verwarming, boiler, warmtepomp en zonnepanelen in België.',
+    'Estimate consumption and compare EV charging, heating, hot water, heat pump and solar scenarios in Belgium.',
   );
   return (
     <Layout title={title} description={desc}>
@@ -29,7 +29,7 @@ export default function Page() {
             <div className={s.buttons}>
               {[...tools, hobTool].map(([id, name], i) => (
                 <a key={id} href={'#' + id}>
-                  0{i + 1}　{t(...name.split('|'))}
+                  {String(i + 1).padStart(2, '0')}　{t(...name.split('|'))}
                 </a>
               ))}
               <a href="#depannage">

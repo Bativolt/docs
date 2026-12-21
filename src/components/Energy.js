@@ -14,12 +14,26 @@ export function Calc({ id }) {
   const x = Object.fromEntries(
     keys.map((k) => [k, Number(values[k].replace(',', '.'))]),
   );
+  const reversed = id === 'recharge' && x.end < x.start;
   const valid = (k) =>
+    !(k === 'end' && reversed) &&
     /^-?(?:\d+[.,]?\d*|[.,]\d+)$/.test(values[k]) &&
     x[k] >= (fields[k][4] ?? 0) &&
     x[k] <= (fields[k][3] ?? 1e7);
   const results = keys.every(valid) ? compute(x) : null;
-  const fmt = (v, c) =>
+  const fmt = (v, c) => {
+    if (c === 'h') {
+      const minutes = Math.round(Math.abs(v) * 60);
+      return (
+        (v < 0 ? '−' : '') +
+        Math.floor(minutes / 60) +
+        ' h ' +
+        String(minutes % 60).padStart(2, '0')
+      );
+    }
+    return formatNumber(v, c);
+  };
+  const formatNumber = (v, c) =>
     v.toLocaleString(lang + '-BE', {
       minimumFractionDigits: c ? 2 : 0,
       maximumFractionDigits: 2,
@@ -54,7 +68,13 @@ export function Calc({ id }) {
                 </span>
                 {!valid(k) && (
                   <small>
-                    {min} – {max ?? 1e7}
+                    {k === 'end' && reversed
+                      ? t(
+                          'Visez au moins le niveau initial.',
+                          'Kies minstens het beginniveau.',
+                          'Target must be at least the initial charge.',
+                        )
+                      : min + ' – ' + (max ?? 1e7)}
                   </small>
                 )}
               </label>
@@ -295,7 +315,59 @@ function Flow({ id, x, results }) {
   const { t } = useText();
   const solar = id === 'pv' || id === 'combo',
     heat = id === 'accu' || id === 'conso';
-  if (!solar && !heat && id !== 'boiler') return null;
+  if (id === 'recharge')
+    return (
+      <div>
+        <svg
+          viewBox="0 0 280 58"
+          style={{ width: '100%', maxHeight: 85 }}
+          aria-hidden="true"
+        >
+          <rect
+            x="5"
+            y="6"
+            width="258"
+            height="46"
+            rx="9"
+            stroke="#c0e7ef"
+            strokeWidth="2"
+            fill="none"
+          />
+          <rect x="267" y="19" width="8" height="20" rx="3" fill="#c0e7ef" />
+          <rect
+            x="13"
+            y="14"
+            width={2.42 * x.start}
+            height="30"
+            fill="#83efd3"
+          />
+          <rect
+            x={13 + 2.42 * x.start}
+            y="14"
+            width={2.42 * (x.end - x.start)}
+            height="30"
+            fill="#ffc346"
+          />
+          {Array.from({ length: 9 }, (_, i) => (
+            <path
+              key={i}
+              d={'M' + (13 + 24.2 * (i + 1)) + ' 14v30'}
+              stroke="#092c42"
+              strokeWidth="2"
+            />
+          ))}
+        </svg>
+        <small>
+          {x.start} % → {x.end} % ·{' '}
+          {t(
+            'En jaune, la charge ajoutée',
+            'Geel geeft de extra lading aan',
+            'Yellow shows added charge',
+          )}
+        </small>
+      </div>
+    );
+  if (!solar && !heat && id !== 'boiler' && id !== 'chauffe') return null;
   const total = solar ? x.peak * x.yieldPV : heat ? 24 : 100;
   const amount = solar
     ? total - results[2][1]

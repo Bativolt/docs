@@ -23,20 +23,34 @@ assert.deepEqual(
   values('combo', { base: 1000, heat: 0, water: 0, share: 100 }),
   [1000, 0, 3500, -175],
 );
+assert.deepEqual(values('chauffe'), [7.85, 3.93, 2.36]);
+assert.deepEqual(values('chauffe', { rise: 0 }), [0, 0, 0]);
+assert.deepEqual(values('recharge'), [45, 5, 50, 6.76, 15]);
+assert.deepEqual(values('recharge', { end: 20 }), [0, 0, 0, 0, 0]);
+assert.equal(
+  tools.find(([k]) => k === 'recharge')[4]({ ...defaults, end: 10 }),
+  null,
+);
 for (const [lang, queries] of Object.entries({
   fr: [
+    'Combien coûte une recharge à domicile ?',
+    'Temps de chauffe de mon boiler',
     'Chauffage à accumiulation qui contacter',
     'Pourquoi mes factures augmentent autant',
     'Comment on reçoit de l’électricité à la maison',
     'Quiz étudiant',
   ],
   nl: [
+    'Wat kost thuisladen?',
+    'Opwarmtijd boiler',
     'Accumulatieverwarming defect',
     'Mijn factuur stijgt',
     'Stroom thuis',
     'Quiz student',
   ],
   en: [
+    'How much does EV charging cost?',
+    'How long to heat my water tank?',
     'Storage heater fault',
     'My bill went up',
     'Power at home',
@@ -52,6 +66,8 @@ for (const [lang, queries] of Object.entries({
       find(pages, q)[0].url,
       base +
         [
+          '/calculateurs#recharge',
+          '/calculateurs#chauffe',
           '/calculateurs#depannage',
           '/calculateurs#facture',
           '/calculateurs#reseau',

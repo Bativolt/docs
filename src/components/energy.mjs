@@ -1,4 +1,41 @@
 export const fields = {
+  battery: [
+    75,
+    'kWh',
+    'Capacité utile|Bruikbare capaciteit|Usable capacity',
+    1000,
+    0.1,
+  ],
+  start: [20, '%', 'Batterie au départ|Beginniveau|Starting charge', 100],
+  end: [80, '%', 'Niveau souhaité|Gewenst niveau|Target charge', 100],
+  power: [
+    7.4,
+    'kW',
+    'Puissance moyenne au compteur|Gemiddeld vermogen aan de meter|Average power at the meter',
+    1000,
+    0.01,
+  ],
+  efficiency: [
+    90,
+    '%',
+    'Rendement de recharge|Laadrendement|Charging efficiency',
+    100,
+    1,
+  ],
+  tank: [
+    150,
+    'L',
+    'Volume à chauffer|Te verwarmen volume|Volume to heat',
+    10000,
+    0.1,
+  ],
+  element: [
+    2000,
+    'W',
+    'Puissance de la résistance|Vermogen van het element|Element power',
+    100000,
+    1,
+  ],
   watts: [2000, 'W', 'Puissance|Vermogen|Power'],
   hours: [
     3,
@@ -157,6 +194,46 @@ export const tools = [
           (h / x.cop) * x.price,
           1,
         ],
+      ];
+    },
+  ],
+  [
+    'chauffe',
+    'Temps de chauffe du boiler électrique|Opwarmtijd van de elektrische boiler|Electric tank heating time',
+    'tank rise element price',
+    'Pour 150 L à réchauffer de 45 °C, une résistance de 2 kW demande environ 3 h 56. Énergie = litres × écart × 0,001163. Divisez par les kW pour obtenir les heures. Hors pertes, puisage et pauses. Ce calcul ne fixe pas la température sanitaire.|Voor 150 L en een stijging van 45 °C heeft een element van 2 kW ongeveer 3 uur en 56 minuten nodig. Deel liters × verschil × 0,001163 door het vermogen in kW. Zonder verliezen, waterafname of pauzes. Geen insteladvies.|Raising 150 L by 45 °C takes about 3 h 56 with a 2 kW element. Divide litres × rise × 0.001163 by kW for hours. Excludes losses, hot water use and pauses. This is not temperature advice.',
+    (x) => {
+      const energy = x.tank * x.rise * 0.001163;
+      return [
+        ['Énergie par cycle|Energie per cyclus|Energy per cycle', energy],
+        [
+          'Durée théorique|Theoretische tijd|Estimated time',
+          (energy * 1000) / x.element,
+          'h',
+        ],
+        [
+          'Coût par cycle|Kosten per cyclus|Cost per cycle',
+          energy * x.price,
+          1,
+        ],
+      ];
+    },
+  ],
+  [
+    'recharge',
+    'Recharge à domicile · durée et coût|Thuisladen · tijd en kosten|Home EV charging · time and cost',
+    'battery start end power efficiency price',
+    'De 20 à 80 % sur 75 kWh utiles, la batterie récupère 45 kWh. À 90 % de rendement, le compteur enregistre 50 kWh. Divisez par la puissance moyenne réelle pour la durée. Exemple sans solaire. Le véhicule et le partage de puissance peuvent ralentir la charge.|Van 20 tot 80 % bij 75 kWh bruikbaar komt er 45 kWh bij. Bij 90 % rendement meet de meter 50 kWh. Deel door het werkelijke gemiddelde vermogen voor de tijd. Zonder zonnepanelen. Auto en vermogensdeling kunnen het laden vertragen.|From 20 to 80% on a usable 75 kWh battery adds 45 kWh. At 90% efficiency the meter records 50 kWh. Divide by actual average power for time. Assumes no solar. Vehicle limits and load balancing can slow charging.',
+    (x) => {
+      if (x.end < x.start) return null;
+      const gain = (x.battery * (x.end - x.start)) / 100;
+      const energy = (gain * 100) / x.efficiency;
+      return [
+        ['Ajout à la batterie|Naar de batterij|Battery gain', gain],
+        ['Pertes|Verliezen|Losses', energy - gain],
+        ['Au compteur|Aan de meter|Meter reading', energy],
+        ['Temps de charge|Laadtijd|Charging time', energy / x.power, 'h'],
+        ['Coût de la recharge|Laadkosten|Session cost', energy * x.price, 1],
       ];
     },
   ],

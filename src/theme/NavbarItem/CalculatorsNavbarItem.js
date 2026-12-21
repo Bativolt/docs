@@ -16,6 +16,31 @@ export default function CalculatorsNavbarItem({ mobile = false, onClick }) {
   const href = prefix + '/calculateurs';
   const current = location.pathname.replace(/\/$/, '') === href;
   const label = t('Calculateurs', 'Rekentools', 'Calculators');
+  const labels = new Map(
+    [...tools, hobTool].map(([key, name]) => [key, t(...name.split('|'))]),
+  );
+  const groups = [
+    [
+      t('Consommation et facture', 'Verbruik en factuur', 'Usage and bills'),
+      ['conso', 'facture', 'taque'],
+    ],
+    [
+      t(
+        'Chauffage et eau chaude',
+        'Verwarming en warm water',
+        'Heating and hot water',
+      ),
+      ['accu', 'pac', 'boiler', 'chauffe'],
+    ],
+    [
+      t(
+        'Mobilité et solaire',
+        'Mobiliteit en zonne-energie',
+        'Mobility and solar',
+      ),
+      ['recharge', 'pv', 'combo'],
+    ],
+  ];
   const Container = mobile ? 'li' : 'div';
 
   useEffect(() => setOpen(false), [location.pathname, location.hash]);
@@ -40,9 +65,11 @@ export default function CalculatorsNavbarItem({ mobile = false, onClick }) {
   return (
     <Container
       ref={root}
-      className={mobile
-        ? 'menu__list-item ' + styles.mobile
-        : 'navbar__item ' + styles.desktop}
+      className={
+        mobile
+          ? 'menu__list-item ' + styles.mobile
+          : 'navbar__item ' + styles.desktop
+      }
       data-calculator-nav={mobile ? 'mobile' : 'desktop'}
       onKeyDown={(event) => {
         if (event.key !== 'Escape' || !open) return;
@@ -66,26 +93,46 @@ export default function CalculatorsNavbarItem({ mobile = false, onClick }) {
         <button
           type="button"
           ref={button}
-          aria-label={t('Choisir un calculateur', 'Kies een rekentool', 'Choose a calculator')}
+          aria-label={t(
+            'Choisir un calculateur',
+            'Kies een rekentool',
+            'Choose a calculator',
+          )}
           aria-expanded={open}
           aria-controls={id}
           onClick={() => setOpen((value) => !value)}
         >
           <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true">
-            <path d="m2 4 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.6" />
+            <path
+              d="m2 4 4 4 4-4"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.6"
+            />
           </svg>
         </button>
       </div>
       <ul className={styles.links} id={id} hidden={!open}>
-        {[...tools, hobTool].map(([anchor, name]) => (
-          <li key={anchor}>
-            <a
-              href={href + '#' + anchor}
-              aria-current={current && location.hash === '#' + anchor ? 'location' : undefined}
-              onClick={activate}
-            >
-              {t(...name.split('|'))}
-            </a>
+        {groups.map(([group, keys]) => (
+          <li key={group}>
+            <strong>{group}</strong>
+            <ul>
+              {keys.map((anchor) => (
+                <li key={anchor}>
+                  <a
+                    href={href + '#' + anchor}
+                    aria-current={
+                      current && location.hash === '#' + anchor
+                        ? 'location'
+                        : undefined
+                    }
+                    onClick={activate}
+                  >
+                    {labels.get(anchor)}
+                  </a>
+                </li>
+              ))}
+            </ul>
           </li>
         ))}
       </ul>

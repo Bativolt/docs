@@ -129,6 +129,14 @@ export function find(pages, query) {
       /facture.*(augment|explos|cher|hausse)|bill.*(high|ris|up)|factuur.*stijg/,
       'facture',
     ],
+    [
+      /(?=.*(boiler|chauffe eau|water heater|hot water|tank))(?=.*(temps|duree|combien de temps|opwarm|tijd|how long|heating time))/,
+      'chauffe',
+    ],
+    [
+      /(?=.*(recharg|voiture|tesla|thuislad|laad|charging|charge my car))(?=.*(calcul|cout|prix|temps|duree|combien|cost|time|how long|how much|kost|tijd|lang|bereken))/,
+      'recharge',
+    ],
     [/boiler|eau chaude|hot water/, 'boiler'],
     [
       /pompe a chaleur|warmtepomp|heat pump|radiateur|infrarouge|chauffage|\bpac\b/,

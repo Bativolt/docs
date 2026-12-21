@@ -75,3 +75,7 @@
 .mobile .row button { min-width: 48px; min-height: 44px; }
 .mobile .links { padding-inline-start: .65rem; }
 .mobile .links a { min-height: 44px; }
+.links ul {list-style:none; margin:0; padding:0}
+.links strong {display:block;padding:.55rem .55rem .2rem;font-size:.74rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ifm-color-primary)}
+.links > li + li {border-top:1px solid var(--ifm-color-emphasis-300);margin-top:.25rem}
+.desktop .links {max-height:calc(100dvh - var(--ifm-navbar-height) - 1.25rem);max-width:min(22rem,80vw)}

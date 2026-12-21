@@ -118,7 +118,9 @@ export default function MDXContent(props) {
   return (
     <>
       {content}
-      {/photovoltaique|solaire|certificats-verts/.test(path) ? (
+      {path === '/bornes-recharge-belgique' ? (
+        <Calc id="recharge" />
+      ) : /photovoltaique|solaire|certificats-verts/.test(path) ? (
         <Calc id="pv" />
       ) : /compteur-flandre|heures-creuses/.test(path) ? (
         <Calc id="facture" />
