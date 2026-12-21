@@ -529,3 +529,18 @@ main article .markdown p,main article.markdown p {text-wrap:pretty}
 @media(prefers-reduced-motion:reduce) {
   :is(main button,.bv-trigger,.bv-dialog button,.bv-related div a,.button,.pagination-nav__link) {transition:none}
 }
+
+/* Leave space for the seven sections and keyboard-accessible search. */
+@media(min-width:997px) and (max-width:1320px) {
+  .navbar .navbar__title {display:none}
+  .navbar__items>.navbar__item {padding-inline:.1rem;font-size:.81rem}
+  .navbar__items>.navbar__item>.bativolt-doc-nav {padding-inline:.08rem}
+  .navbar .navbar__brand {margin-right:.2rem}
+}
+@media(min-width:997px) and (max-width:1490px) {
+  .navbar__items--right>a[href*="www.bativolt.com"] {display:none}
+}
+.navbar .dropdown__menu {max-height:calc(100dvh - var(--ifm-navbar-height) - 1rem);overflow-y:auto}
+.bv-dialog .bv-feedback {display:block;padding:.7rem 0;border-top:1px solid var(--bv-line)}
+.bv-feedback a {display:inline-block;margin:.3rem .7rem .45rem 0}
+.bv-feedback button {margin:.3rem .45rem .2rem 0;min-height:42px}

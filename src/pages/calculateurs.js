@@ -1,3 +1,4 @@
+import Battery from '../components/Battery';
 import React from 'react';
 import Layout from '@theme/Layout';
 import { useText } from '../components/atlas';
@@ -32,6 +33,7 @@ export default function Page() {
                   {String(i + 1).padStart(2, '0')}　{t(...name.split('|'))}
                 </a>
               ))}
+              <a href="#batterie">{t("Batterie domestique","Thuisbatterij","Home battery")}</a>
               <a href="#depannage">
                 {t('Qui appeler ?', 'Wie bellen?', 'Who to call?')}
               </a>
@@ -146,6 +148,7 @@ export default function Page() {
               <a href="#outils">↑ {title}</a>
             </React.Fragment>
           ))}
+          <Battery />
           <HobCalculator />
           <Network />
           <section id="bases" className={s.box}>

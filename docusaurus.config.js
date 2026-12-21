@@ -92,32 +92,36 @@ const config = {
       items: [
         {
           type: 'dropdown',
-          label: 'Guide RGIE',
+          label: 'RGIE',
           position: 'left',
           className: 'bativolt-doc-nav',
           items: [
             { to: '/docs/guide-rgie/introduction', label: 'Livre 1 · Basse et très basse tension' },
             { to: '/docs/guide-rgie-livre2/introduction', label: 'Livre 2 · Haute tension' },
             { to: '/docs/guide-rgie-livre3/introduction', label: 'Livre 3 · Transport et distribution' },
+            { to: '/docs/guide-rgie/partie-8-prescriptions-installations-existantes', label: 'Installations existantes et dérogations' },
+            { to: '/dernieres-mises-a-jour', label: 'Chronologie des changements' },
           ],
         },
         {
           type: 'dropdown',
-          label: 'Pratique',
+          label: 'Guides',
           position: 'left',
           className: 'bativolt-doc-nav',
           items: [
             { to: '/bibliotheque-electricite', label: 'Bibliothèque de l’électricité' },
+            { to: '/panne-electrique', label: 'Panne électrique' },
+            { to: '/docs/checklist/fin-travaux-electriques', label: 'Après les travaux' },
             { to: '/hauteur-prises-interrupteurs-appliques-cuisine-salle-de-bain', label: 'Prises et interrupteurs' },
             { to: '/cables-electriques-belgique', label: 'Câbles électriques' },
             { to: '/taque-electrique-raccordement-belgique', label: 'Taque de cuisson' },
             { to: '/lampe-qui-clignote', label: 'Lampe qui clignote' },
-            { to: '/bornes-recharge-belgique', label: 'Bornes de recharge' },
+            { to: '/blog', label: 'Articles et décryptages' },
           ],
         },
         {
           type: 'dropdown',
-          label: 'Contrôles',
+          label: 'Conformité',
           position: 'left',
           className: 'bativolt-doc-nav',
           items: [
@@ -133,6 +137,22 @@ const config = {
             { to: '/electriciens-region', label: 'Trouver un électricien' },
           ],
         },
+        {
+          type: 'dropdown',
+          label: 'Énergie',
+          position: 'left',
+          className: 'bativolt-doc-nav',
+          items: [
+            { to: '/parcours-conformite-photovoltaique', label: 'Photovoltaïque' },
+            { to: '/calculateurs#batterie', label: 'Batterie domestique' },
+            { to: '/bornes-recharge-belgique', label: 'Bornes de recharge' },
+            { to: '/calculateurs#accu', label: 'Chauffage à accumulation' },
+            { to: '/calculateurs#pac', label: 'Pompe à chaleur' },
+            { to: '/calculateurs#boiler', label: 'Eau chaude' },
+            { to: '/calculateurs#facture', label: 'Comprendre ma facture' },
+            { to: '/calculateurs#reseau', label: 'De la centrale à la prise' },
+          ],
+        },
         { type: 'custom-calculators', position: 'left' },
         {
           type: 'dropdown',
@@ -141,7 +161,6 @@ const config = {
           className: 'bativolt-doc-nav',
           items: [
             { to: '/maison-interactive', label: 'Maison interactive' },
-            { to: '/panne-electrique', label: 'Panne électrique' },
             { to: '/parcours-electricite', label: 'Par où commencer ?' },
             { to: '/fiches-rgie', label: 'Fiches interactives' },
             { to: '/quiz-rgie', label: 'Quiz' },
@@ -150,13 +169,12 @@ const config = {
         },
         {
           type: 'dropdown',
-          label: 'Forum et actus',
+          label: 'Forum',
           position: 'left',
           className: 'bativolt-doc-nav',
           items: [
             { to: '/forum', label: 'Forum' },
-            { to: '/blog', label: 'Articles et décryptages' },
-            { to: '/dernieres-mises-a-jour', label: 'Chronologie des changements' },
+            { to: '/regles-forum', label: 'Règles du forum' },
           ],
         },
         { href: 'https://www.bativolt.com', label: 'Bativolt.com', position: 'right' },

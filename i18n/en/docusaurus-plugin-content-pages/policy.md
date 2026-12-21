@@ -12,6 +12,8 @@ This Privacy Policy describes how Bativolt, a certified electrical company, coll
 
 Search runs in your browser while you type. Local mode selects excerpts or uses an existing model on your device. Requesting an AI answer in server mode sends your question and language to our Netlify server. They may be sent to OpenAI with public guide excerpts to generate the answer. Do not include personal information, addresses or customer references.
 
+Optional feedback sends a predefined topic, language and rating. Bativolt keeps monthly counts by topic to improve guides. The vote includes no search text or account identifier.
+
 ## 1. Information We Collect
 
 We may collect identifiable personal information such as your name, email address, and any other information you choose to provide. The data collected may vary based on your interactions with our site.

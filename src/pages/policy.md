@@ -12,6 +12,8 @@ Cette Politique de Confidentialité décrit comment Bativolt, une entreprise d'�
 
 La recherche pendant la frappe reste dans votre navigateur. Le mode local sélectionne des extraits ou utilise un modèle déjà disponible sur votre appareil. Si vous demandez une réponse IA en mode serveur, la question et la langue sont envoyées à notre serveur Netlify. Pour générer la réponse, elles peuvent être transmises à OpenAI avec des extraits publics de nos guides. Ne saisissez aucune donnée personnelle, adresse ou référence client.
 
+Un vote facultatif transmet le sujet prédéfini, la langue et l’avis. Bativolt conserve des compteurs mensuels par sujet pour améliorer les guides. Le vote ne transmet ni le texte de la recherche ni un identifiant de compte.
+
 ## 1. Informations que nous collectons
 
 Nous pouvons collecter des informations personnelles identifiables lorsque vous utilisez notre site, telles que votre nom, votre adresse e-mail, ainsi que toute autre information que vous choisissez de nous fournir. Les informations collectées peuvent varier en fonction des interactions que vous avez avec notre site.

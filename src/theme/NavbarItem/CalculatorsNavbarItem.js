@@ -19,6 +19,7 @@ export default function CalculatorsNavbarItem({ mobile = false, onClick }) {
   const labels = new Map(
     [...tools, hobTool].map(([key, name]) => [key, t(...name.split('|'))]),
   );
+  labels.set('batterie', t('Batterie domestique','Thuisbatterij','Home battery'));
   const groups = [
     [
       t('Consommation et facture', 'Verbruik en factuur', 'Usage and bills'),
@@ -38,7 +39,7 @@ export default function CalculatorsNavbarItem({ mobile = false, onClick }) {
         'Mobiliteit en zonne-energie',
         'Mobility and solar',
       ),
-      ['recharge', 'pv', 'combo'],
+      ['recharge', 'pv', 'batterie', 'combo'],
     ],
   ];
   const Container = mobile ? 'li' : 'div';

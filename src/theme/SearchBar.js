@@ -1,3 +1,4 @@
+import SearchFeedback from './SearchFeedback';
 import React, { useEffect, useRef, useState, useMemo } from 'react';
 import { createPortal } from 'react-dom';
 import useBaseUrl from '@docusaurus/useBaseUrl';
@@ -383,6 +384,7 @@ export default function SearchBar({ hero = false }) {
                   <p>{a[8]}</p>
                 ) : null}
               </article>
+              {pages && !answer?.loading && q.trim().length >= 4 && (references.length > 0 || answer || !hits.length) && <SearchFeedback key={q} query={q} found={references.length > 0} />}
               {related.length > 0 && <strong>{a[5]}</strong>}
               <nav ref={list}>
                 {related.map(({ title, url, h }, i) => (

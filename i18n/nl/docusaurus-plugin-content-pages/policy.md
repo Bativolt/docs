@@ -12,6 +12,8 @@ Dit Privacybeleid beschrijft hoe Bativolt, een erkend elektriciteitsbedrijf, uw 
 
 Tijdens het typen zoekt u lokaal in uw browser. De lokale modus selecteert fragmenten of gebruikt een model op uw apparaat. Bij een AI-vraag in servermodus gaan uw vraag en taal naar onze Netlify-server. Voor het antwoord kunnen ze samen met openbare gidsfragmenten aan OpenAI worden doorgegeven. Voer geen persoonsgegevens, adressen of klantgegevens in.
 
+Een vrijwillige stem stuurt het vaste onderwerp, de taal en de beoordeling door. Bativolt houdt maandelijkse aantallen per onderwerp bij om de gidsen te verbeteren. De stem bevat geen zoektekst of accountnummer.
+
 ## 1. Informatie die we verzamelen
 
 We kunnen persoonlijk identificeerbare informatie verzamelen, zoals uw naam, e-mailadres en andere informatie die u verstrekt. De verzamelde informatie kan variëren op basis van uw interacties met onze site.
