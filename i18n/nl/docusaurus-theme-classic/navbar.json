@@ -1,4 +1,7 @@
 {
+  "item.label.Panne électrique": {"message": "Elektrische storing"},
+  "item.label.Préparer mon contrôle": {"message": "Mijn keuring voorbereiden"},
+  "item.label.Maison interactive": {"message": "Interactief huis"},
   "item.label.Infractions expliquées": {"message": "Inbreuken uitgelegd"},
   "item.label.Lampe qui clignote": {"message": "Flikkerende lamp"},
   "item.label.Taque de cuisson": {"message": "Kookplaat"},

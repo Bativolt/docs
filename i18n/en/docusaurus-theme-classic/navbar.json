@@ -1,4 +1,7 @@
 {
+  "item.label.Panne électrique": {"message": "Electrical problem"},
+  "item.label.Préparer mon contrôle": {"message": "Prepare for inspection"},
+  "item.label.Maison interactive": {"message": "Interactive house"},
   "item.label.Infractions expliquées": {"message": "Inspection findings explained"},
   "item.label.Lampe qui clignote": {"message": "Flickering light"},
   "item.label.Taque de cuisson": {"message": "Electric hob"},

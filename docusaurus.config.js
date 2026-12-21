@@ -121,6 +121,7 @@ const config = {
           position: 'left',
           className: 'bativolt-doc-nav',
           items: [
+            { to: '/preparer-controle', label: 'Préparer mon contrôle' },
             { to: '/decodeur-rapport', label: 'Décodeur de rapport' },
             { to: '/decodeur-rapport#themes', label: 'Infractions expliquées' },
             { to: '/questions-controle-electrique', label: 'Questions fréquentes' },
@@ -139,6 +140,8 @@ const config = {
           position: 'left',
           className: 'bativolt-doc-nav',
           items: [
+            { to: '/maison-interactive', label: 'Maison interactive' },
+            { to: '/panne-electrique', label: 'Panne électrique' },
             { to: '/parcours-electricite', label: 'Par où commencer ?' },
             { to: '/fiches-rgie', label: 'Fiches interactives' },
             { to: '/quiz-rgie', label: 'Quiz' },

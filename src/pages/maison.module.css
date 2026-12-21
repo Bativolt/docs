@@ -1,0 +1,164 @@
+.page {
+  max-width: 1240px;
+  margin: auto;
+  padding: 40px clamp(16px, 4vw, 52px) 80px;
+  line-height: 1.55;
+}
+.page h1 {
+  font-size: clamp(1.9rem, 4vw, 3.3rem);
+  letter-spacing: -0.045em;
+  margin: 10px 0;
+}
+.page h2 {
+  font-size: 1.24rem;
+  letter-spacing: -0.02em;
+  margin: 12px 0;
+  scroll-margin-top: 100px;
+}
+.page small {
+  font-size: 0.8rem;
+  font-weight: 750;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+.grid,
+.cards {
+  display: grid;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 22px;
+  margin-top: 22px;
+}
+.map {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+.map svg {
+  display: block;
+  width: 100%;
+}
+.page button,
+.links a {
+  font: inherit;
+  font-weight: 650;
+  color: inherit;
+  cursor: pointer;
+  border: 1px solid #8396aa80;
+  background: transparent;
+  padding: 9px 13px;
+  min-height: 44px;
+  border-radius: 12px;
+  margin: 4px;
+}
+.page button:hover,
+.links a:hover {
+  border-color: #f4a900;
+}
+.page button[aria-pressed='true'],
+.map button[aria-pressed='true'] {
+  background: #ffbf38;
+  color: #102940;
+  border-color: #ffbf38;
+}
+.map button {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border: 2px solid white;
+  border-radius: 50%;
+  width: 44px;
+  padding: 0;
+  background: #102e49;
+  color: white;
+  box-shadow: 0 3px 9px #1236;
+  margin: 0;
+}
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.list button {
+  font-size: 0.9rem;
+}
+.panel,
+.cards section {
+  border: 1px solid #829ab54d;
+  padding: clamp(16px, 2vw, 28px);
+  border-radius: 20px;
+}
+.panel {
+  background: #102b43;
+  color: white;
+}
+.panel a,
+.panel small {
+  color: #ffce67;
+}
+.panel hr {
+  background: #476078;
+  margin: 20px 0;
+}
+.cards {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 20px 0;
+}
+.page label {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  cursor: pointer;
+  padding: 13px 0;
+  border-bottom: 1px solid #8999ab55;
+}
+.page input {
+  width: 21px;
+  height: 21px;
+  flex: none;
+  accent-color: #057a77;
+}
+.page progress {
+  width: 100%;
+  accent-color: #ffc148;
+}
+@media (max-width: 850px) {
+  .grid,
+  .cards {
+    grid-template-columns: 1fr;
+  }
+  .list button {
+    margin: 2px;
+    padding: 6px;
+    font-size: 0.81rem;
+  }
+  .page {
+    padding-top: 18px;
+  }
+  .grid {
+    gap: 12px;
+  }
+}
+@media print {
+  .page button,
+  .links {
+    display: none;
+  }
+  .grid,
+  .cards {
+    display: block;
+  }
+  .panel {
+    color: black;
+    background: white;
+  }
+  .panel a,
+  .panel small {
+    color: black;
+  }
+  .cards section {
+    break-inside: avoid;
+  }
+}
