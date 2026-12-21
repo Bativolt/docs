@@ -1,3 +1,6 @@
+import ReportPdf from '../components/ReportPdf';
+import { refs, official } from '../components/reportRefs';
+import { useEffect } from 'react';
 import React, { useState, useRef } from 'react';
 import Layout from '@theme/Layout';
 import { useText } from '../components/atlas';
@@ -8,17 +11,30 @@ export default function Decoder() {
     tr = (a) => t(...a.split('|'));
   const [text, set] = useState(''),
     [report, show] = useState(null);
+  const [reset, resetPdf] = useState(0);
   const area = useRef(),
     out = useRef();
+  useEffect(() => {
+    function reveal() {
+      const el = document.getElementById(location.hash.slice(1));
+      if (el?.tagName === 'DETAILS') {
+        el.open = true;
+        el.scrollIntoView({ block: 'start' });
+      }
+    }
+    reveal();
+    window.addEventListener('hashchange', reveal);
+    return () => window.removeEventListener('hashchange', reveal);
+  }, []);
   const title = t(
     'Décodeur de rapport électrique',
     'Elektrisch keuringsverslag ontcijferen',
     'Electrical inspection report decoder',
   );
   const intro = t(
-    'Collez les constats de votre contrôle électrique belge pour comprendre les termes du rapport et préparer vos questions pour l’électricien.',
-    'Plak de vaststellingen van uw Belgische keuring om de termen te begrijpen en vragen voor uw elektricien voor te bereiden.',
-    'Paste findings from a Belgian electrical inspection to understand the wording and prepare questions for your electrician.',
+    'Choisissez votre PDF ou collez les constats du contrôle belge pour comprendre les termes du rapport et préparer vos questions pour l’électricien.',
+    'Kies uw pdf of plak de vaststellingen van uw Belgische keuring om de termen te begrijpen en vragen voor uw elektricien voor te bereiden.',
+    'Choose a PDF or paste findings from a Belgian electrical inspection to understand the wording and prepare questions for your electrician.',
   );
   const sample = t(
     'Schémas pas en ordre\nContinuité du PE non assurée sur C3\nRésistance d’isolement insuffisante',
@@ -31,17 +47,43 @@ export default function Decoder() {
   };
   function run(v) {
     set(v);
-    show(decode(v));
+    show(
+      v
+        .split(/[\n;•]+/)
+        .map((line) => line.trim())
+        .filter(Boolean)
+        .map((line) => Array.from(decode(line).result.keys())),
+    );
     requestAnimationFrame(() => {
       out.current?.focus({ preventScroll: true });
       out.current?.scrollIntoView({ block: 'start' });
     });
   }
+  const tooLong =
+    text.length > 12000 ||
+    text.split(/[\n;•]+/).filter((x) => x.trim()).length > 100;
   const help = t('À demander', 'Vraag', 'Ask');
   const guide = t('Lire la fiche', 'Lees de fiche', 'Read the guide');
   const card = ([key, , slug, title, body, question]) => (
     <React.Fragment>
       <p>{tr(body)}</p>
+      <strong>{t('Que faire ?', 'Wat doen?', 'What next?')}</strong>
+      <p>{tr(refs[key][3])}</p>
+      <div>
+        {t(
+          'Repère à vérifier selon le contexte',
+          'Referentie volgens de context',
+          'Reference to check in context',
+        )}{' '}
+        · {t('Livre 1', 'Boek 1', 'Book 1')} § {refs[key][0]}{' '}
+        <a
+          href={official + '#page=' + refs[key][1]}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          PDF (FR) ↗
+        </a>
+      </div>
       <div className={s.ask}>
         <strong>{help}</strong>
         <div>{tr(question)}</div>
@@ -69,6 +111,7 @@ export default function Decoder() {
             <h1>{title}</h1>
             <p>{intro}</p>
             <div className={s.editor}>
+              <ReportPdf key={reset} update={update} />
               <label htmlFor="remarks">
                 {t(
                   'Une observation par ligne',
@@ -96,7 +139,7 @@ export default function Decoder() {
               />
               <div className={s.actions}>
                 <button
-                  disabled={!text.trim() || text.length > 12000}
+                  disabled={!text.trim() || tooLong}
                   onClick={() => run(text)}
                 >
                   {t(
@@ -118,6 +161,7 @@ export default function Decoder() {
                 {text && (
                   <button
                     onClick={() => {
+                      resetPdf((x) => x + 1);
                       update('');
                       area.current.focus();
                     }}
@@ -126,12 +170,12 @@ export default function Decoder() {
                   </button>
                 )}
               </div>
-              {text.length > 12000 && (
+              {tooLong && (
                 <p>
                   {t(
-                    'Limitez cet extrait à 12 000 caractères.',
-                    'Beperk dit fragment tot 12.000 tekens.',
-                    'Limit this extract to 12,000 characters.',
+                    'Limitez cet extrait à 12 000 caractères et 100 constats.',
+                    'Beperk dit fragment tot 12.000 tekens en 100 vaststellingen.',
+                    'Limit this extract to 12,000 characters and 100 findings.',
                   )}
                 </p>
               )}
@@ -154,39 +198,36 @@ export default function Decoder() {
                 )}
               </h2>
               <div className={s.meter}>
-                {report.count} {t('extrait(s)', 'fragment(en)', 'extract(s)')} ·{' '}
-                {report.result.size}{' '}
-                {t('thème(s) reconnu(s)', 'thema’s herkend', 'topics found')}
+                {report.length} {t('extrait(s)', 'fragment(en)', 'extract(s)')}{' '}
+                · {report.filter((keys) => !keys.length).length}{' '}
+                {t('à clarifier', 'te verduidelijken', 'to clarify')}
               </div>
-              {report.unknown.length > 0 && (
-                <aside>
-                  {t(
-                    'Extraits non reconnus',
-                    'Niet herkende fragmenten',
-                    'Unmatched extracts',
-                  )}{' '}
-                  · {report.unknown.join(', ')}
-                  <br />
-                  {t(
-                    'Un code seul ou une phrase inconnue ne permet pas de conclure. Ajoutez le libellé exact ou demandez une précision à l’organisme de contrôle.',
-                    'Een code of onbekende zin volstaat niet. Voeg de volledige omschrijving toe of vraag het keuringsorganisme om uitleg.',
-                    'A code or unfamiliar phrase is insufficient. Include the full wording or ask the inspection body for clarification.',
+              {report.map((keys, i) => (
+                <section key={i} className={s.card}>
+                  <small>
+                    {t('Extrait', 'Fragment', 'Extract')} {i + 1}
+                  </small>
+                  {!keys.length && (
+                    <aside>
+                      {t(
+                        'Libellé non reconnu. Demandez à l’organisme de préciser le constat et la référence du Livre 1. Un code seul ne suffit pas.',
+                        'Onbekende tekst. Vraag de instelling om de vaststelling en verwijzing naar Boek 1. Een code alleen volstaat niet.',
+                        'Unrecognised wording. Ask the inspection body for the finding and Book 1 reference. A code alone is insufficient.',
+                      )}
+                    </aside>
                   )}
-                </aside>
-              )}
-              {Array.from(report.result, ([key, lines]) => {
-                const row = topics.find((x) => x[0] === key);
-                return (
-                  <section key={key} className={s.card}>
-                    <small>
-                      {t('Extrait', 'Fragment', 'Extract')} · {lines.join(', ')}
-                    </small>
-                    <h3>{tr(row[3])}</h3>
-                    {card(row)}
-                  </section>
-                );
-              })}
-              {!!report.result.size && (
+                  {keys.map((key) => {
+                    const row = topics.find((x) => x[0] === key);
+                    return (
+                      <div key={key}>
+                        <h3>{tr(row[3])}</h3>
+                        {card(row)}
+                      </div>
+                    );
+                  })}
+                </section>
+              ))}
+              {report.length > 0 && (
                 <button onClick={() => window.print()}>
                   {t(
                     'Imprimer ou enregistrer en PDF',
@@ -200,19 +241,34 @@ export default function Decoder() {
           <div className={s.list}>
             <h2 id="themes">
               {t(
-                'Comprendre les termes du contrôle',
-                'Keuringstermen begrijpen',
-                'Inspection terminology',
+                'Infractions expliquées · 10 exemples',
+                'Inbreuken uitgelegd · 10 voorbeelden',
+                'Inspection findings · 10 examples',
               )}
             </h2>
             {topics.map((row) => (
-              <details key={row[0]}>
-                <summary>{tr(row[3])}</summary>
+              <details key={row[0]} id={'cas-' + row[0]}>
+                <summary>
+                  {tr(row[3])} · § {refs[row[0]][0]}
+                </summary>
+                <p>
+                  <b>
+                    {t(
+                      'Exemple fictif',
+                      'Fictief voorbeeld',
+                      'Fictional example',
+                    )}
+                  </b>{' '}
+                  · {tr(refs[row[0]][2])}
+                </p>
                 {card(row)}
               </details>
             ))}
           </div>
           <footer className={s.sources}>
+            <a href={prefix + '/docs/infractions/introduction'}>
+              {t('Toutes les fiches', 'Alle fiches', 'All guides')} →
+            </a>
             <a href={prefix + '/questions-controle-electrique'}>
               {t(
                 'Questions sur le contrôle',

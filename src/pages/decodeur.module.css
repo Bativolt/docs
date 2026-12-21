@@ -150,3 +150,69 @@
     font-size: 22px;
   }
 }
+.upload {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--ifm-color-emphasis-300);
+  margin-bottom: 16px;
+}
+.file {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  background: #ffc346;
+  color: #09263a;
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin: 6px 0;
+  overflow: hidden;
+  vertical-align: middle;
+}
+.file:focus-within {
+  outline: 3px solid #228ac2;
+}
+.file input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+}
+.upload small {
+  display: block;
+  margin: 4px 0;
+  color: inherit;
+  letter-spacing: 0;
+  font-size: 0.78rem;
+}
+.upload select {
+  font: inherit;
+  padding: 0.35rem;
+}
+.upload button {
+  margin: 6px 0;
+  color: inherit;
+  background: var(--ifm-color-emphasis-100);
+  text-align: left;
+}
+.lines {
+  margin: 12px 0;
+  max-height: 280px;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.lines button {
+  display: block;
+  width: 100%;
+  font-weight: 500;
+  font-size: 0.94rem;
+  overflow-wrap: anywhere;
+}
+.lines button:hover {
+  background: var(--ifm-color-emphasis-200);
+}
+.list details {
+  scroll-margin-top: 88px;
+}
+.card h3 {
+  margin-top: 15px;
+}

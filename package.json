@@ -29,6 +29,7 @@
     "i": "^0.3.7",
     "npm": "^10.9.1",
     "particles.js": "^2.0.0",
+    "pdfjs-dist": "6.5.438",
     "prism-react-renderer": "^2.3.0",
     "react": "^18.0.0",
     "react-dom": "^18.0.0"

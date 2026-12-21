@@ -1,3 +1,4 @@
+import { Cases } from '../../components/reportRefs';
 import React from 'react';
 import relatedQuestions from '../../data/related.json';
 import { Calc, Network } from '../../components/Energy';
@@ -118,6 +119,7 @@ export default function MDXContent(props) {
   return (
     <>
       {content}
+      <Cases path={path} />
       {path === '/bornes-recharge-belgique' ? (
         <Calc id="recharge" />
       ) : /photovoltaique|solaire|certificats-verts/.test(path) ? (

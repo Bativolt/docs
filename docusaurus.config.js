@@ -1,5 +1,6 @@
 // @ts-check
 import { themes as prismThemes } from 'prism-react-renderer';
+import './scripts/pdf-assets.cjs';
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -121,6 +122,7 @@ const config = {
           className: 'bativolt-doc-nav',
           items: [
             { to: '/decodeur-rapport', label: 'Décodeur de rapport' },
+            { to: '/decodeur-rapport#themes', label: 'Infractions expliquées' },
             { to: '/questions-controle-electrique', label: 'Questions fréquentes' },
             { to: '/docs/checklist/introduction', label: 'Checklist de conformité' },
             { to: '/docs/infractions/introduction', label: 'Infractions et solutions' },

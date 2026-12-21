@@ -11,20 +11,32 @@ function extract(html, locale) {
   const url = new URL(canonical).pathname;
   const article = $('main article');
   article
-    .find('.hash-link,.community,.bv-figure,.bv-related,nav,footer,script,style,button')
+    .find(
+      '.hash-link,.community,.bv-figure,.bv-related,nav,footer,script,style,button',
+    )
     .remove();
   const clean = (node) => $(node).text().replace(/\s+/g, ' ').trim();
   const title = clean(article.find('h1').first());
   if (!title) return;
   const sections = [['', '', '']];
-  article.find('h2,h3,p,li,tr,dd,dt').each((_, node) => {
-    const el = $(node);
-    const anchor = el.attr('id') || (url.endsWith('/calculateurs') && el.parent('section').attr('id'));
-    if (el.is('h2,h3') && anchor && anchor !== sections.at(-1)[0])
-      sections.push([anchor, clean(node), '', ...(el.attr('data-guide')?[el.attr('data-guide')]:[])]);
-    else if (!el.parents('li,tr,dd').length)
-      sections.at(-1)[2] += '\n' + clean(node);
-  });
+  article
+    .find('h2,h3,p,li,tr,dd,dt,details[id^=cas-] > summary')
+    .each((_, node) => {
+      const el = $(node);
+      const anchor =
+        el.attr('id') ||
+        (el.is('summary') && el.parent().attr('id')) ||
+        (url.endsWith('/calculateurs') && el.parent('section').attr('id'));
+      if (el.is('h2,h3,summary') && anchor && anchor !== sections.at(-1)[0])
+        sections.push([
+          anchor,
+          clean(node),
+          '',
+          ...(el.attr('data-guide') ? [el.attr('data-guide')] : []),
+        ]);
+      else if (!el.parents('li,tr,dd').length)
+        sections.at(-1)[2] += '\n' + clean(node);
+    });
   return { title, url, sections };
 }
 module.exports = extract;
