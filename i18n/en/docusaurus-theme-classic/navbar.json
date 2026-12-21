@@ -1,4 +1,7 @@
 {
+  "item.label.Interrupteurs et variateur": {"message": "Switches and dimmer"},
+  "item.label.Moteur triphasé": {"message": "Three-phase motor"},
+  "item.label.Schémas de terre": {"message": "Earthing systems"},
   "item.label.RGIE": {"message": "RGIE"},
   "item.label.Guides": {"message": "Guides"},
   "item.label.Conformité": {"message": "Compliance"},

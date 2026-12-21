@@ -229,6 +229,33 @@ export function find(pages, query) {
       ];
     }
   }
+  // Keep safety and location questions in the guides. For a mechanism,
+  // open the corresponding interactive view and quote its static explanation.
+  if (!/hauteur|bain|douche|bathroom|badkamer|haute tension|obligatoire|interdit|height|hoogte|norme|regle|keuring|defect|panne|clignot|knipper|flicker|disjoncteur|differentiel|breaker|\bcm\b/.test(q)) {
+    const lesson = [
+      [/va et vient|wisselschakel|two way switch/, 'interrupteurs', 'navettes'],
+      [/permutateur|inverseur(?! de source| de reseau| de sens)|kruisschakel|intermediate switch/, 'interrupteurs', 'permutateur'],
+      [/dimmer|variateur.*(led|lamp|lumi|unipolaire)/, 'interrupteurs', 'dimmer'],
+      [/(interrupteur|switch).*bipolaire|^bipolaire$|dubbelpolig|double pole switch/,'interrupteurs','double'],
+      [/interrupteur.*unipolaire|enkelpolig|single pole switch/,'interrupteurs','simple'],
+      [/etoile triangle|ster driehoek|star delta/,'moteurs','demarrage'],
+      [/moteur.*(sens|rotation)|sens.*moteur|motor.*(rotation|direction|draairichting)|draairichting.*motor/,'moteurs','sens'],
+      [/\btn c s\b/,'regimes-de-terre','tncs'],
+      [/\btn s\b/,'regimes-de-terre','tns'],
+      [/\btn c\b/,'regimes-de-terre','tnc'],
+      [/\b(regime|schema|systeme|stelsel) (de terre )?it\b|it earthing|it stelsel/,'regimes-de-terre','it'],
+      [/schema(s)? (de |de liaison a la )?terre|regime(s)? de terre|aardingsstelsel|earthing systems?/,'regimes-de-terre','lettres'],
+    ].find(([pattern])=>pattern.test(q));
+    if (lesson && !pages.find(p=>p.url.endsWith('/forum'))?.parts.some(p=>p.heading===q)) {
+      const [,slug,key]=lesson;
+      const page=pages.find(p=>p.url.endsWith('/'+slug));
+      const part=page?.parts.find(p=>p.id===key);
+      if (part?.text.trim()) {
+        const text=part.text.trim();
+        return [{title:page.title,h:part.h,url:page.url+'?vue='+key,text,excerpt:text,priority:true,score:9000,matched:terms.length}];
+      }
+    }
+  }
   const keys = terms.map((t) => groups.find((g) => g.includes(t)) || [t]);
   // Route requests for a drawing or exercise to the chapter itself.
   const visual =

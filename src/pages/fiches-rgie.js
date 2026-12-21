@@ -1,3 +1,4 @@
+import {SimLinks} from '../components/sim/Frame';
 import React from 'react';
 import Layout from '@theme/Layout';
 import Head from '@docusaurus/Head';
@@ -89,6 +90,7 @@ export default function Cards() {
               </button>
             )}
           </header>
+          <SimLinks/>
           <div className={s.paths}>
             {labels.map((x, i) => (
               <button

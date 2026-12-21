@@ -160,6 +160,9 @@ const config = {
           position: 'left',
           className: 'bativolt-doc-nav',
           items: [
+            { to: '/interrupteurs', label: 'Interrupteurs et variateur' },
+            { to: '/moteurs', label: 'Moteur triphasé' },
+            { to: '/regimes-de-terre', label: 'Schémas de terre' },
             { to: '/maison-interactive', label: 'Maison interactive' },
             { to: '/parcours-electricite', label: 'Par où commencer ?' },
             { to: '/fiches-rgie', label: 'Fiches interactives' },

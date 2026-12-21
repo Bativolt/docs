@@ -1,4 +1,7 @@
 {
+  "item.label.Interrupteurs et variateur": {"message": "Schakelaars en dimmer"},
+  "item.label.Moteur triphasé": {"message": "Driefasenmotor"},
+  "item.label.Schémas de terre": {"message": "Aardingsstelsels"},
   "item.label.RGIE": {"message": "AREI"},
   "item.label.Guides": {"message": "Gidsen"},
   "item.label.Conformité": {"message": "Conformiteit"},
