@@ -24,6 +24,9 @@
     "@docusaurus/theme-search-algolia": "^3.6.3",
     "@mdx-js/react": "^3.0.0",
     "@netlify/blobs": "11.1.15",
+    "@tesseract.js-data/eng": "1.0.0",
+    "@tesseract.js-data/fra": "1.0.0",
+    "@tesseract.js-data/nld": "1.0.0",
     "cheerio": "1.0.0-rc.12",
     "clsx": "^2.0.0",
     "i": "^0.3.7",
@@ -32,7 +35,8 @@
     "pdfjs-dist": "6.5.438",
     "prism-react-renderer": "^2.3.0",
     "react": "^18.0.0",
-    "react-dom": "^18.0.0"
+    "react-dom": "^18.0.0",
+    "tesseract.js": "6.0.1"
   },
   "devDependencies": {
     "@babel/preset-env": "^7.26.0",

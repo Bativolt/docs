@@ -1,23 +1,23 @@
+import { findings } from './findings.mjs';
 import React, { useState, useRef, useEffect } from 'react';
 import { useText } from './atlas';
 import pdfPackage from 'pdfjs-dist/package.json';
 import s from '../pages/decodeur.module.css';
-export default function ReportPdf({ update }) {
+export default function ReportPdf({ update, analyze }) {
   const { t } = useText();
-  const [selected, mark] = useState([]);
-  const [pages, setPages] = useState([]),
+  const [loaded, setLoaded] = useState(false),
     [message, status] = useState(''),
-    [busy, wait] = useState(false),
-    [index, pick] = useState(0);
+    [busy, wait] = useState(false);
+  const reader = useRef(null);
   const task = useRef(null),
     token = useRef(0);
   function clear() {
     token.current++;
     task.current?.destroy().catch(() => {});
     task.current = null;
-    mark([]);
-    setPages([]);
-    pick(0);
+    reader.current?.terminate();
+    reader.current = null;
+    setLoaded(false);
     status('');
     wait(false);
     update('');
@@ -27,6 +27,7 @@ export default function ReportPdf({ update }) {
     return () => {
       window.removeEventListener('pagehide', clear);
       token.current++;
+      reader.current?.terminate();
       task.current?.destroy().catch(() => {});
     };
   }, []);
@@ -43,7 +44,7 @@ export default function ReportPdf({ update }) {
         ),
       );
     wait(true);
-    let loading;
+    let loading, ocr;
     try {
       const base = '/pdf-reader/' + pdfPackage.version + '/';
       const lib = await import(/* webpackIgnore: true */ base + 'pdf.min.mjs');
@@ -70,7 +71,46 @@ export default function ReportPdf({ update }) {
         );
         return;
       }
-      const list = [];
+      const list = [],
+        scans = [];
+      async function scan(page) {
+        const path = new URL(base + 'ocr/', location.origin).href;
+        if (!ocr) {
+          const { default: engine } = await import(
+            /* webpackIgnore: true */ path + 'tesseract.esm.min.js'
+          );
+          ocr = await engine.createWorker(['fra', 'nld', 'eng'], 1, {
+            workerPath: path + 'worker.min.js',
+            corePath: path,
+            langPath: path,
+            workerBlobURL: false,
+            cacheMethod: 'none',
+            gzip: false,
+          });
+          if (token.current !== id) {
+            ocr.terminate();
+            return '';
+          }
+          reader.current = ocr;
+        }
+        const canvas = document.createElement('canvas'),
+          v = page.getViewport({ scale: 1 });
+        const viewport = page.getViewport({
+          scale: Math.min(3, 2000 / Math.max(v.width, v.height)),
+        });
+        canvas.width = Math.ceil(viewport.width);
+        canvas.height = Math.ceil(viewport.height);
+        try {
+          await page.render({
+            canvasContext: canvas.getContext('2d'),
+            viewport,
+          }).promise;
+          if (token.current !== id) return '';
+          return (await ocr.recognize(canvas)).data.text;
+        } finally {
+          canvas.width = canvas.height = 0;
+        }
+      }
       let length = 0;
       for (let i = 1; i <= doc.numPages; i++) {
         if (id !== token.current) return;
@@ -86,20 +126,40 @@ export default function ReportPdf({ update }) {
           else rows[rows.length - 1] += ' ' + item.str.trim();
           last = item.hasEOL ? null : y;
         }
-        const text = rows.join('\n');
+        let text = rows.join('\n');
+        if (
+          text.replace(/\s/g, '').length < 55 &&
+          (await page.getOperatorList()).fnArray.some(
+            (op) =>
+              op === lib.OPS.paintImageXObject ||
+              op === lib.OPS.paintInlineImageXObject,
+          )
+        ) {
+          scans.push(i);
+          status(
+            t('Lecture du scan', 'Scan lezen', 'Reading scan') +
+              ' · ' +
+              i +
+              ' / ' +
+              doc.numPages,
+          );
+          try {
+            text = (await scan(page)) || text;
+          } catch {
+            text = '';
+          }
+          if (id !== token.current) return;
+        }
         length += text.length;
         if (length > 500000) throw Error();
         list.push(text);
         page.cleanup();
       }
       if (id !== token.current) return;
-      const first = list.findIndex((v) =>
-        /infraction|inbreuk|overtreding|non.conform|violation|deficienc/i.test(
-          v,
-        ),
-      );
-      setPages(list);
-      pick(Math.max(0, first));
+      const found = findings(list);
+      setLoaded(true);
+      status('');
+      analyze({ ...found, scans, total: list.length });
     } catch (e) {
       if (token.current === id)
         status(
@@ -113,6 +173,10 @@ export default function ReportPdf({ update }) {
       if (token.current === id) {
         wait(false);
         task.current = null;
+      }
+      if (ocr && reader.current === ocr) {
+        reader.current = null;
+        ocr.terminate();
       }
       if (loading) await loading.destroy().catch(() => {});
     }
@@ -151,68 +215,21 @@ export default function ReportPdf({ update }) {
       </label>
       <small>
         {t(
-          'PDF texte · 15 Mo · 40 pages maximum',
-          'Tekst-pdf · 15 MB · maximaal 40 pagina’s',
-          'Text PDF · 15 MB · up to 40 pages',
+          'PDF et scans · 15 Mo · 40 pages maximum',
+          'Pdf en scans · 15 MB · maximaal 40 pagina’s',
+          'PDF and scans · 15 MB · up to 40 pages',
         )}
       </small>
-      {(pages.length > 0 || busy || message) && (
+      {(loaded || busy || message) && (
         <button onClick={clear}>
           {t('Effacer le rapport', 'Verslag wissen', 'Clear report')}
         </button>
       )}
       <div role="status">
         {busy
-          ? t('Lecture locale…', 'Lokaal lezen…', 'Reading locally…')
+          ? message || t('Lecture locale…', 'Lokaal lezen…', 'Reading locally…')
           : message}
       </div>
-      {pages.length > 0 && (
-        <>
-          <p>
-            {t(
-              'Choisissez la page des infractions et ajoutez uniquement les lignes concernées. Relisez le texte extrait, en particulier les valeurs et les unités.',
-              'Kies de pagina met inbreuken en voeg alleen de betrokken regels toe. Controleer de tekst, waarden en eenheden.',
-              'Choose the findings page and add only relevant lines. Review extracted text, especially values and units.',
-            )}
-          </p>
-          <label>
-            {t('Page', 'Pagina', 'Page')}{' '}
-            <select
-              value={index}
-              onChange={(e) => pick(Number(e.target.value))}
-            >
-              {pages.map((v, i) => (
-                <option key={i} value={i}>
-                  {i + 1} / {pages.length}
-                </option>
-              ))}
-            </select>
-          </label>
-          {pages[index] ? (
-            <div className={s.lines}>
-              {pages[index].split('\n').map((line, i) => (
-                <button
-                  key={i}
-                  onClick={() => {
-                    update((v) => (v ? v + '\n' + line : line));
-                    mark((a) => [...a, index + '-' + i]);
-                  }}
-                >
-                  {selected.includes(index + '-' + i) ? '✓' : '＋'} {line}
-                </button>
-              ))}
-            </div>
-          ) : (
-            <p>
-              {t(
-                'Aucun texte lisible sur cette page. Pour un scan, recopiez les constats ou utilisez la reconnaissance de texte de votre appareil.',
-                'Geen leesbare tekst. Typ de vaststellingen of gebruik de tekstherkenning van uw toestel.',
-                'No readable text. For scans, type the findings or use your device’s text recognition.',
-              )}
-            </p>
-          )}
-        </>
-      )}
     </section>
   );
 }

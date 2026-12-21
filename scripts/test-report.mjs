@@ -17,7 +17,7 @@ for (const prefix of ['', '/nl', '/en']) {
   for (const [key] of topics) {
     const id = 'cas-' + key;
     assert.equal($('#' + id).length, 1);
-    assert.equal($('#' + id + ' a[href*="economie.fgov.be"]').length, 1);
+    assert.equal($('#' + id + ' a[href*="economie.fgov.be"]').length, key === 'plans' ? 2 : 1);
     assert(
       indexed.sections.some(([anchor]) => anchor === id),
       id,

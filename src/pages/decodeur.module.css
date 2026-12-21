@@ -216,3 +216,34 @@
 .card h3 {
   margin-top: 15px;
 }
+.private {
+  overflow-wrap: anywhere;
+  padding-block: 12px;
+}
+.private li {
+  padding: 7px 0;
+  border-bottom: 1px solid var(--ifm-color-emphasis-200);
+}
+.plans {
+  padding: 16px;
+  margin: 12px 0;
+  background: var(--ifm-color-emphasis-100);
+  border-radius: 12px;
+}
+.plans p {
+  margin: 12px 0;
+}
+.card {
+  scroll-margin-top: 86px;
+}
+.manual summary {
+  margin-bottom: 12px;
+}
+.meter {
+  margin-top: 16px;
+}
+@media print {
+  .private {
+    display: none !important;
+  }
+}
