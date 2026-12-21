@@ -1,0 +1,329 @@
+.lab,
+.hub {
+  --edge: var(--ifm-color-emphasis-300);
+  --sun: #ffc550;
+  --ink: #0b243c;
+  --link: var(--ifm-link-color);
+  color: var(--ifm-font-color-base);
+  line-height: 1.55;
+}
+.lab {
+  padding: clamp(0.85rem, 2.2vw, 1.55rem);
+  border-radius: 20px;
+  border: 1px solid var(--edge);
+  margin: 1rem 0 2.5rem;
+  box-shadow: 0 12px 24px #0425420b;
+  background: var(--ifm-background-surface-color);
+  overflow-wrap: anywhere;
+}
+.head,
+.links,
+.paths,
+.progress,
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+.head {
+  justify-content: space-between;
+  font-size: 0.87rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+.head a,
+.quiz small,
+.hub header > small:first-child {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.78rem;
+  font-weight: 750;
+}
+.tabs,
+.paths {
+  gap: 0.4rem;
+}
+.lab button,
+.hub button {
+  cursor: pointer;
+  color: inherit;
+  font: inherit;
+  border: 1px solid var(--edge);
+  background: transparent;
+  border-radius: 12px;
+  padding: 0.5rem 0.82rem;
+  font-size: 0.94rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+.lab button:hover,
+.hub button:hover {
+  border-color: var(--sun);
+}
+.lab button[aria-pressed='true'],
+.hub button[aria-pressed='true'] {
+  color: var(--ink);
+  background: var(--sun);
+  border-color: var(--sun);
+}
+.figure {
+  margin: 0.85rem 0 1rem;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  border-radius: 14px;
+  overflow: hidden;
+  background: var(--ifm-color-emphasis-100);
+}
+.board {
+  background:
+    radial-gradient(#35536a 1px, transparent 1.25px) 0 0/15px 15px,
+    #092139;
+  display: grid;
+  align-items: center;
+  min-width: 0;
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+.svg {
+  width: 100%;
+  display: block;
+  max-height: 265px;
+  font-family: system-ui, sans-serif;
+}
+.figure figcaption {
+  align-self: center;
+  padding: 1.1rem;
+  font-size: 0.98rem;
+  text-align: left;
+  color: inherit;
+}
+.figure strong,
+.quiz strong {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+.lab details {
+  border: 0;
+  box-shadow: none;
+  color: inherit;
+  background: transparent;
+  padding: 0;
+  margin: 0.65rem 0;
+  font-size: 0.93rem;
+}
+.lab summary {
+  font-weight: 650;
+  color: var(--link);
+  cursor: pointer;
+}
+.variant > div {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 0.8rem;
+}
+.variant .board {
+  margin-bottom: 0.7rem;
+  border-radius: 10px;
+}
+.quiz {
+  padding: 1rem 1.15rem;
+  border-left: 4px solid var(--sun);
+  background: var(--ifm-color-emphasis-100);
+  border-radius: 4px 13px 13px 4px;
+  margin: 1.1rem 0;
+}
+.quiz button {
+  margin-right: 0.6rem;
+  min-width: 75px;
+}
+.quiz small {
+  display: block;
+  margin-bottom: 0.4rem;
+}
+.quiz span {
+  display: block;
+  margin: 0.7rem 0;
+}
+.lab > small {
+  display: block;
+  opacity: 0.86;
+}
+.links {
+  margin-top: 0.9rem;
+  border-top: 1px solid var(--edge);
+  padding-top: 0.85rem;
+  font-weight: 600;
+  font-size: 0.88rem;
+  gap: 0.5rem 1rem;
+}
+.links button,
+.hub header button {
+  border: 0;
+  color: var(--link);
+  padding: 0;
+  font-size: inherit;
+}
+.hub {
+  width: min(1170px, 94%);
+  margin: 2.2rem auto 5rem;
+}
+.hub header {
+  background: linear-gradient(123deg, #082038 25%, #09526a);
+  padding: clamp(1.35rem, 4vw, 3.6rem);
+  border-radius: 24px;
+  color: white;
+}
+.hub header h1 {
+  color: white;
+  font-size: clamp(2rem, 4.3vw, 3.85rem);
+  letter-spacing: -0.035em;
+  line-height: 1.07;
+  margin: 0.8rem 0 1rem;
+}
+.hub header p {
+  max-width: 68ch;
+  font-size: 1.08rem;
+}
+.hub header a,
+.hub header button,
+.hub header > small:first-child {
+  color: var(--sun);
+}
+.hub header button {
+  margin-left: 1rem;
+  text-decoration: underline;
+  font-size: 0.9rem;
+}
+.progress {
+  margin: 0.8rem 0;
+}
+.progress progress {
+  accent-color: var(--sun);
+  width: min(260px, 55%);
+  height: 12px;
+}
+.paths {
+  margin: 1.6rem 0 0.9rem;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(307px, 100%), 1fr));
+  gap: 1.2rem;
+}
+.hub .card {
+  display: block;
+  border: 1px solid var(--edge);
+  border-radius: 17px;
+  overflow: hidden;
+  color: inherit;
+  text-decoration: none;
+  box-shadow: 0 10px 22px #02284709;
+}
+.hub .card:hover {
+  border-color: var(--sun);
+  box-shadow: 0 10px 30px #0635491c;
+}
+.card > div + div {
+  padding: 1.15rem;
+}
+.card h2 {
+  font-size: 1.26rem;
+  margin: 0.45rem 0 0.65rem;
+}
+.card small,
+.card p {
+  color: var(--link);
+  font-weight: 650;
+  margin: 0;
+  font-size: 0.94rem;
+}
+@media (max-width: 760px) {
+  .figure,
+  .variant > div {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .lab button {
+    font-size: 0.86rem;
+  }
+  .hub {
+    margin-top: 1rem;
+  }
+  .card .svg {
+    max-height: 180px;
+  }
+}
+@media print {
+  body:has([data-print])
+    :global(*):not(:has([data-print])):not([data-print]):not([data-print] *) {
+    display: none !important;
+  }
+  body:has([data-print]) :global(*):has([data-print]) {
+    display: block !important;
+    max-width: none !important;
+    width: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .lab[data-print] {
+    box-shadow: none;
+    border: none;
+    color: black;
+    background: white;
+  }
+  .lab[data-print] .links,
+  .lab[data-print] button,
+  .lab[data-print] .variant,
+  .lab[data-print] details {
+    display: none;
+  }
+  .lab[data-print] .figure {
+    grid-template-columns: 1fr 1fr;
+  }
+  .lab[data-print] .head:before {
+    content: 'BATIVOLT · docs.bativolt.com';
+  }
+}
+.printTitle {
+  display: none;
+}
+@media print {
+  .lab[data-print] .printTitle {
+    display: block;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+  }
+}
+.slider {
+  display: block;
+  margin-top: 1rem;
+  font-size: 0.93rem;
+  font-weight: 600;
+}
+.slider output {
+  float: right;
+}
+.slider input {
+  width: 100%;
+  display: block;
+  accent-color: #0a86a0;
+  margin: 0.5rem 0;
+}
+.next {
+  display: block;
+  margin-top: 0.8rem;
+  font-weight: 650;
+}
+@media print {
+  .slider input,
+  .next {
+    display: none;
+  }
+}
+@media (max-width: 520px) {
+  .paths {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}

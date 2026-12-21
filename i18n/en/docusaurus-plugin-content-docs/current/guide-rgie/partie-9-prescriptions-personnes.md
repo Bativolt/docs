@@ -129,16 +129,12 @@ For **non-domestic installations built before 1 March 2025** and covered by the 
 
 ## CHAPTER 9.2. ASSIGNING BA4/BA5 CODIFICATION 🔒
 
-The **BA4** and **BA5** codification levels define the skills required for individuals working in electrical environments:
+The employer assesses each worker’s knowledge and experience for the relevant risks, installations and tasks. The assessment must be traceable. The written designation defines scope, duration and limits. Training alone does not grant general authorisation.
 
-- **BA4**: Qualified personnel permitted to carry out certain interventions under specific conditions, using appropriate protections (e.g., assistant technician under supervision).
-- **BA5**: Experienced personnel authorized to work independently, having extensive training in electrical safety and risk awareness.
+- **BA4** identifies an instructed person who receives adequate instruction or supervision.
+- **BA5** identifies a skilled person able to assess the risks involved and determine protective measures.
 
-**Installation managers** must ensure that each worker is assigned the appropriate codification level based on their competency to guarantee everyone's safety.
-
-:::tip Importance of Codification 🎓
-Qualified and well-trained personnel reduce the risk of accidents and ensure safe, compliant interventions according to the Belgian Electrical Regulations.
-:::
+**Example.** Before assigning a new task, check that both the installation and the activity are covered by the written designation.
 
 ## CHAPTER 9.3. WORK ON ELECTRICAL INSTALLATIONS
 
@@ -178,8 +174,7 @@ The fundamental principle is to prioritize the **safety of the personnel**. Befo
 
 Electrical work is entrusted to qualified personnel according to the required skill level:
 
-- **BA4** 🧑‍🔧: Assisted personnel working under supervision.
-- **BA5** 👨‍🏭: Skilled personnel qualified for independent intervention, especially for live work.
+Check the task and the employer’s written restrictions (§ 9.2).
 
 :::tip Best Practices for Personnel 👥
 Before each intervention, verify the qualifications of the workers and ensure they are equipped with appropriate PPE.
@@ -254,15 +249,7 @@ De-energized work involves safe interventions on isolated circuits:
 
 #### Subsection 9.3.4.3. Live Work
 
-Live work requires **specific precautions and equipment** to ensure safety:
-
-- **Specialized PPE** 🧤: Use insulated gloves and protective visors.
-- **Precise Procedures** 🛠️: Work with precision tools to avoid accidental contact.
-- **BA5 Personnel** 🎓: Only trained and qualified BA5 technicians can perform live work.
-
-:::warning High Risk ⚠️
-Live work demands extreme caution and is restricted to qualified professionals to avoid severe accidents.
-:::
+Neither BA5 nor a list of protective equipment authorises live work. Review chapter 9.3 with the responsible person. This card is not a work procedure.
 
 #### Subsection 9.3.4.4. Work Near Live Parts
 

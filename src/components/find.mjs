@@ -92,6 +92,77 @@ export function find(pages, query) {
   ].slice(0, 8);
   if (!terms.length) return [];
   const keys = terms.map((t) => groups.find((g) => g.includes(t)) || [t]);
+  // Route requests for a drawing or exercise to the chapter itself.
+  const visual =
+    /fiche|schema interactif|illustr|dessin|quiz|exercice|simulateur|simulation|diagram|oefening|tekening|interactive|voorbeeld|visual|lesson|sch[eé]ma.*(douche|circuit mixte)/.test(
+      q,
+    );
+  if (
+    (visual || /ba4|ba5/.test(q)) &&
+    !pages
+      .find((p) => p.url.endsWith('/forum'))
+      ?.parts.some((x) => x.heading === q)
+  ) {
+    const topic = [
+      [/ba4|ba5/, 'competences'],
+      [
+        /douche|shower|baignoire|bath|badkamer/,
+        /haut|elevation|hoog|height/.test(q) ? 'elevation' : 'volumes',
+      ],
+      [/circuit mixte|spots|gemengde|mixed circuit/, 'points'],
+      [/milliamp/, 'unites'],
+      [/30 ma|differentiel|differentieel|rcd/, 'differentiel'],
+      [/terre|aarding|earth/, 'terre'],
+      [
+        /triphas|230 v|400 v|driefase|three phase/,
+        /25 a|puissance|power|vermogen/.test(q) ? 'puissance' : 'reseau',
+      ],
+      [/unifilaire|position|eendraad|situatieplan|single line/, 'plans'],
+      [/transformateur|cabine|transformer|substation/, 'cabine'],
+      [/circuit dedie|dedicated|afzonderlijke kring/, 'dedie'],
+      [/vente|verkoop|property sale/, 'vente'],
+      [/modific|travaux|wijzig|major change/, 'travaux'],
+      [/distribution|distributie/, 'distribution'],
+    ].find(([re]) => re.test(q))?.[1];
+    const hit =
+      topic &&
+      pages.find((p) => p.parts.some((x) => x.id === 'fiche-' + topic));
+    if (hit) {
+      const x = hit.parts.find((x) => x.id === 'fiche-' + topic);
+      return [
+        {
+          title: hit.title,
+          h: x.h,
+          url: hit.url + '#' + x.id,
+          text: x.text,
+          excerpt: x.text.split('\n')[0],
+          matched: terms.length,
+          priority: true,
+          score: 9000,
+        },
+      ];
+    }
+    if (
+      /^(fiches?|fiches? (du )?rgie|arei fiches|rgie cards|quiz|exercices? rgie|fiches? interactives?)$/.test(
+        q,
+      )
+    ) {
+      const hub = pages.find((p) => p.url.endsWith('/fiches-rgie'));
+      if (hub)
+        return [
+          {
+            title: hub.title,
+            h: '',
+            url: hub.url,
+            text: hub.parts[0].text,
+            excerpt: hub.parts[0].text.split('\n')[0],
+            matched: terms.length,
+            priority: true,
+            score: 9000,
+          },
+        ];
+    }
+  }
   const socket =
     /\b(prises?|stopcontacten|stopcontact|contactdoos|sockets?|outlets?)\b/.test(
       q,
@@ -175,6 +246,26 @@ export function find(pages, query) {
                     : Object.hasOwn(featured, q)
                       ? featured[q]
                       : null;
+  const exactLab = pages.flatMap((p) =>
+    p.parts
+      .filter((x) => x.id.startsWith('fiche-') && x.heading === q)
+      .map((x) => ({ p, x })),
+  )[0];
+  if (exactLab) {
+    const { p, x } = exactLab;
+    return [
+      {
+        title: p.title,
+        h: x.h,
+        url: p.url + '#' + x.id,
+        text: x.text,
+        excerpt: x.text.split('\n')[0],
+        priority: true,
+        matched: terms.length,
+        score: 9000,
+      },
+    ];
+  }
   const results = [];
   const forum = pages.find((p) => p.url.endsWith('/forum'));
   const candidate = recommended(forum?.parts, q, terms);

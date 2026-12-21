@@ -43,6 +43,7 @@ const config = {
         sitemap: false,
         docs: {
           sidebarPath: './sidebars.js',
+          beforeDefaultRemarkPlugins: [[require('./plugins/rgie-labs.js'), { lessons: require('./src/components/atelier/lessons.json') }]],
         },
         blog: {
           blogTitle: 'Actualités de l’électricité en Belgique',
@@ -94,6 +95,7 @@ const config = {
           position: 'left',
           className: 'bativolt-doc-nav',
           items: [
+            { to: '/fiches-rgie', label: 'Fiches interactives' },
             { to: '/docs/guide-rgie/introduction', label: 'Livre 1 · Basse et très basse tension' },
             { to: '/docs/guide-rgie-livre2/introduction', label: 'Livre 2 · Haute tension' },
             { to: '/docs/guide-rgie-livre3/introduction', label: 'Livre 3 · Transport et distribution' },

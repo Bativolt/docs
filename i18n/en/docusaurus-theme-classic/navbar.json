@@ -1,4 +1,5 @@
 {
+  "item.label.Fiches interactives": {"message": "Interactive cards"},
   "title": {
     "message": "docs.bativolt",
     "description": "The title in the navbar"

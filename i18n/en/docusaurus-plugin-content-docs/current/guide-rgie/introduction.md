@@ -8,6 +8,8 @@ description: "Navigate the nine parts of Book 1 and find documents for an inspec
 
 **Book 1** covers low- and extra-low-voltage installations in homes **and** professional or industrial premises. A high-voltage supply does not reclassify the low-voltage part of a site. For a private substation or a network operator’s installation, see [Book 2](/docs/guide-rgie-livre2/introduction) and [Book 3](/docs/guide-rgie-livre3/introduction).
 
+[Explore the 15 interactive RGIE cards](/en/fiches-rgie)
+
 ## Why a Guide on Belgian Electrical Standards?
 
 For a sale, start with the [report and attachments](/vente-logement-dossier-electrique). For a recent extension to an older installation, record the dates of both parts separately. Compare part 8 with the [timeline of changes](/dernieres-mises-a-jour).

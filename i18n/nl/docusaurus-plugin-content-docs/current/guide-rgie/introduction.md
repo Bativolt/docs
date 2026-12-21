@@ -8,6 +8,8 @@ description: "Vind de negen delen van Boek 1 en de documenten voor een keuring, 
 
 Het **Boek 1** geldt voor laagspanning en zeer lage spanning, zowel in woningen **als** op professionele of industriële sites. Een hoogspanningsvoeding herklasseert het laagspanningsgedeelte niet. Om een private cabine of netinstallatie af te bakenen, zie het [Boek 2](/docs/guide-rgie-livre2/introduction) en [Boek 3](/docs/guide-rgie-livre3/introduction).
 
+[Ontdek de 15 interactieve AREI-fiches](/nl/fiches-rgie)
+
 ## Waarom een AREI-gids?
 
 Begin bij verkoop met het [verslag en de bijlagen](/vente-logement-dossier-electrique). Noteer bij een verbouwing de datum van het oude deel en van de uitbreiding afzonderlijk. Vergelijk deel 8 met de [tijdlijn](/dernieres-mises-a-jour).

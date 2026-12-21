@@ -129,17 +129,12 @@ Les **plans de zonage** sont essentiels pour les installations en environnements
 
 ## CHAPITRE 9.2. ATTRIBUTION DE LA CODIFICATION BA4/BA5 🔒
 
-Les niveaux de codification **BA4** et **BA5** définissent les compétences requises pour les intervenants en milieu électrique :
+L’employeur évalue les connaissances et l’expérience de chaque travailleur en fonction des risques, des installations et des tâches. Il garde une trace de cette évaluation et précise par écrit le périmètre, la durée et les limites de l’attribution. Un certificat de formation seul ne vaut pas autorisation générale.
 
-- **BA4** : Personnel qualifié pour effectuer certaines interventions sous conditions, avec les protections appropriées (ex. : assistant technicien sous supervision).
-- **BA5** : Personnel expérimenté et autorisé à travailler en autonomie, ayant une formation poussée en sécurité électrique et connaissance des risques.
+- **BA4** désigne une personne avertie des risques par des instructions suffisantes ou une surveillance adaptée.
+- **BA5** désigne une personne qualifiée qui peut apprécier les risques concernés et définir les mesures nécessaires.
 
-Les **responsables d’installation** doivent veiller à ce que chaque intervenant soit codifié selon son niveau de compétence pour assurer la sécurité de tous.
-
-:::tip Importance de la Codification 🎓
-Un personnel qualifié et bien formé réduit les risques d'accidents et assure une intervention sûre et conforme aux standards du RGIE.
-:::
-
+**Exemple.** Avant de confier une nouvelle mission à une personne affectée à un atelier basse tension, vérifiez que l’installation et l’activité figurent toutes deux dans son attribution.
 
 ## CHAPITRE 9.3. TRAVAUX AUX INSTALLATIONS ÉLECTRIQUES
 
@@ -179,8 +174,7 @@ Le principe fondamental est de prioriser la **sécurité des intervenants**. Ava
 
 Les travaux électriques sont confiés à du personnel qualifié, selon le niveau de compétence requis :
 
-- **BA4** 🧑‍🔧 : Personnel assisté, intervenant sous supervision.
-- **BA5** 👨‍🏭 : Personnel qualifié pour une intervention autonome, particulièrement pour les travaux sous tension.
+Vérifiez la mission confiée et les restrictions écrites de l’employeur (§ 9.2).
 
 :::tip Bonnes Pratiques pour le Personnel 👥
 Avant chaque intervention, vérifiez les qualifications des intervenants et assurez-vous qu’ils portent les EPI adéquats.
@@ -255,15 +249,7 @@ Les travaux hors tension sont des interventions sécurisées sur des circuits is
 
 #### Sous-section 9.3.4.3. Travaux sous tension
 
-Les travaux sous tension nécessitent des **précautions et équipements spécifiques** pour la sécurité :
-
-- **EPI Spécifiques** 🧤 : Utilisez des gants isolants et une visière de protection.
-- **Procédures Précises** 🛠️ : Travaillez avec des outils de précision pour éviter tout contact accidentel.
-- **Personnel BA5** 🎓 : Seuls les techniciens BA5 formés et qualifiés peuvent réaliser ces travaux.
-
-:::warning Risque Élevé ⚠️
-Les travaux sous tension exigent une extrême prudence et sont réservés aux professionnels qualifiés pour éviter tout accident grave.
-:::
+Ni une codification BA5 ni une liste d’équipements ne suffisent pour autoriser un travail sous tension. Consultez les exigences complètes du chapitre 9.3 avec la personne responsable. Cette fiche ne constitue pas une procédure d’intervention.
 
 #### Sous-section 9.3.4.4. Travaux au voisinage de pièces sous tension
 

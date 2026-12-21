@@ -1,0 +1,542 @@
+[
+  {
+    "key": "reseau",
+    "book": 1,
+    "part": 1,
+    "ref": "1.4.1",
+    "guide": "/types-raccordement-electrique-belgique",
+    "url": "/docs/guide-rgie/partie-1-prescriptions-generales",
+    "right": 1,
+    "fr": [
+      "Que change le neutre en triphasé ?",
+      "Sur le schéma belge 3 × 230 V sans neutre, on lit 230 V entre phases. En 3 × 400 V + N, on lit 400 V entre phases et 230 V entre une phase et le neutre.",
+      "3 × 230 V",
+      "La borne envisagée exige un neutre. Sa fiche « triphasé » ne suffit donc pas pour ce réseau. Vérifiez la référence exacte avec le fabricant.",
+      "3 × 400 V + N",
+      "La présence de 400 V entre phases est compatible avec la mention 230 V sur une prise du logement. Le couple de conducteurs considéré change.",
+      "Un appareil marqué 230 V prouve-t-il la présence d’un neutre ?"
+    ],
+    "nl": [
+      "Wat verandert de nulgeleider bij driefase?",
+      "Bij 3 × 230 V zonder nul staat 230 V tussen fasen. Bij 3 × 400 V + N staat 400 V tussen fasen en 230 V tussen fase en nul.",
+      "3 × 230 V",
+      "De gekozen laadpaal vereist een nulgeleider. De vermelding driefase volstaat hier dus niet. Controleer het model bij de fabrikant.",
+      "3 × 400 V + N",
+      "400 V tussen fasen kan samengaan met 230 V op een stopcontact. Het gaat om een ander paar geleiders.",
+      "Bewijst een toestel van 230 V dat er een nulgeleider is?"
+    ],
+    "en": [
+      "What does neutral change on a three-phase supply?",
+      "On a Belgian 3 × 230 V supply without neutral there is 230 V between phases. On 3 × 400 V + N there is 400 V between phases and 230 V from phase to neutral.",
+      "3 × 230 V",
+      "The proposed charger requires a neutral. A three-phase label alone is insufficient for this network. Check the exact model with the manufacturer.",
+      "3 × 400 V + N",
+      "A home can have 400 V between phases and 230 V at a socket. The two figures refer to different conductor pairs.",
+      "Does a 230 V appliance prove a neutral is present?"
+    ]
+  },
+  {
+    "key": "puissance",
+    "book": 1,
+    "part": 1,
+    "ref": "1.4.1",
+    "guide": "/types-raccordement-electrique-belgique",
+    "url": "/docs/guide-rgie/partie-1-prescriptions-generales",
+    "right": 1,
+    "fr": [
+      "Quelle puissance à 25 A ?",
+      "En monophasé, la puissance apparente vaut U × I. En triphasé équilibré, elle vaut √3 × U entre phases × I. Le résultat en kVA décrit une capacité théorique.",
+      "230 V · 1φ",
+      "230 × 25 donne 5 750 VA. Une charge résistive de 4 kW en service laisse théoriquement 1,75 kVA si elle est seule.",
+      "400 V · 3φ",
+      "√3 × 400 × 25 donne environ 17,32 kVA au total. Une charge monophasée demeure limitée par le courant disponible sur sa phase.",
+      "Les 17,32 kVA sont-ils disponibles sur une seule phase à 230 V et 25 A ?"
+    ],
+    "nl": [
+      "Hoeveel vermogen bij 25 A?",
+      "Bij eenfase geldt U × I. Bij evenwichtige driefase geldt √3 × lijnspanning × I. De uitkomst in kVA is een theoretisch schijnbaar vermogen.",
+      "230 V · 1φ",
+      "230 × 25 is 5 750 VA. Met één ohmse last van 4 kW blijft theoretisch 1,75 kVA over.",
+      "400 V · 3φ",
+      "√3 × 400 × 25 is ongeveer 17,32 kVA in totaal. Een eenfasige last blijft beperkt door de beschikbare stroom op die fase.",
+      "Is 17,32 kVA beschikbaar op één fase van 230 V bij 25 A?"
+    ],
+    "en": [
+      "How much power at 25 A?",
+      "Apparent power is U × I for single phase and √3 × line voltage × I for balanced three-phase loads. The result in kVA is theoretical.",
+      "230 V · 1φ",
+      "230 × 25 gives 5,750 VA. A single 4 kW resistive load leaves a theoretical 1.75 kVA.",
+      "400 V · 3φ",
+      "√3 × 400 × 25 gives around 17.32 kVA in total. A single-phase load is still limited by the current available on that phase.",
+      "Can one 230 V phase at 25 A supply all 17.32 kVA?"
+    ]
+  },
+  {
+    "key": "unites",
+    "book": 1,
+    "part": 2,
+    "ref": "2.6.4",
+    "guide": "/blog/loi-ohm-exemple",
+    "url": "/docs/guide-rgie/partie-2-termes-definitions",
+    "right": 0,
+    "fr": [
+      "Comment passer des ampères aux milliampères ?",
+      "Un ampère vaut 1 000 milliampères. Pour comparer deux sensibilités différentielles, exprimez d’abord les deux valeurs dans la même unité.",
+      "30 mA",
+      "30 ÷ 1 000 donne 0,03 A. Attention à la position de la virgule sur une fiche de matériel.",
+      "300 mA",
+      "0,3 A correspond à 300 mA, soit dix fois 30 mA. La seule conversion ne permet pas de choisir une protection.",
+      "0,03 A et 30 mA représentent-ils le même courant ?"
+    ],
+    "nl": [
+      "Hoe zet u ampère om naar milliampère?",
+      "Eén ampère is 1 000 milliampère. Zet beide gevoeligheden eerst om naar dezelfde eenheid.",
+      "30 mA",
+      "30 ÷ 1 000 geeft 0,03 A. Let op de plaats van de komma op het gegevensblad.",
+      "300 mA",
+      "0,3 A is 300 mA, tien keer 30 mA. De omzetting alleen bepaalt de keuze van de beveiliging niet.",
+      "Zijn 0,03 A en 30 mA dezelfde stroom?"
+    ],
+    "en": [
+      "How do you convert amps to milliamps?",
+      "One amp is 1,000 milliamps. Convert both residual current ratings to the same unit before comparing them.",
+      "30 mA",
+      "30 ÷ 1,000 gives 0.03 A. Check the decimal point on the data sheet.",
+      "300 mA",
+      "0.3 A equals 300 mA, ten times 30 mA. Conversion alone cannot determine the required protection.",
+      "Are 0.03 A and 30 mA the same current?"
+    ]
+  },
+  {
+    "key": "plans",
+    "book": 1,
+    "part": 3,
+    "ref": "3.1.2.2",
+    "guide": "/dossier-electrique-exemple",
+    "url": "/docs/guide-rgie/partie-3-determination-caracteristiques",
+    "right": 1,
+    "fr": [
+      "Comment relier un schéma unifilaire au plan de position ?",
+      "Suivez le repère de chaque prise du schéma jusqu’à la pièce. La lettre identifie le circuit. Le chiffre repère le point sur ce circuit.",
+      "C1 · Séjour",
+      "La prise C1 se trouve près du canapé. Retrouvez C1 sur le circuit C et sur le plan du séjour. Une seule référence relie les deux dessins.",
+      "C2 · Bureau",
+      "Le bureau indique C2. Si l’unifilaire ne comporte que C1, relevez l’écart et faites identifier le circuit réel avant de corriger les documents.",
+      "C2 signifie-t-il que la prise se trouve au deuxième étage ?"
+    ],
+    "nl": [
+      "Hoe koppelt u het eendraadsschema aan het situatieplan?",
+      "Volg de code van elk stopcontact van het schema naar de kamer. De letter duidt de kring aan, het cijfer het punt.",
+      "C1 · Woonkamer",
+      "C1 ligt bij de bank. Zoek C1 op kring C en op het plan van de woonkamer. Dezelfde code verbindt beide tekeningen.",
+      "C2 · Bureau",
+      "Op het kantoorplan staat C2. Staat enkel C1 op het schema, laat dan eerst de werkelijke kring vaststellen.",
+      "Betekent C2 dat het stopcontact op de tweede verdieping ligt?"
+    ],
+    "en": [
+      "How do you match a single-line diagram to a layout plan?",
+      "Follow each socket reference from diagram to room. The letter identifies the circuit and the number identifies the point on that circuit.",
+      "C1 · Living room",
+      "C1 sits by the sofa. Find C1 on circuit C and on the living room plan. The same reference connects both drawings.",
+      "C2 · Study",
+      "The study shows C2. If only C1 appears on the single-line diagram, record the mismatch and confirm the actual circuit before editing.",
+      "Does C2 mean the socket is on the second floor?"
+    ]
+  },
+  {
+    "key": "differentiel",
+    "book": 1,
+    "part": 4,
+    "ref": "4.2.4.3",
+    "guide": "/docs/infractions/circuits-non-proteges-differentiel",
+    "url": "/docs/guide-rgie/partie-4-mesures-protection",
+    "right": 1,
+    "fr": [
+      "Pourquoi lire 40 A et 30 mA sur le même différentiel ?",
+      "Sur cet interrupteur différentiel fictif, 40 A correspond au courant assigné et 30 mA à la sensibilité différentielle assignée. Les deux marquages répondent à des questions différentes.",
+      "In · 40 A",
+      "Le calibre indique le courant assigné que l’appareil peut supporter dans les conditions prévues. Un interrupteur différentiel seul ne protège pas contre les surcharges.",
+      "IΔn · 30 mA",
+      "Le différentiel compare les courants qui entrent et sortent. La valeur 30 mA concerne ce déséquilibre. Ce marquage ne donne aucune valeur de résistance de terre.",
+      "40 A désigne-t-il le seuil de fuite ?"
+    ],
+    "nl": [
+      "Waarom staan 40 A en 30 mA op dezelfde differentieel?",
+      "Op deze voorbeeldschakelaar is 40 A de toegekende stroom en 30 mA de toegekende aanspreekstroom. Ze beschrijven verschillende eigenschappen.",
+      "In · 40 A",
+      "Dit is de stroom die de schakelaar onder de voorziene voorwaarden kan voeren. Een gewone differentieelschakelaar beschermt niet tegen overbelasting.",
+      "IΔn · 30 mA",
+      "De schakelaar vergelijkt de heen- en teruggaande stroom. 30 mA slaat op het verschil. Het zegt niets over de aardweerstand.",
+      "Is 40 A de aanspreekwaarde voor lekstroom?"
+    ],
+    "en": [
+      "Why does one RCD show both 40 A and 30 mA?",
+      "On this example residual current switch, 40 A is its rated current and 30 mA its rated residual operating current. The markings describe different properties.",
+      "In · 40 A",
+      "The current rating describes what the device can carry under specified conditions. A residual current switch alone does not protect against overload.",
+      "IΔn · 30 mA",
+      "The device compares outgoing and returning currents. The 30 mA rating concerns their imbalance. It does not give an earth resistance reading.",
+      "Is 40 A the leakage threshold?"
+    ]
+  },
+  {
+    "key": "terre",
+    "book": 1,
+    "part": 4,
+    "ref": "4.2.3",
+    "guide": "/docs/infractions/resistance-terre-non-conforme",
+    "url": "/docs/guide-rgie/partie-4-mesures-protection",
+    "right": 0,
+    "fr": [
+      "La terre est mesurée. Toutes les prises sont-elles reliées ?",
+      "La dispersion de la prise de terre et la continuité des conducteurs de protection sont deux contrôles distincts. Une valeur en ohms sans le nom de l’essai reste ambiguë.",
+      "Électrode",
+      "Sur le rapport, identifiez la mesure de dispersion de l’électrode dans le sol. Elle ne permet pas à elle seule de connaître l’état de la prise C2.",
+      "Continuité PE",
+      "Si C2 est signalée sans continuité, faites vérifier le trajet de son conducteur de protection. La présence visible de la broche ne suffit pas.",
+      "Une prise peut-elle présenter un défaut malgré une bonne mesure de dispersion ?"
+    ],
+    "nl": [
+      "Bewijst een aardmeting dat elk stopcontact verbonden is?",
+      "De spreidingsweerstand en de continuïteit van de beschermingsgeleiders zijn verschillende controles. Een waarde in ohm zonder testnaam is onduidelijk.",
+      "Aardelektrode",
+      "Zoek de spreidingsweerstand van de aardelektrode in het verslag. Die waarde alleen zegt niets over het contact C2.",
+      "Continuïteit PE",
+      "Laat bij een onderbreking aan C2 het traject van de beschermingsgeleider nakijken. Een zichtbare aardpen volstaat niet.",
+      "Kan een stopcontact toch een fout hebben bij een goede spreidingsweerstand?"
+    ],
+    "en": [
+      "Does an earth reading prove every socket is connected?",
+      "Earth electrode resistance and protective conductor continuity are separate checks. A value in ohms without a test name is ambiguous.",
+      "Electrode",
+      "Find the electrode resistance in the report. That measurement alone cannot establish the condition of socket C2.",
+      "PE continuity",
+      "If C2 fails continuity, have its protective conductor path checked. A visible earth pin is insufficient evidence.",
+      "Can a socket still have a fault despite a good electrode reading?"
+    ]
+  },
+  {
+    "key": "dedie",
+    "book": 1,
+    "part": 5,
+    "ref": "5.2.1.2",
+    "guide": "/docs/infractions/circuits-mixtes-non-conformes",
+    "url": "/docs/guide-rgie/partie-5-choix-mise-en-oeuvre",
+    "right": 1,
+    "fr": [
+      "Quand faut-il prévoir un circuit dédié ?",
+      "En domestique neuf, vérifiez la liste des appareils expressément visés et le seuil de 2 600 W pour les appareils à poste fixe. La puissance seule ne tranche pas tous les cas.",
+      "Lave-vaisselle",
+      "Un lave-vaisselle de 2 100 W reste visé par son nom. Prévoyez son alimentation séparée sur le dossier de la cuisine.",
+      "Appareil fixe",
+      "Un appareil à poste fixe de 2 600 W atteint déjà le seuil général. Le choix de la protection et de la canalisation demande une étude distincte.",
+      "Le lave-vaisselle de 2 100 W peut-il partager le circuit ordinaire des prises dans ce projet neuf ?"
+    ],
+    "nl": [
+      "Wanneer is een afzonderlijke kring nodig?",
+      "Controleer in een nieuwe woning zowel de vermelde toestellen als de grens van 2 600 W voor vast opgestelde toestellen. Alleen het vermogen volstaat niet.",
+      "Vaatwasser",
+      "Een vaatwasser van 2 100 W staat uitdrukkelijk in de lijst. Voorzie een aparte kring op het keukenplan.",
+      "Vast toestel",
+      "Een vast opgesteld toestel van 2 600 W bereikt de algemene grens. Beveiliging en leiding vergen een aparte beoordeling.",
+      "Mag deze vaatwasser van 2 100 W op de gewone stopcontactenkring in deze nieuwbouw?"
+    ],
+    "en": [
+      "When is a dedicated circuit required?",
+      "For a new Belgian home, check both the named appliances and the 2,600 W threshold for stationary equipment. Wattage alone cannot settle every case.",
+      "Dishwasher",
+      "A 2,100 W dishwasher is specifically listed. Show its separate circuit on the kitchen plans.",
+      "Fixed appliance",
+      "A stationary appliance rated at 2,600 W already meets the general threshold. Protection and cable selection require a separate assessment.",
+      "Can this 2,100 W dishwasher share the ordinary socket circuit in this new home?"
+    ]
+  },
+  {
+    "key": "points",
+    "book": 1,
+    "part": 5,
+    "ref": "5.3.5.2",
+    "guide": "/docs/infractions/circuits-mixtes-non-conformes",
+    "url": "/docs/guide-rgie/partie-5-choix-mise-en-oeuvre",
+    "right": 0,
+    "fr": [
+      "Comment compter les spots sur un circuit mixte ?",
+      "Sur un circuit terminal mixte domestique neuf, un ensemble fixe commandé en commun compte comme un socle. La limite ordinaire est de huit socles ou équivalents.",
+      "Une commande",
+      "Sept socles et quatre spots commandés ensemble donnent 7 + 1 = 8. Ce résultat vérifie seulement le décompte.",
+      "Deux commandes",
+      "Les mêmes quatre spots, séparés en deux groupes indépendants, donnent 7 + 2 = 9. Faites revoir la répartition des circuits.",
+      "Séparer les spots en deux groupes peut-il dépasser la limite sans ajouter de lampe ?"
+    ],
+    "nl": [
+      "Hoe telt u spots op een gemengde kring?",
+      "Een samen bediende vaste groep telt op een nieuwe gemengde huishoudelijke eindkring als één contactdoos. De gewone grens is acht equivalenten.",
+      "Eén bediening",
+      "Zeven contactdozen en vier samen bediende spots geven 7 + 1 = 8. Dit controleert alleen het aantal.",
+      "Twee bedieningen",
+      "Dezelfde vier spots in twee onafhankelijke groepen geven 7 + 2 = 9. Laat de verdeling herzien.",
+      "Kan het splitsen van de groep de grens overschrijden zonder extra lamp?"
+    ],
+    "en": [
+      "How do you count spotlights on a mixed circuit?",
+      "On a new domestic mixed final circuit, a fixed group controlled together counts as one outlet. The usual limit is eight outlet equivalents.",
+      "One control",
+      "Seven outlets and four spots switched together give 7 + 1 = 8. This checks the count only.",
+      "Two controls",
+      "The same four spots in two independent groups give 7 + 2 = 9. Have the circuit allocation reviewed.",
+      "Can splitting the group exceed the limit without adding a lamp?"
+    ]
+  },
+  {
+    "key": "travaux",
+    "book": 1,
+    "part": 6,
+    "ref": "6.4.7.3",
+    "guide": "/questions-controle-electrique",
+    "url": "/docs/guide-rgie/partie-6-controles-installations",
+    "right": 1,
+    "fr": [
+      "Quels travaux imposent un contrôle avant utilisation ?",
+      "Une extension domestique importante impose un contrôle avant sa mise en usage. Le périmètre comprend aussi les caractéristiques affectées dans la partie existante.",
+      "Modification mineure",
+      "Pour un déplacement déjà qualifié de mineur, actualisez le plan de position. Une description datée et signée, avec nom, qualité et adresse des responsables, peut remplacer un nouvel unifilaire (§ 3.1.2.2).",
+      "Nouveau circuit",
+      "Un départ supplémentaire pour un four est une extension importante. Faites adapter les deux dessins et contrôler l’extension avant utilisation.",
+      "Un rapport positif de l’an dernier couvre-t-il un nouveau circuit ajouté aujourd’hui ?"
+    ],
+    "nl": [
+      "Welke werken vereisen een keuring vóór gebruik?",
+      "Een belangrijke huishoudelijke uitbreiding moet vóór gebruik gekeurd worden. Ook de beïnvloede kenmerken van het bestaande deel tellen mee.",
+      "Kleine wijziging",
+      "Werk bij een als klein beoordeelde verplaatsing het situatieplan bij. Een gedateerde, ondertekende beschrijving met naam, hoedanigheid en adres van de verantwoordelijken kan een nieuw eendraadsschema vervangen (§ 3.1.2.2).",
+      "Nieuwe kring",
+      "Een extra kring voor de oven is een belangrijke uitbreiding. Laat beide schema’s aanpassen en de uitbreiding vóór gebruik keuren.",
+      "Dekt het gunstige verslag van vorig jaar de nieuwe kring van vandaag?"
+    ],
+    "en": [
+      "Which changes require inspection before use?",
+      "A major domestic extension requires inspection before use. This also covers affected characteristics of the existing installation.",
+      "Minor change",
+      "For a move already classified as minor, update the layout. A dated, signed description including the responsible persons’ names, roles and addresses can replace a new single-line diagram (§ 3.1.2.2).",
+      "New circuit",
+      "An extra oven circuit is a major extension. Update both drawings and arrange inspection before use.",
+      "Does last year’s positive report cover a circuit added today?"
+    ]
+  },
+  {
+    "key": "volumes",
+    "book": 1,
+    "part": 7,
+    "ref": "7.1.3.2",
+    "guide": "/hauteur-prises-interrupteurs-appliques-cuisine-salle-de-bain",
+    "url": "/docs/guide-rgie/partie-7-regles-installations-emplacements",
+    "right": 1,
+    "fr": [
+      "Douche ou baignoire, où commence la mesure ?",
+      "En vue de dessus, partez de l’arrivée fixe pour une douche simple sans receveur, et du bord extérieur pour la baignoire. Ces dessins représentent une coupe horizontale à 1 m au-dessus d’un sol plat, sans obstacle.",
+      "Douche seule",
+      "Dans cet exemple actuel, le volume 1 s’étend à 1,20 m de l’arrivée fixe. Il n’y a pas de volume 2 pour cette douche seule. Plusieurs arrivées ou des parois demandent un nouveau tracé.",
+      "Baignoire",
+      "À cette hauteur au-dessus du bord, le volume 2 s’étend de 60 cm au-delà du volume 1. Vérifiez aussi la hauteur, le type de matériel, les protections et la date des travaux.",
+      "La bande de 60 cm de la baignoire s’ajoute-t-elle à cette douche seule ?"
+    ],
+    "nl": [
+      "Douche of bad, waar begint de meting?",
+      "Vertrek in bovenaanzicht van het vaste waterpunt voor een eenvoudige douche zonder bak en van de buitenrand voor het bad. Deze horizontale doorsneden liggen 1 m boven een vlakke vloer zonder obstakels.",
+      "Enkel douche",
+      "In dit actuele voorbeeld reikt volume 1 tot 1,20 m van het vaste waterpunt. Deze afzonderlijke douche heeft geen volume 2. Teken opnieuw bij meerdere waterpunten of wanden.",
+      "Bad",
+      "Op deze hoogte boven de badrand loopt volume 2 nog 60 cm voorbij volume 1. Controleer ook hoogte, materiaal, beveiliging en datum van de werken.",
+      "Geldt de badstrook van 60 cm ook voor deze afzonderlijke douche?"
+    ],
+    "en": [
+      "Shower or bath, where does the measurement start?",
+      "In plan view, start at the fixed outlet for a simple trayless shower and at the outer rim for a bath. These horizontal sections are 1 m above a flat floor without obstacles.",
+      "Shower only",
+      "In this current example volume 1 reaches 1.20 m from the fixed outlet. This standalone shower has no volume 2. Multiple outlets or walls require a fresh assessment.",
+      "Bath",
+      "At this height above the rim, volume 2 extends 60 cm beyond volume 1. Check height, equipment, protection and installation date as well.",
+      "Does the bath’s 60 cm band also apply to this standalone shower?"
+    ]
+  },
+  {
+    "key": "elevation",
+    "book": 1,
+    "part": 7,
+    "ref": "7.1.3.2",
+    "guide": "/blog/rgie-salle-de-bains-cables-prises",
+    "url": "/docs/guide-rgie/partie-7-regles-installations-emplacements",
+    "right": 0,
+    "fr": [
+      "Le volume 1 s’arrête-t-il à 2,25 m ?",
+      "Pour cette douche de plain-pied, comparez la hauteur de la fixation d’eau la plus élevée au repère de 2,25 m depuis le niveau praticable le plus haut. Retenez le plus élevé.",
+      "2,10 m",
+      "La fixation est 15 cm sous le repère. Le plan supérieur du volume 1 demeure à 2,25 m dans cet exemple.",
+      "2,45 m",
+      "Avec une fixation à 2,45 m, le plan supérieur passe à 2,45 m. L’emplacement d’un luminaire doit encore être examiné dans les trois dimensions.",
+      "La hauteur de l’arrivée fixe peut-elle changer la limite ?"
+    ],
+    "nl": [
+      "Eindigt volume 1 op 2,25 m?",
+      "Vergelijk bij deze vlakke douche de hoogste vaste wateraansluiting met 2,25 m boven het hoogste beloopbare niveau. Neem de hoogste waarde.",
+      "2,10 m",
+      "De aansluiting ligt 15 cm onder het merkteken. De bovengrens van volume 1 blijft hier 2,25 m.",
+      "2,45 m",
+      "Met een aansluiting op 2,45 m stijgt de bovengrens tot 2,45 m. Beoordeel de plaats van een armatuur nog steeds in drie dimensies.",
+      "Kan het vaste waterpunt de bovengrens wijzigen?"
+    ],
+    "en": [
+      "Does volume 1 stop at 2.25 m?",
+      "For this level shower compare the highest fixed water connection with 2.25 m above the highest standing level. Take the higher value.",
+      "2.10 m",
+      "The connection is 15 cm below the reference. The upper limit of volume 1 stays at 2.25 m in this example.",
+      "2.45 m",
+      "A connection at 2.45 m raises the upper limit to 2.45 m. A light fitting still needs a three-dimensional assessment.",
+      "Can the fixed water connection change the upper limit?"
+    ]
+  },
+  {
+    "key": "vente",
+    "book": 1,
+    "part": 8,
+    "ref": "8.4.2",
+    "guide": "/blog/achat-rapport-electrique-negatif-delai-2026",
+    "url": "/docs/guide-rgie/partie-8-prescriptions-installations-existantes",
+    "right": 1,
+    "fr": [
+      "Rapport négatif, quand démarre le délai ?",
+      "Identifiez la procédure sur le rapport avant de calculer le délai. Ces deux exemples suivent les cas de la note du SPF Économie concernant une vente en Belgique.",
+      "§ 8.4.2",
+      "Dans le cas visé, l’acte authentique du 15 mars 2026 donne une échéance de 18 mois au 15 septembre 2027 pour corriger et faire recontrôler. Organisme agréé au choix.",
+      "§ 6.5",
+      "Dans le cas périodique visé, le contrôle du 15 janvier 2026 donne 12 mois au 15 janvier 2027. Recontactez le même organisme. L’acte de vente ne relance pas ce délai.",
+      "Toute vente donne-t-elle automatiquement 18 mois ?"
+    ],
+    "nl": [
+      "Afgekeurd, wanneer begint de termijn?",
+      "Bepaal eerst de procedure in het verslag. Deze twee voorbeelden volgen de gevallen in de nota van de FOD Economie over verkoop in België.",
+      "§ 8.4.2",
+      "In dit geval geeft de authentieke akte van 15 maart 2026 een termijn van 18 maanden tot 15 september 2027 voor herstel en herkeuring. Vrije keuze van erkend organisme.",
+      "§ 6.5",
+      "In het bedoelde periodieke geval geeft de controle van 15 januari 2026 twaalf maanden tot 15 januari 2027. Neem hetzelfde organisme. De akte herstart de termijn niet.",
+      "Geeft elke verkoop automatisch 18 maanden?"
+    ],
+    "en": [
+      "Failed inspection, when does the clock start?",
+      "Identify the procedure in the report before calculating the deadline. These examples follow the Belgian FPS Economy notice on property sales.",
+      "§ 8.4.2",
+      "In this case a deed dated 15 March 2026 gives 18 months until 15 September 2027 to correct and reinspect. Choose an approved body.",
+      "§ 6.5",
+      "In the covered periodic case an inspection on 15 January 2026 gives 12 months until 15 January 2027. Contact the same body. The deed does not restart this period.",
+      "Does every sale automatically give 18 months?"
+    ]
+  },
+  {
+    "key": "competences",
+    "book": 1,
+    "part": 9,
+    "ref": "9.2",
+    "guide": "/docs/guide-rgie/partie-2-termes-definitions",
+    "url": "/docs/guide-rgie/partie-9-prescriptions-personnes",
+    "right": 1,
+    "fr": [
+      "Que couvre une attribution BA4 ou BA5 ?",
+      "L’employeur attribue la codification au travailleur après évaluation. Le document identifie les installations, les activités, la durée, les limites et les conditions éventuelles.",
+      "BA4",
+      "Une personne avertie connaît les risques grâce à des instructions suffisantes ou à une surveillance adaptée. Relisez le périmètre précis de la tâche confiée.",
+      "BA5",
+      "Une personne qualifiée sait apprécier les risques visés par sa compétence. Une attribution limitée à un atelier basse tension ne couvre pas automatiquement la cabine haute tension du site.",
+      "Une attestation de formation suffit-elle à autoriser toutes les interventions ?"
+    ],
+    "nl": [
+      "Wat dekt een toekenning BA4 of BA5?",
+      "De werkgever kent de code toe na beoordeling. Het document vermeldt installaties, activiteiten, duur, grenzen en eventuele voorwaarden.",
+      "BA4",
+      "Een gewaarschuwd persoon kent de risico’s door voldoende instructies of passend toezicht. Controleer de precieze taakomschrijving.",
+      "BA5",
+      "Een vakbekwaam persoon kan de betrokken risico’s beoordelen. Een toekenning voor een laagspanningsatelier geldt niet automatisch voor de hoogspanningscabine.",
+      "Volstaat een opleidingsattest voor alle werkzaamheden?"
+    ],
+    "en": [
+      "What does a BA4 or BA5 designation cover?",
+      "The employer assigns the designation after assessment. The record identifies installations, activities, duration, limits and any conditions.",
+      "BA4",
+      "An instructed person is informed of risks through adequate instruction or supervision. Check the exact scope of the assigned task.",
+      "BA5",
+      "A skilled person can assess the relevant risks. A designation limited to a low-voltage workshop does not automatically cover the site’s high-voltage substation.",
+      "Does a training certificate authorise every task?"
+    ]
+  },
+  {
+    "key": "cabine",
+    "book": 2,
+    "part": 20,
+    "ref": "1.5",
+    "guide": "/docs/guide-rgie-livre2/partie-6-controles-installations",
+    "url": "/docs/guide-rgie-livre2/introduction",
+    "right": 0,
+    "fr": [
+      "Quel livre appliquer dans une cabine privée ?",
+      "Suivez le transformateur privé de 15 kV à 400 V. La limite de la partie haute tension se situe aux bornes basse tension du transformateur. Vérifiez séparément la limite d’exploitation du réseau.",
+      "15 kV",
+      "La partie privée haute tension de cet exemple relève du Livre 2. Identifiez sa limite sur les documents du site, hors de la cabine.",
+      "400 V",
+      "Le tableau privé de l’atelier en aval relève en principe du Livre 1. La même adresse peut donc avoir deux périmètres de contrôle.",
+      "Une seule adresse peut-elle relever des Livres 1 et 2 ?"
+    ],
+    "nl": [
+      "Welk boek geldt in een privécabine?",
+      "Volg de privétransformator van 15 kV naar 400 V. Het hoogspanningsdeel eindigt aan de laagspanningsklemmen. Controleer de netgrens afzonderlijk.",
+      "15 kV",
+      "Het private hoogspanningsdeel valt hier onder Boek 2. Zoek de grens in de documenten buiten de cabine.",
+      "400 V",
+      "Het private werkplaatsbord stroomafwaarts valt in beginsel onder Boek 1. Op hetzelfde adres kunnen twee keuringsgebieden bestaan.",
+      "Kunnen Boek 1 en 2 voor hetzelfde adres gelden?"
+    ],
+    "en": [
+      "Which book applies in a private substation?",
+      "Follow the private transformer from 15 kV to 400 V. The high-voltage boundary is at its low-voltage terminals. Check the network operator boundary separately.",
+      "15 kV",
+      "The private high-voltage section here falls under Book 2. Identify the boundary in the records outside the substation.",
+      "400 V",
+      "The private downstream workshop board generally falls under Book 1. One address can therefore have two inspection scopes.",
+      "Can Books 1 and 2 apply at one address?"
+    ]
+  },
+  {
+    "key": "distribution",
+    "book": 3,
+    "part": 30,
+    "ref": "1.2",
+    "guide": "/docs/guide-rgie/introduction",
+    "url": "/docs/guide-rgie-livre3/introduction",
+    "right": 1,
+    "fr": [
+      "Le Livre 3 concerne-t-il aussi la basse tension ?",
+      "Distinguez l’ouvrage du réseau public et le tableau privé. La fonction et le périmètre d’exploitation comptent aussi pour identifier le livre applicable.",
+      "Réseau public",
+      "Dans l’exemple, le comptage associé au raccordement du réseau public relève du Livre 3. Confirmez les limites sur le dossier du gestionnaire.",
+      "Tableau privé",
+      "Le tableau basse tension privatif du logement relève en principe du Livre 1, même s’il est installé à côté du compteur.",
+      "La seule indication 230 V permet-elle de choisir entre les Livres 1 et 3 ?"
+    ],
+    "nl": [
+      "Geldt Boek 3 ook voor laagspanning?",
+      "Onderscheid het openbare net van het private bord. De functie en de beheergrens tellen mee bij de keuze van het boek.",
+      "Openbaar net",
+      "De meting bij deze openbare aansluiting valt onder Boek 3. Controleer de grenzen in het dossier van de netbeheerder.",
+      "Privébord",
+      "Het private laagspanningsbord van de woning valt in beginsel onder Boek 1, ook naast de meter.",
+      "Volstaat 230 V om tussen Boek 1 en 3 te kiezen?"
+    ],
+    "en": [
+      "Does Book 3 cover low voltage too?",
+      "Distinguish the public network asset from the private board. Function and operating boundaries matter when choosing the applicable book.",
+      "Public network",
+      "In this example the metering associated with the public connection falls under Book 3. Confirm the limits in the operator’s records.",
+      "Private board",
+      "The private low-voltage board of the dwelling generally falls under Book 1, even when it is beside the meter.",
+      "Is 230 V alone enough to choose between Books 1 and 3?"
+    ]
+  }
+]

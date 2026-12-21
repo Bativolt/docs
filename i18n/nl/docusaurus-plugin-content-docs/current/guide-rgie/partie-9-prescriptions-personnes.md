@@ -129,18 +129,12 @@ Voor **niet-huishoudelijke installaties aangelegd vóór 1 maart 2025** die onde
 
 ## HOOFDSTUK 9.2. TOEKENNING VAN BA4/BA5 CODERING 🔒
 
-De coderingen **BA4** en **BA5** definiëren de vereiste bekwaamheden voor personeel dat met elektrische installaties werkt:
+De werkgever beoordeelt de kennis en ervaring van elke werknemer aan de hand van risico’s, installaties en taken. Hij documenteert de beoordeling en legt toepassingsgebied, duur en grenzen schriftelijk vast. Een opleidingsattest alleen is geen algemene toelating.
 
-- **BA4**: Gekwalificeerd personeel dat bepaalde interventies kan uitvoeren onder voorwaarden, met de juiste beschermingsmiddelen (bijv. assistent-technicus onder toezicht).
-- **BA5**: Ervaren personeel dat autonoom mag werken, met uitgebreide opleiding in elektrische veiligheid en kennis van de risico’s.
+- **BA4** duidt een gewaarschuwd persoon aan die voldoende onderricht krijgt of onder passend toezicht staat.
+- **BA5** duidt een vakbekwaam persoon aan die de betrokken risico’s kan beoordelen en maatregelen kan bepalen.
 
-De **installatieverantwoordelijken** moeten ervoor zorgen dat elke medewerker correct gecodeerd is volgens zijn/haar niveau van bekwaamheid om de veiligheid te waarborgen.
-
-:::tip Belang van Codering 🎓
-Gekwalificeerd en goed opgeleid personeel vermindert het risico op ongevallen en zorgt voor veilige interventies volgens de AREI-standaarden.
-:::
-
----
+**Voorbeeld.** Controleer vóór een nieuwe opdracht of zowel de installatie als de activiteit onder de toekenning vallen.
 
 ## HOOFDSTUK 9.3. WERKZAAMHEDEN AAN ELEKTRISCHE INSTALLATIES
 
@@ -180,8 +174,7 @@ Het basisprincipe is om de **veiligheid van de medewerkers** te waarborgen. Voor
 
 Elektrische werkzaamheden worden uitgevoerd door gekwalificeerd personeel volgens het vereiste competentieniveau:
 
-- **BA4** 🧑‍🔧: Ondersteunend personeel dat werkt onder toezicht.
-- **BA5** 👨‍🏭: Gekwalificeerd personeel dat autonoom werkt, met name voor werkzaamheden onder spanning.
+Controleer de opdracht en de schriftelijke beperkingen van de werkgever (§ 9.2).
 
 :::tip Beste praktijken voor personeel 👥
 Controleer voor elke interventie de kwalificaties van de medewerkers en zorg ervoor dat ze de juiste PBM dragen.
@@ -256,15 +249,7 @@ Werkzaamheden zonder spanning zijn veilige interventies op geïsoleerde circuits
 
 #### Ondersectie 9.3.4.3. Werkzaamheden onder spanning
 
-Werkzaamheden onder spanning vereisen **speciale voorzorgsmaatregelen en uitrusting**:
-
-- **Specifieke PBM** 🧤: Gebruik geïsoleerde handschoenen en beschermende vizieren.
-- **Nauwkeurige Procedures** 🛠️: Werk met precisiegereedschap om elk contact te vermijden.
-- **BA5 Personeel** 🎓: Alleen getrainde en gekwalificeerde BA5-technici mogen deze werkzaamheden uitvoeren.
-
-:::warning Hoog Risico ⚠️
-Werkzaamheden onder spanning vereisen uiterste voorzichtigheid en mogen alleen worden uitgevoerd door gekwalificeerd personeel om ernstige ongevallen te voorkomen.
-:::
+BA5 of een lijst van beschermingsmiddelen volstaat niet om werken onder spanning toe te laten. Beoordeel hoofdstuk 9.3 met de verantwoordelijke. Deze fiche is geen werkinstructie.
 
 #### Ondersectie 9.3.4.4. Werkzaamheden in de nabijheid van onder spanning staande onderdelen
 

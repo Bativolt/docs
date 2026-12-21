@@ -8,6 +8,8 @@ description: "Retrouvez les neuf parties du Livre 1 du RGIE belge et les documen
 
 Le **Livre 1** concerne la basse et très basse tension, dans les logements **et** les sites professionnels ou industriels. Une alimentation en haute tension ne reclassifie pas la partie basse tension d’un site. Pour délimiter une cabine privée ou un ouvrage d’un gestionnaire de réseau, voir le [Livre 2](/docs/guide-rgie-livre2/introduction) et le [Livre 3](/docs/guide-rgie-livre3/introduction).
 
+[Explorer les 15 fiches interactives du RGIE](/fiches-rgie)
+
 ## Pourquoi un guide RGIE ?
 
 Pour une vente, partez du [rapport et de ses annexes](/vente-logement-dossier-electrique). Pour des travaux récents dans une installation ancienne, notez séparément les dates des deux parties. Comparez la partie 8 avec la [chronologie des changements](/dernieres-mises-a-jour).

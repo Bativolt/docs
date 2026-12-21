@@ -193,6 +193,7 @@ export default function Home() {
               <p>{desc}</p>
               <SearchBar hero />
               <div className={styles.quick}>
+                <Link to={prefix+'/fiches-rgie'}>{t('Fiches RGIE','AREI-fiches','RGIE cards')} →</Link>
                 <Link to={prefix + "/forum"}>Forum</Link>
                 {['one', 'bath', 'ev'].map((k) => (
                   <Link key={k} to={local(k, t, prefix).to}>
