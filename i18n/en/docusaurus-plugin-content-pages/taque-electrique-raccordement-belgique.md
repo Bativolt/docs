@@ -23,6 +23,8 @@ Both can have a glass-ceramic surface. A **radiant hob** heats the glass and the
 
 Do not simply add each cooking zone’s Boost rating. Use the manufacturer’s connected-load and current data and any power cap expressly supported for the exact model. A cap can reduce or alternate power to different zones and does not validate the circuit. For example, the [AEG TN64IA0AIB](https://www.aeg.be/fr-be/kitchen/cooking/hobs/induction-hob/tn64ia0aib/) lists 7.2 kW and 220–240/400 V 2N; a [Bosch installation manual](https://media3.bosch-home.com/Documents/9001668523_H.pdf#page=8) shows other model-dependent modes, not general wiring instructions.
 
+**How to read a manual:** the [IKEA Belgium TÄCKNAN manual, item 105.986.35, p. 70](https://www.ikea.com/be/fr/manuals/taecknan-plaque-de-cuisson-av-hotte-integree-ikea-300-noir__AA-2584218-5-1.pdf#page=70) (French) lists 1N~, 2N~ and 3N~ modes but no explicit 3×230 V mode without neutral. A ‘230 V’ marking alone is not enough; obtain confirmation for the exact model and supply before buying or connecting.
+
 ## Is 30 mA mandatory? {#differentiel-taque}
 
 A domestic hob, fixed or installed in a fixed position on a **dedicated circuit**, is not automatically on the list requiring high or very high sensitivity residual-current protection (typically at most 30 mA AC). The requirements for protection at the origin still apply; an ordinary general-use socket is a different case. Where earth electrode resistance exceeds **30 Ω**, §4.2.4.3 b includes supplementary protection of **at most 100 mA** per circuit or group for the circuits in its eighth paragraph. Other applicable requirements or manufacturer instructions may call for stricter protection. An RCD does not replace overcurrent protection or earthing.

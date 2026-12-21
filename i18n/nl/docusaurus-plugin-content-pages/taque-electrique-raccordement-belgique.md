@@ -23,6 +23,8 @@ Beide kunnen een glaskeramisch oppervlak hebben. Een **stralingskookplaat** verw
 
 Tel Boost-vermogens niet zomaar op. Gebruik aansluitwaarde, nominale stromen en eventueel een door de fabrikant bevestigde vermogensbegrenzing voor dat model. Bij een begrenzing kunnen kookzones minder of afwisselend vermogen leveren. Deze vervangt de beveiliging en dimensionering niet. [AEG TN64IA0AIB](https://www.aeg.be/fr-be/kitchen/cooking/hobs/induction-hob/tn64ia0aib/) is bijvoorbeeld 7,2 kW en 220–240/400 V 2N. De [Bosch-handleiding](https://media3.bosch-home.com/Documents/9001668523_H.pdf#page=8) geeft opties voor andere modellen, niet voor elk toestel.
 
+**Leesvoorbeeld:** de [Belgische IKEA-handleiding voor TÄCKNAN, ref. 105.986.35, p. 70](https://www.ikea.com/be/fr/manuals/taecknan-plaque-de-cuisson-av-hotte-integree-ikea-300-noir__AA-2584218-5-1.pdf#page=70) (Frans) vermeldt 1N~, 2N~ en 3N~, maar noemt geen uitdrukkelijke 3×230 V-aansluiting zonder nul. ‘230 V’ alleen volstaat dus niet: laat het exacte toestel en net bevestigen vóór aankoop of aansluiting.
+
 ## Is 30 mA verplicht? {#differentiel-taque}
 
 Een vaste of vast opgestelde huishoudelijke kookplaat op een **aparte kring** valt niet automatisch onder de lijst voor een differentieel met grote of zeer grote gevoeligheid (bij wisselstroom doorgaans maximaal 30 mA). De bescherming aan het begin van de installatie blijft van toepassing; een algemeen stopcontact is een ander geval. Boven **30 Ω** spreidingsweerstand voorziet §4.2.4.3 b onder andere aanvullende bescherming van **max. 100 mA** per kring of groep voor de kringen uit het achtste lid. Andere voorschriften of de handleiding kunnen strengere bescherming vereisen. Een differentieel vervangt de overstroombeveiliging of aarding niet.

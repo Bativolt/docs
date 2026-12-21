@@ -7,8 +7,8 @@ import h from './hob.module.css';
 
 export default function HobCalculator() {
   const { t, lang, prefix } = useText();
-  const [mode, setMode] = useState('1N');
-  const [values, setValues] = useState({ '1N': ['7200'], '2N': ['', ''], '3N': ['', '', ''] });
+  const [mode, setMode] = useState('unknown');
+  const [values, setValues] = useState({ '1N': [''], '2N': ['', ''], '3N': ['', '', ''] });
   const [size, setSize] = useState('');
   const hint = useId();
   const phases = hobModes[mode];
@@ -23,11 +23,11 @@ export default function HobCalculator() {
       <label className={h.label}>
         {t('Mode confirmé selon la notice', 'Aansluitwijze volgens handleiding', 'Mode confirmed from the manual')}
         <select name="hob-mode" value={mode} onChange={(e) => setMode(e.target.value)}>
+          <option value="unknown">{t('Réseau / mode inconnu', 'Net / aansluitwijze onbekend', 'Unknown supply / mode')}</option>
           <option value="1N">{t('230 V 1N~ (phase + neutre)', '230 V 1N~ (fase + nul)', '230 V 1N~ (line + neutral)')}</option>
           <option value="2N">{t('3×400 V + N, appareil en 2N~', '3×400 V + N, toestel op 2N~', '3×400 V + N supply, appliance on 2N~')}</option>
           <option value="3N">{t('3×400 V + N, appareil en 3N~', '3×400 V + N, toestel op 3N~', '3×400 V + N supply, appliance on 3N~')}</option>
           <option value="noN">{t('3×230 V sans neutre', '3×230 V zonder nul', '3×230 V without neutral')}</option>
-          <option value="unknown">{t('Réseau / mode inconnu', 'Net / aansluitwijze onbekend', 'Unknown supply / mode')}</option>
         </select>
       </label>
       {phases ? (
