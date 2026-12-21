@@ -47,6 +47,7 @@ Vous ne connaissez pas le terme technique ? [Choisissez un parcours selon votre 
 - [À quelle hauteur placer une prise par rapport au sol en Belgique ?](/hauteur-prise-sol-belgique)
 - [Prise belge type E : le rôle de la broche](/prise-belge-type-e). Une fiche qui entre ne prouve pas que la terre fonctionne.
 - [Mono, 3 × 230 V ou 3 × 400 V + N : quel raccordement ?](/types-raccordement-electrique-belgique) Comparez le neutre, la puissance à 25 A et les équipements compatibles.
+- [Quel câble électrique choisir en Belgique : XVB, XGB, EXVB ou VOB ?](/cables-electriques-belgique) Comparez le marquage, la pose en façade ou enterrée et les classes Eca/Cca.
 
 <span id="solaire-et-recharge" className="library-jump-target" />
 
