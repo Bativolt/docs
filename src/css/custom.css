@@ -420,19 +420,7 @@ body:has(.bv-dialog[open]){overflow:hidden}
 .bv-query:not(.bv-trigger) > span:first-of-type{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 @media(max-width:1250px){.bv-trigger .bv-search-beta{display:inline-block}}
 
-.navbar__items > .bv-calcs-link {
-  display: inline-flex;
-  align-items: center;
-  padding: .35rem .6rem;
-  background: #ffc346;
-  color: #092c42;
-  font-weight: 700;
-  border-radius: .55rem;
-  white-space: nowrap;
-}
-.navbar__items > .bv-calcs-link:hover { background: #ffda80; color: #092c42; }
 @media(max-width:996px){
-  .navbar__items > .bv-calcs-link { font-size: .82rem; min-height: 40px; }
   .navbar__items .bv-trigger .bv-search-beta { display:none; }
   .navbar__brand { margin-right: .45rem; }
 }
