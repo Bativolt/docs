@@ -39,3 +39,10 @@ assert.equal(decode('  ').count, 0);
 console.log(
   'Decoder: 30 examples, multiple topics, deduplication, unknown codes and units OK',
 );
+for (const [key, , , ...texts] of topics) {
+  for (const field of texts) {
+    const translations = field.split('|');
+    assert.equal(translations.length, 3, key);
+    assert.ok(translations.every((text) => text.trim().length > 0), key);
+  }
+}
