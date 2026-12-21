@@ -1,4 +1,11 @@
 {
+  "item.label.Lampe qui clignote": {"message": "Flickering light"},
+  "item.label.Taque de cuisson": {"message": "Electric hob"},
+  "item.label.Câbles électriques": {"message": "Electrical cables"},
+  "item.label.Prises et interrupteurs": {"message": "Sockets and switches"},
+  "item.label.Pratique": {"message": "Guides"},
+  "item.label.Forum et actus": {"message": "Forum & news"},
+  "item.label.Apprendre": {"message": "Learn"},
   "item.label.Décodeur de rapport": {"message": "Report decoder"},
   "item.label.Calculateurs": {"message": "Calculators"},
   "item.label.Fiches interactives": {"message": "Interactive cards"},

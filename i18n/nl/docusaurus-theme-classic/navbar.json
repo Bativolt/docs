@@ -1,4 +1,11 @@
 {
+  "item.label.Lampe qui clignote": {"message": "Flikkerende lamp"},
+  "item.label.Taque de cuisson": {"message": "Kookplaat"},
+  "item.label.Câbles électriques": {"message": "Elektrische kabels"},
+  "item.label.Prises et interrupteurs": {"message": "Stopcontacten en schakelaars"},
+  "item.label.Pratique": {"message": "Praktijk"},
+  "item.label.Forum et actus": {"message": "Forum en nieuws"},
+  "item.label.Apprendre": {"message": "Leren"},
   "item.label.Décodeur de rapport": {"message": "Keuringsverslag ontcijferen"},
   "item.label.Calculateurs": {"message": "Rekentools"},
   "item.label.Fiches interactives": {"message": "Interactieve fiches"},
