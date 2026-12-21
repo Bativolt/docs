@@ -193,6 +193,8 @@ export default function Home() {
               <p>{desc}</p>
               <SearchBar hero />
               <div className={styles.quick}>
+                <Link to={prefix+'/calculateurs'}>{t('Calculateurs','Rekentools','Calculators')}</Link>
+                <Link to={prefix+'/quiz-rgie'}>Quiz</Link>
                 <Link to={prefix+'/fiches-rgie'}>{t('Fiches RGIE','AREI-fiches','RGIE cards')} →</Link>
                 <Link to={prefix + "/forum"}>Forum</Link>
                 {['one', 'bath', 'ev'].map((k) => (

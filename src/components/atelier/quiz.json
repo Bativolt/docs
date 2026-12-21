@@ -1,0 +1,698 @@
+{
+  "particulier": [
+    {
+      "key": "plans",
+      "b": 0,
+      "why": 1,
+      "fr": [
+        "Je cherche la prise derrière le canapé. Quel document ouvrir en premier ?",
+        "Le plan de position",
+        "Le rapport de contrôle",
+        "La facture d’énergie"
+      ],
+      "nl": [
+        "Ik zoek het stopcontact achter de bank. Welk document bekijk ik eerst?",
+        "Het situatieplan",
+        "Het keuringsverslag",
+        "De energiefactuur"
+      ],
+      "en": [
+        "I need to find the socket behind my sofa. Which document should I open first?",
+        "The layout plan",
+        "The inspection report",
+        "The energy bill"
+      ]
+    },
+    {
+      "key": "terre",
+      "b": 1,
+      "why": 5,
+      "fr": [
+        "Une prise a une broche de terre. Que puis-je en conclure à l’œil nu ?",
+        "Le contact est visible, sa continuité reste à vérifier",
+        "La terre est forcément raccordée",
+        "La résistance de terre est inférieure à 30 Ω"
+      ],
+      "nl": [
+        "Een stopcontact heeft een aardpen. Wat kan ik zien?",
+        "De pen is zichtbaar, de continuïteit moet nog worden nagekeken",
+        "De aarding is zeker aangesloten",
+        "De aardweerstand ligt onder 30 Ω"
+      ],
+      "en": [
+        "A socket has an earth pin. What can I tell by looking at it?",
+        "The contact is visible but continuity still needs checking",
+        "It is definitely earthed",
+        "Earth resistance is below 30 Ω"
+      ]
+    },
+    {
+      "key": "travaux",
+      "b": 1,
+      "why": 5,
+      "fr": [
+        "Ma maison a été contrôlée l’année dernière. Je fais ajouter un circuit pour le four. Quand le faire contrôler ?",
+        "Avant de l’utiliser",
+        "Dans 25 ans",
+        "Seulement à la revente"
+      ],
+      "nl": [
+        "Mijn huis is vorig jaar gekeurd. Ik laat een ovenkring bijplaatsen. Wanneer moet die gekeurd worden?",
+        "Vóór het gebruik",
+        "Over 25 jaar",
+        "Pas bij verkoop"
+      ],
+      "en": [
+        "My house passed inspection last year. When should my new oven circuit be inspected?",
+        "Before use",
+        "In 25 years",
+        "Only when I sell"
+      ]
+    },
+    {
+      "key": "dedie",
+      "b": 0,
+      "why": 3,
+      "fr": [
+        "Dans ma nouvelle cuisine, le lave-vaisselle de 2 100 W doit-il avoir son propre circuit ?",
+        "Oui, il est expressément visé",
+        "Non, il est sous 2 600 W",
+        "Uniquement si je l’utilise tous les jours"
+      ],
+      "nl": [
+        "Heeft mijn vaatwasser van 2 100 W in een nieuwe keuken in een nieuwbouwwoning een eigen kring nodig?",
+        "Ja, hij staat uitdrukkelijk in de lijst",
+        "Nee, hij blijft onder 2 600 W",
+        "Alleen bij dagelijks gebruik"
+      ],
+      "en": [
+        "Does a 2,100 W dishwasher in a new home need its own circuit?",
+        "Yes, it is specifically listed",
+        "No, it is under 2,600 W",
+        "Only if used daily"
+      ]
+    },
+    {
+      "key": "volumes",
+      "b": 0,
+      "why": 3,
+      "fr": [
+        "Douche de plain-pied sans paroi ni receveur. D’où part le rayon du volume 1 ?",
+        "Du centre de l’arrivée d’eau fixe",
+        "Du siphon",
+        "Du bord du tapis de bain"
+      ],
+      "nl": [
+        "Inloopdouche zonder wand of bak. Waar begint de straal van volume 1?",
+        "In het midden van het vaste waterpunt",
+        "Bij de afvoer",
+        "Aan de badmat"
+      ],
+      "en": [
+        "In a level shower with no tray or partition, where does the radius of volume 1 start?",
+        "At the centre of the fixed water outlet",
+        "At the drain",
+        "At the bath mat"
+      ]
+    },
+    {
+      "key": "points",
+      "b": 0,
+      "why": 3,
+      "fr": [
+        "Sur un circuit mixte neuf, j’ai sept socles et quatre spots commandés ensemble. Combien de points ?",
+        "8",
+        "11",
+        "7"
+      ],
+      "nl": [
+        "Een nieuwe gemengde kring heeft zeven contactdozen en vier samen bediende spots. Hoeveel punten?",
+        "8",
+        "11",
+        "7"
+      ],
+      "en": [
+        "A new mixed circuit has seven outlets and four lights switched together. How many points?",
+        "8",
+        "11",
+        "7"
+      ]
+    },
+    {
+      "key": "differentiel",
+      "b": 0,
+      "why": 3,
+      "fr": [
+        "Mon interrupteur différentiel porte la mention 40 A. De quoi s’agit-il ?",
+        "Du courant assigné",
+        "Du seuil de fuite",
+        "De la résistance de terre"
+      ],
+      "nl": [
+        "Mijn differentieelschakelaar vermeldt 40 A. Wat betekent dat?",
+        "De toegekende stroom",
+        "De aanspreekwaarde voor lekstroom",
+        "De aardweerstand"
+      ],
+      "en": [
+        "My residual current switch says 40 A. What does that mean?",
+        "Rated current",
+        "Leakage threshold",
+        "Earth resistance"
+      ]
+    },
+    {
+      "key": "vente",
+      "b": 0,
+      "why": 3,
+      "fr": [
+        "Mon rapport négatif relève du cas de vente du § 8.4.2. Quel événement lance le délai de 18 mois ?",
+        "L’acte authentique",
+        "Le compromis",
+        "La remise des clés"
+      ],
+      "nl": [
+        "Mijn negatieve verslag valt onder de verkoopregeling van § 8.4.2. Wanneer starten de 18 maanden?",
+        "Bij de authentieke akte",
+        "Bij de verkoopovereenkomst",
+        "Bij sleuteloverdracht"
+      ],
+      "en": [
+        "My failed inspection falls under the sale procedure in § 8.4.2. What starts the 18 months?",
+        "The authentic deed",
+        "The preliminary agreement",
+        "Key handover"
+      ]
+    },
+    {
+      "key": "reseau",
+      "b": 0,
+      "why": 1,
+      "fr": [
+        "Je vois « 230 V » sur mon appareil. Mon logement a-t-il forcément un neutre ?",
+        "Impossible à déduire de cette inscription",
+        "Oui, toujours",
+        "Non, jamais"
+      ],
+      "nl": [
+        "Er staat 230 V op mijn toestel. Heeft mijn woning dan zeker een nulgeleider?",
+        "Dat volgt niet uit dit opschrift",
+        "Ja, altijd",
+        "Nee, nooit"
+      ],
+      "en": [
+        "My appliance says 230 V. Does my home definitely have a neutral?",
+        "The label alone cannot tell me",
+        "Yes, always",
+        "No, never"
+      ]
+    },
+    {
+      "key": "distribution",
+      "b": 1,
+      "why": 5,
+      "fr": [
+        "Quel livre consulter pour le tableau privé basse tension de mon appartement ?",
+        "Livre 1",
+        "Livre 2",
+        "Livre 3"
+      ],
+      "nl": [
+        "Welk boek gebruik ik voor het private laagspanningsbord van mijn appartement?",
+        "Boek 1",
+        "Boek 2",
+        "Boek 3"
+      ],
+      "en": [
+        "Which book covers the private low-voltage board in my flat?",
+        "Book 1",
+        "Book 2",
+        "Book 3"
+      ]
+    }
+  ],
+  "etudiant": [
+    {
+      "key": "unites",
+      "b": 0,
+      "why": 3,
+      "fr": [
+        "Quelle valeur en ampères correspond à 30 mA ?",
+        "0,03 A",
+        "0,3 A",
+        "0,003 A"
+      ],
+      "nl": [
+        "Hoeveel ampère is 30 mA?",
+        "0,03 A",
+        "0,3 A",
+        "0,003 A"
+      ],
+      "en": [
+        "How many amps is 30 mA?",
+        "0.03 A",
+        "0.3 A",
+        "0.003 A"
+      ]
+    },
+    {
+      "key": "puissance",
+      "b": 0,
+      "why": 3,
+      "fr": [
+        "En monophasé 230 V à 25 A, quelle puissance apparente obtient-on ?",
+        "5,75 kVA",
+        "9,96 kVA",
+        "17,32 kVA"
+      ],
+      "nl": [
+        "Welk schijnbaar vermogen geeft eenfase 230 V bij 25 A?",
+        "5,75 kVA",
+        "9,96 kVA",
+        "17,32 kVA"
+      ],
+      "en": [
+        "What is the apparent power at single-phase 230 V and 25 A?",
+        "5.75 kVA",
+        "9.96 kVA",
+        "17.32 kVA"
+      ]
+    },
+    {
+      "key": "plans",
+      "b": 1,
+      "why": 1,
+      "fr": [
+        "Sur le plan de position, que signifie le C de C2 ?",
+        "Le circuit",
+        "La pièce",
+        "L’étage"
+      ],
+      "nl": [
+        "Wat betekent de C in C2 op het situatieplan?",
+        "De kring",
+        "De kamer",
+        "De verdieping"
+      ],
+      "en": [
+        "On the layout plan, what does the C in C2 identify?",
+        "The circuit",
+        "The room",
+        "The floor"
+      ]
+    },
+    {
+      "key": "reseau",
+      "b": 1,
+      "why": 1,
+      "fr": [
+        "Sur un réseau 3 × 400 V + N, quelle tension nominale trouve-t-on entre deux phases ?",
+        "400 V",
+        "230 V",
+        "690 V"
+      ],
+      "nl": [
+        "Welke nominale spanning staat tussen twee fasen bij 3 × 400 V + N?",
+        "400 V",
+        "230 V",
+        "690 V"
+      ],
+      "en": [
+        "On a 3 × 400 V + N supply, what is the nominal phase-to-phase voltage?",
+        "400 V",
+        "230 V",
+        "690 V"
+      ]
+    },
+    {
+      "key": "differentiel",
+      "b": 1,
+      "why": 5,
+      "fr": [
+        "Sur un interrupteur différentiel, à quoi correspond IΔn ?",
+        "Au courant différentiel assigné de fonctionnement",
+        "Au courant de charge maximal du logement",
+        "À la tension entre phases"
+      ],
+      "nl": [
+        "Waar staat IΔn op een differentieelschakelaar voor?",
+        "De toegekende differentiële aanspreekstroom",
+        "De maximale belastingsstroom van de woning",
+        "De spanning tussen fasen"
+      ],
+      "en": [
+        "What does IΔn on a residual current switch indicate?",
+        "Rated residual operating current",
+        "Maximum load current of the home",
+        "Phase-to-phase voltage"
+      ]
+    },
+    {
+      "key": "points",
+      "b": 1,
+      "why": 5,
+      "fr": [
+        "Sept socles et deux groupes de deux spots commandés séparément. Quel décompte sur un circuit mixte neuf ?",
+        "9 points, limite dépassée",
+        "8 points, limite atteinte",
+        "11 points, un par lampe et par socle"
+      ],
+      "nl": [
+        "Zeven contactdozen en twee apart bediende groepen van twee spots. Hoeveel punten op een nieuwe gemengde kring?",
+        "9, grens overschreden",
+        "8, grens bereikt",
+        "11, elk licht apart"
+      ],
+      "en": [
+        "Seven outlets and two independently controlled pairs of lights. How many points on a new mixed circuit?",
+        "9, over the limit",
+        "8, exactly at the limit",
+        "11, counting every light"
+      ]
+    },
+    {
+      "key": "elevation",
+      "b": 1,
+      "why": 5,
+      "fr": [
+        "Dans une douche de plain-pied, la fixation la plus haute est à 2,45 m. Quelle hauteur retenir pour le volume 1 ?",
+        "2,45 m",
+        "2,25 m",
+        "1,20 m"
+      ],
+      "nl": [
+        "De hoogste vaste aansluiting in een vlakke douche ligt op 2,45 m. Hoe hoog is volume 1?",
+        "2,45 m",
+        "2,25 m",
+        "1,20 m"
+      ],
+      "en": [
+        "The highest fixed water connection in a level shower is at 2.45 m. How high does volume 1 extend?",
+        "2.45 m",
+        "2.25 m",
+        "1.20 m"
+      ]
+    },
+    {
+      "key": "terre",
+      "b": 0,
+      "why": 1,
+      "fr": [
+        "Quel essai renseigne sur l’électrode dans le sol ?",
+        "La mesure de la résistance de dispersion",
+        "Le contrôle de continuité d’une prise",
+        "Le bouton TEST"
+      ],
+      "nl": [
+        "Welke proef geeft informatie over de aardelektrode in de grond?",
+        "Meting van de spreidingsweerstand",
+        "Continuïteit van een stopcontact",
+        "De testknop"
+      ],
+      "en": [
+        "Which test assesses the electrode in the ground?",
+        "Earth electrode resistance measurement",
+        "Socket continuity test",
+        "The TEST button"
+      ]
+    },
+    {
+      "key": "cabine",
+      "b": 0,
+      "why": 1,
+      "fr": [
+        "Un transformateur privé abaisse 15 kV à 400 V. Où se situe la limite de la partie haute tension ?",
+        "Aux bornes basse tension du transformateur",
+        "À la dernière prise de l’atelier",
+        "À la porte du local"
+      ],
+      "nl": [
+        "Een privétransformator zet 15 kV om naar 400 V. Waar eindigt het hoogspanningsdeel?",
+        "Aan de laagspanningsklemmen van de transformator",
+        "Bij het laatste stopcontact",
+        "Bij de deur"
+      ],
+      "en": [
+        "A private transformer steps 15 kV down to 400 V. Where does the high-voltage section end?",
+        "At the transformer’s low-voltage terminals",
+        "At the last workshop socket",
+        "At the room door"
+      ]
+    },
+    {
+      "key": "competences",
+      "b": 0,
+      "why": 3,
+      "fr": [
+        "Quelle personne le code BA4 désigne-t-il ?",
+        "Une personne avertie",
+        "Une personne qualifiée BA5",
+        "Un organisme agréé"
+      ],
+      "nl": [
+        "Voor wie staat de code BA4?",
+        "Een gewaarschuwd persoon",
+        "Een vakbekwaam persoon BA5",
+        "Een erkend organisme"
+      ],
+      "en": [
+        "Who does BA4 describe?",
+        "An instructed person",
+        "A skilled BA5 person",
+        "An approved body"
+      ]
+    }
+  ],
+  "pro": [
+    {
+      "key": "travaux",
+      "b": 0,
+      "why": 3,
+      "fr": [
+        "Un déplacement de prise est déjà qualifié de mineur. Quel dossier correspond au § 3.1.2.2 ?",
+        "Plan de position actualisé et description datée et signée avec les mentions requises",
+        "Facture seule",
+        "Aucune mise à jour"
+      ],
+      "nl": [
+        "Een verplaatsing is als klein beoordeeld. Welk dossier past bij § 3.1.2.2?",
+        "Actueel situatieplan en gedateerde, ondertekende beschrijving met vereiste gegevens",
+        "Enkel factuur",
+        "Geen aanpassing"
+      ],
+      "en": [
+        "A socket move is already classified as minor. Which records fit § 3.1.2.2?",
+        "Updated layout and a dated, signed description with required details",
+        "Invoice alone",
+        "No update"
+      ]
+    },
+    {
+      "key": "competences",
+      "b": 1,
+      "why": 5,
+      "fr": [
+        "Un technicien BA5 est désigné pour un atelier BT. Peut-on lui attribuer automatiquement la cabine HT ?",
+        "Non, vérifier le périmètre écrit et les compétences",
+        "Oui, BA5 couvre toutes les tensions",
+        "Oui, si le bâtiment est le même"
+      ],
+      "nl": [
+        "Een BA5-technicus is aangeduid voor een LS-atelier. Valt de HS-cabine er automatisch onder?",
+        "Nee, controleer schriftelijk bereik en bekwaamheden",
+        "Ja, BA5 omvat alle spanningen",
+        "Ja, in hetzelfde gebouw"
+      ],
+      "en": [
+        "A worker holds BA5 for an LV workshop. Does it automatically include the HV substation?",
+        "No, check written scope and competence",
+        "Yes, BA5 covers all voltages",
+        "Yes, in the same building"
+      ]
+    },
+    {
+      "key": "dedie",
+      "b": 1,
+      "why": 5,
+      "fr": [
+        "En domestique neuf, un appareil à poste fixe atteint exactement 2 600 W. Le seuil général est-il atteint ?",
+        "Oui, dès 2 600 W",
+        "Non, seulement au-delà",
+        "Seulement en monophasé"
+      ],
+      "nl": [
+        "Een vast opgesteld toestel in nieuwbouw heeft precies 2 600 W. Is de algemene grens bereikt?",
+        "Ja, vanaf 2 600 W",
+        "Nee, enkel daarboven",
+        "Enkel bij eenfase"
+      ],
+      "en": [
+        "A stationary appliance in a new home is rated exactly 2,600 W. Does it meet the general threshold?",
+        "Yes, from 2,600 W",
+        "No, only above it",
+        "Only on single phase"
+      ]
+    },
+    {
+      "key": "volumes",
+      "b": 1,
+      "why": 5,
+      "fr": [
+        "Baignoire seule sans écran, à 1 m du sol au-dessus du bord. Quelle est la largeur du volume 2 au-delà du volume 1 ?",
+        "60 cm",
+        "120 cm",
+        "Aucun volume 2"
+      ],
+      "nl": [
+        "Een bad zonder scherm, op 1 m boven de vloer en boven de rand. Hoe breed is volume 2 voorbij volume 1?",
+        "60 cm",
+        "120 cm",
+        "Geen volume 2"
+      ],
+      "en": [
+        "For a bath without a screen, at 1 m above the floor and above the rim, how far does volume 2 extend beyond volume 1?",
+        "60 cm",
+        "120 cm",
+        "No volume 2"
+      ]
+    },
+    {
+      "key": "vente",
+      "b": 1,
+      "why": 5,
+      "fr": [
+        "Dans le cas périodique négatif du chapitre 6.5 visé par la note du SPF, une vente intervient. Quelle suite ?",
+        "12 mois depuis la visite, même organisme",
+        "18 mois depuis l’acte",
+        "25 ans depuis la vente"
+      ],
+      "nl": [
+        "Bij de negatieve periodieke controle uit hoofdstuk 6.5 in de FOD-nota volgt een verkoop. Wat nu?",
+        "12 maanden vanaf de controle, hetzelfde organisme",
+        "18 maanden vanaf de akte",
+        "25 jaar vanaf verkoop"
+      ],
+      "en": [
+        "A home is sold after the failed periodic inspection covered by the FPS notice under chapter 6.5. What applies?",
+        "12 months from inspection, same body",
+        "18 months from deed",
+        "25 years from sale"
+      ]
+    },
+    {
+      "key": "puissance",
+      "b": 1,
+      "why": 5,
+      "fr": [
+        "En triphasé équilibré, 400 V entre phases et 25 A par phase. Quelle capacité totale théorique ?",
+        "17,32 kVA",
+        "10,00 kVA",
+        "30,00 kVA"
+      ],
+      "nl": [
+        "Evenwichtige driefase, 400 V tussen fasen en 25 A per fase. Welk theoretisch totaal?",
+        "17,32 kVA",
+        "10,00 kVA",
+        "30,00 kVA"
+      ],
+      "en": [
+        "Balanced three-phase supply, 400 V between phases and 25 A per phase. What is the theoretical total?",
+        "17.32 kVA",
+        "10.00 kVA",
+        "30.00 kVA"
+      ]
+    },
+    {
+      "key": "reseau",
+      "b": 0,
+      "why": 3,
+      "fr": [
+        "Une borne exige un neutre. Le raccordement prévu est en 3 × 230 V sans neutre. Que conclure ?",
+        "L’exigence de la borne n’est pas satisfaite",
+        "La mention triphasé garantit la compatibilité",
+        "Seule la puissance compte"
+      ],
+      "nl": [
+        "Een laadpaal vereist een nulgeleider. Er is 3 × 230 V zonder nul. Wat besluit u?",
+        "De eis is niet vervuld",
+        "Driefase garandeert compatibiliteit",
+        "Alleen vermogen telt"
+      ],
+      "en": [
+        "A charger requires neutral. The supply is 3 × 230 V without neutral. What follows?",
+        "The charger’s requirement is unmet",
+        "Three phases guarantee compatibility",
+        "Only power matters"
+      ]
+    },
+    {
+      "key": "distribution",
+      "b": 0,
+      "why": 3,
+      "fr": [
+        "Dans le cas du comptage associé au raccordement du réseau public, quel livre examiner ?",
+        "Livre 3",
+        "Livre 1 uniquement car c’est de la BT",
+        "Livre 2 car le compteur est scellé"
+      ],
+      "nl": [
+        "Welk boek onderzoekt u voor de meting bij de openbare netaansluiting?",
+        "Boek 3",
+        "Enkel Boek 1 wegens laagspanning",
+        "Boek 2 wegens de verzegeling"
+      ],
+      "en": [
+        "Which book applies to the metering associated with this public network connection?",
+        "Book 3",
+        "Only Book 1 because it is LV",
+        "Book 2 because the meter is sealed"
+      ]
+    },
+    {
+      "key": "plans",
+      "b": 1,
+      "why": 5,
+      "fr": [
+        "C2 figure au plan de position mais manque sur l’unifilaire. Quelle première action ?",
+        "Identifier le circuit réel et relever l’écart",
+        "Supprimer C2 du plan sans vérifier",
+        "Renommer C2 en C1 par défaut"
+      ],
+      "nl": [
+        "C2 staat op het situatieplan maar ontbreekt op het eendraadsschema. Wat eerst?",
+        "Werkelijke kring bepalen en verschil vastleggen",
+        "C2 zonder controle wissen",
+        "C2 standaard C1 noemen"
+      ],
+      "en": [
+        "C2 appears on the layout but is missing from the single-line diagram. First action?",
+        "Identify the actual circuit and record the mismatch",
+        "Remove C2 without checking",
+        "Rename C2 to C1 by default"
+      ]
+    },
+    {
+      "key": "travaux",
+      "b": 1,
+      "why": 1,
+      "fr": [
+        "Un nouveau départ affecte une caractéristique de l’installation existante. Quelle portée prévoir pour le contrôle ?",
+        "L’extension et les caractéristiques affectées de l’existant",
+        "Le départ seul dans tous les cas",
+        "Tout l’immeuble dans tous les cas"
+      ],
+      "nl": [
+        "Een nieuwe kring beïnvloedt een kenmerk van de bestaande installatie. Wat moet worden gekeurd?",
+        "De uitbreiding en de beïnvloede kenmerken",
+        "Altijd alleen de nieuwe kring",
+        "Altijd het hele gebouw"
+      ],
+      "en": [
+        "A new circuit affects a characteristic of the existing installation. What is the inspection scope?",
+        "The extension and affected existing characteristics",
+        "Only the new circuit in all cases",
+        "Always the whole building"
+      ]
+    }
+  ]
+}

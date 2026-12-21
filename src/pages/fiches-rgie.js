@@ -57,6 +57,7 @@ export default function Cards() {
             </small>
             <h1>{title}</h1>
             <p>{desc}</p>
+            <Link to={prefix+'/quiz-rgie'}>{t('Lancer le quiz','Start de quiz','Take the quiz')} →</Link>
             <div className={s.progress}>
               <progress
                 aria-label={labels[mode]}

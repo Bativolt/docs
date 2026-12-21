@@ -1,0 +1,173 @@
+.page {
+  max-width: 1080px;
+  width: 94%;
+  margin: 1.8rem auto 4rem;
+}
+.box,
+.hero {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  padding: clamp(14px, 3vw, 32px);
+  margin: 22px 0;
+  border-radius: 22px;
+  scroll-margin-top: 90px;
+  box-shadow: 0 12px 35px #0c24310c;
+  container-type: inline-size;
+}
+.hero,
+.output,
+.scene {
+  background: #092c42;
+  color: #f5faff;
+}
+.hero {
+  background:
+    radial-gradient(ellipse at top right, #126477, transparent 68%), #092c42;
+}
+.hero h1,
+.box h2 {
+  color: inherit;
+  letter-spacing: -0.03em;
+}
+.hero small,
+.output b {
+  color: #ffca53;
+}
+.hero a,
+.box button {
+  color: inherit;
+  cursor: pointer;
+  border: 1px solid #83a6b388;
+  border-radius: 11px;
+  padding: 8px 12px;
+  font-size: 0.9rem;
+  line-height: 1.35;
+  background: transparent;
+  font-family: inherit;
+  font-weight: 650;
+}
+.hero a:hover,
+.box button[aria-pressed="true"],
+.box button:hover {
+  background: #ffc346;
+  color: #092c42;
+  text-decoration: none;
+}
+.buttons,
+.steps {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+.steps button {
+  flex: 1;
+  padding: 8px 2px;
+  font-size: 0.9rem;
+}
+.scene {
+  border-radius: 14px;
+  width: 100%;
+  max-height: 265px;
+}
+.grid,
+.inputs {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: start;
+}
+.inputs {
+  grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
+  align-items: end;
+}
+.inputs label {
+  font-size: 0.86rem;
+  font-weight: 650;
+}
+.inputs span {
+  display: flex;
+  align-items: center;
+  border: 1px solid #86a4b6;
+  border-radius: 10px;
+  padding: 6px 10px;
+  margin-top: 6px;
+  gap: 4px;
+  white-space: nowrap;
+}
+.inputs input {
+  min-width: 0;
+  width: 100%;
+  font: inherit;
+  font-size: 17px;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  padding: 5px;
+}
+.inputs input[aria-invalid="true"] {
+  outline: 2px solid #df605c;
+}
+.output {
+  padding: 19px;
+  border-radius: 15px;
+  position: sticky;
+  top: 85px;
+}
+.line {
+  display: flex;
+  justify-content: space-between;
+  gap: 5px;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+.line b {
+  font-size: 1.2rem;
+  overflow-wrap: anywhere;
+}
+.output small {
+  display: block;
+  color: #d5ebf2;
+  line-height: 1.4;
+  margin-bottom: 9px;
+}
+.bar {
+  height: 7px;
+  background: #ffffff29;
+  overflow: hidden;
+  border-radius: 7px;
+  margin: 6px 0 12px;
+}
+.bar i {
+  display: block;
+  height: 100%;
+  transition: width 0.25s;
+}
+.box summary {
+  cursor: pointer;
+  font-weight: 700;
+  padding: 10px 0;
+}
+@container (max-width:680px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  .steps button {
+    flex: 1 1 42%;
+  }
+  .inputs {
+    gap: 10px;
+    grid-template-columns: repeat(auto-fit, minmax(min(134px, 100%), 1fr));
+  }
+  .output {
+    position: static;
+  }
+  .inputs span {
+    flex-wrap: wrap;
+  }
+  .inputs input {
+    flex: 1 1 51px;
+  }
+  .inputs label {
+    overflow-wrap: anywhere;
+  }
+}

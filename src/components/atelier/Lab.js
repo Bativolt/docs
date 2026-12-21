@@ -281,6 +281,7 @@ export default function Lab({ id }) {
         )}
       </small>
       <div className={s.links}>
+        <Link to={prefix+'/quiz-rgie'}>{t('Quiz complet','Volledige quiz','Full quiz')} →</Link>
         <a href={official(lang, id)}>
           {t('SPF Économie', 'FOD Economie', 'FPS Economy')}
         </a>

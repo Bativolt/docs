@@ -19,8 +19,9 @@ function extract(html, locale) {
   const sections = [['', '', '']];
   article.find('h2,h3,p,li,tr,dd,dt').each((_, node) => {
     const el = $(node);
-    if (el.is('h2,h3') && el.attr('id'))
-      sections.push([el.attr('id'), clean(node), '', ...(el.attr('data-guide')?[el.attr('data-guide')]:[])]);
+    const anchor = el.attr('id') || (url.endsWith('/calculateurs') && el.parent('section').attr('id'));
+    if (el.is('h2,h3') && anchor && anchor !== sections.at(-1)[0])
+      sections.push([anchor, clean(node), '', ...(el.attr('data-guide')?[el.attr('data-guide')]:[])]);
     else if (!el.parents('li,tr,dd').length)
       sections.at(-1)[2] += '\n' + clean(node);
   });

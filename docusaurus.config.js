@@ -95,12 +95,14 @@ const config = {
           position: 'left',
           className: 'bativolt-doc-nav',
           items: [
+            { to: '/quiz-rgie', label: 'Quiz' },
             { to: '/fiches-rgie', label: 'Fiches interactives' },
             { to: '/docs/guide-rgie/introduction', label: 'Livre 1 · Basse et très basse tension' },
             { to: '/docs/guide-rgie-livre2/introduction', label: 'Livre 2 · Haute tension' },
             { to: '/docs/guide-rgie-livre3/introduction', label: 'Livre 3 · Transport et distribution' },
           ],
         },
+        { to: '/calculateurs', label: 'Calculateurs', position: 'left', className: 'bv-calcs-link' },
         {
           type: 'dropdown',
           label: 'Guides pratiques',

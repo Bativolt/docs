@@ -1,5 +1,6 @@
 import React from 'react';
 import relatedQuestions from '../../data/related.json';
+import { Calc, Network } from '../../components/Energy';
 import Workbench from '../../components/Workbench';
 import Original from '@theme-original/MDXContent';
 import Link from '@docusaurus/Link';
@@ -117,6 +118,17 @@ export default function MDXContent(props) {
   return (
     <>
       {content}
+      {/photovoltaique|solaire|certificats-verts/.test(path) ? (
+        <Calc id="pv" />
+      ) : /compteur-flandre|heures-creuses/.test(path) ? (
+        <Calc id="facture" />
+      ) : /lumen|spots|loi-ohm|temperature-couleur/.test(path) ? (
+        <Calc id="conso" />
+      ) : /types-raccordement|livre3.*introduction|courant-continu/.test(
+          path,
+        ) ? (
+        <Network />
+      ) : null}
       {/hauteur-prise|questions-controle|circuits-mixtes/.test(path) && (
         <div className="bv-figure">
           <Workbench
@@ -149,6 +161,10 @@ export default function MDXContent(props) {
         </strong>
         <p>{t(...question)}</p>
         <div>
+          <Link to={prefix + '/calculateurs'}>
+            {t('Calculateurs', 'Rekentools', 'Calculators')} →
+          </Link>
+          <Link to={prefix + '/quiz-rgie'}>Quiz →</Link>
           <Link to={prefix + '/forum'}>
             {t('Poser une question', 'Stel een vraag', 'Ask a question')} →
           </Link>

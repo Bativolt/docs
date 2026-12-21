@@ -91,6 +91,93 @@ export function find(pages, query) {
     ...new Set(q.split(' ').filter((x) => x && !stop.has(x))),
   ].slice(0, 8);
   if (!terms.length) return [];
+  if (/\b(quiz|quizz|qcm)\b/.test(q)) {
+    const quiz = pages.find((p) => p.url.endsWith('/quiz-rgie'));
+    if (quiz) {
+      const track = /etudiant|student/.test(q)
+        ? 'etudiant'
+        : /\bpro\b|profession|professional/.test(q)
+          ? 'pro'
+          : /particulier|homeowner/.test(q)
+            ? 'particulier'
+            : '';
+      const text = quiz.parts[0].text.split('\n')[0];
+      return [
+        {
+          url: quiz.url + (track ? '#' + track : ''),
+          title: quiz.title,
+          text,
+          h: '',
+          matched: terms.length,
+          excerpt: text,
+          priority: true,
+          score: 9000,
+        },
+      ];
+    }
+  }
+  const energy = [
+    [
+      /accu(mulation|mulatie|miulation|mulateur)|chauffage accu|storage heat/,
+      /calcul|cout|verbruik|cost|consomm/.test(q) ? 'accu' : 'depannage',
+    ],
+    [
+      /combo|\bpac\b.*pv|pv.*\bpac\b|solar.*heat pump|warmtepomp.*zonne/,
+      'combo',
+    ],
+    [
+      /facture.*(augment|explos|cher|hausse)|bill.*(high|ris|up)|factuur.*stijg/,
+      'facture',
+    ],
+    [/boiler|eau chaude|hot water/, 'boiler'],
+    [
+      /pompe a chaleur|warmtepomp|heat pump|radiateur|infrarouge|chauffage|\bpac\b/,
+      'pac',
+    ],
+    [
+      /central(e|es) (electrique|d energie)|arrive.*(electricite|maison)|recoit.*electricite|stroom.*thuis|power.*home/,
+      'reseau',
+    ],
+    [
+      /metier d electricien|devenir electricien|electrician career|beroep.*elektricien/,
+      'metier',
+    ],
+    [
+      /histoire.*electricite|history.*electricity|geschiedenis.*elektriciteit/,
+      'histoire',
+    ],
+    [
+      /^c est quoi l electricite$|what is electricity|wat is elektriciteit/,
+      'bases',
+    ],
+    [/calcul.*(pv|solaire|photovolta)|solar calcul/, 'pv'],
+    [/calcul.*(consomm|kwh)|appliance consumption|verbruik bereken/, 'conso'],
+    [/calculateur|calculator|rekentool/, 'outils'],
+  ].find(([re]) => re.test(q));
+  if (
+    energy &&
+    !/\b(rgie|arei|cable|differentiel|disjoncteur|prise|keuring|breaker|socket)\b/.test(
+      q,
+    )
+  ) {
+    const page = pages.find((p) => p.url.endsWith('/calculateurs'));
+    const part = page?.parts.find((p) => p.id === energy[1]) || page?.parts[0];
+    if (part) {
+      const text = part.text.split('\n')[0];
+      return [
+        {
+          url: page.url + '#' + energy[1],
+          title: page.title,
+          h: part.h,
+          text,
+          excerpt: text,
+          priority: true,
+          score: 9000,
+          matched: terms.length,
+        },
+      ];
+    }
+  }
   const keys = terms.map((t) => groups.find((g) => g.includes(t)) || [t]);
   // Route requests for a drawing or exercise to the chapter itself.
   const visual =
