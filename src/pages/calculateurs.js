@@ -3,6 +3,8 @@ import Layout from '@theme/Layout';
 import { useText } from '../components/atlas';
 import { Calc, Network } from '../components/Energy';
 import { tools } from '../components/energy.mjs';
+import { hobTool } from '../components/hob.mjs';
+import HobCalculator from '../components/HobCalculator';
 import s from '../components/energy.module.css';
 export default function Page() {
   const { t, prefix } = useText();
@@ -25,7 +27,7 @@ export default function Page() {
             <h1>{title}</h1>
             <p>{desc}</p>
             <div className={s.buttons}>
-              {tools.map(([id, name], i) => (
+              {[...tools, hobTool].map(([id, name], i) => (
                 <a key={id} href={'#' + id}>
                   0{i + 1}　{t(...name.split('|'))}
                 </a>
@@ -144,6 +146,7 @@ export default function Page() {
               <a href="#outils">↑ {title}</a>
             </React.Fragment>
           ))}
+          <HobCalculator />
           <Network />
           <section id="bases" className={s.box}>
             <h2>
