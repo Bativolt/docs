@@ -20,3 +20,5 @@ Vérifiez que la fiche et son câble passent au-dessus de la plinthe, que le meu
 Une hauteur de 30 cm ne suffit pas à valider une prise près de la douche. Repérez la douche ou la baignoire et les parois fixes sur le plan, puis vérifiez les [règles de la salle de bains](/blog/rgie-salle-de-bains-cables-prises). Un indice IP seul ne rend pas un emplacement admissible.
 
 [À quoi sert la broche de terre ?](/prise-belge-type-e)
+
+[Voir le tableau complet : pièces sèches, cuisine, salle de bains et accessibilité](/hauteur-prises-interrupteurs-appliques-cuisine-salle-de-bain#tableau-hauteurs)
