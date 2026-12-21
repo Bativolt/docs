@@ -1,7 +1,7 @@
 ---
 title: Degrés de Protection Non Respectés - Risques et Solutions pour une Sécurité Maximale
 sidebar_label: Degrés de Protection
-description: Découvrez les dangers et solutions associés au non-respect des degrés de protection dans les installations électriques, incluant conseils pratiques, coûts de mise à niveau et implications pour la conformité.
+description: Découvrez les dangers et solutions associés au non-respect des degrés de protection dans les installations électriques, incluant conseils pratiques, implications pour la conformité.
 ---
 
 # Degrés de Protection Non Respectés
@@ -108,33 +108,7 @@ Le **RGIE** exige un respect strict des degrés de protection. En cas de contrô
 
 ## 4. Résolutions Possibles
 
-### 4.1. Évaluation par un Électricien Qualifié
-
-Un professionnel peut identifier les non-conformités et recommander des solutions pour mettre l’installation en sécurité.
-
-> **💡 Conseil :** Programmez des contrôles réguliers avec un électricien pour anticiper les problèmes de protection.
-
----
-
-### 4.2. Mise à Niveau des Installations
-
-En fonction des besoins, il peut être nécessaire de remplacer le matériel non conforme ou de réinstaller certains éléments.
-
-| **Type de mise à niveau**               | **Coût estimé**   |
-|-----------------------------------------|--------------------|
-| Remplacement des obturateurs             | 10 € à 20 € par prise |
-| Ajout de couvercles de tableau          | 50 € à 100 €      |
-| Installation de gaines de protection    | Variable, selon longueur et type |
-
-> **Investissement dans la sécurité** : Bien que coûteuse, la mise à niveau garantit la protection des utilisateurs et des biens.
-
----
-
 ## 5. Coûts Associés à la Mise en Conformité
-
-### 5.1. Évaluation et Vérifications Professionnelles
-
-Le coût d'une évaluation varie entre **100 € et 300 €**, selon la taille et la complexité de l'installation.
 
 ### 5.2. Remplacement et Améliorations Nécessaires
 

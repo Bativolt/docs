@@ -1,9 +1,9 @@
 ---
-title: "Electrical inspections in Belgium: 4 common questions about the RGIE"
-description: "Unearthed sockets, insulation readings, failed inspections after purchase and missing plans: four answers to help read a Belgian electrical inspection report."
+title: "Electrical inspections in Belgium: common questions about the RGIE"
+description: "Unearthed sockets, insulation readings, failed inspections after purchase and missing plans: answers to help read a Belgian electrical inspection report."
 ---
 
-# Belgian electrical inspections: what to do about four common findings
+# Belgian electrical inspections: what to do about common findings
 
 **Start with the exact wording of the finding, the reading and its unit, and the regulation reference.** Similar-looking findings can require different follow-up.
 
@@ -61,3 +61,33 @@ The **single-line diagram** shows which circuit a point belongs to. The **positi
 **Also on the blog:** [Bathroom work that began before March 2025](/blog/salle-de-bains-rgie-transition-2025). The applicable rules depend on the situation, not only the inspection date.
 
 *Regulatory source: [Belgian Electrical Regulations, Book 1 (French)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).*
+
+## What is a major electrical modification? {#important}
+
+A change with an additional safety impact outside the previous inspection. Examples include adding a domestic circuit or replacing a distribution board with a different one. Arrange inspection before use.
+
+[RGIE / AREI · 2.11 · 3.1.2.2 · 6.4.7.3 · 6.5.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [Forum](/en/forum#q-important)
+
+## When must I update the plans and arrange a new inspection? {#plans}
+
+Update the layout plan for every domestic change. For minor work a dated, signed description can replace a new single-line diagram. Major changes require both drawings and inspection before use.
+
+[RGIE / AREI · 2.11 · 3.1.2.2 · 6.4.7.3 · 6.5.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [Forum](/en/forum#q-plans)
+
+## Does a new circuit need inspection? {#nouveau}
+
+Yes. An additional domestic circuit is a major extension. Update both drawings and have the extension and its effects inspected before use.
+
+[RGIE / AREI · 2.11 · 3.1.2.2 · 6.4.7.3 · 6.5.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [Forum](/en/forum#q-nouveau)
+
+## Does an extra socket require inspection? {#mineur}
+
+If this is a minor addition to an existing circuit it does not itself trigger inspection before use. Have capacity and protection checked. Update the layout and document the change.
+
+[RGIE / AREI · 2.11 · 3.1.2.2 · 6.4.7.3 · 6.5.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [Forum](/en/forum#q-mineur)
+
+## How often are shared residential areas inspected? {#communs}
+
+Usually every five years. Ask the property manager to check whether transitional arrangements apply to a report issued before 1 June 2023.
+
+[RGIE / AREI · 2.11 · 3.1.2.2 · 6.4.7.3 · 6.5.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [Forum](/en/forum#q-communs)

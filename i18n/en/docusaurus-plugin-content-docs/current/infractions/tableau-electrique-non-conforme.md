@@ -85,36 +85,6 @@ According to Article **4.2.4** of the Belgian Electrical Regulations, all electr
 
 ## 4. Required Equipment and Materials
 
-### 4.1. Circuit Breakers
-
-Bringing an electrical panel into compliance requires modern circuit breakers, including thermal and residual current breakers tailored to the installation's needs.
-
-:::info
-**Example:** A residual current circuit breaker protects against earth leakage currents and is particularly recommended in wet areas.
-:::
-
-![Example of Circuit Breakers](/img/bativolt-exemple-disjoncteurs.jpg)
-
-### 4.2. Surge Protectors
-
-Surge protectors safeguard devices against voltage spikes. For optimal protection, they should be installed close to the electrical panel.
-
-> **Advice:** A quality surge protector reduces the risk of equipment damage during a power surge, thus extending the lifespan of your devices.
-
-### 4.3. Cost of Materials
-
-The cost of replacing a non-compliant electrical panel varies based on the type of equipment needed and the complexity of the installation. Here is an estimate:
-
-- **Circuit Breakers**: Between €15 and €50 per unit, depending on type and capacity.
-- **Surge Protectors**: Between €100 and €200, depending on the installation.
-- **Complete Panel Installation**: Between €500 and €1500, depending on specific requirements.
-
-:::tip
-**Budget Planning:** Request quotes from professionals for an accurate estimate of the costs involved in bringing your panel into compliance.
-:::
-
----
-
 ## Does replacing a distribution board require inspection? {#remplacement-tableau-controle}
 
 The Belgian regulations list **non-identical replacement** as an example of a major modification, even when the cables stay in place. Like-for-like replacement, a major modification and bringing a whole installation into compliance are different things. See [the guide to § 6.4.7.3 and the heating panel example](/docs/guide-rgie/partie-6-controles-installations#controle-modification-extension).

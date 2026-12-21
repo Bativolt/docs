@@ -62,8 +62,6 @@ Mettre en conformité son installation est un investissement dans la sécurité.
 - **Coût de la mise à niveau** : Les rénovations peuvent varier, mais une conformité adéquate prévient les coûts liés aux accidents ou aux réparations d’urgence.
 - **Avantage à long terme** : Une installation conforme est moins sujette aux pannes et réduit les risques d’incidents.
 
-> **Exemple** : Le coût moyen pour la mise en conformité des circuits sans protection différentielle de 30mA est estimé entre 150 € et 300 €, un investissement minime pour la sécurité à long terme.
-
 ## Bonnes Pratiques pour les Installations Électriques Conformes
 
 1. **Réaliser des contrôles réguliers** : Même une installation conforme peut nécessiter des vérifications pour garantir la continuité de la sécurité.

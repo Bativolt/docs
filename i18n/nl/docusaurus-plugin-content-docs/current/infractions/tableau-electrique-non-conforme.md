@@ -77,34 +77,6 @@ Volgens artikel **4.2.4** van het AREI moeten alle elektrische installaties voor
 
 ## 4. Benodigdheden en Apparatuur
 
-### 4.1. Automaten
-
-Voor het conform maken van een schakelbord zijn moderne automaten nodig, waaronder thermische en aardlekschakelaars die geschikt zijn voor de installatie.
-
-:::info
-**Voorbeeld:** Een aardlekschakelaar beschermt tegen lekstromen en wordt vooral aanbevolen in vochtige ruimtes.
-:::
-
-![Voorbeeld van Automaten](/img/bativolt-exemple-disjoncteurs.jpg)
-
-### 4.2. Overspanningsbeveiliging
-
-Een overspanningsbeveiliging beschermt apparaten tegen spanningspieken. Voor optimale bescherming moet deze dicht bij het schakelbord worden geïnstalleerd.
-
-> **Tip:** Een kwalitatieve overspanningsbeveiliging vermindert het risico op schade aan apparatuur bij een spanningspiek, wat hun levensduur verlengt.
-
-### 4.3. Kostenoverzicht
-
-De kosten voor het vervangen van een niet-conform schakelbord variëren afhankelijk van de benodigde materialen en de complexiteit van de installatie:
-
-- **Automaten:** €15 tot €50 per stuk, afhankelijk van het type en de capaciteit.
-- **Overspanningsbeveiliging:** €100 tot €200, afhankelijk van de installatie.
-- **Complete Schakelbordinstallatie:** €500 tot €1500, afhankelijk van de specifieke vereisten.
-
-:::tip
-**Budgetadvies:** Vraag offertes aan bij professionals voor een nauwkeurige schatting van de kosten voor het conform maken van uw schakelbord.
-:::
-
 ## Is een controle nodig na vervanging van het verdeelbord? {#remplacement-tableau-controle}
 
 Het AREI noemt een **niet-identieke vervanging** als voorbeeld van een belangrijke wijziging, ook als de kabels behouden blijven. Maak het onderscheid tussen identieke vervanging, belangrijke wijziging en het conform maken van de hele installatie. Zie [de gids § 6.4.7.3 en het voorbeeld van een verwarmingsbord](/docs/guide-rgie/partie-6-controles-installations#controle-modification-extension).

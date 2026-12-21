@@ -62,8 +62,6 @@ Bringing an installation into compliance is an investment in safety. While it ma
 - **Upgrade Cost**: Renovation costs may vary, but proper compliance prevents expenses related to accidents or emergency repairs.
 - **Long-Term Benefit**: A compliant installation is less prone to failures and reduces the risk of incidents.
 
-> **Example**: The average cost for bringing circuits without 30mA differential protection into compliance is estimated between €150 and €300, a small investment for long-term safety.
-
 ## Best Practices for Compliant Electrical Installations
 
 1. **Perform Regular Inspections**: Even a compliant installation may require checks to ensure continued safety.

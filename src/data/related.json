@@ -1,0 +1,714 @@
+{
+  "fr": {
+    "/questions-controle-electrique": [
+      [
+        "validite",
+        "Combien de temps suis-je en ordre après un contrôle positif ?"
+      ],
+      [
+        "periodicite",
+        "Tous les combien de temps faut-il passer le contrôle électrique ?"
+      ],
+      [
+        "neuf",
+        "Quand faire contrôler une maison neuve ?"
+      ]
+    ],
+    "/docs/checklist/controle-parties-communes": [
+      [
+        "communs",
+        "Les parties communes doivent-elles être contrôlées tous les cinq ans ?"
+      ],
+      [
+        "syndic",
+        "Le syndic a fait contrôler l’immeuble. Mon appartement est-il couvert ?"
+      ],
+      [
+        "escalier",
+        "La lumière de l’escalier est sur mon compteur. Est-ce forcément privatif ?"
+      ]
+    ],
+    "/blog/achat-rapport-electrique-negatif-delai-2026": [
+      [
+        "negatif",
+        "Après un contrôle négatif, ai-je 12 ou 18 mois pour me mettre en ordre ?"
+      ],
+      [
+        "acte",
+        "Les 18 mois commencent-ils à la signature du compromis ?"
+      ],
+      [
+        "organisme",
+        "Puis-je changer d’organisme pour la contre-visite ?"
+      ]
+    ],
+    "/vente-logement-dossier-electrique": [
+      [
+        "vente",
+        "Peut-on vendre une maison avec un contrôle électrique négatif ?"
+      ],
+      [
+        "vendeur",
+        "Je vends mon appartement. Dois-je toujours refaire une visite ?"
+      ],
+      [
+        "acheter",
+        "Que demander avant de signer pour une maison à rénover ?"
+      ]
+    ],
+    "/agences-agreees": [
+      [
+        "agree",
+        "Qui peut délivrer le rapport officiel de conformité ?"
+      ],
+      [
+        "devis",
+        "Comment comparer deux offres de contrôle électrique ?"
+      ],
+      [
+        "choisir",
+        "Comment savoir si l’organisme est encore agréé ?"
+      ]
+    ],
+    "/dossier-electrique-exemple": [
+      [
+        "unifilaire",
+        "À quoi sert un schéma unifilaire ?"
+      ],
+      [
+        "position",
+        "C’est quoi un plan de position ?"
+      ],
+      [
+        "c2",
+        "C2 sur mon plan signifie-t-il deuxième étage ?"
+      ]
+    ],
+    "/docs/infractions/schema-electriques-absents": [
+      [
+        "perdus",
+        "J’ai perdu mes schémas. Puis-je avoir un duplicata ?"
+      ],
+      [
+        "absent",
+        "Si les plans sont absents, faut-il refaire tous les câbles ?"
+      ],
+      [
+        "erreur",
+        "La prise C2 du bureau n’est pas dessinée. Que corriger ?"
+      ]
+    ],
+    "/docs/checklist/fin-travaux-electriques": [
+      [
+        "dossier",
+        "Que réclamer à mon électricien en fin de chantier ?"
+      ],
+      [
+        "facture",
+        "La facture suffit-elle à prouver qu’une infraction est levée ?"
+      ],
+      [
+        "annexe",
+        "Ma borne a son propre rapport. Où le ranger ?"
+      ]
+    ],
+    "/hauteur-prises-interrupteurs-appliques-cuisine-salle-de-bain": [
+      [
+        "interrupteur",
+        "À quelle hauteur faut-il placer un interrupteur ?"
+      ],
+      [
+        "sejour",
+        "À quelle hauteur prévoir les prises du salon ?"
+      ],
+      [
+        "chevet",
+        "À quelle hauteur mettre les prises à côté du lit ?"
+      ]
+    ],
+    "/hauteur-prise-sol-belgique": [
+      [
+        "hauteur",
+        "Quel est le minimum légal pour une prise au-dessus du sol ?"
+      ],
+      [
+        "sol",
+        "Faut-il mesurer depuis la dalle brute ou le sol fini ?"
+      ],
+      [
+        "axe",
+        "La hauteur vise-t-elle le centre ou le bord de la prise ?"
+      ]
+    ],
+    "/prise-belge-type-e": [
+      [
+        "broche",
+        "À quoi sert la broche qui dépasse de la prise belge ?"
+      ],
+      [
+        "nombre",
+        "Combien de prises peut-on mettre sur un circuit ?"
+      ],
+      [
+        "double",
+        "Une prise double compte-t-elle pour une ou deux ?"
+      ]
+    ],
+    "/docs/infractions/circuits-mixtes-non-conformes": [
+      [
+        "mixte",
+        "Peut-on mélanger prises et éclairage sur le même circuit ?"
+      ],
+      [
+        "groupe",
+        "Quatre spots commandés par le même interrupteur comptent pour combien ?"
+      ],
+      [
+        "huit",
+        "Avec sept prises et deux groupes de lampes, suis-je encore dans la limite ?"
+      ]
+    ],
+    "/blog/rgie-salle-de-bains-cables-prises": [
+      [
+        "cloison",
+        "Peut-on faire passer un câble derrière le carrelage de la douche ?"
+      ],
+      [
+        "boite",
+        "Puis-je cacher une boîte de dérivation derrière la douche ?"
+      ],
+      [
+        "croquis",
+        "Que dessiner pour demander un avis sur ma douche ?"
+      ]
+    ],
+    "/blog/salle-de-bains-rgie-transition-2025": [
+      [
+        "ancienne-sdb",
+        "Une ancienne salle de bains doit-elle être entièrement refaite depuis 2025 ?"
+      ]
+    ],
+    "/docs/infractions/disjoncteur-differentiel-non-fonctionnel": [
+      [
+        "test",
+        "À quoi sert le bouton TEST du différentiel ?"
+      ],
+      [
+        "panne-test",
+        "Le différentiel ne tombe pas au test. Est-ce grave ?"
+      ],
+      [
+        "coupure",
+        "Pourquoi l’ordinateur s’est-il éteint pendant le test ?"
+      ]
+    ],
+    "/docs/infractions/circuits-non-proteges-differentiel": [
+      [
+        "ma",
+        "Que veulent dire 40 A et 30 mA sur le même appareil ?"
+      ],
+      [
+        "trente",
+        "Pourquoi avoir un 30 mA si j’ai déjà un 300 mA ?"
+      ],
+      [
+        "differentiel",
+        "Un différentiel remplace-t-il un disjoncteur ?"
+      ]
+    ],
+    "/docs/infractions/absence-terre-sur-prises": [
+      [
+        "terre",
+        "La broche est présente mais le contrôleur indique absence de terre. Pourquoi ?"
+      ],
+      [
+        "ancienne-prise",
+        "Toutes mes anciennes prises sans broche sont-elles interdites ?"
+      ],
+      [
+        "adaptateur",
+        "Un adaptateur peut-il créer une terre sur une ancienne prise ?"
+      ]
+    ],
+    "/docs/infractions/resistance-terre-non-conforme": [
+      [
+        "ohm",
+        "Ma terre est à 46 ohms. Faut-il automatiquement ajouter un piquet ?"
+      ],
+      [
+        "piquet",
+        "Combien de piquets faut-il pour obtenir une bonne terre ?"
+      ],
+      [
+        "copro-terre",
+        "La terre est commune dans notre immeuble. Qui prévenir ?"
+      ]
+    ],
+    "/docs/infractions/perte-electricite-isolation": [
+      [
+        "isolement",
+        "Que veut dire une perte d’isolement sur mon rapport ?"
+      ],
+      [
+        "mega",
+        "0,35 MΩ et 35 Ω indiquent-ils la même chose ?"
+      ],
+      [
+        "humide",
+        "Le problème apparaît après la pluie. Que noter pour le dépanneur ?"
+      ]
+    ],
+    "/docs/infractions/liaisons-equipotentielles-non-realisees": [
+      [
+        "liaison",
+        "À quoi sert la liaison équipotentielle ?"
+      ],
+      [
+        "tuyau",
+        "Un tuyau métallique peut-il remplacer ma prise de terre ?"
+      ]
+    ],
+    "/lampe-qui-clignote": [
+      [
+        "scintille",
+        "Pourquoi mes spots LED clignotent-ils quand je baisse le variateur ?"
+      ],
+      [
+        "plusieurs-lampes",
+        "Les lampes deviennent très fortes puis très faibles dans plusieurs pièces. Que faire ?"
+      ],
+      [
+        "une-lampe",
+        "Une seule ampoule clignote sur trois. Dois-je remplacer les trois ?"
+      ]
+    ],
+    "/compatibilite-spots-led": [
+      [
+        "gu10",
+        "Comment reconnaître un culot GU10 ou GU5.3 sur l’emballage ?"
+      ],
+      [
+        "halogene",
+        "Puis-je remplacer tous mes spots halogènes par des LED ?"
+      ],
+      [
+        "dim",
+        "Que veut dire dimmable sur une ampoule ?"
+      ]
+    ],
+    "/lumens-lux-watts": [
+      [
+        "lumens",
+        "Combien de lumens faut-il pour remplacer une ampoule de 60 W ?"
+      ],
+      [
+        "lux",
+        "Quelle différence entre lumens et lux ?"
+      ],
+      [
+        "watt",
+        "Une LED de 10 W éclaire-t-elle toujours plus qu’une de 8 W ?"
+      ]
+    ],
+    "/mesurer-eclairement-lux": [
+      [
+        "telephone",
+        "Mon téléphone peut-il servir de luxmètre ?"
+      ],
+      [
+        "bureau",
+        "Où mesurer la lumière d’un bureau ?"
+      ],
+      [
+        "moyenne",
+        "Une seule mesure au milieu de la pièce suffit-elle ?"
+      ]
+    ],
+    "/spots-led-angle": [
+      [
+        "angle",
+        "Quelle différence entre un spot de 24° et un de 60° ?"
+      ],
+      [
+        "diametre",
+        "Quel diamètre éclaire un spot de 60° placé à deux mètres du plan ?"
+      ],
+      [
+        "rail",
+        "Un spot sur rail éclaire-t-il plus large qu’un encastré ?"
+      ]
+    ],
+    "/temperature-couleur-cct": [
+      [
+        "kelvin",
+        "Pour le salon, choisir 2 700 K ou 4 000 K ?"
+      ],
+      [
+        "chaleur",
+        "Une LED à 6 500 K chauffe-t-elle davantage ?"
+      ],
+      [
+        "blanc",
+        "Pourquoi mes deux lampes à 3 000 K semblent différentes ?"
+      ]
+    ],
+    "/types-raccordement-electrique-belgique": [
+      [
+        "mono",
+        "Du 2 × 230 V, est-ce du triphasé ?"
+      ],
+      [
+        "tri",
+        "Quelle différence entre 3 × 230 V et 3 × 400 V + N ?"
+      ],
+      [
+        "neutre",
+        "Comment savoir si j’ai un neutre à la maison ?"
+      ]
+    ],
+    "/bornes-recharge-belgique": [
+      [
+        "borne",
+        "Une borne de 22 kW chargera-t-elle toujours à 22 kW ?"
+      ],
+      [
+        "ac",
+        "Ma voiture accepte 150 kW. Pourquoi seulement 11 kW à la maison ?"
+      ],
+      [
+        "temps",
+        "Combien de temps pour récupérer 40 kWh à 7,4 kW ?"
+      ]
+    ],
+    "/bornes-recharge-protections-controle": [
+      [
+        "borne-controle",
+        "Faut-il faire contrôler une borne de recharge chez soi ?"
+      ],
+      [
+        "dc",
+        "Pourquoi parle-t-on de courant continu dans la protection d’une borne AC ?"
+      ],
+      [
+        "dossier-borne",
+        "Que garder après l’installation d’une borne ?"
+      ]
+    ],
+    "/bornes-recharge-reseau-copropriete": [
+      [
+        "parking",
+        "Je veux une borne dans un parking commun. Par où commencer ?"
+      ],
+      [
+        "dynamique",
+        "À quoi sert le délestage dynamique ?"
+      ],
+      [
+        "partage",
+        "Comment partager la puissance entre plusieurs voitures ?"
+      ]
+    ],
+    "/formation-photovoltaique": [
+      [
+        "kwc",
+        "Un panneau de 500 Wc produit-il 500 kWh par an ?"
+      ],
+      [
+        "seize",
+        "Seize panneaux de 500 Wc représentent quelle puissance ?"
+      ],
+      [
+        "onduleur",
+        "À quoi sert l’onduleur photovoltaïque ?"
+      ]
+    ],
+    "/formation-photovoltaique/cellules": [
+      [
+        "cellule",
+        "Quelle différence entre une cellule et un panneau solaire ?"
+      ],
+      [
+        "chaud",
+        "Pourquoi les panneaux produisent-ils parfois moins quand il fait très chaud ?"
+      ]
+    ],
+    "/formation-photovoltaique/lire-fiche-technique": [
+      [
+        "fiche",
+        "Que signifie Voc sur une fiche photovoltaïque ?"
+      ],
+      [
+        "isc",
+        "Que signifie Isc sur la fiche du panneau ?"
+      ],
+      [
+        "stc",
+        "Pourquoi ma production réelle ne correspond-elle pas à la fiche STC ?"
+      ]
+    ],
+    "/formation-photovoltaique/technologies": [
+      [
+        "bifacial",
+        "Un panneau bifacial produit-il deux fois plus ?"
+      ],
+      [
+        "technologie",
+        "TOPCon ou HJT, que regarder au-delà du nom ?"
+      ]
+    ],
+    "/dossier-photovoltaique-rescert-controle": [
+      [
+        "rescert",
+        "Un certificat RESCert remplace-t-il le contrôle électrique ?"
+      ],
+      [
+        "documents-pv",
+        "Quels documents demander après la pose de panneaux ?"
+      ],
+      [
+        "extension-pv",
+        "J’ajoute des panneaux à une installation existante. Que conserver ?"
+      ]
+    ],
+    "/blog/loi-ohm-exemple": [
+      [
+        "ohm-loi",
+        "Comment calculer le courant avec 12 V et 120 Ω ?"
+      ],
+      [
+        "ampere",
+        "Combien de milliampères y a-t-il dans un ampère ?"
+      ],
+      [
+        "puissance",
+        "Un appareil résistif de 2 300 W sous 230 V absorbe combien ?"
+      ]
+    ],
+    "/mise-en-conformite-appartement-bruxelles": [
+      [
+        "bruxelles",
+        "Je viens d’acheter un appartement à Bruxelles. Qui contacter pour les infractions ?"
+      ],
+      [
+        "bruxelles-sans",
+        "Je n’ai aucun rapport pour mon appartement à Bruxelles. Par où commencer ?"
+      ]
+    ],
+    "/docs/checklist/acces-installation": [
+      [
+        "acces",
+        "Dois-je donner accès à la cave le jour du contrôle ?"
+      ],
+      [
+        "meubles",
+        "Faut-il déplacer les meubles pour le contrôle ?"
+      ]
+    ],
+    "/docs/checklist/identification-compteurs": [
+      [
+        "ean",
+        "Le code EAN est-il le numéro de mon compteur ?"
+      ],
+      [
+        "plusieurs-compteurs",
+        "Dans une cave avec dix compteurs, comment identifier le mien ?"
+      ]
+    ],
+    "/docs/checklist/dossier-electrique": [
+      [
+        "archives",
+        "Dois-je jeter les anciens plans après rénovation ?"
+      ],
+      [
+        "numerique",
+        "Comment organiser mon dossier électrique numérique ?"
+      ]
+    ],
+    "/nbn-belac-agrement": [
+      [
+        "belac",
+        "Quelle différence entre BELAC et un organisme agréé ?"
+      ],
+      [
+        "nbn",
+        "Une norme NBN et le RGIE, est-ce la même chose ?"
+      ]
+    ]
+  },
+  "nl": {
+    "/questions-controle-electrique": [
+      [
+        "validite",
+        "Hoe lang is mijn elektrische keuring geldig?"
+      ],
+      [
+        "important",
+        "Wat is een belangrijke wijziging volgens het AREI?"
+      ],
+      [
+        "plans",
+        "Wanneer moet ik mijn schema’s bijwerken en opnieuw laten keuren?"
+      ]
+    ],
+    "/docs/checklist/controle-parties-communes": [
+      [
+        "communs",
+        "Hoe vaak moeten gemeenschappelijke delen gekeurd worden?"
+      ]
+    ],
+    "/hauteur-prises-interrupteurs-appliques-cuisine-salle-de-bain": [
+      [
+        "interrupteur",
+        "Hoe hoog plaats ik een lichtschakelaar?"
+      ],
+      [
+        "cuisine-hauteur",
+        "Hoe hoog boven het werkblad komen de stopcontacten?"
+      ],
+      [
+        "chevet",
+        "Hoe hoog komen stopcontacten bij het bed?"
+      ]
+    ],
+    "/docs/infractions/circuits-mixtes-non-conformes": [
+      [
+        "mixte",
+        "Mogen verlichting en stopcontacten op één kring?"
+      ],
+      [
+        "groupe",
+        "Tellen vier spots op één schakelaar als vier punten?"
+      ]
+    ],
+    "/docs/infractions/schema-electriques-absents": [
+      [
+        "perdus",
+        "Ik ben mijn plannen kwijt. Kan ik een kopie krijgen?"
+      ]
+    ],
+    "/blog/achat-rapport-electrique-negatif-delai-2026": [
+      [
+        "negatif",
+        "Heb ik na aankoop 12 of 18 maanden om alles in orde te brengen?"
+      ]
+    ],
+    "/docs/infractions/disjoncteur-differentiel-non-fonctionnel": [
+      [
+        "test",
+        "Wat doet de testknop van de differentieel?"
+      ]
+    ],
+    "/compatibilite-spots-led": [
+      [
+        "dim",
+        "Wat betekent dimbare led?"
+      ]
+    ],
+    "/temperature-couleur-cct": [
+      [
+        "kelvin",
+        "Kies ik 2700 K of 4000 K voor de woonkamer?"
+      ]
+    ],
+    "/bornes-recharge-belgique": [
+      [
+        "borne",
+        "Laadt een laadpaal van 22 kW altijd op 22 kW?"
+      ]
+    ],
+    "/formation-photovoltaique": [
+      [
+        "kwc",
+        "Levert een paneel van 500 Wp elk jaar 500 kWh?"
+      ]
+    ]
+  },
+  "en": {
+    "/questions-controle-electrique": [
+      [
+        "validite",
+        "How long is my electrical certificate valid for?"
+      ],
+      [
+        "important",
+        "What is a major electrical modification?"
+      ],
+      [
+        "plans",
+        "When must I update the plans and arrange a new inspection?"
+      ]
+    ],
+    "/docs/checklist/controle-parties-communes": [
+      [
+        "communs",
+        "How often are shared residential areas inspected?"
+      ]
+    ],
+    "/hauteur-prises-interrupteurs-appliques-cuisine-salle-de-bain": [
+      [
+        "interrupteur",
+        "How high should a light switch be?"
+      ],
+      [
+        "cuisine-hauteur",
+        "How high above the kitchen worktop should sockets go?"
+      ],
+      [
+        "chevet",
+        "How high should bedside sockets be?"
+      ]
+    ],
+    "/docs/infractions/circuits-mixtes-non-conformes": [
+      [
+        "mixte",
+        "Can lights and sockets share one circuit?"
+      ],
+      [
+        "groupe",
+        "Do four spots on one switch count as four points?"
+      ]
+    ],
+    "/docs/infractions/schema-electriques-absents": [
+      [
+        "perdus",
+        "Can I get copies of lost electrical plans?"
+      ]
+    ],
+    "/blog/achat-rapport-electrique-negatif-delai-2026": [
+      [
+        "negatif",
+        "Do I have 12 or 18 months after buying a home?"
+      ]
+    ],
+    "/docs/infractions/disjoncteur-differentiel-non-fonctionnel": [
+      [
+        "test",
+        "What does the RCD test button do?"
+      ]
+    ],
+    "/compatibilite-spots-led": [
+      [
+        "dim",
+        "What does dimmable LED mean?"
+      ]
+    ],
+    "/temperature-couleur-cct": [
+      [
+        "kelvin",
+        "Should I choose 2700 K or 4000 K in my living room?"
+      ]
+    ],
+    "/bornes-recharge-belgique": [
+      [
+        "borne",
+        "Does a 22 kW charger always deliver 22 kW?"
+      ]
+    ],
+    "/formation-photovoltaique": [
+      [
+        "kwc",
+        "Does a 500 Wp panel produce 500 kWh per year?"
+      ]
+    ]
+  }
+}

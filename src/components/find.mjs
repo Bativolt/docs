@@ -1,3 +1,4 @@
+import { recommended } from './intent.mjs';
 const featured = {
   'salle de bains': 'blog/rgie-salle-de-bains-cables-prises',
   badkamer: 'blog/rgie-salle-de-bains-cables-prises',
@@ -65,7 +66,8 @@ export function prepare(pages) {
     title,
     url,
     name: normalize(title),
-    parts: sections.map(([id, h, p]) => ({
+    parts: sections.map(([id, h, p, guide]) => ({
+      guide,
       id,
       h,
       heading: normalize(h),
@@ -139,38 +141,93 @@ export function find(pages, query) {
   // A timing question is not a request to diagnose a dwelling or a report.
   // Specific negative-report or high-voltage cases retain their own routing.
   const inspectionTiming =
-    /\b(quand|wanneer|when|how often|hoe vaak|periodicite|frequence)\b/.test(q) &&
-    /\b(controle|keuring|keuren|inspection|conformity check|gelijkvormigheidscontrole|controlebezoek)\b/.test(q) &&
-    !/negati|defavor|ongunst|afgekeur|fail|high voltage|haute tension|hoogspanning|non domest|non domestic|niet huishoud|industri/.test(q);
+    !/apres (des |les )?travaux|borne|solaire|photovolta|vente|parties communes|copropriete/.test(
+      q,
+    ) &&
+    /\b(quand|wanneer|when|how often|hoe vaak|periodicite|frequence)\b/.test(
+      q,
+    ) &&
+    /\b(controle|keuring|keuren|inspection|conformity check|gelijkvormigheidscontrole|controlebezoek)\b/.test(
+      q,
+    ) &&
+    !/negati|defavor|ongunst|afgekeur|fail|high voltage|haute tension|hoogspanning|non domest|non domestic|niet huishoud|industri/.test(
+      q,
+    );
   const primary = inspectionTiming
     ? 'questions-controle-electrique'
     : route
-    ? route[0]
-    : /3x230/.test(q) && /3x400/.test(q)
-      ? 'types-raccordement-electrique-belgique'
-      : count
-        ? 'prise-belge-type-e'
-        : ungrounded
-          ? 'questions-controle-electrique'
-          : /unifilaire|eendraad|single line/.test(q) &&
-              /position|situatie|layout/.test(q)
-            ? 'dossier-electrique-exemple'
-            : /lumen/.test(q) && /lux/.test(q)
-              ? 'lumens-lux-watts'
-              : wet && socket
-                ? 'blog/rgie-salle-de-bains-cables-prises'
-                : height
-                  ? 'hauteur-prise-sol-belgique'
-                  : Object.hasOwn(featured, q)
-                    ? featured[q]
-                    : null;
+      ? route[0]
+      : /3x230/.test(q) && /3x400/.test(q)
+        ? 'types-raccordement-electrique-belgique'
+        : count
+          ? 'prise-belge-type-e'
+          : ungrounded
+            ? 'questions-controle-electrique'
+            : /unifilaire|eendraad|single line/.test(q) &&
+                /position|situatie|layout/.test(q)
+              ? 'dossier-electrique-exemple'
+              : /lumen/.test(q) && /lux/.test(q)
+                ? 'lumens-lux-watts'
+                : wet && socket
+                  ? 'blog/rgie-salle-de-bains-cables-prises'
+                  : height
+                    ? 'hauteur-prise-sol-belgique'
+                    : Object.hasOwn(featured, q)
+                      ? featured[q]
+                      : null;
   const results = [];
+  const forum = pages.find((p) => p.url.endsWith('/forum'));
+  const candidate = recommended(forum?.parts, q, terms);
+  const suggestion =
+    candidate &&
+    ![
+      'q-lampe-qui-clignote',
+      'q-mise-en-conformite-appartement-bruxelles',
+      'q-schema-electriques-absents',
+    ].includes(candidate.id)
+      ? candidate
+      : null;
+  const chosen =
+    suggestion &&
+    (!primary ||
+      suggestion.heading === q ||
+      inspectionTiming ||
+      route ||
+      suggestion.id === 'q-cuisine-hauteur' ||
+      suggestion.id === 'q-lavabo' ||
+      suggestion.id === 'q-evier' ||
+      suggestion.id === 'q-chevet');
+  if (chosen) {
+    const guide = pages.find((p) => p.url === suggestion.guide);
+    results.push({
+      title: forum.title,
+      url: forum.url + '#' + suggestion.id,
+      h: suggestion.h,
+      score: 8000,
+      priority: true,
+      matched: terms.length,
+      text: suggestion.text,
+    });
+    if (guide)
+      results.push({
+        title: guide.title,
+        url: guide.url,
+        h: '',
+        score: 7000,
+        matched: 0,
+        text: guide.parts[0].text,
+      });
+  }
+
   for (const { title, name, url, parts } of pages) {
-    const order = inspectionTiming ? undefined : route?.findIndex((x) => url.endsWith('/' + x));
+    if (chosen && (url === forum.url || url === suggestion.guide)) continue;
+    const order = inspectionTiming
+      ? undefined
+      : route?.findIndex((x) => url.endsWith('/' + x));
     if (order === -1) continue;
     let best;
     for (const { id, h, heading, body, text } of parts) {
-      if (!text) continue;
+      if (!text || (url.endsWith('/forum') && !id)) continue;
       let matched = 0,
         score = 0;
       for (let i = 0; i < terms.length; i++) {
@@ -202,14 +259,14 @@ export function find(pages, query) {
       const target = inspectionTiming
         ? id === 'quand-controle-electrique'
         : route
-        ? !id
-        : count
-          ? id === 'nombre'
-          : ungrounded
-            ? /sans-terre|zonder-aarding|without-earth/.test(id)
-            : wet && socket
-              ? id.startsWith('4-')
-              : !id;
+          ? !id
+          : count
+            ? id === 'nombre'
+            : ungrounded
+              ? /sans-terre|zonder-aarding|without-earth/.test(id)
+              : wet && socket
+                ? id.startsWith('4-')
+                : !id;
       const priority = target && primary && url.endsWith('/' + primary);
       if (route && !inspectionTiming && !id) score += 2000 - order * 500;
       else if (

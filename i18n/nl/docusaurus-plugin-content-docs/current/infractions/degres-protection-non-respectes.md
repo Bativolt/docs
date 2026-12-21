@@ -102,28 +102,6 @@ De **AREI-normen** vereisen strikte naleving van beschermingsgraden. Bij een con
 
 ## 4. Oplossingen voor Niet-naleving
 
-### 4.1. Inspectie door een Gekwalificeerde Elektricien
-
-Een professional kan de niet-conformiteiten identificeren en aanbevelingen doen om de installatie veilig te maken.
-
-> **💡 Tip:** Plan regelmatig controles in met een elektricien om problemen met de bescherming voor te zijn.
-
----
-
-### 4.2. Upgraden van de Installatie
-
-Afhankelijk van de behoeften kan het nodig zijn om inferieure apparatuur te vervangen of bepaalde elementen opnieuw te installeren.
-
-| **Type Upgrade**                     | **Geschatte Kosten**   |
-|--------------------------------------|------------------------|
-| Vervangen van afdekplaten            | €10 - €20 per stuk     |
-| Toevoegen van deksels voor kasten    | €50 - €100             |
-| Installatie van beschermbuizen       | Afhankelijk van lengte en type |
-
-> **Investeren in Veiligheid:** Hoewel kostbaar, garandeert een upgrade de bescherming van gebruikers en eigendommen.
-
----
-
 ## Conclusie
 
 Het naleven van beschermingsgraden is essentieel voor de veiligheid van elektrische installaties. Gebrek aan bescherming kan leiden tot ernstige risico’s, waaronder elektrocutie en brand. Als u twijfelt over de conformiteit van uw installatie, schakel dan een professional in om problemen te identificeren en op te lossen. Het respecteren van de beschermingsnormen is noodzakelijk voor een veilige en conforme elektrische omgeving.

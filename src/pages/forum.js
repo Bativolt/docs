@@ -2,6 +2,7 @@ import React, { useState, useEffect } from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import { useText } from '../components/atlas';
+import questions from '../data/questions.json';
 import examples from '../data/examples.json';
 import review from '../data/forum.json';
 import styles from './forum.module.css';
@@ -14,6 +15,19 @@ export default function Forum() {
     [error, warn] = useState(''),
     [filter, search] = useState(''),
     [reply, respond] = useState(null);
+  const [category, select] = useState('');
+  const [participate, toggle] = useState(false);
+  const [pending, remember] = useState(null);
+  const labels = {
+    controle: t('Contrôle', 'Keuring', 'Inspections'),
+    travaux: t('Travaux', 'Werken', 'Changes'),
+    plans: t('Schémas', 'Schema’s', 'Drawings'),
+    prises: t('Prises et commandes', 'Stopcontacten', 'Sockets'),
+    bains: t('Salle de bains', 'Badkamer', 'Bathroom'),
+    securite: t('Sécurité', 'Veiligheid', 'Safety'),
+    lumiere: t('Éclairage', 'Verlichting', 'Lighting'),
+    energie: t('Énergie', 'Energie', 'Energy'),
+  };
   const me = data.viewer,
     signup = mode === 'signup';
   const title = t(
@@ -99,6 +113,9 @@ export default function Forum() {
     }
   }
   useEffect(() => {
+    if (location.hash === '#account') toggle(true);
+  }, []);
+  useEffect(() => {
     send().then(() =>
       document.getElementById(location.hash.slice(1))?.scrollIntoView(),
     );
@@ -112,7 +129,15 @@ export default function Forum() {
     const b = Object.fromEntries(new FormData(el));
     if (await send({ ...b, action, parent, lang, pro: b.pro === 'yes' })) {
       el.reset();
-      respond(null);
+      select('');
+
+      if ((action === 'login' || action === 'signup') && pending) {
+        respond(pending);
+        requestAnimationFrame(() =>
+          document.getElementById('q-' + pending)?.scrollIntoView(),
+        );
+        remember(null);
+      } else respond(null);
       search('');
     }
   };
@@ -164,16 +189,50 @@ export default function Forum() {
     );
   }
   const rows = data.posts.filter((r) => r.lang === lang);
-  const editorial = [...examples, ...review.answers].filter(
+  const editorial = [...review.answers, ...examples, ...questions].filter(
     (x) => x.lang === lang && !review.hidden.includes(x.id),
   );
   const free = rows.filter(
     (r) => !r.parent && !editorial.some((x) => x.id === r.id),
   );
-  const matches = (r) =>
-    (r.question || r.text || '')
+  const normal = (s) =>
+    s
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
       .toLowerCase()
-      .includes(filter.trim().toLowerCase());
+      .replace(/[^a-z0-9]+/g, ' ')
+      .trim();
+  const terms = normal(filter)
+    .split(' ')
+    .filter(
+      (x) =>
+        x.length > 1 &&
+        ![
+          'les',
+          'des',
+          'la',
+          'le',
+          'une',
+          'un',
+          'du',
+          'de',
+          'en',
+          'je',
+          'que',
+          'mon',
+          'ma',
+          'pour',
+        ].includes(x),
+    );
+  const matches = (r) =>
+    (!category || r.category === category) &&
+    terms.every((term) =>
+      normal((r.question || r.text) + ' ' + (r.answer || '')).includes(
+        term.replace(/s$/, ''),
+      ),
+    );
+  const shown = [...free, ...editorial].filter(matches);
+
   return (
     <Layout title={title} description={desc}>
       <main className={styles.wrap}>
@@ -184,6 +243,18 @@ export default function Forum() {
             </small>
             <h1>{title}</h1>
             <p>{desc}</p>
+            <div className={styles.metrics}>
+              {editorial.length}{' '}
+              {t(
+                'questions et réponses',
+                'vragen en antwoorden',
+                'questions and answers',
+              )}{' '}
+              ·{' '}
+              <a href="#account" onClick={() => toggle(true)}>
+                {t('Participer', 'Meedoen', 'Join in')} ↗
+              </a>
+            </div>
             {rules} ·{' '}
             {t(
               'Danger immédiat ? Mettez-vous à l’abri et appelez le 112.',
@@ -192,7 +263,22 @@ export default function Forum() {
             )}
           </header>
           <div className={styles.grid}>
-            <aside className="community" id="account">
+            <aside
+              className={
+                'community ' + (!me && !participate ? styles.compact : '')
+              }
+              id="account"
+            >
+              {!me && !participate && (
+                <button className={styles.join} onClick={() => toggle(true)}>
+                  {t(
+                    'Poser une question ou répondre',
+                    'Een vraag stellen of reageren',
+                    'Ask or reply',
+                  )}{' '}
+                  →
+                </button>
+              )}
               {me ? (
                 <>
                   <strong>{me.name}</strong>
@@ -304,7 +390,26 @@ export default function Forum() {
                   'Find a question…',
                 )}
               />
-              {![...free, ...editorial].some(matches) && (
+              <nav className={styles.chips}>
+                {[
+                  '',
+                  ...Object.keys(labels).filter((k) =>
+                    editorial.some((r) => r.category === k),
+                  ),
+                ].map((k) => (
+                  <button
+                    key={k}
+                    aria-pressed={category === k}
+                    onClick={() => select(k)}
+                  >
+                    {labels[k] || t('Tout', 'Alles', 'All')}
+                  </button>
+                ))}
+              </nav>
+              <small aria-live="polite">
+                {shown.length} / {free.length + editorial.length}
+              </small>
+              {!shown.length && (
                 <p>
                   {t(
                     'Aucune question trouvée.',
@@ -313,11 +418,25 @@ export default function Forum() {
                   )}
                 </p>
               )}
-              {[...free, ...editorial].filter(matches).map((r) => (
+              {shown.map((r) => (
                 <section key={r.id} className={r.author ? 'community' : ''}>
                   <div className={styles.q}>
                     {r.author && member(r)}
-                    <h2 id={'q-' + r.id}>
+                    <a
+                      className={styles.permalink}
+                      href={'#q-' + r.id}
+                      aria-label={t(
+                        'Lien permanent',
+                        'Permanente link',
+                        'Permalink',
+                      )}
+                    >
+                      #
+                    </a>
+                    <h2
+                      data-guide={r.guide ? prefix + r.guide : undefined}
+                      id={'q-' + r.id}
+                    >
                       {r.duplicate ? (
                         <a
                           href={'#q-' + r.duplicate}
@@ -378,7 +497,13 @@ export default function Forum() {
                           </button>
                         )
                       ) : (
-                        <a href="#account">
+                        <a
+                          href="#account"
+                          onClick={() => {
+                            toggle(true);
+                            remember(r.id);
+                          }}
+                        >
                           {login} · {answer}
                         </a>
                       ))}

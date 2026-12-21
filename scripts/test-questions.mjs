@@ -69,6 +69,7 @@ const cases = [
 ];
 const exactCases = cases.slice(0,12);
 const timing = [
+  ['fr','Quand dois-je repasser mon contrôle électrique ?', 'questions-controle-electrique#quand-controle-electrique'],
   ['fr','Quand dois je passer le contrôle de conformité électrique','questions-controle-electrique#quand-controle-electrique'],
   ['nl','Wanneer moet ik mijn elektrische installatie laten keuren?','questions-controle-electrique#quand-controle-electrique'],
   ['en','When do I need an electrical conformity inspection?','questions-controle-electrique#quand-controle-electrique'],

@@ -168,7 +168,7 @@ export default function SearchBar({ hero = false }) {
   const extracts = useMemo(
     () =>
       answer?.mode === 'guides' ||
-      (!answer && hits[0]?.priority && q.trim().split(/\s+/).length >= 2)
+      (!answer && hits[0]?.priority && q.trim().length >= 4)
         ? extractAnswers(hits, q)
         : [],
     [answer, hits, q],
@@ -176,7 +176,7 @@ export default function SearchBar({ hero = false }) {
   const references = generated ? answer.sources : extracts;
   const primaryLabel = {fr: 'Références à consulter', nl: 'Naslagbronnen', en: 'References to check'}[currentLocale];
   const primary = [...new Map(references.flatMap(({url}) => primarySourcesFor(currentLocale, url)).map(source => [source.href, source])).values()];
-  const related = hits.filter(
+  const related = hits.filter(x=>!references[0]?.url.includes('/forum#')||x.url!==hits[1]?.url).filter(
     (item) => !references.some((source) => source.url === item.url),
   );
   function show() {
@@ -324,9 +324,7 @@ export default function SearchBar({ hero = false }) {
                       </button>
                     ))}
                   </div>
-                  <button className="bv-sample" onClick={() => change(a[11])}>
-                    {a[11]} →
-                  </button>
+                  {[a[11],...{fr:['Combien de temps suis-je en ordre ?','Je rajoute un circuit, faut-il un contrôle ?','À quelle hauteur placer mon interrupteur ?','Pourquoi ma lampe clignote ?'],nl:['Hoe lang is mijn keuring geldig?', 'Hoe hoog plaats ik een lichtschakelaar?'],en:['How long is my inspection valid?', 'How high should a light switch be?']}[currentLocale]].map(sample=><button key={sample} className="bv-sample" onClick={()=>change(sample)}>{sample} →</button>)}
                 </>
               ) : (
                 <>
@@ -366,6 +364,7 @@ export default function SearchBar({ hero = false }) {
                         </a>
                       </React.Fragment>
                     ))}
+                    {references[0]?.url.includes('/forum#')&&hits[1]?.url&&<a href={hits[1].url}>{hits[1].title} →</a>}
                     {primary.length > 0 && (
                       <aside className="bv-answer-primary" aria-label={primaryLabel}>
                         <strong>{primaryLabel}</strong>

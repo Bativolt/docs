@@ -1,9 +1,9 @@
 ---
-title: "Elektrische keuring in België: 4 veelgestelde AREI-vragen"
-description: "Stopcontact zonder aarding, isolatieweerstand, afgekeurde keuring na aankoop en ontbrekende schema’s: vier antwoorden om je keuringsverslag te lezen."
+title: "Elektrische keuring in België: Veelgestelde AREI-vragen"
+description: "Stopcontact zonder aarding, isolatieweerstand, afgekeurde keuring na aankoop en ontbrekende schema’s: antwoorden om je keuringsverslag te lezen."
 ---
 
-# Elektrische keuring in België: wat doe je bij deze vier vaststellingen?
+# Elektrische keuring in België: wat doe je bij deze vaststellingen?
 
 **Noteer eerst de exacte inbreuk, de meetwaarde met eenheid en de verwijzing naar het AREI.** Twee gelijkaardige omschrijvingen kunnen om een andere aanpak vragen.
 
@@ -61,3 +61,33 @@ Het **eendraadschema** toont bij welke kring een punt hoort. Het **situatieschem
 **Verder lezen:** [Badkamerwerken gestart vóór maart 2025](/blog/salle-de-bains-rgie-transition-2025). Welke regels gelden hangt af van de situatie, niet alleen van de keuringsdatum.
 
 *Wettelijke bron: [AREI, Boek 1, FOD Economie (Franstalige pagina)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).*
+
+## Wat is een belangrijke wijziging volgens het AREI? {#important}
+
+Een wijziging met een bijkomend veiligheidsrisico dat de vorige controle niet dekte. Een extra huishoudelijke kring of niet-identieke vervanging van het bord zijn voorbeelden. Laat ze vóór gebruik keuren.
+
+[RGIE / AREI · 2.11 · 3.1.2.2 · 6.4.7.3 · 6.5.2](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de) · [Forum](/nl/forum#q-important)
+
+## Wanneer moet ik mijn schema’s bijwerken en opnieuw laten keuren? {#plans}
+
+Werk het situatieplan bij elke huishoudelijke wijziging bij. Bij een kleine ingreep volstaat daarnaast een korte gedateerde en ondertekende beschrijving. Bij een belangrijke wijziging zijn beide schema’s en keuring vóór gebruik nodig.
+
+[RGIE / AREI · 2.11 · 3.1.2.2 · 6.4.7.3 · 6.5.2](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de) · [Forum](/nl/forum#q-plans)
+
+## Moet een nieuwe kring gekeurd worden? {#nouveau}
+
+Ja. Een bijkomende huishoudelijke kring is een belangrijke uitbreiding. Werk beide schema’s bij en laat de uitbreiding en haar gevolgen vóór gebruik keuren.
+
+[RGIE / AREI · 2.11 · 3.1.2.2 · 6.4.7.3 · 6.5.2](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de) · [Forum](/nl/forum#q-nouveau)
+
+## Moet ik opnieuw laten keuren voor één extra stopcontact? {#mineur}
+
+Een kleine uitbreiding op een bestaande kring vereist op zichzelf geen voorafgaande keuring. Laat de capaciteit en beveiliging beoordelen. Werk het situatieplan bij en documenteer de wijziging.
+
+[RGIE / AREI · 2.11 · 3.1.2.2 · 6.4.7.3 · 6.5.2](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de) · [Forum](/nl/forum#q-mineur)
+
+## Hoe vaak moeten gemeenschappelijke delen gekeurd worden? {#communs}
+
+Doorgaans om de vijf jaar. Controleer met de syndicus of een overgangsregeling geldt voor een verslag van vóór 1 juni 2023.
+
+[RGIE / AREI · 2.11 · 3.1.2.2 · 6.4.7.3 · 6.5.2](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de) · [Forum](/nl/forum#q-communs)

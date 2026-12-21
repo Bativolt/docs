@@ -2,6 +2,7 @@ import { getStore } from '@netlify/blobs';
 import { createHash, randomBytes, scrypt, timingSafeEqual } from 'node:crypto';
 import { promisify } from 'node:util';
 import review from '../../src/data/forum.json' with { type: 'json' };
+import questions from '../../src/data/questions.json' with { type: 'json' };
 export const config = {
   path: '/api/forum',
   rateLimit: { windowLimit: 25, windowSize: 60, aggregateBy: ['ip', 'domain'] },
@@ -171,6 +172,7 @@ export async function serve(req, store) {
         await change(store, 'posts', (rows = []) => {
           if (
             parent &&
+            !questions.some((x) => x.lang === lang && x.id === parent) &&
             ![
               'lampe-qui-clignote',
               'mise-en-conformite-appartement-bruxelles',

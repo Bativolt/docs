@@ -1,9 +1,9 @@
 ---
-title: "Contrôle électrique en Belgique : 4 questions fréquentes sur le RGIE"
-description: "Prise sans terre, mesure d’isolement, contrôle négatif après un achat et schémas manquants : quatre réponses pour lire votre rapport électrique."
+title: "Contrôle électrique en Belgique : questions fréquentes sur le RGIE"
+description: "Prise sans terre, mesure d’isolement, contrôle négatif après un achat et schémas manquants : des réponses pour lire votre rapport électrique."
 ---
 
-# Contrôle électrique en Belgique : que faire face à ces 4 constats ?
+# Contrôle électrique en Belgique : que faire face à ces constats ?
 
 **Commencez par relever les mots exacts de l’infraction, la mesure et son unité, puis la référence au règlement.** Cela évite de confondre deux constats qui se ressemblent mais ne demandent pas le même suivi.
 
@@ -61,3 +61,33 @@ Le **schéma unifilaire** indique à quel circuit appartient un point ; le **pla
 **Autre cas au blog :** [Salle de bains, chantier commencé avant mars 2025](/blog/salle-de-bains-rgie-transition-2025). Le bon régime dépend du cas, pas seulement de la date du contrôle.
 
 *Référence réglementaire : [RGIE, Livre 1, SPF Économie](https://economie.fgov.be/fr/publications/reglement-general-sur-les).*
+
+## C’est quoi une modification importante au sens du RGIE ? {#important}
+
+C’est un changement qui ajoute un impact sur la sécurité des personnes ou des biens non couvert par un contrôle antérieur. Ajouter un circuit domestique ou remplacer le tableau par un modèle non identique en sont des exemples. Faites contrôler avant mise en usage.
+
+[RGIE / AREI · 2.11 · 3.1.2.2 · 6.4.7.3 · 6.5.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [Forum](/forum#q-important)
+
+## Quand faut-il adapter les plans et repasser un contrôle ? {#plans}
+
+Pour toute modification ou extension domestique, mettez à jour le plan de position. Si elle est mineure, une description datée et signée peut remplacer un nouvel unifilaire. Si elle est importante, adaptez les deux plans et faites contrôler avant mise en usage.
+
+[RGIE / AREI · 2.11 · 3.1.2.2 · 6.4.7.3 · 6.5.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [Forum](/forum#q-plans)
+
+## J’ajoute un circuit au tableau. Dois-je refaire le contrôle ? {#nouveau}
+
+Oui. En domestique, ajouter un circuit est une extension importante. Faites actualiser l’unifilaire et le plan de position, puis contrôler la partie ajoutée et ses effets sur l’existant avant mise en usage.
+
+[RGIE / AREI · 2.11 · 3.1.2.2 · 6.4.7.3 · 6.5.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [Forum](/forum#q-nouveau)
+
+## J’ajoute une prise sur un circuit existant. Faut-il une réception ? {#mineur}
+
+Si l’ajout est non important, il ne déclenche pas à lui seul de nouveau contrôle préalable. Faites vérifier la capacité du circuit, ses protections et l’impact des travaux. Actualisez le plan de position et documentez l’ajout.
+
+[RGIE / AREI · 2.11 · 3.1.2.2 · 6.4.7.3 · 6.5.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [Forum](/forum#q-mineur)
+
+## Les parties communes doivent-elles être contrôlées tous les cinq ans ? {#communs}
+
+En principe oui. Depuis le 1er juin 2023 les communs résidentiels sont non domestiques. Une échéance antérieure à cette réforme peut rester applicable sous conditions. Vérifiez le rapport avec le syndic.
+
+[RGIE / AREI · 2.11 · 3.1.2.2 · 6.4.7.3 · 6.5.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les) · [Forum](/forum#q-communs)

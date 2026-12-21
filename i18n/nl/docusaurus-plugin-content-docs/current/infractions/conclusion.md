@@ -73,8 +73,6 @@ Het op orde brengen van een installatie is een investering in veiligheid. Hoewel
 - **Kosten van een upgrade**: Renovaties kunnen variëren in prijs, maar conformiteit voorkomt de kosten van ongelukken of noodreparaties.
 - **Voordelen op lange termijn**: Een conforme installatie is minder vatbaar voor storingen en vermindert het risico op incidenten.
 
-> **Voorbeeld**: De gemiddelde kosten voor het op orde brengen van circuits zonder 30mA differentiële bescherming liggen tussen de €150 en €300, een minimale investering voor lange termijn veiligheid.
-
 ---
 
 ## Goede Praktijken voor Conforme Elektrische Installaties

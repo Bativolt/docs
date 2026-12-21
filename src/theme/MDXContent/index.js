@@ -1,4 +1,6 @@
 import React from 'react';
+import relatedQuestions from '../../data/related.json';
+import Workbench from '../../components/Workbench';
 import Original from '@theme-original/MDXContent';
 import Link from '@docusaurus/Link';
 import { useLocation } from '@docusaurus/router';
@@ -101,7 +103,9 @@ export default function MDXContent(props) {
   const content = <Original {...props} />;
   if (
     !path ||
-    /^\/(policy|regles-forum|disclaimer|blog(\/page\/.*|\/tags.*|\/authors.*)?)$/.test(path)
+    /^\/(policy|regles-forum|disclaimer|blog(\/page\/.*|\/tags.*|\/authors.*)?)$/.test(
+      path,
+    )
   )
     return content;
   const [, keys, service, ...question] = topics.find(([rx]) => rx.test(path));
@@ -113,6 +117,31 @@ export default function MDXContent(props) {
   return (
     <>
       {content}
+      {/hauteur-prise|questions-controle|circuits-mixtes/.test(path) && (
+        <div className="bv-figure">
+          <Workbench
+            initial={
+              path.includes('mixtes') ? 2 : path.includes('controle') ? 1 : 0
+            }
+          />
+        </div>
+      )}
+      {relatedQuestions[lang]?.[path] && (
+        <aside className="bv-related">
+          <strong>
+            {t(
+              'Questions sur ce sujet',
+              'Vragen over dit onderwerp',
+              'Questions about this topic',
+            )}
+          </strong>
+          {relatedQuestions[lang][path].map(([id, label]) => (
+            <div key={id}>
+              <Link to={prefix + '/forum#q-' + id}>{label} →</Link>
+            </div>
+          ))}
+        </aside>
+      )}
       <aside className="bv-related">
         <strong>
           {t('Pour aller plus loin', 'Verder lezen', 'Next steps')} ·{' '}
@@ -120,6 +149,9 @@ export default function MDXContent(props) {
         </strong>
         <p>{t(...question)}</p>
         <div>
+          <Link to={prefix + '/forum'}>
+            {t('Poser une question', 'Stel een vraag', 'Ask a question')} →
+          </Link>
           {items.map(({ to, label }) => (
             <Link key={to} to={to}>
               {label} →

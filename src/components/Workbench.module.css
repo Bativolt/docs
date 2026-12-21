@@ -1,0 +1,92 @@
+.box {
+  margin: 2rem 0;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  background: var(--ifm-background-surface-color);
+  box-shadow: 0 12px 35px #0c24310c;
+}
+.tabs {
+  display: flex;
+  gap: 0.4rem;
+  padding: 0.7rem;
+  flex-wrap: wrap;
+}
+.tabs button {
+  padding: 0.6rem 0.9rem;
+  font: inherit;
+  font-weight: 650;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.tabs button[aria-pressed='true'] {
+  background: #ffc348;
+  color: #10253a;
+}
+.body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+.art {
+  background:
+    radial-gradient(#3c617c 0.9px, transparent 1px) 0 0/17px 17px,
+    #0b2942;
+  color: #b7dae9;
+  display: grid;
+  align-items: center;
+}
+.art svg {
+  width: 100%;
+}
+.art text {
+  font: bold 20px system-ui;
+  fill: #ffce62;
+  stroke: none;
+  text-anchor: middle;
+}
+.controls {
+  padding: clamp(1rem, 3vw, 2rem);
+  display: grid;
+  gap: 0.5rem;
+  align-content: center;
+}
+.controls output {
+  font-weight: 800;
+  font-size: 2.25rem;
+  letter-spacing: -0.05em;
+  line-height: 1.2;
+}
+.controls input {
+  display: block;
+  width: 100%;
+  accent-color: #05718d;
+  cursor: pointer;
+  margin: 0.6rem 0;
+}
+.controls b {
+  float: right;
+}
+.box .controls p {
+  color: inherit;
+  font-size: 0.96rem;
+  margin: 0.3rem 0;
+}
+@media (max-width: 760px) {
+  .body {
+    grid-template-columns: 1fr;
+  }
+  .tabs button {
+    font-size: 0.84rem;
+    padding: 0.45rem 0.55rem;
+  }
+  .tabs {
+    gap: 0;
+    justify-content: space-between;
+  }
+  .art svg {
+    max-height: 215px;
+  }
+}

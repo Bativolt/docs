@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import Layout from '@theme/Layout';
 import Head from '@docusaurus/Head';
 import Link from '@docusaurus/Link';
+import Workbench from '../components/Workbench'
 import SearchBar from '@theme/SearchBar';
 import { useText, local } from '../components/atlas';
 import styles from './index.module.css';
@@ -115,7 +116,7 @@ export default function Home() {
     'Electricity in Belgium · RGIE, diagrams and inspections',
   );
   const desc = t(
-    'Retrouvez la règle qui concerne votre installation, déchiffrez un rapport de contrôle ou préparez vos travaux avec des exemples belges.',
+    'Posez votre question avec vos mots. Retrouvez une réponse courte, le guide détaillé et les références utiles pour votre installation.',
     'Vind de juiste regel voor uw installatie, lees een keuringsverslag of bereid werken voor met Belgische voorbeelden.',
     'Find the rule that applies to your installation, read an inspection report or plan your project with Belgian examples.',
   );
@@ -206,6 +207,11 @@ export default function Home() {
           </div>
         </header>
         <section className={styles.wrap}>
+          <div className={styles.row}>
+ <h2>{t('Testez votre cas','Test uw situatie','Explore your situation')}</h2>
+ <Link to={prefix+'/forum'}>{t('Toutes les questions','Alle vragen','All questions')} →</Link>
+ </div>
+ <Workbench/>
           <div className={styles.row}>
             <h2>
               {t(

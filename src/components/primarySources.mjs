@@ -100,6 +100,7 @@ export function primarySourcesFor(locale, url) {
   const prefix = locale === 'fr' ? '' : '/' + locale;
   if (prefix && !url.startsWith(prefix + '/')) return [];
   const route = url.slice(prefix.length).replace(/\/$/, '');
+  if(/^\/forum#q-(validite|periodicite|important|plans|nouveau|mineur|tableau|perdus|communs|mixte|groupe|description|hauteur|nombre|double|douche|baignoire|lavabo|interrupteur)$/.test(route))return [{title:locale==='nl'?'FOD Economie · AREI':locale==='en'?'FPS Economy · RGIE (FR)':'SPF Économie · RGIE',href:locale==='nl'?'https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de':'https://economie.fgov.be/fr/publications/reglement-general-sur-les'}]
   const entries = Object.hasOwn(references, route) ? references[route][locale] : [];
   return entries.map(([title, href]) => ({ title, href }));
 }

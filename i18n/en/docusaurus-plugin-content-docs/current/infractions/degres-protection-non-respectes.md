@@ -107,33 +107,7 @@ The **Belgian Electrical Regulations** require strict adherence to protection de
 
 ## 4. Possible Resolutions
 
-### 4.1. Evaluation by a Qualified Electrician
-
-A professional can identify non-compliances and recommend solutions to secure the installation.
-
-> **💡 Tip:** Schedule regular inspections with an electrician to anticipate protection issues.
-
----
-
-### 4.2. Upgrading the Installations
-
-Depending on the needs, it may be necessary to replace non-compliant equipment or reinstall certain elements.
-
-| **Type of Upgrade**                     | **Estimated Cost**  |
-|-----------------------------------------|---------------------|
-| Replacement of shutters                 | €10 to €20 per socket |
-| Addition of panel covers                | €50 to €100         |
-| Installation of protective conduits     | Varies, based on length and type |
-
-> **Investment in Safety:** Although costly, upgrading ensures the protection of users and property.
-
----
-
 ## 5. Costs Associated with Compliance
-
-### 5.1. Professional Evaluation and Inspections
-
-The cost of an evaluation ranges from **€100 to €300**, depending on the size and complexity of the installation.
 
 ### 5.2. Necessary Replacements and Improvements
 

@@ -77,35 +77,6 @@ Selon l'article **4.2.4** du RGIE, toutes les installations électriques doivent
 
 ## 4. Équipements et Matériel à Prévoir
 
-### 4.1. Disjoncteurs
-
-La mise en conformité d'un tableau électrique nécessite des disjoncteurs modernes, incluant des disjoncteurs thermiques et différentiels adaptés aux besoins de l'installation.
-
-:::info
-**Exemple :** Un disjoncteur différentiel protège contre les fuites de courant et est particulièrement recommandé dans les pièces humides.  
-:::
-
-![Exemple de Disjoncteurs](../../static/img/bativolt-exemple-disjoncteurs.jpg)
-
-
-### 4.2. Parafoudres
-
-Les parafoudres protègent les appareils contre les surtensions. Pour une protection optimale, ils doivent être installés à proximité du tableau.
-
-> **Conseil :** Un parafoudre de qualité réduit les risques de dommages aux équipements en cas de surtension, augmentant ainsi leur durée de vie.
-
-### 4.3. Coût des Matériaux
-
-Le coût de remplacement d’un tableau électrique non conforme varie selon le type de matériel nécessaire et la complexité de l’installation. Voici une estimation :
-
-- **Disjoncteurs** : Entre 15 et 50 € par unité, selon le type et la capacité.
-- **Parafoudres** : Entre 100 et 200 €, en fonction de l’installation.
-- **Installation Complète du Tableau** : Entre 500 et 1500 €, selon les besoins spécifiques.
-
-:::tip
-**Budget Prévisionnel :** Demandez des devis auprès de professionnels pour une estimation précise des coûts liés à la mise en conformité de votre tableau.
-:::
-
 ## Faut-il un contrôle après le remplacement du tableau ? {#remplacement-tableau-controle}
 
 Un **remplacement non identique** figure parmi les modifications importantes du RGIE, même lorsque les câbles restent en place. Ne confondez pas remplacement à l’identique, modification importante et remise en conformité de toute l’installation. Voir [le guide § 6.4.7.3 et l’exemple du coffret de chauffage](/docs/guide-rgie/partie-6-controles-installations#controle-modification-extension).
