@@ -169,19 +169,10 @@ Les canalisations électriques doivent être choisies et installées selon des c
 
 #### Sous-section 5.2.1.1. Code d'Identification des Canalisations Électriques 📋
 
-Un code d'identification permet de repérer facilement les différents types de canalisations dans une installation. Chaque code indique le matériau, la fonction, et l’emplacement, ce qui facilite la maintenance et réduit les risques d’erreur.
+**ALU, PVC ou « isolé » ne sont pas le code réglementaire d’identification d’une canalisation.** Le § 5.2.1.1 renvoie à la norme applicable homologuée ou enregistrée par le NBN, ou à des dispositions de sécurité au moins équivalentes. L’étiquette ajoutée au chantier aide à repérer un circuit, mais elle ne remplace ni le marquage du produit ni sa fiche technique.
 
-| Code   | Description                            |
-|--------|----------------------------------------|
-| **ALU**  | Canalisation en aluminium               |
-| **CU**   | Canalisation en cuivre                  |
-| **PVC**  | Canalisation en PVC                     |
-| **ACIER**| Canalisation en acier                   |
-| **ISOL** | Canalisation isolée pour sécurité       |
+[Lire un marquage de câble et sa déclaration de performance](/cables-electriques-belgique#lire-marquage) · [Livre 1, § 5.2.1.1](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=141).
 
-   :::info Utilisation du Code d’Identification 🗂️
-   Apposez des étiquettes ou des marques sur chaque conduit pour indiquer clairement le type de canalisation. Cela aide à repérer rapidement le bon conduit en cas d'intervention.
-   :::
 
 ---
 
@@ -193,6 +184,8 @@ Dans le régime domestique du § 5.2.1.2, chaque appareil ou machine à poste fi
 
 **Exemple :** un four électrique de 2 400 W fait toujours partie de la liste. Une prise réservée en apparence peut partager son circuit avec d’autres prises : la façade n’est pas une preuve. La notice détermine comment l’appareil doit être raccordé ; le caractère dédié décrit le circuit. La règle est vérifiable dans le Livre 1 initial applicable depuis le 1er juin 2020. L’arrêté du 10 juillet 2022 a précisé la terminologie, sans introduire cette liste. Pour le maintien de l’existant, les éventuelles dérogations des §§ 8.2.1 et 8.2.2 ont leur propre périmètre.
 
+[Application pratique : la taque et le four sur leurs départs dédiés](/taque-electrique-raccordement-belgique#sections-taque).
+
 ##### Section minimale n’est pas dimensionnement {#section-minimum-dimensionnement}
 
 Le § 5.2.1.2 prévoit en principe au moins 2,5 mm² pour les conducteurs isolés des canalisations qui ne font pas partie d’un appareil. Le tableau 5.1 prévoit des exceptions, notamment un minimum de 1,5 mm² pour les circuits sans socle de prise de courant, avec le cas particulier décrit dans ce tableau. **Ces minima ne disent pas quelle section suffit pour un projet.** Il faut notamment connaître l’usage, le courant, la longueur, la chute de tension, le mode de pose, les influences externes et la protection.
@@ -203,43 +196,38 @@ Le § 5.2.1.2 prévoit en principe au moins 2,5 mm² pour les conducteurs isolé
 
 #### Sous-section 5.2.1.3. Pose des Conducteurs 🛠️
 
-Lors de la pose des conducteurs, il est important de respecter des règles de sécurité et de garantir leur accessibilité. Assurez-vous que les distances minimales entre conducteurs sont respectées pour éviter les interférences.
+##### Circuits de tensions différentes {#tensions-multiples}
 
-| Critère de Pose                | Mesure Recommandée                                                        |
-|--------------------------------|---------------------------------------------------------------------------|
-| **Distance minimale**          | Respecter les espacements prescrits pour éviter les courts-circuits       |
-| **Protection des conducteurs** | Utiliser des gaines pour protéger les câbles contre les dommages mécaniques|
-| **Accessibilité**              | Prévoir un accès facile pour les réparations et les inspections           |
+Le § 5.2.1.3 permet de réunir des circuits de tensions différentes dans un câble multipolaire ou un groupement si l’isolation individuelle ou collective convient à la tension la plus élevée et si des mesures empêchent qu’un contact galvanique entre circuits crée un danger. Ce n’est pas une autorisation générale de mélanger secteur et TBTS : les règles de séparation propres à la protection restent à vérifier.
 
-   :::tip Bonnes Pratiques pour la Pose 🔧
-   Installez les conduits de manière à permettre un accès facile pour les futures interventions. Assurez-vous que les câbles sont bien fixés et protégés contre les vibrations.
-   :::
+##### Conducteurs d’un même circuit {#trajet-conducteurs-pe}
+
+Les conducteurs isolés ou câbles unipolaires d’un même circuit cheminent à proximité immédiate les uns des autres, y compris le conducteur de protection correspondant. Cette prescription n’est pas une « distance minimale entre fils » comme on le lit parfois.
+
+[Livre 1, § 5.2.1.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=142).
+
 
 ---
 
 #### Sous-section 5.2.1.4. Isolation des Conducteurs 🛡️
 
-L'isolation des conducteurs est essentielle pour prévenir les courts-circuits et les chocs électriques.
+En intérieur dans un lieu ordinaire, la règle de principe du § 5.2.1.4 est que les conducteurs actifs disposent d’un **revêtement isolant sûr, durable et continu**. Le règlement ne donne pas une recette « PVC = humide ». L’aptitude à l’eau, à la température ou à d’autres influences se vérifie sur la référence complète. Les canalisations préfabriquées relèvent d’une norme applicable ou d’un niveau de sécurité équivalent.
 
-- **Matériaux d’isolation** : Choisissez des matériaux adaptés aux conditions de l'installation, comme le PVC pour les zones humides ou le caoutchouc résistant à la chaleur.
-- **Tests réguliers** : Effectuez des contrôles périodiques de l'isolation pour garantir qu'elle reste efficace au fil du temps.
+Les conducteurs nus ne sont admis que dans les cas expressément couverts, par exemple avec des mesures de protection partielle réglementées contre le contact direct. Le texte distingue aussi les prescriptions TBTS et TBTP : ne transposez pas ces exceptions à un circuit d’habitation ordinaire.
 
-   :::info Isolation : Ce qu’il Faut Savoir 🛡️
-   Une bonne isolation réduit les risques d’électrocution et assure une durabilité accrue des conducteurs.
-   :::
+[Livre 1, § 5.2.1.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=142).
+
 
 ---
 
 #### Sous-section 5.2.1.5. Résistance Mécanique - Traversées 🚧
 
-Les traversées de murs, de plafonds ou de planchers doivent être réalisées avec soin pour préserver l’intégrité des canalisations.
+Dans une traversée, une canalisation particulièrement exposée à une dégradation mécanique doit être armée ou spécialement protégée. Pour une forte différence d’humidité entre locaux, ou une traversée débouchant dehors, le § 5.2.1.5 demande des précautions contre la pénétration et la condensation d’eau. Un conduit non obturé n’est pas systématiquement interdit : dans ce cas le texte prévoit une pente vers le côté le plus humide et la ventilation libre des conducteurs. Les traversées vers des locaux BE2 et/ou AF4 sont en revanche obturées de ce côté.
 
-- **Protection mécanique** : Utilisez des gaines de protection ou des conduits métalliques pour éviter que les câbles ne soient endommagés lors des traversées.
-- **Étanchéité** : Scellez les traversées pour éviter l’infiltration d’humidité ou de contaminants.
+Dans un plancher, protégez la canalisation au droit du sol fini contre les chocs et les liquides répandus. Pour des conducteurs sous conduits, le texte exige des conduits étanches dont le haut dépasse le plancher d’au moins 10 cm et, si des plinthes existent, au moins de leur hauteur. Ne confondez pas cette prescription de traversée avec une règle générale de hauteur des prises.
 
-   :::tip Rappel sur les Traversées 🌧️
-   Préservez l’intégrité de l’isolation en évitant toute exposition à l’humidité et en protégeant les câbles des dommages lors des traversées.
-   :::
+[Livre 1, § 5.2.1.5](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=142).
+
 
 ---
 
@@ -485,22 +473,14 @@ La **chute de tension** correspond à la réduction de la tension dans un circui
 
 ### Section 5.2.6. Connexions 🔗
 
-Les **connexions électriques** constituent des points critiques dans une installation. Une connexion mal réalisée peut causer des défaillances, des pertes d’énergie, ou même des risques d’incendie.
-
 #### Bonnes Pratiques pour les Connexions 🔧
-- **Utilisation de connecteurs adaptés** : Sélectionner les connecteurs en fonction des matériaux et de l’environnement.
-- **Méthodes de connexion** : Privilégier des méthodes comme le sertissage ou la soudure pour une meilleure fiabilité.
-- **Vérifications régulières** : Contrôler périodiquement les connexions pour détecter les signes d’usure.
 
-| Méthode de Connexion      | Description                                     |
-|---------------------------|-------------------------------------------------|
-| Connecteurs appropriés    | Choisir des connecteurs adaptés aux conducteurs |
-| Soudure ou sertissage     | Assure une connexion durable et fiable          |
-| Vérifications régulières  | Inspection pour prévenir usure et corrosion     |
+Le § 5.2.6.1 demande des jonctions et dérivations dans des enveloppes ou emplacements prévus à cet effet, offrant le volume et la protection nécessaires. Aucun procédé, y compris la soudure ou le sertissage, ne dispense de vérifier le connecteur pour le matériau du conducteur et le montage réel. La protection se poursuit à l’entrée de l’appareil ; lorsqu’un presse-étoupe assure l’étanchéité d’un câble gainé, il serre la gaine de protection, pas les isolants des conducteurs.
 
-   :::tip Astuce 🛠️
-   Inspectez régulièrement les connexions, surtout dans des environnements humides ou corrosifs, pour éviter tout problème de contact.
-   :::
+**Connexion d’un appareil :** un raccordement fixe ne doit pas transmettre de traction ou de torsion aux connexions ; pour un cordon souple, le choix dépend du service, de l’environnement et de la protection contre les contacts indirects. Une jonction de câbles souterrains doit atteindre au moins l’isolement et l’herméticité du câble lui-même : un boîtier « étanche » sur l’étiquette ne prouve pas cette protection en service.
+
+[Livre 1, §§ 5.2.6.1 et 5.2.6.2](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=151) · [Cas de la taque et du cordon distinct du câble fixe](/taque-electrique-raccordement-belgique#sections-taque).
+
 
 ---
 
@@ -554,19 +534,13 @@ Les lignes aériennes nécessitent des mesures spécifiques pour assurer leur s�
 | Isolation                    | Résistance aux intempéries                    |
 
 #### Sous-section 5.2.9.2. Canalisations Électriques Souterraines 🌍
-Les canalisations souterraines doivent être installées avec soin pour résister aux conditions du sol et aux éventuelles pressions.
 
-- **Profondeur d’enfouissement** : Suivre les normes pour éviter les dommages causés par les travaux de terrassement.
-- **Protection contre l’humidité** : Utiliser des matériaux résistants pour éviter la corrosion.
+**Le repère réglementaire est en principe 0,60 m depuis la surface du sol**, y compris depuis le dessus des pavés ou du revêtement. Si cette profondeur est techniquement irréalisable, le § 5.2.9.2 a prévoit un fourreau durable et résistant continu ou assemblé suivant le texte, ou un système équivalent offrant une protection mécanique suffisante. Ce n’est pas une préférence de chantier permettant de laisser le câble sans protection.
 
-| Critère                      | Mesure recommandée                            |
-|------------------------------|-----------------------------------------------|
-| Profondeur d'enfouissement   | Prévenir les dommages externes               |
-| Protection contre l'humidité | Matériaux résistants à la corrosion          |
+Pour le sol et les fourreaux souterrains inaccessibles, seuls conviennent les câbles prévus pour cet usage suivant une norme applicable ou un niveau de sécurité équivalent, sous réserve du cas des PE indépendants. Le texte encadre les solutions : écran de protection mis à la terre avec armure ou gaine renforcée et protections coordonnées ; gaine extérieure résistante complétée par une couverture protectrice continue sur le trajet ; ou fourreau/système mécaniquement protecteur. Une gaine n’établit pas l’aptitude du câble à l’humidité. Le repérage et les plans souterrains sont traités séparément.
 
-   :::tip Astuce 🛠️
-   La vérification régulière de l’état des canalisations souterraines est essentielle pour prévenir les infiltrations et garantir une isolation optimale.
-   :::
+[Livre 1, § 5.2.9.2 a](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=154) · [Comparer fourreau et pleine terre selon la référence](/cables-electriques-belgique#pose-enterree).
+
 
 ---
 

@@ -171,19 +171,10 @@ Electrical conduits must be selected and installed according to rigorous criteri
 
 #### Subsection 5.2.1.1. Identification Code for Electrical Conduits 📋
 
-An identification code allows for easy identification of different types of conduits in an installation. Each code indicates the material, function, and location, facilitating maintenance and reducing the risk of errors.
+**ALU, PVC or “insulated” is not the statutory identification code for an electrical wiring system.** § 5.2.1.1 refers to the applicable standard approved by the King or registered with NBN, or equivalent safety provisions. A site label helps identify a circuit but does not replace the product marking or technical datasheet.
 
-| Code   | Description                           |
-|--------|---------------------------------------|
-| **ALU**  | Aluminum conduit                     |
-| **CU**   | Copper conduit                       |
-| **PVC**  | PVC conduit                          |
-| **STEEL**| Steel conduit                        |
-| **ISOL** | Insulated conduit for safety         |
+[Read cable markings and declarations of performance](/cables-electriques-belgique#lire-marquage) · [Book 1, § 5.2.1.1 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=141).
 
-   :::info Using the Identification Code 🗂️
-   Label or mark each conduit clearly to indicate its type. This helps quickly locate the correct conduit during interventions.
-   :::
 
 ---
 
@@ -195,6 +186,8 @@ Under § 5.2.1.2, each fixed-position appliance or machine in scope with a rated
 
 **Example:** a 2,400 W electric oven is still on the list. A socket may look reserved but share a circuit with other outlets. The instructions specify how an appliance is connected; dedication describes the circuit. The rule is already documented in the initial Book 1 applicable from 1 June 2020. The decree of 10 July 2022 clarified terminology rather than introducing that list. Check the separate scope of any concessions for existing wiring under §§ 8.2.1 and 8.2.2.
 
+[Practical example: separate hob and oven circuits](/taque-electrique-raccordement-belgique#sections-taque).
+
 ##### A minimum cross-section is not a design result {#section-minimum-dimensionnement}
 
 § 5.2.1.2 generally sets 2.5 mm² as a minimum for insulated conductors in wiring outside an appliance. Table 5.1 includes exceptions, such as a minimum of 1.5 mm² for circuits without socket outlets, with the special case stated in the table. **These minima do not establish which size is sufficient for a project.** Consider use, current, length, voltage drop, installation method, external influences and protective devices.
@@ -205,43 +198,38 @@ Under § 5.2.1.2, each fixed-position appliance or machine in scope with a rated
 
 #### Subsection 5.2.1.3. Laying of Conductors 🛠️
 
-When laying conductors, it is important to follow safety rules and ensure accessibility. Make sure the minimum distances between conductors are maintained to prevent interference.
+##### Circuits at different voltages {#tensions-multiples}
 
-| Laying Criteria               | Recommended Measure                                                     |
-|-------------------------------|--------------------------------------------------------------------------|
-| **Minimum Distance**          | Maintain prescribed spacing to avoid short circuits                      |
-| **Conductor Protection**      | Use sheathing to protect cables from mechanical damage                   |
-| **Accessibility**             | Ensure easy access for repairs and inspections                           |
+Under § 5.2.1.3, circuits at different voltages may share a multicore cable or group if their individual or collective insulation is suitable for the highest voltage and precautions prevent a hazardous galvanic contact between circuits. This is not blanket permission to mix mains and SELV; check the separate protective separation rules.
 
-   :::tip Best Practices for Laying Conductors 🔧
-   Install conduits in a way that allows easy access for future interventions. Ensure cables are securely fastened and protected against vibrations.
-   :::
+##### Conductors of the same circuit {#trajet-conducteurs-pe}
+
+Separate insulated conductors or single-core cables of one circuit run in immediate proximity, including the corresponding protective conductor. This is not a general minimum spacing between conductors.
+
+[Book 1, § 5.2.1.3 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=142).
+
 
 ---
 
 #### Subsection 5.2.1.4. Insulation of Conductors 🛡️
 
-Proper insulation of conductors is essential to prevent short circuits and electric shocks.
+Indoors in ordinary locations, live conductors are generally covered by **safe, durable and continuous insulation**. § 5.2.1.4 does not provide a “PVC is suitable for damp” rule. Check the exact product’s suitability for water, temperature and other influences. Prefabricated systems must meet their applicable standard or provide equivalent safety.
 
-- **Insulation Materials**: Choose materials suited to the installation conditions, such as PVC for humid areas or heat-resistant rubber.
-- **Regular Testing**: Perform periodic insulation tests to ensure its effectiveness over time.
+Bare conductors are allowed only in expressly covered cases, such as specified partial protection against direct contact. The text also sets specific requirements for SELV and PELV; do not apply those exceptions to ordinary household circuits.
 
-   :::info Insulation: Key Facts 🛡️
-   Good insulation reduces the risk of electrocution and ensures greater durability of the conductors.
-   :::
+[Book 1, § 5.2.1.4 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=142).
+
 
 ---
 
 #### Subsection 5.2.1.5. Mechanical Resistance - Wall Penetrations 🚧
 
-Penetrations through walls, ceilings, or floors must be carried out with care to preserve the integrity of the conduits.
+Where a penetration exposes a wiring system to particular mechanical damage, use an armoured system or suitable special protection. For a substantial humidity difference between rooms, or a penetration opening outdoors, § 5.2.1.5 requires precautions against water ingress and condensation. An unsealed conduit is not always prohibited: in that case the text provides for a fall towards the wetter side and free ventilation. Seal the side leading to a room subject to BE2 and/or AF4.
 
-- **Mechanical Protection**: Use protective sheathing or metal conduits to prevent cables from being damaged during penetrations.
-- **Sealing**: Seal the penetrations to prevent moisture or contaminants from entering.
+At floor level, protect the wiring against mechanical damage and spilled liquid. For conductors installed in conduits through a floor, the conduits must be watertight and their upper end must extend at least 10 cm above the floor and no lower than any skirting. This is not a general socket-height rule.
 
-   :::tip Reminder on Wall Penetrations 🌧️
-   Maintain the integrity of insulation by avoiding exposure to moisture and protecting cables from damage during penetrations.
-   :::
+[Book 1, § 5.2.1.5 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=142).
+
 
 ---
 
@@ -486,22 +474,14 @@ Installations must minimize the risk of electric shocks for user safety:
 
 ### Section 5.2.6. Connections 🔗
 
-**Electrical connections** are critical points in an installation. Poorly made connections can lead to failures, energy losses, or even fire hazards.
-
 #### Best Practices for Connections 🔧
-- **Use Appropriate Connectors**: Select connectors based on the materials and environment.
-- **Connection Methods**: Prefer methods like crimping or soldering for better reliability.
-- **Regular Inspections**: Periodically check connections for signs of wear.
 
-| Connection Method           | Description                                     |
-|-----------------------------|-------------------------------------------------|
-| Appropriate Connectors      | Choose connectors suitable for the conductors   |
-| Soldering or Crimping       | Ensures a durable and reliable connection       |
-| Regular Inspections         | Prevents wear and corrosion                     |
+Under § 5.2.6.1, make joints and branches within the intended enclosures or fittings, with adequate room and protection. Soldering or crimping does not replace the correct connector or mounting method. Maintain protection at the equipment entry; where a gland seals a sheathed cable, it grips the protective sheath, not the conductor insulation.
 
-   :::tip Tip 🛠️
-   Regularly inspect connections, especially in humid or corrosive environments, to avoid contact issues.
-   :::
+**Equipment connections:** a fixed connection must not transmit tension or twisting to terminals. Select a flexible lead for the service, environment and indirect-contact protection. An underground joint must achieve at least the insulation and tightness of the cable itself; a label on an empty enclosure does not establish this.
+
+[Book 1, §§ 5.2.6.1 and 5.2.6.2 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=151) · [Hobs: fixed building cable versus appliance lead](/taque-electrique-raccordement-belgique#sections-taque).
+
 
 ---
 
@@ -555,19 +535,13 @@ Overhead lines require specific measures to ensure their safety:
 | Insulation                   | Weather-resistant insulation                   |
 
 #### Subsection 5.2.9.2. Underground Electrical Conduits 🌍
-Underground conduits must be carefully installed to withstand soil conditions and potential pressures.
 
-- **Burying Depth**: Follow standards to prevent damage from excavation work.
-- **Moisture Protection**: Use resistant materials to prevent corrosion.
+**The normal minimum depth is 0.60 m below the ground surface**, including the top of paving or other surfacing. If this depth is technically impracticable, § 5.2.9.2 a requires a durable, strong continuous or specified jointed duct, or an equivalent system giving sufficient protection against mechanical damage. A shallow cable without protection is not an alternative.
 
-| Criteria                     | Recommended Measure                            |
-|------------------------------|------------------------------------------------|
-| Burying Depth                | Prevents external damage                       |
-| Moisture Protection          | Corrosion-resistant materials                  |
+For soil or inaccessible underground ducts, use a cable suitable under the applicable standard or equivalent safety provisions, subject to the separate PE exception. The rules distinguish an earthed protective screen with armour or reinforced sheath and coordinated protection; a robust outer sheath with protective covering along the whole route; and a protective duct or equivalent system. A duct alone does not prove water suitability; marking and underground plans are separate requirements.
 
-   :::tip Tip 🛠️
-   Regular inspection of underground conduits is essential to prevent leaks and ensure optimal insulation.
-   :::
+[Book 1, § 5.2.9.2 a (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=154) · [Compare cable choices for ducts and direct burial](/cables-electriques-belgique#pose-enterree).
+
 
 ---
 

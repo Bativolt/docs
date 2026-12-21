@@ -47,6 +47,7 @@ Kent u de technische term niet? [Kies een route volgens uw situatie](/parcours-e
 - [Hoe hoog moet een stopcontact boven de vloer zitten in België?](/hauteur-prise-sol-belgique)
 - [Belgisch type E-stopcontact: de rol van de aardingspen](/prise-belge-type-e). Dat een stekker past bewijst geen werkende aarding.
 - [Eenfasig, 3 × 230 V of 3 × 400 V + N: welke aansluiting?](/types-raccordement-electrique-belgique) Vergelijk de nulgeleider, het vermogen bij 25 A en de geschikte toestellen.
+- [Welke elektriciteitskabel kiest u in België: XVB, XGB, EXVB of VOB?](/cables-electriques-belgique) Vergelijk de opdruk, plaatsing op de gevel of in de grond en Eca/Cca.
 
 <span id="zonnepanelen-en-laden" className="library-jump-target" />
 
