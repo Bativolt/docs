@@ -38,7 +38,7 @@ The [Nexans VOB/H07V-U 10564793](https://www.nexans.be/fr/products/Energy-up-to-
 
 - [H07RN-F TITANEX](https://www.nexans.be/fr/products/Energy-up-to-1kV/Rubber/Flexible-power-cables/TITANEX-5023/product~10229764~.html): flexible cable for certain mobile equipment and, if the sheet permits it, some fixed installations. H07RN-F alone does not guarantee burial or permanent immersion.
 - [EXAVB](https://www.nexans.be/fr/products/Energy-up-to-1kV/PVC/PVC-armoured-cables/EXAVB-Cca-30380.html): example of an armoured cable. Armour gives mechanical protection; it is not automatically a substitute for the protective conductor.
-- [2YSLCY-JB](https://www.lapp.com/en_GB/gb/GBP/oelflex-servo-2yslcy-jb/p/0036479): an example of screened cable between a variable-speed drive and a motor. EMC screening is not armour or a guarantee of water resistance.
+- [2YSLCY-JB](https://products.lappgroup.com/fileadmin/documents/technische_doku/datenblaetter/oelflex/DB0036425EN.pdf#page=1): an example of screened cable between a variable-speed drive and a motor. EMC screening is not armour or a guarantee of water resistance.
 - [H1Z2Z2-K](https://www.topcable.com/cable/topsolar-pv-h1z2z2-k/): example of a PV cable for the DC side. Its datasheet does not validate general-purpose power distribution use.
 
 ## Façade, underground duct or direct burial: what is the route? {#choix-trajet}
@@ -61,7 +61,7 @@ A [Euroclass](https://eur-lex.europa.eu/eli/reg_del/2016/364/oj) describes **rea
 
 ## VVB, “V. VB”, “X VB”, “VX VB” or “VO PX”? {#anciens-marquages}
 
-An older [Vinçotte guide](https://www.vincotte.be/home/assets/files/publications/Vinc%CC%A7otte_Installation_Domestique_Electrique_2022_FR.pdf#page=24) shows **VVB (XVB)** together, so VVB is a documented name. This does not show that an old cable and a new XVB have the same construction, voltage rating or reaction-to-fire class. “X VB” might be a transcription of **XVB**; check the full printing. **“VX VB” and “VO PX” have not been reliably identified.** Do not replace them with a guessed reference. Photograph only markings accessible without dismantling anything and compare them against records or an old catalogue. The cable’s condition and the rules applicable to an alteration require separate checks.
+An older [Vinçotte guide](https://www.vincotte.be/home/assets/files/publications/Vin%C3%A7otte_Whitepaper_RGIE_2019_v2.pdf#page=28) shows **VVB (XVB)** together, so VVB is a documented name. This does not show that an old cable and a new XVB have the same construction, voltage rating or reaction-to-fire class. “X VB” might be a transcription of **XVB**; check the full printing. **“VX VB” and “VO PX” have not been reliably identified.** Do not replace them with a guessed reference. Photograph only markings accessible without dismantling anything and compare them against records or an old catalogue. The cable’s condition and the rules applicable to an alteration require separate checks.
 
 ## What should you tell the electrician? {#fiche-chantier}
 

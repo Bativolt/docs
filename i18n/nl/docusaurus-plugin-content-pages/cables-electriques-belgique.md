@@ -38,7 +38,7 @@ De [VOB/H07V-U Nexans 10564793](https://www.nexans.be/fr/products/Energy-up-to-1
 
 - [H07RN-F TITANEX](https://www.nexans.be/fr/products/Energy-up-to-1kV/Rubber/Flexible-power-cables/TITANEX-5023/product~10229764~.html): soepele kabel voor bepaalde verplaatsbare toestellen en, volgens de fiche, sommige vaste toepassingen. De code H07RN-F alleen garandeert geen ingraving of blijvende onderdompeling.
 - [EXAVB](https://www.nexans.be/fr/products/Energy-up-to-1kV/PVC/PVC-armoured-cables/EXAVB-Cca-30380.html): voorbeeld van een gewapende kabel. De bewapening beschermt mechanisch; ze vervangt niet automatisch de beschermingsgeleider.
-- [2YSLCY-JB](https://www.lapp.com/en_GB/gb/GBP/oelflex-servo-2yslcy-jb/p/0036479): voorbeeld van afgeschermde kabel tussen frequentieregelaar en motor. EMC-afscherming is geen bewapening of bewijs van waterdichtheid.
+- [2YSLCY-JB](https://products.lappgroup.com/fileadmin/documents/technische_doku/datenblaetter/oelflex/DB0036425EN.pdf#page=1): voorbeeld van afgeschermde kabel tussen frequentieregelaar en motor. EMC-afscherming is geen bewapening of bewijs van waterdichtheid.
 - [H1Z2Z2-K](https://www.topcable.com/cable/topsolar-pv-h1z2z2-k/): voorbeeld van een PV-kabel aan de gelijkstroomzijde, niet automatisch geschikt als algemene distributiekabel.
 
 ## Gevel, ondergrondse buis of volle grond: welk traject? {#choix-trajet}
@@ -61,7 +61,7 @@ Een [Euroklasse](https://eur-lex.europa.eu/eli/reg_del/2016/364/oj) beschrijft *
 
 ## VVB, « V. VB », « X VB », « VX VB » of « VO PX »? {#anciens-marquages}
 
-De oudere gids van [Vinçotte](https://www.vincotte.be/home/assets/files/publications/Vinc%CC%A7otte_Installation_Domestique_Electrique_2022_FR.pdf#page=24) zet **VVB (XVB)** naast elkaar: VVB is dus een gedocumenteerde benaming. Dat bewijst niet dat de oude kabel dezelfde bouw, toegekende spanning of brandklasse heeft als een moderne XVB. « X VB » kan een transcriptie van **XVB** zijn; controleer de volledige opdruk. **« VX VB » en « VO PX » zijn niet betrouwbaar geïdentificeerd.** Vervang ze niet door een gegokte referentie. Fotografeer alleen een opdruk die zonder demontage bereikbaar is en vergelijk die met het dossier of een oude catalogus. De toestand van de kabel en de regels voor een wijziging vragen een aparte controle.
+De oudere gids van [Vinçotte](https://www.vincotte.be/home/assets/files/publications/Vin%C3%A7otte_Whitepaper_RGIE_2019_v2.pdf#page=28) zet **VVB (XVB)** naast elkaar: VVB is dus een gedocumenteerde benaming. Dat bewijst niet dat de oude kabel dezelfde bouw, toegekende spanning of brandklasse heeft als een moderne XVB. « X VB » kan een transcriptie van **XVB** zijn; controleer de volledige opdruk. **« VX VB » en « VO PX » zijn niet betrouwbaar geïdentificeerd.** Vervang ze niet door een gegokte referentie. Fotografeer alleen een opdruk die zonder demontage bereikbaar is en vergelijk die met het dossier of een oude catalogus. De toestand van de kabel en de regels voor een wijziging vragen een aparte controle.
 
 ## Wat geeft u door aan de elektricien? {#fiche-chantier}
 

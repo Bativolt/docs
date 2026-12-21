@@ -38,7 +38,7 @@ Le [VOB/H07V-U Nexans 10564793](https://www.nexans.be/fr/products/Energy-up-to-1
 
 - [H07RN-F TITANEX](https://www.nexans.be/fr/products/Energy-up-to-1kV/Rubber/Flexible-power-cables/TITANEX-5023/product~10229764~.html) : câble souple pour certains équipements mobiles et, selon la fiche, certaines poses fixes. Le code H07RN-F seul ne garantit ni la pose enterrée ni l’immersion permanente.
 - [EXAVB](https://www.nexans.be/fr/products/Energy-up-to-1kV/PVC/PVC-armoured-cables/EXAVB-Cca-30380.html) : exemple de câble armé. L’armure protège mécaniquement ; elle ne remplace pas automatiquement le conducteur de protection.
-- [2YSLCY-JB](https://www.lapp.com/en_GB/gb/GBP/oelflex-servo-2yslcy-jb/p/0036479) : exemple de câble blindé pour liaison variateur–moteur. Le blindage prévu pour la compatibilité électromagnétique n’est ni une armure ni une garantie d’étanchéité.
+- [2YSLCY-JB](https://products.lappgroup.com/fileadmin/documents/technische_doku/datenblaetter/oelflex/DB0036425EN.pdf#page=1) : exemple de câble blindé pour liaison variateur–moteur. Le blindage prévu pour la compatibilité électromagnétique n’est ni une armure ni une garantie d’étanchéité.
 - [H1Z2Z2-K](https://www.topcable.com/cable/topsolar-pv-h1z2z2-k/) : exemple de câble photovoltaïque côté courant continu. Sa fiche ne valide pas son emploi comme câble général de distribution.
 
 ## Façade, conduite enterrée ou pleine terre : quel trajet ? {#choix-trajet}
@@ -61,7 +61,7 @@ Une [Euroclasse](https://eur-lex.europa.eu/eli/reg_del/2016/364/oj) décrit la *
 
 ## VVB, « V. VB », « X VB », « VX VB » ou « VO PX » ? {#anciens-marquages}
 
-L’ancien guide [Vinçotte](https://www.vincotte.be/home/assets/files/publications/Vinc%CC%A7otte_Installation_Domestique_Electrique_2022_FR.pdf#page=24) juxtapose **VVB (XVB)** : VVB est donc bien une appellation documentée. Cela ne prouve pas qu’un câble ancien a la même construction, tension ou classe au feu qu’un XVB moderne. « X VB » peut être une transcription de **XVB**, à confirmer par l’inscription complète. **« VX VB » et « VO PX » ne sont pas identifiés de manière fiable** : ne les corrigez pas en une référence supposée. Photographiez uniquement une inscription accessible sans démontage et comparez-la au dossier ou à un catalogue d’époque. L’état du câble et les règles applicables à une modification doivent être vérifiés séparément.
+L’ancien guide [Vinçotte](https://www.vincotte.be/home/assets/files/publications/Vin%C3%A7otte_Whitepaper_RGIE_2019_v2.pdf#page=28) juxtapose **VVB (XVB)** : VVB est donc bien une appellation documentée. Cela ne prouve pas qu’un câble ancien a la même construction, tension ou classe au feu qu’un XVB moderne. « X VB » peut être une transcription de **XVB**, à confirmer par l’inscription complète. **« VX VB » et « VO PX » ne sont pas identifiés de manière fiable** : ne les corrigez pas en une référence supposée. Photographiez uniquement une inscription accessible sans démontage et comparez-la au dossier ou à un catalogue d’époque. L’état du câble et les règles applicables à une modification doivent être vérifiés séparément.
 
 ## Quelles informations donner à l’électricien ? {#fiche-chantier}
 
