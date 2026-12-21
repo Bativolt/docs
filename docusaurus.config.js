@@ -102,7 +102,7 @@ const config = {
             { to: '/docs/guide-rgie-livre3/introduction', label: 'Livre 3 · Transport et distribution' },
           ],
         },
-        { to: '/calculateurs', label: 'Calculateurs', position: 'left', className: 'bv-calcs-link' },
+        { type: 'custom-calculators', position: 'left' },
         {
           type: 'dropdown',
           label: 'Guides pratiques',
