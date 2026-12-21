@@ -544,3 +544,28 @@ main article .markdown p,main article.markdown p {text-wrap:pretty}
 .bv-dialog .bv-feedback {display:block;padding:.7rem 0;border-top:1px solid var(--bv-line)}
 .bv-feedback a {display:inline-block;margin:.3rem .7rem .45rem 0}
 .bv-feedback button {margin:.3rem .45rem .2rem 0;min-height:42px}
+
+.bv-studio {
+ display:inline-flex;align-items:center;gap:.44rem;padding:.38rem .55rem;
+ border:1px solid #885f14;border-radius:10px;background:#1e1e1e;
+ font-size:.86rem;letter-spacing:-.025em;font-weight:750;white-space:nowrap
+}
+a.bv-studio,a.bv-studio:hover {color:#fff;text-decoration:none}
+.bv-studio span {border-radius:99px;font-size:.66rem;letter-spacing:0;padding:.12rem .36rem;color:#121212;background:#ffaa00}
+.bv-studio:is(:hover,:focus-visible,:active) {border-color:#ffaa00;box-shadow:0 0 10px #ffaa0099}
+.navbar-sidebar .bv-studio {margin:.6rem .7rem;min-height:44px;font-size:1rem}
+@media(min-width:997px) and (max-width:1640px) {
+ .navbar__items--right>a[href*="www.bativolt.com"],.navbar .bv-trigger span,.navbar .bv-trigger kbd {display:none}
+ .navbar__items>.navbar__item {padding-inline:.12rem;font-size:.82rem}
+ .navbar__items>.navbar__item>.bativolt-doc-nav {padding-inline:.07rem}
+}
+@media(min-width:997px) and (max-width:1250px) {
+ .navbar__items>.navbar__item>.bativolt-doc-nav {font-size:.76rem}
+ .navbar__items>.navbar__item {padding-inline:.06rem}
+ .navbar .bv-studio {font-size:.78rem;gap:.2rem;padding:.35rem}
+ .navbar .bv-studio span {font-size:.58rem}
+ .navbar .navbar__items--right .dropdown>.navbar__link {font-size:0}
+ .navbar .navbar__items--right .dropdown>.navbar__link svg {width:19px;height:19px}
+ .navbar [data-calculator-nav=desktop] a {font-size:.76rem}
+ .navbar [data-calculator-nav=desktop]>div>a>span {display:none}
+}
