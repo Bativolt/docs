@@ -91,6 +91,27 @@ export function find(pages, query) {
     ...new Set(q.split(' ').filter((x) => x && !stop.has(x))),
   ].slice(0, 8);
   if (!terms.length) return [];
+  // Route urgent symptoms before generic matches, including forum results.
+  const socketFault =
+    /\b(prise|fiche|stopcontact|stekker|outlet|socket|plug)\b/.test(q) &&
+    /\b(chauffe|surchauffe|chaude?|noirci[e]?|fondu[e]?|heet|warm|zwart|gesmolten|hot|overheat(s|ing)?|blackened|melted)\b/.test(q);
+  const fault =
+    /\b(fumee|incendie|rook|brand|smoke|fire)\b/.test(q) ? '' :
+    socketFault ? 'cas-1' :
+    /panne de courant|coupure de courant|plus de courant|stroomuitval|geen stroom|power (cut|outage)/.test(q) ? 'cas-2' :
+    /differentiel|disjoncteur|automaat|aardlek|breaker|rcd/.test(q) &&
+    /saute|declenche|valt uit|springt|trips|tripping/.test(q) ? 'cas-3' : null;
+  if (fault !== null && (fault !== 'cas-3' || !pages.find(p => p.url.endsWith('/forum'))?.parts.some(p => p.heading === q))) {
+    const page = pages.find(p => p.url.endsWith('/panne-electrique'));
+    const part = page?.parts.find(p => p.id === fault);
+    if (part?.text.trim()) {
+      const text = part.text.trim();
+      return [{
+        title: page.title, url: page.url + (fault ? '#' + fault : ''),
+        h: part.h, text, excerpt: text, priority: true, score: 9000, matched: terms.length,
+      }];
+    }
+  }
   if (
     /decodeur|decoder|decrypter|ontcijfer|decode my|comprendre (mon |le |un )?(rapport|proces verbal)|expliquer (mon |le )?rapport|understand my (inspection )?report/.test(
       q,
