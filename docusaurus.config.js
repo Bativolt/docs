@@ -121,6 +121,7 @@ const config = {
           position: 'left',
           className: 'bativolt-doc-nav',
           items: [
+            { to: '/decodeur-rapport', label: 'Décodeur de rapport' },
             { to: '/questions-controle-electrique', label: 'Questions fréquentes' },
             { to: '/docs/checklist/introduction', label: 'Checklist de conformité' },
             { to: '/docs/infractions/introduction', label: 'Infractions et solutions' },

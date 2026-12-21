@@ -91,6 +91,28 @@ export function find(pages, query) {
     ...new Set(q.split(' ').filter((x) => x && !stop.has(x))),
   ].slice(0, 8);
   if (!terms.length) return [];
+  if (
+    /decodeur|decoder|decrypter|ontcijfer|decode my|comprendre (mon |le |un )?(rapport|proces verbal)|expliquer (mon |le )?rapport|understand my (inspection )?report/.test(
+      q,
+    )
+  ) {
+    const page = pages.find((p) => p.url.endsWith('/decodeur-rapport'));
+    if (page) {
+      const text = page.parts[0].text.split('\n')[0];
+      return [
+        {
+          url: page.url,
+          title: page.title,
+          h: '',
+          text,
+          excerpt: text,
+          priority: true,
+          matched: terms.length,
+          score: 9000,
+        },
+      ];
+    }
+  }
   if (/\b(quiz|quizz|qcm)\b/.test(q)) {
     const quiz = pages.find((p) => p.url.endsWith('/quiz-rgie'));
     if (quiz) {
@@ -134,7 +156,7 @@ export function find(pages, query) {
       'chauffe',
     ],
     [
-      /(?=.*(recharg|voiture|tesla|thuislad|laad|charging|charge my car))(?=.*(calcul|cout|prix|temps|duree|combien|cost|time|how long|how much|kost|tijd|lang|bereken))/,
+      /(?=.*(recharg|voiture|tesla|thuislad|laad|charging|charge my car))(?=.*(calcul|cout|prix|temps|duree|combien|cost|time|how long|how much|kost|\btijd|laadtijd|lang|bereken))/,
       'recharge',
     ],
     [/boiler|eau chaude|hot water/, 'boiler'],

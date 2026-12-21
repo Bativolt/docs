@@ -1,0 +1,152 @@
+.wrap {
+  max-width: 850px;
+  width: 94%;
+  margin: 2rem auto 5rem;
+}
+.hero {
+  padding: clamp(18px, 4vw, 42px);
+  background:
+    radial-gradient(ellipse at top right, #14607a, transparent 70%), #08263e;
+  color: white;
+  border-radius: 22px;
+  margin-bottom: 20px;
+}
+.hero h1 {
+  color: inherit;
+  font-size: clamp(1.85rem, 5vw, 3.2rem);
+  letter-spacing: -0.04em;
+  line-height: 1.06;
+  margin: 14px 0;
+}
+.hero small {
+  color: #ffd466;
+  letter-spacing: 0.09em;
+  font-weight: 750;
+}
+.editor,
+.card,
+.list {
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base);
+  border-radius: 16px;
+  padding: clamp(14px, 3vw, 26px);
+  border: 1px solid var(--ifm-color-emphasis-300);
+}
+.editor label,
+.wrap summary {
+  font-weight: 700;
+}
+.editor p {
+  font-size: 0.88rem;
+  margin: 5px 0 14px;
+}
+.editor textarea {
+  font: inherit;
+  width: 100%;
+  resize: vertical;
+  padding: 12px;
+  border-radius: 10px;
+  color: inherit;
+  background: var(--ifm-background-color);
+  border: 1px solid #8499ab;
+  min-height: 110px;
+  font-size: 16px;
+}
+.actions,
+.sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+.wrap button {
+  font: inherit;
+  font-weight: 700;
+  padding: 10px 15px;
+  background: #ffc346;
+  color: #08263e;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  cursor: pointer;
+}
+.actions button + button {
+  background: transparent;
+  color: inherit;
+  border-color: #8499ab;
+}
+.wrap button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.results {
+  scroll-margin-top: 88px;
+  margin: 32px 0;
+}
+.meter {
+  font-weight: 650;
+}
+.results aside,
+.ask {
+  padding: 13px 16px;
+  margin: 14px 0;
+  background: var(--ifm-color-emphasis-100);
+  border-left: 4px solid #ffb125;
+  border-radius: 6px;
+}
+.ask {
+  border-color: #2ba39c;
+}
+.card {
+  margin: 14px 0;
+  break-inside: avoid;
+}
+.card h3 {
+  margin: 5px 0 12px;
+}
+.list {
+  margin-top: 24px;
+}
+.list details {
+  border-top: 1px solid var(--ifm-color-emphasis-300);
+  padding: 14px 0;
+}
+.list summary {
+  cursor: pointer;
+}
+.list p {
+  margin-top: 12px;
+}
+.sources {
+  justify-content: space-between;
+}
+@media print {
+  .editor,
+  .list,
+  .wrap button,
+  .card a,
+  :global(.navbar),
+  :global(.footer) {
+    display: none !important;
+  }
+  .hero {
+    padding: 0;
+    color: black;
+    background: none;
+  }
+  .hero p {
+    display: none;
+  }
+  .wrap {
+    margin: 0;
+    width: 100%;
+  }
+  .card {
+    padding: 12px;
+  }
+  .ask {
+    margin: 4px 0;
+  }
+  .hero h1 {
+    font-size: 22px;
+  }
+}

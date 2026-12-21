@@ -163,6 +163,18 @@ export default function MDXContent(props) {
         </strong>
         <p>{t(...question)}</p>
         <div>
+          {/infractions|questions-controle|mise-en-conformite|vente-logement/.test(
+            path,
+          ) && (
+            <Link to={prefix + '/decodeur-rapport'}>
+              {t(
+                'Décoder mon rapport',
+                'Verslag ontcijferen',
+                'Decode my report',
+              )}{' '}
+              →
+            </Link>
+          )}
           <Link to={prefix + '/calculateurs'}>
             {t('Calculateurs', 'Rekentools', 'Calculators')} →
           </Link>
