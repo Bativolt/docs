@@ -76,14 +76,19 @@ const timing = [
 ];
 cases.push(...timing);
 exactCases.push(...timing);
+const {current, countries} = JSON.parse(readFileSync('src/data/editions.json'));
+const {languages, defaultLanguage} = countries[current].edition;
+const indexes = new Map();
+for (const lang of languages) {
+  const base = lang === defaultLanguage ? '' : lang + '/';
+  const rows = JSON.parse(readFileSync('build/' + base + 'guides.json'));
+  assert.ok(rows.length && rows.every(row =>
+    row.country === current && row.language === lang
+  ), 'Wrong country or language in ' + base + 'guides.json');
+  indexes.set(lang, prepare(rows));
+}
 for (const [lang, q, target] of cases) {
-  const index = prepare(
-    JSON.parse(
-      readFileSync(
-        'build/' + (lang === 'fr' ? '' : lang + '/') + 'guides.json',
-      ),
-    ),
-  );
+  const index = indexes.get(lang);
   const hit = find(index, q)[0];
   assert.ok(hit?.url.includes(target), q + ' ' + hit?.url);
   assert.ok(hit.excerpt);

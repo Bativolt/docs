@@ -1,6 +1,11 @@
 // @ts-check
 import { themes as prismThemes } from 'prism-react-renderer';
 import './scripts/pdf-assets.cjs';
+const {current, countries} = require('./src/data/editions.json');
+const edition = countries[current]?.edition;
+if (!edition || !edition.languages.includes(edition.defaultLanguage)) {
+  throw new Error('Missing country edition or default language');
+}
 
 /** @type {import('@docusaurus/types').Config} */
 const config = {
@@ -20,8 +25,8 @@ const config = {
   trailingSlash: false,
 
   i18n: {
-    defaultLocale: 'fr', // Default language of the site
-    locales: ['fr', 'nl', 'en'], // Available languages
+    defaultLocale: edition.defaultLanguage,
+    locales: edition.languages,
     localeConfigs: {
       fr: {
         label: 'Français', // Label for French language
@@ -43,7 +48,8 @@ const config = {
       {
         sitemap: false,
         docs: {
-          sidebarPath: './sidebars.js',
+          path: edition.docs,
+          sidebarPath: edition.sidebar,
           beforeDefaultRemarkPlugins: [[require('./plugins/rgie-labs.js'), { lessons: require('./src/components/atelier/lessons.json') }]],
         },
         blog: {

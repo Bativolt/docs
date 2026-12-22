@@ -1,0 +1,28 @@
+{
+  "current": "BE",
+  "countries": {
+    "BE": {
+      "names": { "fr": "Belgique", "nl": "België", "en": "Belgium" },
+      "edition": {
+        "languages": ["fr", "nl", "en"],
+        "defaultLanguage": "fr",
+        "rules": "RGIE / AREI",
+        "docs": "docs",
+        "sidebar": "./sidebars.js",
+        "notice": {
+          "fr": "Changer de langue conserve les règles belges.",
+          "nl": "Ook in een andere taal blijven de Belgische regels van toepassing.",
+          "en": "Changing language keeps Belgian rules in view."
+        }
+      }
+    },
+    "LU": {
+      "names": { "fr": "Luxembourg", "nl": "Luxemburg", "en": "Luxembourg" }
+    },
+    "NL": {
+      "names": { "fr": "Pays-Bas", "nl": "Nederland", "en": "Netherlands" }
+    },
+    "FR": { "names": { "fr": "France", "nl": "Frankrijk", "en": "France" } },
+    "DE": { "names": { "fr": "Allemagne", "nl": "Duitsland", "en": "Germany" } }
+  }
+}

@@ -1,3 +1,4 @@
+import editions from '../data/editions.json';
 import { definition } from '../components/lexicon.mjs';
 import SearchFeedback from './SearchFeedback';
 import React, { useEffect, useRef, useState, useMemo } from 'react';
@@ -221,7 +222,9 @@ export default function SearchBar({ hero = false }) {
     if (!pages)
       fetch(src)
         .then((r) => r.json())
-        .then(prepare)
+        .then((rows) => prepare(rows.filter((row) =>
+          row.country === editions.current && row.language === currentLocale
+        )))
         .then(setPages)
         .catch(() => setPages(null));
   }, [open]);

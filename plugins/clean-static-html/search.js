@@ -1,3 +1,4 @@
+const {current: country} = require('../../src/data/editions.json');
 const { load } = require('cheerio');
 function extract(html, locale) {
   const $ = load(html);
@@ -37,6 +38,6 @@ function extract(html, locale) {
       else if (!el.parents('li,tr,dd').length)
         sections.at(-1)[2] += '\n' + clean(node);
     });
-  return { title, url, sections };
+  return { title, url, sections, country, language: locale };
 }
 module.exports = extract;

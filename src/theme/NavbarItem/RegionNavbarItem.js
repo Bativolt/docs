@@ -4,14 +4,9 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import { useText } from '../../components/atlas';
 import s from './region.module.css';
 
-// Jurisdiction and interface language are independent. No guessed foreign routes.
-const editions = [
-  ['BE', 'Belgique', 'België', 'Belgium'],
-  ['LU', 'Luxembourg', 'Luxemburg', 'Luxembourg'],
-  ['NL', 'Pays-Bas', 'Nederland', 'Netherlands'],
-  ['FR', 'France', 'Frankrijk', 'France'],
-  ['DE', 'Allemagne', 'Duitsland', 'Germany'],
-];
+import editions from '../../data/editions.json';
+const { current, countries } = editions;
+const { edition, names } = countries[current];
 export default function Region({ mobile = false }) {
   const { t, lang } = useText();
   const {
@@ -20,11 +15,11 @@ export default function Region({ mobile = false }) {
   const alternate = useAlternatePageUtils();
   const [suffix, setSuffix] = React.useState('');
   const dialog = useRef(null);
-  const country = t(...editions[0].slice(1));
+  const country = names[lang];
   const title = t('Pays et langue', 'Land en taal', 'Country and language');
   if (mobile) return null;
   return (
-    <div className={s.region}>
+    <div className={s.region} data-country={current}>
       <button
         type="button"
         className={s.trigger}
@@ -73,60 +68,57 @@ export default function Region({ mobile = false }) {
               'Installation country',
             )}
           </small>
-          <div className={s.country}>
-            <i aria-hidden="true" />
-            {country}
-            <span>RGIE / AREI</span>
-          </div>
-          <p>
-            {t(
-              'Les trois langues présentent les règles belges.',
-              'Alle drie de talen tonen de Belgische regels.',
-              'All three languages cover Belgian rules.',
-            )}
-          </p>
+          <details>
+            <summary className={s.country}>
+              <i aria-hidden="true" />
+              {country}
+              <span>{edition.rules}</span>
+            </summary>
+            <div className={s.others}>
+              <p>
+                {t(
+                  'Éditions indisponibles',
+                  'Niet beschikbaar',
+                  'Editions unavailable',
+                )}
+              </p>
+              {Object.entries(countries)
+                .filter(([id]) => id !== current)
+                .map(([id, entry]) => (
+                  <div key={id}>
+                    {entry.names[lang]} · {id}
+                  </div>
+                ))}
+            </div>
+          </details>
+          <p>{edition.notice[lang]}</p>
           <small>
             {t('Langue de lecture', 'Leestaal', 'Reading language')}
           </small>
-          {locales.map((l) => (
-            <a
-              key={l}
-              href={
-                alternate.createUrl({ locale: l, fullyQualified: false }) +
-                suffix
-              }
-              lang={l}
-              hrefLang={l}
-              aria-current={lang === l ? 'true' : undefined}
-              onClick={(e) => {
-                if (lang === l) {
-                  e.preventDefault();
-                  dialog.current.close();
+          {locales
+            .filter((l) => edition.languages.includes(l))
+            .map((l) => (
+              <a
+                key={l}
+                href={
+                  alternate.createUrl({ locale: l, fullyQualified: false }) +
+                  suffix
                 }
-              }}
-            >
-              <b>{l.toUpperCase()}</b>
-              {localeConfigs[l].label}
-              {lang === l && <span>✓</span>}
-            </a>
-          ))}
-          <details>
-            <summary>
-              {t('Autres pays', 'Andere landen', 'Other countries')}
-            </summary>
-            <p>
-              {t(
-                'Éditions indisponibles',
-                'Niet beschikbaar',
-                'Editions unavailable',
-              )}
-            </p>
-            {editions.slice(1).map(([id, ...names]) => (
-              <div key={id}>
-                {t(...names)} · {id}
-              </div>
+                lang={l}
+                hrefLang={l}
+                aria-current={lang === l ? 'true' : undefined}
+                onClick={(e) => {
+                  if (lang === l) {
+                    e.preventDefault();
+                    dialog.current.close();
+                  }
+                }}
+              >
+                <b>{l.toUpperCase()}</b>
+                {localeConfigs[l].label}
+                {lang === l && <span>✓</span>}
+              </a>
             ))}
-          </details>
         </div>
       </dialog>
     </div>
