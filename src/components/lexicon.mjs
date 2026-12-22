@@ -88,9 +88,11 @@ export function definition(query, lang, translateTerm = translate) {
       '',
     )
     .replace(/ mean$/, '');
+  const germanAliases = { plans: ['einstrich schema', 'einstrichschema', 'einpoliger schaltplan'], position: ['lageplan', 'positionsplan'], differentiel: ['differenzstrom schutzeinrichtung', 'fehlerstrom schutzeinrichtung', 'fi schalter', 'rcd'] };
   const item = terms.find(
     ([id, name]) =>
       fold(translateTerm(name, lang)) === term ||
+      (lang === 'de' && germanAliases[id]?.includes(term)) ||
       (['pe', 'voc'].includes(id) && id === term),
   );
   if (!item) return null;

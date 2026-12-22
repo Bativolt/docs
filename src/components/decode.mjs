@@ -2,7 +2,7 @@
 export const topics = [
   [
     'plans',
-    /\b(schemas?|unifilaire\w*|eendraad\w*|single line|one line|wiring diagram\w*|plans? (de )?(position|situation|implantation)|situatie(plan|schema|tekening)\w*|layout plan\w*|location plan\w*|electrical drawings?)\b/,
+    /\b(schemas?|unifilaire\w*|eendraad\w*|single line|one line|wiring diagram\w*|plans? (de )?(position|situation|implantation)|situatie(plan|schema|tekening)\w*|layout plan\w*|location plan\w*|electrical drawings?|einstrich ?schema\w*|einpolig\w* schaltplan\w*|lageplan\w*)\b/,
     'schema-electriques-absents',
     'Schémas et plans|Schema’s en plannen|Diagrams and plans',
     'Le schéma unifilaire décrit les circuits. Le plan de position situe les points dans le logement. « Pas en ordre » peut désigner une pièce manquante ou un écart avec la réalité.|Het eendraadsschema toont de kringen. Het situatieplan toont de plaats van de punten. Er kan een document ontbreken of de situatie kan afwijken van de tekening.|The single-line diagram describes circuits. The layout plan locates points in the home. The issue could be a missing drawing or a mismatch with the installation.',
@@ -10,7 +10,7 @@ export const topics = [
   ],
   [
     'earth',
-    /resistance de dispersion de la prise de terre|resistance (de |d |a la )?(la )?(prise de |dispersion |mise a la )?(de )?terre|resistance de dispersion|boucle de terre|electrode de terre|aardingslus|aardingsweerstand|spreidingsweerstand|earth (electrode )?resistance|ground resistance/,
+    /resistance de dispersion de la prise de terre|resistance (de |d |a la )?(la )?(prise de |dispersion |mise a la )?(de )?terre|resistance de dispersion|boucle de terre|electrode de terre|aardingslus|aardingsweerstand|spreidingsweerstand|earth (electrode )?resistance|ground resistance|erdungswiderstand|ausbreitungswiderstand/,
     'resistance-terre-non-conforme',
     'Résistance de terre|Aardingsweerstand|Earth resistance',
     'La mesure en ohms concerne le contact de la prise de terre avec le sol. Elle ne confirme pas la continuité de chaque prise du logement.|De meting in ohm betreft het contact tussen de aardelektrode en de grond. Ze bewijst de continuïteit van de afzonderlijke stopcontacten niet.|The reading in ohms concerns the earth electrode’s contact with the soil. It does not prove continuity at each socket.',
@@ -18,7 +18,7 @@ export const topics = [
   ],
   [
     'pe',
-    /aarding van de stopcontacten|continuite de la mise a la terre|\bpe\b|conducteurs? de protection|continuite (du |de |d |des |la )*(terre|protection)|prises? (de courant )?(sans|non reliee?s? a la|non raccordee?s? a la) terre|continuite des contacts de terre|contact de terre|terre non raccordee|absence de terre|broche de terre|geen aarding|aardingscontact|beschermingsgeleider|stopcontact\w* zonder aarding|earth continuity|protective conductor|unearthed socket|ungrounded outlet/,
+    /aarding van de stopcontacten|continuite de la mise a la terre|\bpe\b|conducteurs? de protection|continuite (du |de |d |des |la )*(terre|protection)|prises? (de courant )?(sans|non reliee?s? a la|non raccordee?s? a la) terre|continuite des contacts de terre|contact de terre|terre non raccordee|absence de terre|broche de terre|geen aarding|aardingscontact|beschermingsgeleider|stopcontact\w* zonder aarding|earth continuity|protective conductor|unearthed socket|ungrounded outlet|schutzleiter\w*|schutzkontakt\w*/,
     'absence-terre-sur-prises',
     'Prises et conducteur de protection|Stopcontacten en beschermingsgeleider|Sockets and protective conductors',
     'Le PE est le conducteur de protection. La présence visible d’une broche de terre ne prouve pas que le chemin de protection est continu.|PE is de beschermingsgeleider. Een zichtbare aardpen bewijst geen doorlopende verbinding.|PE means protective conductor. A visible earth pin is not proof of a continuous protective path.',
@@ -26,7 +26,7 @@ export const topics = [
   ],
   [
     'bond',
-    /canalisations principales d eau|equipotent|potentialvereffening|potentiaalvereffening|earth bonding|main bonding|supplementary bonding/,
+    /canalisations principales d eau|equipotent|potentialvereffening|potentiaalvereffening|earth bonding|main bonding|supplementary bonding|potentialausgleich|potenzialausgleich/,
     'liaisons-equipotentielles-non-realisees',
     'Liaisons équipotentielles|Equipotentiale verbindingen|Equipotential bonding',
     'Ces liaisons limitent les différences de potentiel entre éléments conducteurs. Une remarque sur une conduite ne signifie pas à elle seule que la terre du bâtiment manque.|Deze verbindingen beperken spanningsverschillen tussen geleidende delen. Een opmerking over een leiding betekent niet automatisch dat de aarding ontbreekt.|Bonding limits voltage differences between conductive parts. A remark about a pipe alone does not mean the building lacks an earth electrode.',
@@ -34,7 +34,7 @@ export const topics = [
   ],
   [
     'insulation',
-    /isolement|isolatie(weerstand|fout|meting)?\b|insulation|megohm/,
+    /isolement|isolatie(weerstand|fout|meting)?\b|insulation|megohm|isolationswiderstand|isolationsmessung/,
     'perte-electricite-isolation',
     'Résistance d’isolement|Isolatieweerstand|Insulation resistance',
     'Cette mesure évalue l’isolation électrique. Un résultat global ne désigne pas à lui seul un appareil défectueux. Recopiez la valeur et l’unité exactement.|Deze meting beoordeelt de elektrische isolatie. Een globale waarde wijst op zichzelf geen defect toestel aan. Neem waarde en eenheid exact over.|This checks electrical insulation. A combined reading alone cannot identify a faulty appliance. Keep the original value and unit.',
@@ -42,7 +42,7 @@ export const topics = [
   ],
   [
     'rcd',
-    /differentiel|differentieel|differential|verliesstroom|aardlek|\b(rcd|ddr|rcbo|rccb)\b|residual current/,
+    /differentiel|differentieel|differential|verliesstroom|aardlek|\b(rcd|ddr|rcbo|rccb)\b|residual current|differenzstrom|fehlerstrom|fi schalter/,
     'circuits-non-proteges-differentiel',
     'Protection différentielle|Differentieelbeveiliging|Residual current protection',
     'Le rapport peut viser une protection absente, les circuits couverts ou le résultat d’un essai. Une mention de 30 mA seule ne tranche pas entre ces cas.|Het kan gaan om een ontbrekend toestel, de beveiligde kringen of een testresultaat. De vermelding 30 mA alleen geeft geen uitsluitsel.|This may concern missing protection, circuit coverage or a test result. A 30 mA marking alone cannot distinguish these cases.',
@@ -50,7 +50,7 @@ export const topics = [
   ],
   [
     'board',
-    /reperage|reperes de maniere|identificatie van de bedienings|etiquetage|identification des circuits|tableau (de distribution|electrique|de repartition)|coffret|schakelbord|verdeelkast|kringidentificatie|circuit labell?ing|distribution board|consumer unit|fuse box/,
+    /reperage|reperes de maniere|identificatie van de bedienings|etiquetage|identification des circuits|tableau (de distribution|electrique|de repartition)|coffret|schakelbord|verdeelkast|kringidentificatie|circuit labell?ing|distribution board|consumer unit|fuse box|stromkreiskennzeichnung|verteilerkasten|sicherungskasten/,
     'tableau-electrique-non-conforme',
     'Tableau et repérage|Verdeelbord en markering|Board and labelling',
     'Un repère permet de retrouver un circuit sur le schéma et au tableau. Une observation sur le coffret peut aussi concerner son enveloppe ou une ouverture.|Een code koppelt een kring op het schema aan het bord. De opmerking kan ook de behuizing of een opening betreffen.|A label connects a circuit on the diagram to the board. A remark can also concern the enclosure or an opening.',
@@ -58,7 +58,7 @@ export const topics = [
   ],
   [
     'overcurrent',
-    /surintensite|calibre (du |des |de la )?(disjoncteur|fusible|protection)|section (du |des |de )?(cable|conducteur|fil)|overstroom|doorsnede|overcurrent|breaker rating|conductor size/,
+    /surintensite|calibre (du |des |de la )?(disjoncteur|fusible|protection)|section (du |des |de )?(cable|conducteur|fil)|overstroom|doorsnede|overcurrent|breaker rating|conductor size|uberstrom|leiterquerschnitt/,
     '/docs/guide-rgie/partie-4-mesures-protection',
     'Section et protection contre les surintensités|Doorsnede en overstroombeveiliging|Conductor size and overcurrent protection',
     'Le contrôleur compare la protection et les conducteurs du circuit. Une section en mm² ou une valeur en ampères isolée ne suffit pas à choisir un disjoncteur.|De keurder vergelijkt beveiliging en geleiders. Een doorsnede in mm² of een stroomwaarde alleen volstaat niet om een automaat te kiezen.|The inspector compares circuit protection with the conductors. A wire size or current rating alone cannot establish which breaker is suitable.',
@@ -66,7 +66,7 @@ export const topics = [
   ],
   [
     'mixed',
-    /circuits? mixtes?|gemengde (stroom)?kring|mixed circuit/,
+    /circuits? mixtes?|gemengde (stroom)?kring|mixed circuit|gemischt\w* stromkreis/,
     'circuits-mixtes-non-conformes',
     'Circuit mixte|Gemengde kring|Mixed circuit',
     'Un même circuit dessert des prises et de l’éclairage. Le motif précis peut concerner le décompte des points, les conducteurs ou la protection.|Eén kring voedt stopcontacten en verlichting. De opmerking kan over het aantal punten, de geleiders of de beveiliging gaan.|One circuit supplies both sockets and lighting. The remark may concern the point count, conductors or protection.',
@@ -74,7 +74,7 @@ export const topics = [
   ],
   [
     'ip',
-    /indice de protection|\bip *[x0-6][x0-9]|degre de protection|beschermingsgraad|ingress protection/,
+    /indice de protection|\bip *[x0-6][x0-9]|degre de protection|beschermingsgraad|ingress protection|schutzart/,
     'degres-protection-non-respectes',
     'Indice de protection IP|IP-beschermingsgraad|IP rating',
     'L’indice IP décrit la protection apportée par une enveloppe. Le lieu précis et les conditions d’exposition comptent pour interpréter le constat.|De IP-code beschrijft de bescherming door een behuizing. De exacte plaats en blootstelling zijn van belang.|IP describes protection provided by an enclosure. Exact location and exposure matter.',
