@@ -1,0 +1,70 @@
+{
+  "link.title.Documentation": {
+    "message": "Dokumentation",
+    "description": "The title of the footer links column with title=Documentation in the footer"
+  },
+  "link.title.Communauté": {
+    "message": "Gemeinschaft",
+    "description": "The title of the footer links column with title=Communauté in the footer"
+  },
+  "link.title.Plus": {
+    "message": "Mehr mehr",
+    "description": "The title of the footer links column with title=Plus in the footer"
+  },
+  "link.item.label.Guide R.G.I.E.": {
+    "message": "Elektrische Vorschriften Leitfaden",
+    "description": "The label of footer link with label=Guide R.G.I.E. linking to /docs/guide-rgie/introduction"
+  },
+  "link.item.label.Checklist Conformité": {
+    "message": "Checkliste für die Elektroprüfung",
+    "description": "The label of footer link with label=Checklist Conformité linking to /docs/checklist/introduction"
+  },
+  "link.item.label.Infractions Fréquentes": {
+    "message": "Häufige Verstöße",
+    "description": "The label of footer link with label=Infractions Fréquentes linking to /docs/infractions/introduction"
+  },
+  "link.item.label.Trouver un Électricien": {
+    "message": "Finde einen Elektriker",
+    "description": "The label of footer link with label=Trouver un Électricien linking to /electriciens-region"
+  },
+  "link.item.label.Organismes agréés": {
+    "message": "Anerkannte Kontrollstellen",
+    "description": "The label of footer link with label=Organismes agréés linking to /agences-agreees"
+  },
+  "link.item.label.Instagram Bativolt": {
+    "message": "Bativolt Instagram",
+    "description": "The label of footer link with label=Instagram Bativolt linking to https://www.instagram.com/bativolt/"
+  },
+  "link.item.label.LinkedIn Bativolt": {
+    "message": "Bativolt LinkedIn",
+    "description": "The label of footer link with label=LinkedIn Bativolt linking to https://www.linkedin.com/company/bativolt"
+  },
+  "link.item.label.Facebook Bativolt": {
+    "message": "Bativolt Facebook",
+    "description": "The label of footer link with label=Facebook Bativolt linking to https://www.facebook.com/bativolt"
+  },
+  "link.item.label.Dernières Mises à Jour": {
+    "message": "Neueste Updates",
+    "description": "The label of footer link with label=Dernières Mises à Jour linking to /dernieres-mises-a-jour"
+  },
+  "link.item.label.Bativolt.com": {
+    "message": "Bativolt.com",
+    "description": "The label of footer link with label=Bativolt.com linking to https://www.bativolt.com"
+  },
+  "link.item.label.Contactez-nous": {
+    "message": "Kontaktieren Sie uns",
+    "description": "The label of footer link with label=Contactez-nous linking to mailto:docs@bativolt.com"
+  },
+  "link.item.label.Disclaimer": {
+    "message": "Disclaimer",
+    "description": "The label of footer link with label=Disclaimer linking to /disclaimer"
+  },
+  "link.item.label.Confidentialité": {
+    "message": "Datenschutzpolitik",
+    "description": "The label of footer link with label=Confidentialité linking to /policy"
+  },
+  "copyright": {
+    "message": "<p class=\"footer__educational-note\">Bildungsinformationen: Überprüfen Sie die Regeln, die für Ihre Installation gelten. Diese Anleitungen ersetzen nicht die Beratung zu Ihrer Situation oder eine gesetzliche Inspektion.</p>© Bativolt. Alle Rechte vorbehalten.",
+    "description": "The footer copyright"
+  }
+}

@@ -1,3 +1,4 @@
+import { localeRow } from '../components/german';
 import {SimLinks} from '../components/sim/Frame';
 import React from 'react';
 import Layout from '@theme/Layout';
@@ -44,7 +45,7 @@ export default function Cards() {
             itemListElement: lessons.map((x, i) => ({
               '@type': 'ListItem',
               position: i + 1,
-              name: x[lang][0],
+              name: localeRow(x, lang)[0],
               url: 'https://docs.bativolt.com' + target(x),
             })),
           })}
@@ -132,16 +133,16 @@ export default function Cards() {
             {selected.map((x) => (
               <Link key={x.key} to={target(x)} className={s.card}>
                 <div className={s.board}>
-                  <Diagram t={t} id={x.key} b={0} label={x[lang][2]} />
+                  <Diagram t={t} id={x.key} b={0} label={localeRow(x, lang)[2]} />
                 </div>
                 <div>
                   <small>
                     {t('Livre', 'Boek', 'Book')} {x.book} · § {x.ref}{' '}
                     {done.includes(x.key) ? '✓' : ''}
                   </small>
-                  <h2 id={'atelier-' + x.key}>{x[lang][0]}</h2>
+                  <h2 id={'atelier-' + x.key}>{localeRow(x, lang)[0]}</h2>
                   <p>
-                    {x[lang][2]} / {x[lang][4]} →
+                    {localeRow(x, lang)[2]} / {localeRow(x, lang)[4]} →
                   </p>
                 </div>
               </Link>

@@ -6,6 +6,12 @@ import Link from '@docusaurus/Link';
 import BlogPostItems from '@theme-original/BlogPostItems';
 
 const copy = {
+  de: {
+    heading: 'Elektro-News aus Belgien',
+    intro: 'Regeländerungen, praktische Hinweise und Rechenbeispiele. Bei Rückblicken unterscheiden wir das Ereignisdatum und das Veröffentlichungsdatum.',
+    library: 'Bibliothek zur Elektrotechnik',
+    timeline: 'Chronologie der belgischen Vorschriften',
+  },
   fr: {
     heading: 'Actualités de l’électricité en Belgique',
     intro: 'Changements de règles, repères pratiques et exemples expliqués. Les rétrospectives indiquent la date des faits à côté de la date de publication.',
@@ -51,7 +57,7 @@ export default function BativoltBlogPostItems(props) {
       )}
       {isPaginated && (
         <header className="margin-bottom--lg">
-          <h1>{labels.heading} · {currentLocale === 'nl' ? 'Pagina' : 'Page'} {pageNumber}</h1>
+          <h1>{labels.heading} · {currentLocale === 'nl' ? 'Pagina' : currentLocale === 'de' ? 'Seite' : 'Page'} {pageNumber}</h1>
           <p><Link to={blogPath}>{labels.heading}</Link></p>
         </header>
       )}

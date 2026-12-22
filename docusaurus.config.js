@@ -3,6 +3,7 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import './scripts/pdf-assets.cjs';
 const {current, countries} = require('./src/data/editions.json');
 const edition = countries[current]?.edition;
+const allowDraftGerman = process.env.BATIVOLT_DE_PREVIEW === '1';
 if (!edition || !edition.languages.includes(edition.defaultLanguage)) {
   throw new Error('Missing country edition or default language');
 }
@@ -26,7 +27,7 @@ const config = {
 
   i18n: {
     defaultLocale: edition.defaultLanguage,
-    locales: edition.languages,
+    locales: [...edition.languages, ...(allowDraftGerman ? edition.previewLanguages : [])],
     localeConfigs: {
       fr: {
         label: 'Français', // Label for French language
@@ -37,6 +38,7 @@ const config = {
       en: {
         label: 'English', // Label for English language
       },
+      de: { label: 'Deutsch (Vorschau)', htmlLang: 'de-BE' },
     },
   },  
 

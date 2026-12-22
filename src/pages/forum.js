@@ -62,6 +62,10 @@ export default function Forum() {
     'Service unavailable. Try again later.',
   );
   async function send(body) {
+    if (body && lang === 'de') {
+      warn('Die deutsche Vorschau ist schreibgeschützt. Bitte wählen Sie zum Schreiben eine veröffentlichte Sprache.');
+      return false;
+    }
     wait(true);
     warn('');
     try {

@@ -5,6 +5,13 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
 
 const labels = {
+  de: {
+    title: 'Seite nicht gefunden',
+    help: 'Die Adresse ist möglicherweise unvollständig oder die Seite wurde verschoben. Diese Links helfen Ihnen weiter.',
+    library: 'Bibliothek zur Elektrotechnik',
+    guide: 'Leitfaden zu den belgischen Elektrovorschriften',
+    questions: 'Fragen zur Elektroprüfung',
+  },
   fr: {
     title: 'Page introuvable',
     help: 'L’adresse est peut-être incomplète ou la page a changé de place. Voici trois points de départ pour retrouver le bon contenu.',

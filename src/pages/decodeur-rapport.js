@@ -12,7 +12,7 @@ import { useText } from '../components/atlas';
 import { topics, decode } from '../components/decode.mjs';
 import s from './decodeur.module.css';
 export default function Decoder() {
-  const { t, prefix } = useText(),
+  const { t, prefix, lang } = useText(),
     tr = (a) => t(...a.split('|'));
   const [auto, autoSet] = useState(null);
   const [text, set] = useState(''),
@@ -515,7 +515,7 @@ export default function Decoder() {
               )}
             </section>
           )}
-          <ReportShare />
+          {lang !== 'de' && <ReportShare />}
           <div className={s.list}>
             <h2 id="themes">
               {t(

@@ -91,7 +91,7 @@ module.exports = function verifiedSitemap() {
   return {
     name: 'bativolt-verified-sitemap',
     async postBuild({ siteConfig, outDir, routes, i18n }) {
-      if (siteConfig.noIndex) return;
+      if (siteConfig.noIndex || i18n.currentLocale === 'de') return;
       const { url: siteUrl, baseUrl } = siteConfig;
       const { currentLocale: locale, defaultLocale, locales, localeConfigs } = i18n;
       const candidates = new Set(flattenRoutes(routes));
@@ -117,7 +117,7 @@ module.exports = function verifiedSitemap() {
       const filename = rootLocale ? `sitemap-${locale}.xml` : 'sitemap.xml';
       await fs.writeFile(path.join(outDir, filename), serialize(urls, 'pages'));
       const rootShard = `sitemap-${rootLocale ? locale : defaultLocale}.xml`;
-      const shards = [rootShard, ...locales.filter((lang) => lang !== defaultLocale)
+      const shards = [rootShard, ...locales.filter((lang) => lang !== defaultLocale && lang !== 'de')
         .map((lang) => `${localeConfigs[lang].path || lang}/sitemap.xml`)];
       const available = [];
       for (const shard of shards) {

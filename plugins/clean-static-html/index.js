@@ -14,17 +14,15 @@ module.exports = function cleanStaticHtml() {
         count += await cleanDirectory(file, pages, locale);
       } else if (entry.isFile() && file.endsWith('.html')) {
         const rendered = await fs.readFile(file);
-        const page = extract(
-          rendered.toString('utf8').replaceAll('\0', ''),
-          locale,
-        );
+        let html = rendered.toString('utf8').replaceAll('\0', '');
+        const page = extract(html, locale);
         if (page) pages.push(page);
-        if (!rendered.includes(0)) continue;
-        await fs.writeFile(
-          file,
-          rendered.filter((byte) => byte !== 0),
-        );
-        count++;
+        const germanPreview = locale === 'de' && /<html[^>]+lang="de(?:-BE)?"/i.test(html);
+        if (germanPreview) {
+          html = html.replace('</head>', '<meta name="robots" content="noindex, nofollow" /></head>');
+        }
+        if (rendered.includes(0) || germanPreview) await fs.writeFile(file, html);
+        if (rendered.includes(0)) count++;
       }
     }
     return count;

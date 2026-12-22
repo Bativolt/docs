@@ -1,3 +1,4 @@
+import { localeRow } from '../components/german';
 import React, { useState, useEffect } from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
@@ -15,7 +16,7 @@ export default function Academy() {
     [vote, answer] = useState(null);
   const lesson = lessons[i],
     { key, ref, url, book, right } = lesson;
-  const [title, lead, a, ex, c, ey, q] = lesson[lang];
+  const [title, lead, a, ex, c, ey, q] = localeRow(lesson, lang);
   const next = (n) => {
     set(n);
     answer(null);
@@ -67,7 +68,7 @@ export default function Academy() {
                 {lessons.map((x, k) => (
                   <option key={x.key} value={k}>
                     {done.includes(x.key) ? '✓ ' : ''}
-                    {k + 1}. {x[lang][0]}
+                    {k + 1}. {localeRow(x, lang)[0]}
                   </option>
                 ))}
               </select>
@@ -149,7 +150,7 @@ export default function Academy() {
             {lessons.map((x) => (
               <li key={x.key}>
                 <Link to={prefix + x.url + '#fiche-' + x.key}>
-                  {x[lang][0]}
+                  {localeRow(x, lang)[0]}
                 </Link>{' '}
                 {done.includes(x.key) ? '✓' : ''}
               </li>

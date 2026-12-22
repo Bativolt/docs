@@ -81,22 +81,22 @@ export const fold = (s) =>
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, ' ')
     .trim();
-export function definition(query, lang) {
+export function definition(query, lang, translateTerm = translate) {
   const term = fold(query)
     .replace(
-      /^(?:(?:c est quoi|qu est ce qu un|qu est ce que|que veut dire|que signifie|definition|wat is|wat betekent|what is|define|what does) )?(?:(?:le|la|un|une|les|du|de|l|het|een|a|an|the) )?/,
+      /^(?:(?:c est quoi|qu est ce qu un|qu est ce que|que veut dire|que signifie|definition|wat is|wat betekent|what is|define|what does|was ist|was bedeutet) )?(?:(?:le|la|un|une|les|du|de|l|het|een|a|an|the|ein|eine|der|die|das) )?/,
       '',
     )
     .replace(/ mean$/, '');
   const item = terms.find(
     ([id, name]) =>
-      fold(translate(name, lang)) === term ||
+      fold(translateTerm(name, lang)) === term ||
       (['pe', 'voc'].includes(id) && id === term),
   );
   if (!item) return null;
   return {
-    title: translate(item[1], lang),
-    answer: translate(item[2], lang),
+    title: translateTerm(item[1], lang),
+    answer: translateTerm(item[2], lang),
     url:
       (lang === 'fr' ? '' : '/' + lang) +
       '/dictionnaire-electricite#' +
