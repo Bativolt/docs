@@ -11,6 +11,13 @@ export function Calc({ id }) {
       Object.fromEntries(keys.map((k) => [k, String(fields[k][0])]));
   const [values, set] = useState(defaults),
     [old, compare] = useState(null);
+  React.useEffect(()=>{
+    if(id!=='pv')return;
+    const params=new URLSearchParams(window.location.search);
+    const peak=Number(params.get('kwp')),yieldPV=Number(params.get('yield'));
+    if(peak>0&&peak<=30&&yieldPV>0&&yieldPV<=2000)
+      set(prev=>({...prev,peak:String(peak),yieldPV:String(yieldPV)}));
+  },[id]);
   const x = Object.fromEntries(
     keys.map((k) => [k, Number(values[k].replace(',', '.'))]),
   );

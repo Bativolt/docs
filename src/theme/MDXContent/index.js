@@ -123,7 +123,17 @@ export default function MDXContent(props) {
       {path === '/bornes-recharge-belgique' ? (
         <Calc id="recharge" />
       ) : /photovoltaique|solaire|certificats-verts/.test(path) ? (
+        <>
+        <aside className="bv-related">
+          <strong>{t('Étudier sa toiture','Je dak onderzoeken','Assess your roof')}</strong>
+          <div>
+            <Link to={prefix+'/production-solaire'}>{t('Comparer les orientations','Oriëntaties vergelijken','Compare orientations')}</Link>
+            <Link to={prefix+'/masque-ombrage'}>{t('Dessiner les ombres','Schaduw tekenen','Draw shading')}</Link>
+            <Link to={prefix+'/panneaux-onduleur'}>{t('Comparer les onduleurs','Omvormers vergelijken','Compare inverters')}</Link>
+          </div>
+        </aside>
         <Calc id="pv" />
+        </>
       ) : /compteur-flandre|heures-creuses/.test(path) ? (
         <Calc id="facture" />
       ) : /lumen|spots|loi-ohm|temperature-couleur/.test(path) ? (

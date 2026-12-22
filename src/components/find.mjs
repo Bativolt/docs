@@ -159,6 +159,22 @@ export function find(pages, query) {
       ];
     }
   }
+  const solarPage = [
+    [/ombrage|masque solaire|schaduw|shading|shade mask/, 'masque-ombrage','lecture'],
+    [/orientation|inclinaison|tableau correcteur|orientatie|helling|solar tilt|roof tilt|pvgis|production solaire|solar yield|zonneopbrengst/, 'production-solaire','base'],
+    [/mppt|onduleur.*panneau|panneau.*onduleur|inverter.*panel|panel.*inverter|omvormer.*pane|pane.*omvormer/, 'panneaux-onduleur','mppt'],
+    [/loi d ohm|ohm s law|wet van ohm/, 'formules-electriques','ohm'],
+    [/formules? electrique|electrical formulas?|elektrische formules?|facteur de puissance|power factor|arbeidsfactor/, 'formules-electriques','ac'],
+  ].find(([pattern])=>pattern.test(q));
+  if(solarPage&&!pages.find(p=>p.url.endsWith('/forum'))?.parts.some(p=>p.heading===q)){
+    const [,slug,key]=solarPage;
+    const page=pages.find(p=>p.url.endsWith('/'+slug));
+    const part=page?.parts.find(p=>p.id===key);
+    if(part?.text.trim()){
+      const text=part.text.trim();
+      return [{title:page.title,h:part.h,url:page.url,text,excerpt:text,priority:true,score:9000,matched:terms.length}];
+    }
+  }
   const energy = [
     [
       /accu(mulation|mulatie|miulation|mulateur)|chauffage accu|storage heat/,

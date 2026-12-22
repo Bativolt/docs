@@ -14,32 +14,74 @@ export default function CalculatorsNavbarItem({ mobile = false, onClick }) {
   const id = useId();
   const [open, setOpen] = useState(false);
   const href = prefix + '/calculateurs';
-  const current = location.pathname.replace(/\/$/, '') === href;
+
   const label = t('Calculateurs', 'Rekentools', 'Calculators');
   const labels = new Map(
     [...tools, hobTool].map(([key, name]) => [key, t(...name.split('|'))]),
   );
-  labels.set('batterie', t('Batterie domestique','Thuisbatterij','Home battery'));
+  labels.set(
+    'batterie',
+    t('Batterie domestique', 'Thuisbatterij', 'Home battery'),
+  );
   const groups = [
     [
-      t('Consommation et facture', 'Verbruik en factuur', 'Usage and bills'),
-      ['conso', 'facture', 'taque'],
+      t('Formules électriques', 'Elektrische formules', 'Electrical formulas'),
+      [
+        [
+          '/formules-electriques',
+          t('Puissance et énergie', 'Vermogen en energie', 'Power and energy'),
+        ],
+        [
+          '/formules-electriques#ohm',
+          t('Loi d’Ohm', 'Wet van Ohm', 'Ohm’s law'),
+        ],
+        [
+          '/formules-electriques#ac',
+          t('Facteur de puissance', 'Arbeidsfactor', 'Power factor'),
+        ],
+        ['/moteurs', t('Vitesse du moteur', 'Motortoerental', 'Motor speed')],
+      ],
     ],
     [
-      t(
-        'Chauffage et eau chaude',
-        'Verwarming en warm water',
-        'Heating and hot water',
-      ),
-      ['accu', 'pac', 'boiler', 'chauffe'],
+      t('Consommations', 'Verbruik', 'Consumption'),
+      [
+        'conso',
+        'facture',
+        'taque',
+        'accu',
+        'pac',
+        'boiler',
+        'chauffe',
+        'recharge',
+      ],
     ],
     [
-      t(
-        'Mobilité et solaire',
-        'Mobiliteit en zonne-energie',
-        'Mobility and solar',
-      ),
-      ['recharge', 'pv', 'batterie', 'combo'],
+      t('Production', 'Productie', 'Production'),
+      [
+        [
+          '/production-solaire',
+          t(
+            'Orientation et inclinaison',
+            'Oriëntatie en helling',
+            'Orientation and tilt',
+          ),
+        ],
+        [
+          '/masque-ombrage',
+          t('Masque d’ombrage', 'Schaduwprofiel', 'Shade mask'),
+        ],
+        [
+          '/panneaux-onduleur',
+          t(
+            'Panneaux et onduleur',
+            'Panelen en omvormer',
+            'Panels and inverter',
+          ),
+        ],
+        'pv',
+        'batterie',
+        'combo',
+      ],
     ],
   ];
   const Container = mobile ? 'li' : 'div';
@@ -80,29 +122,18 @@ export default function CalculatorsNavbarItem({ mobile = false, onClick }) {
       }}
     >
       <div className={styles.row}>
-        <Link
-          to={href}
+        <button
+          type="button"
+          ref={button}
           className={styles.heading}
-          aria-current={current && !location.hash ? 'page' : undefined}
-          onClick={activate}
+          aria-expanded={open}
+          aria-controls={id}
+          onClick={() => setOpen((value) => !value)}
         >
           {label}
           <span className={styles.badge}>
             <span aria-hidden="true">✦</span> {t('Nouveau', 'Nieuw', 'New')}
           </span>
-        </Link>
-        <button
-          type="button"
-          ref={button}
-          aria-label={t(
-            'Choisir un calculateur',
-            'Kies een rekentool',
-            'Choose a calculator',
-          )}
-          aria-expanded={open}
-          aria-controls={id}
-          onClick={() => setOpen((value) => !value)}
-        >
           <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true">
             <path
               d="m2 4 4 4 4-4"
@@ -116,26 +147,38 @@ export default function CalculatorsNavbarItem({ mobile = false, onClick }) {
       <ul className={styles.links} id={id} hidden={!open}>
         {groups.map(([group, keys]) => (
           <li key={group}>
-            <strong>{group}</strong>
-            <ul>
-              {keys.map((anchor) => (
-                <li key={anchor}>
-                  <a
-                    href={href + '#' + anchor}
-                    aria-current={
-                      current && location.hash === '#' + anchor
-                        ? 'location'
-                        : undefined
-                    }
-                    onClick={activate}
-                  >
-                    {labels.get(anchor)}
-                  </a>
-                </li>
-              ))}
-            </ul>
+            <details>
+              <summary>{group}</summary>
+              <ul>
+                {keys.map((item) => {
+                  const [url, name] = Array.isArray(item)
+                    ? [prefix + item[0], item[1]]
+                    : [href + '#' + item, labels.get(item)];
+                  return (
+                    <li key={url}>
+                      <Link
+                        to={url}
+                        aria-current={
+                          location.pathname + location.hash === url
+                            ? 'location'
+                            : undefined
+                        }
+                        onClick={activate}
+                      >
+                        {name}
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ul>
+            </details>
           </li>
         ))}
+        <li>
+          <Link to={href} onClick={activate}>
+            {t('Tous les calculateurs', 'Alle rekentools', 'All calculators')} →
+          </Link>
+        </li>
       </ul>
     </Container>
   );

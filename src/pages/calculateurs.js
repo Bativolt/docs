@@ -10,9 +10,9 @@ import s from '../components/energy.module.css';
 export default function Page() {
   const { t, prefix } = useText();
   const title = t(
-    'Calculateurs énergie',
-    'Energierekentools',
-    'Energy calculators',
+    'Calculateurs électriques et solaires',
+    'Rekentools voor elektriciteit en zonne-energie',
+    'Electrical and solar calculators',
   );
   const desc = t(
     'Estimez votre consommation et comparez deux scénarios pour la recharge, le chauffage, le boiler, la PAC et le solaire en Belgique.',
@@ -28,6 +28,10 @@ export default function Page() {
             <h1>{title}</h1>
             <p>{desc}</p>
             <div className={s.buttons}>
+              <a href={prefix+'/formules-electriques'}>{t('Formules électriques','Elektrische formules','Electrical formulas')} →</a>
+              <a href={prefix+'/production-solaire'}>{t('Tableau correcteur solaire','Correctietabel zonne-energie','Solar correction table')} →</a>
+              <a href={prefix+'/masque-ombrage'}>{t('Masque d’ombrage','Schaduwprofiel','Shade mask')} →</a>
+              <a href={prefix+'/panneaux-onduleur'}>{t('Panneaux et onduleur','Panelen en omvormer','Panels and inverter')} →</a>
               {[...tools, hobTool].map(([id, name], i) => (
                 <a key={id} href={'#' + id}>
                   {String(i + 1).padStart(2, '0')}　{t(...name.split('|'))}

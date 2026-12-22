@@ -1,0 +1,190 @@
+.page {
+  max-width: 1100px;
+  padding: 2rem 4% 4rem;
+  margin: auto;
+}
+.nav {
+  font-size: 0.9rem;
+}
+.page h1 {
+  font-size: clamp(1.95rem, 4.2vw, 3.4rem);
+  line-height: 1.07;
+  margin: 1.6rem 0 1rem;
+}
+.stage,
+.notes section {
+  border-radius: 18px;
+  padding: clamp(14px, 2vw, 26px);
+  border: 1px solid var(--bv-line);
+}
+.stage {
+  background: #191919;
+  color: white;
+  margin: 1.4rem 0;
+}
+.grid,
+.notes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.grid {
+  align-items: center;
+}
+.stage output,
+.stage strong {
+  color: #ffbe3d;
+  display: block;
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  font-weight: 750;
+  letter-spacing: -0.03em;
+}
+.page label {
+  display: block;
+  margin: 0.65rem 0;
+  font-size: 0.96rem;
+}
+.page label b {
+  color: #ffbf44;
+  float: right;
+}
+.page input,
+.page select {
+  display: block;
+  width: 100%;
+  min-height: 32px;
+  accent-color: #fa0;
+}
+.page select {
+  font: inherit;
+  color: white;
+  padding: 0.5rem;
+  border: 1px solid #777;
+  background: #282828;
+  border-radius: 8px;
+}
+.page button,
+.links a {
+  display: inline-block;
+  font: inherit;
+  font-size: 0.94rem;
+  padding: 0.6rem 0.8rem;
+  border-radius: 10px;
+  background: transparent;
+  border: 1px solid #999;
+  color: inherit;
+  cursor: pointer;
+}
+.page button[aria-pressed='true'],
+.stage .cta {
+  color: #121212;
+  background: #ffaa00;
+  border-color: #ffa900;
+}
+.stage :is(button, input, select):focus-visible {
+  outline: 3px solid white;
+  outline-offset: 2px;
+}
+.links,
+.choices {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin: 0.7rem 0;
+}
+.notes section h2 {
+  font-size: 1.2rem;
+  border: 0;
+  margin: 0 0 0.75rem;
+  padding: 0;
+}
+.notes section p {
+  margin: 0;
+}
+.canvas {
+  width: 100%;
+  display: block;
+  background:
+    radial-gradient(#323232 1px, transparent 1px) 0 0/18px 18px,
+    #101010;
+  border-radius: 12px;
+  touch-action: pan-y;
+}
+.canvas text {
+  fill: white;
+  font: 600 17px system-ui;
+  text-anchor: middle;
+}
+.page .matrix {
+  width: 100%;
+  display: table;
+  border-collapse: separate;
+  table-layout: fixed;
+  font-variant-numeric: tabular-nums;
+}
+.page .matrix :is(td, th) {
+  font-size: clamp(0.68rem, 1.65vw, 1rem);
+  text-align: center;
+  padding: 0.2rem 0;
+  vertical-align: middle;
+  border: 0;
+}
+.page .matrix button {
+  width: 100%;
+  min-height: 45px;
+  font-size: inherit;
+  line-height: 1.2;
+  padding: 0;
+  border-radius: 6px;
+  border: 0;
+  color: #151515;
+}
+.page .matrix button[aria-pressed='true'] {
+  box-shadow:
+    inset 0 0 0 3px #111,
+    inset 0 0 0 5px white;
+}
+.page .matrix button:hover {
+  box-shadow: inset 0 0 0 2px #111;
+}
+.bars {
+  display: flex;
+  gap: 4px;
+  height: 156px;
+  align-items: end;
+  margin: 1rem 0;
+}
+.bars div {
+  flex: 1;
+  text-align: center;
+  font-size: 0.75rem;
+}
+.bars i {
+  display: block;
+  background: #ffb429;
+  border-radius: 5px 5px 0 0;
+}
+@media (max-width: 760px) {
+  .grid,
+  .notes {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .page {
+    padding: 1.4rem 3%;
+  }
+  .page .matrix {
+    border-spacing: 1px;
+  }
+  .page .matrix button {
+    font-size: 0.68rem;
+  }
+  .stage {
+    padding: 12px;
+  }
+  .page button {
+    font-size: 0.88rem;
+  }
+  .canvas text {
+    font-size: 19px;
+  }
+}

@@ -79,3 +79,9 @@
 .links strong {display:block;padding:.55rem .55rem .2rem;font-size:.74rem;letter-spacing:.04em;text-transform:uppercase;color:var(--ifm-color-primary)}
 .links > li + li {border-top:1px solid var(--ifm-color-emphasis-300);margin-top:.25rem}
 .desktop .links {max-height:calc(100dvh - var(--ifm-navbar-height) - 1.25rem);max-width:min(22rem,80vw)}
+
+.row button.heading{border:0;border-radius:.55rem;min-height:38px;padding:.48rem .56rem;gap:.4rem}
+.links summary{cursor:pointer;font-weight:700;min-height:44px;padding:.7rem .55rem}
+.links summary:hover,.links details[open] summary{background:var(--bv-wash);color:var(--bv-link)}
+.desktop .links{width:min(20rem,85vw)}
+.mobile .links{padding:.3rem .5rem}
