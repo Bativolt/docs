@@ -16,15 +16,15 @@ Bei einem Verkauf sind der [Prüfbericht und seine Anlagen](/vente-logement-doss
 
 ## Aufbau des Leitfadens {#structure-of-the-guide}
 
-1. [Allgemeine Vorschriften](./partie-1-prescriptions-generales.md)
-2. [Begriffe und Definitionen](./partie-2-termes-definitions.md)
-3. [Merkmale der elektrischen Anlage](./partie-3-determination-caracteristiques.md)
-4. [Schutzmaßnahmen](./partie-4-mesures-protection.md)
-5. [Auswahl und Errichtung elektrischer Betriebsmittel](./partie-5-choix-mise-en-oeuvre.md)
-6. [Prüfungen elektrischer Anlagen](./partie-6-controles-installations.md)
-7. [Besondere Anlagen und Betriebsstätten](./partie-7-regles-installations-emplacements.md)
-8. [Bestehende Anlagen](./partie-8-prescriptions-installations-existantes.md)
-9. [Pflichten der beteiligten Personen](./partie-9-prescriptions-personnes.md)
+1. [Allgemeine Vorschriften](/docs/guide-rgie/partie-1-prescriptions-generales)
+2. [Begriffe und Definitionen](/docs/guide-rgie/partie-2-termes-definitions)
+3. [Merkmale der elektrischen Anlage](/docs/guide-rgie/partie-3-determination-caracteristiques)
+4. [Schutzmaßnahmen](/docs/guide-rgie/partie-4-mesures-protection)
+5. [Auswahl und Errichtung elektrischer Betriebsmittel](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre)
+6. [Prüfungen elektrischer Anlagen](/docs/guide-rgie/partie-6-controles-installations)
+7. [Besondere Anlagen und Betriebsstätten](/docs/guide-rgie/partie-7-regles-installations-emplacements)
+8. [Bestehende Anlagen](/docs/guide-rgie/partie-8-prescriptions-installations-existantes)
+9. [Pflichten der beteiligten Personen](/docs/guide-rgie/partie-9-prescriptions-personnes)
 
 ## Amtliche Quellen {#how-to-use-this-guide}
 
