@@ -26,7 +26,7 @@ function extract(html, locale) {
       const anchor =
         el.attr('id') ||
         (el.is('summary') && el.parent().attr('id')) ||
-        (url.endsWith('/calculateurs') && el.parent('section').attr('id'));
+        ((url.endsWith('/calculateurs') || url.endsWith('/formules-electriques')) && el.parent('section').attr('id'));
       if (el.is('h2,h3,summary') && anchor && anchor !== sections.at(-1)[0])
         sections.push([
           anchor,

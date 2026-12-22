@@ -164,7 +164,9 @@ export function find(pages, query) {
     [/orientation|inclinaison|tableau correcteur|orientatie|helling|solar tilt|roof tilt|pvgis|production solaire|solar yield|zonneopbrengst/, 'production-solaire','base'],
     [/mppt|onduleur.*panneau|panneau.*onduleur|inverter.*panel|panel.*inverter|omvormer.*pane|pane.*omvormer/, 'panneaux-onduleur','mppt'],
     [/loi d ohm|ohm s law|wet van ohm/, 'formules-electriques','ohm'],
-    [/formules? electrique|electrical formulas?|elektrische formules?|facteur de puissance|power factor|arbeidsfactor/, 'formules-electriques','ac'],
+    [/formules? electrique|electrical formulas?|elektrische formules?/, 'formules-electriques','puissance'],
+    [/effet joule|joule effect|jouleffect/, 'formules-electriques','joule'],
+    [/facteur de puissance|power factor|arbeidsfactor/, 'formules-electriques','ac'],
   ].find(([pattern])=>pattern.test(q));
   if(solarPage&&!pages.find(p=>p.url.endsWith('/forum'))?.parts.some(p=>p.heading===q)){
     const [,slug,key]=solarPage;

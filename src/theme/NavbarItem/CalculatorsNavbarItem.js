@@ -39,6 +39,18 @@ export default function CalculatorsNavbarItem({ mobile = false, onClick }) {
           '/formules-electriques#ac',
           t('Facteur de puissance', 'Arbeidsfactor', 'Power factor'),
         ],
+        [
+          '/formules-electriques#joule',
+          t('Effet Joule', 'Joule-effect', 'Joule heating'),
+        ],
+        [
+          '/formules-electriques#energie',
+          t('Énergie et durée', 'Energie en duur', 'Energy and time'),
+        ],
+        [
+          '/formules-electriques#cout',
+          t('Coût d’utilisation', 'Gebruikskosten', 'Running cost'),
+        ],
         ['/moteurs', t('Vitesse du moteur', 'Motortoerental', 'Motor speed')],
       ],
     ],
@@ -110,7 +122,9 @@ export default function CalculatorsNavbarItem({ mobile = false, onClick }) {
       ref={root}
       className={
         mobile
-          ? 'menu__list-item ' + styles.mobile
+          ? 'menu__list-item ' +
+            styles.mobile +
+            (open ? '' : ' menu__list-item--collapsed')
           : 'navbar__item ' + styles.desktop
       }
       data-calculator-nav={mobile ? 'mobile' : 'desktop'}
@@ -125,15 +139,18 @@ export default function CalculatorsNavbarItem({ mobile = false, onClick }) {
         <button
           type="button"
           ref={button}
-          className={styles.heading}
+          className={
+            styles.heading +
+            (mobile
+              ? ' menu__link menu__link--sublist menu__link--sublist-caret'
+              : ' navbar__link')
+          }
           aria-expanded={open}
           aria-controls={id}
           onClick={() => setOpen((value) => !value)}
         >
           {label}
-          <span className={styles.badge}>
-            <span aria-hidden="true">✦</span> {t('Nouveau', 'Nieuw', 'New')}
-          </span>
+          <span className="bv-nav-tag">{t('Nouveau', 'Nieuw', 'New')}</span>
           <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true">
             <path
               d="m2 4 4 4 4-4"

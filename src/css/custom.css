@@ -545,15 +545,6 @@ main article .markdown p,main article.markdown p {text-wrap:pretty}
 .bv-feedback a {display:inline-block;margin:.3rem .7rem .45rem 0}
 .bv-feedback button {margin:.3rem .45rem .2rem 0;min-height:42px}
 
-.bv-studio {
- display:inline-flex;align-items:center;gap:.44rem;padding:.38rem .55rem;
- border:1px solid #885f14;border-radius:10px;background:#1e1e1e;
- font-size:.86rem;letter-spacing:-.025em;font-weight:750;white-space:nowrap
-}
-a.bv-studio,a.bv-studio:hover {color:#fff;text-decoration:none}
-.bv-studio span {border-radius:99px;font-size:.66rem;letter-spacing:0;padding:.12rem .36rem;color:#121212;background:#ffaa00}
-.bv-studio:is(:hover,:focus-visible,:active) {border-color:#ffaa00;box-shadow:0 0 10px #ffaa0099}
-.navbar-sidebar .bv-studio {margin:.6rem .7rem;min-height:44px;font-size:1rem}
 @media(min-width:997px) and (max-width:1640px) {
  .navbar__items--right>a[href*="www.bativolt.com"],.navbar .bv-trigger span,.navbar .bv-trigger kbd {display:none}
  .navbar__items>.navbar__item {padding-inline:.12rem;font-size:.82rem}
@@ -562,10 +553,51 @@ a.bv-studio,a.bv-studio:hover {color:#fff;text-decoration:none}
 @media(min-width:997px) and (max-width:1250px) {
  .navbar__items>.navbar__item>.bativolt-doc-nav {font-size:.76rem}
  .navbar__items>.navbar__item {padding-inline:.06rem}
- .navbar .bv-studio {font-size:.78rem;gap:.2rem;padding:.35rem}
- .navbar .bv-studio span {font-size:.58rem}
+ .navbar .navbar__items .bv-nav-tag{display:none}
  .navbar .navbar__items--right .dropdown>.navbar__link {font-size:0}
  .navbar .navbar__items--right .dropdown>.navbar__link svg {width:19px;height:19px}
  .navbar [data-calculator-nav=desktop] a {font-size:.76rem}
  .navbar [data-calculator-nav=desktop]>div>button>span {display:none}
+}
+
+/* The navigation has one type scale. Only status labels use the accent. */
+.navbar .bv-nav-tag{
+ display:inline-flex;align-items:center;gap:.32rem;line-height:1.4;
+ color:var(--ifm-color-emphasis-800);font-size:.7rem;font-weight:550;
+ border:1px solid var(--ifm-color-emphasis-300);border-radius:2rem;
+ padding:.08rem .43rem;white-space:nowrap;letter-spacing:0;
+}
+.bv-nav-tag:before{content:'';width:.38rem;height:.38rem;background:#f0a000;border-radius:50%}
+.navbar .bv-studio{display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+.navbar-sidebar .menu>.menu__list>.menu__list-item{margin:0}
+.navbar-sidebar .menu>.menu__list>.menu__list-item>.menu__link,
+.navbar-sidebar [data-calculator-nav=mobile]>div>button.menu__link{
+ display:flex;justify-content:flex-start;align-items:center;gap:.55rem;margin:0;
+ min-height:48px;padding:.62rem .85rem;line-height:1.35;font-size:1rem;
+ font-weight:550;text-align:left;letter-spacing:-.012em;
+ color:var(--ifm-navbar-link-color);border-radius:9px;white-space:normal;
+}
+.navbar-sidebar .menu__link--sublist-caret:after{margin-inline-start:auto;flex-shrink:0;opacity:.78}
+.navbar-sidebar .menu__link>.bv-nav-tag{margin-inline-start:.12rem}
+.navbar-sidebar .menu__link[target=_blank]>svg{margin-left:auto}
+.navbar-sidebar .menu>.menu__list>.menu__list-item:last-child{margin-top:8px;padding-top:8px;border-top:1px solid var(--ifm-color-emphasis-200)}
+.navbar-sidebar .menu .menu__list-item>.menu__link:is(:hover,:focus-visible,.menu__link--active),
+.navbar-sidebar .menu [data-calculator-nav=mobile]>div>button.menu__link:is(:hover,:focus-visible,[aria-expanded=true]){
+ background:var(--ifm-menu-color-background-hover);color:var(--ifm-navbar-link-color)
+}
+.navbar-sidebar .menu>.menu__list>.menu__list-item:not(.menu__list-item--collapsed)>.menu__link--sublist,
+.navbar-sidebar [data-calculator-nav=mobile]>div>button[aria-expanded=true]{box-shadow:inset 3px 0 #efa611}
+@media(min-width:997px){
+.navbar__items:not(.navbar__items--right)>.navbar__item .navbar__link,
+.navbar__items:not(.navbar__items--right)>[data-calculator-nav]>div>button.navbar__link{
+ font-size:clamp(.79rem,1.01vw,.94rem);font-weight:550;line-height:1.35;
+ color:var(--ifm-navbar-link-color);display:inline-flex;align-items:center;
+ gap:.35rem;padding:.45rem .23rem;border-radius:7px;white-space:nowrap
+}
+.navbar__items:not(.navbar__items--right)>.navbar__item .navbar__link:is(:hover,:focus-visible,[aria-expanded=true]){background:var(--ifm-menu-color-background-hover)}
+}
+@media(max-width:340px){.navbar-sidebar .menu .bv-nav-tag{font-size:.63rem;padding:.06rem .3rem}}
+@media(max-width:996px){
+ .navbar .navbar__items--right>div:has(.bv-trigger){position:static;order:2}
+ .navbar .navbar__items--right{flex:0 0 auto}
 }

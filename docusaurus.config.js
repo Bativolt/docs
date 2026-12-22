@@ -186,7 +186,7 @@ const config = {
         { type: 'custom-studio', position: 'left' },
         { href: 'https://www.bativolt.com', label: 'Bativolt.com', position: 'right' },
         { type: 'search', position: 'right' },
-        { type: 'localeDropdown', position: 'right' }, // Menu déroulant pour le changement de langue
+        { type: 'custom-region', position: 'right' },
       ],
     },
     footer: {
