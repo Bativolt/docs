@@ -53,6 +53,8 @@ Both conditions apply: **the exact product datasheet permits direct burial** and
 
 **Pump or submerged section.** Check the immersion duration, depth, temperature and type of water covered by the manufacturer (for instance [this H07RN8-F product](https://products.lappgroup.com/online-catalogue/power-and-control-cables/harsh-conditions/rubber-cables/h07rn8-f.html?hl=1600613)). Verify junction boxes, connections and glands separately. Splash resistance and immersion are different conditions.
 
+[Outdoor lighting: how to keep garden cables replaceable without lifting the patio](https://www.bativolt.com/en/post/garden-outdoor-lighting-cables-repairs-belgium).
+
 ## Eca and Cca: what does the class actually tell you? {#reaction-feu}
 
 A [Euroclass](https://eur-lex.europa.eu/eli/reg_del/2016/364/oj) describes **reaction to fire**. Cca and Eca do not measure UV resistance, water resistance or mechanical protection. When additional classes are declared, **s** refers to smoke, **d** to flaming droplets or particles, and **a** to acidity and conductivity of gases. Reaction to fire does not demonstrate that a circuit keeps working during a fire.

@@ -4,16 +4,23 @@ description: "Übernehmen Sie eine Frist nie aus einem anderen Kaufvertrag."
 slug: achat-rapport-electrique-negatif-delai-2026
 ---
 
-Übernehmen Sie eine Frist nie aus einem anderen Kaufvertrag. Prüfanlass, Art der Anlage und Datum der Urkunde können für den Fristbeginn entscheidend sein.
+Haben Sie beim Wohnungskauf einen negativen Prüfbericht erhalten? In Belgien beginnt die Nachprüfungsfrist je nach Prüfgrundlage entweder am Tag der notariellen Urkunde oder bereits am Tag der Kontrolle.
 
 <!-- truncate -->
 
-## In der Praxis
+<span id="in-der-praxis" className="anchor" aria-hidden="true"></span>
 
-Bitten Sie Notariat und Kontrollstelle, Ihnen das maßgebliche Datum und die zuständige Stelle für die Nachprüfung schriftlich zu bestätigen. Planen Sie Zeit für Angebote und Korrekturen ein.
+## Frist und Prüfstelle vergleichen {#frist-vergleichen}
 
-## Weiterlesen
+| Prüfgrundlage im Bericht | Fristbeginn und Dauer | Zugelassene Prüfstelle |
+| --- | --- | --- |
+| **Buch 1, § 8.4.2:** erste vollständige Prüfung im beschriebenen Verkaufsfall einer Altanlage | **18 Monate** ab Datum der notariellen Urkunde | Wahl frei. Der Käufer teilt der ursprünglichen Prüfstelle Identität und Datum der Urkunde schriftlich mit. Bei Wechsel informiert die neue Stelle die ursprüngliche. |
+| **Kap. 6.5, § 8.4.1 oder § 8.4.3:** die vom FÖD erläuterten Fälle außerhalb dieser Sonderprüfung | **12 Monate** ab Datum der Prüfung, nicht ab Urkunde | Dieselbe zugelassene Prüfstelle. |
 
-- [Elektroakte beim Hausverkauf](/vente-logement-dossier-electrique)
-- [FÖD Wirtschaft · Belgische Vorschriften](https://economie.fgov.be/de/publication/allgemeine-vorschriften-fuer)
-- [Ausführlicher Beitrag auf Französisch](https://docs.bativolt.com/blog/achat-rapport-electrique-negatif-delai-2026)
+**Beispiel:** Die reguläre Prüfung fand am 10. November statt, die Urkunde folgt am 15. Dezember. In der zweiten Tabellenzeile zählt der 10. November. Bei einem Weiterverkauf nach Ablauf der ersten 18-Monats-Frist gelten besondere Vorgaben; die Frist startet nicht automatisch neu.
+
+Seit **1. Dezember 2026** nimmt der FÖD Wirtschaft in diesem Verkaufsrahmen keine neuen Verlängerungsanträge mehr an. Bereits davor eingereichte Anträge sind ausgenommen. Die Mitteilung ändert die gesetzlichen Fristen nicht.
+
+<span id="weiterlesen" className="anchor" aria-hidden="true"></span>
+
+[Verkaufsbereich und Verfahren nach § 8.4.2](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#controle-vente-ancienne-installation) · [Elektroakte vorbereiten](/vente-logement-dossier-electrique) · [Amtliche Mitteilung des FÖD Wirtschaft, Oktober 2026](https://economie.fgov.be/sites/default/files/Files/Energy/Note-Nota%20E2-HTEIP-2026-001099.pdf#page=2).

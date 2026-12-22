@@ -31,3 +31,5 @@ Adding a circuit to a domestic installation is an example of a major modificatio
 Sources: [Book 1, §§ 7.22.1–7.22.4 (French)](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=260) · [inspection after a change or extension, § 6.4.7.3](/en/docs/guide-rgie/partie-6-controles-installations#controle-modification-extension) · [IEC 62955, scope of the RDC-DD standard](https://webstore.iec.ch/en/publication/32963) · [manufacturer documentation example for 6 mA RDC-DD (French)](https://www.se.com/be/fr/faqs/FAQ000234461/). Checked **9 December 2026**.
 
 *This is not a wiring diagram or a protection device specification. Selection, measurement and compliance must be assessed for the actual installation.*
+
+If you park on the street, an electrical inspection does not give you permission to cross the pavement. [See the highway rules and alternatives for drivers without private parking](https://www.bativolt.com/en/post/ev-charging-cable-across-pavement-belgium).

@@ -53,6 +53,8 @@ Twee voorwaarden gelden samen: **de fiche van de referentie laat rechtstreekse i
 
 **Pomp of ondergedompeld traject.** Controleer de toegestane duur, diepte, temperatuur en het watertype (bijvoorbeeld bij [deze H07RN8-F-referentie](https://products.lappgroup.com/online-catalogue/power-and-control-cables/harsh-conditions/rubber-cables/h07rn8-f.html?hl=1600613)). Controleer dozen, verbindingen en wartels afzonderlijk. Spatwaterbestendigheid is iets anders dan onderdompeling.
 
+[Tuinverlichting: hoe hou je de kabel vervangbaar zonder het terras open te breken?](https://www.bativolt.com/nl/post/tuinverlichting-gevelverlichting-kabels-herstellen-belgie)
+
 ## Eca en Cca: wat zegt de klasse? {#reaction-feu}
 
 Een [Euroklasse](https://eur-lex.europa.eu/eli/reg_del/2016/364/oj) beschrijft **brandreactie**. Cca en Eca meten geen weerstand tegen uv, water of gereedschap. Als aanvullende klassen worden opgegeven, staat **s** voor rook, **d** voor brandende druppels/deeltjes en **a** voor zuurtegraad en geleidbaarheid van de gassen. Brandreactie bewijst niet dat een kring tijdens brand blijft functioneren.

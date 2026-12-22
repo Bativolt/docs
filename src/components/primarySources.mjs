@@ -1,6 +1,12 @@
 // Human-reviewed public references. A match is exact and local to the site;
 // never accept links supplied by a model, a query, or a forum post.
 const references = {
+  "/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#couleurs-conducteurs-isoles": {
+    fr: [["SPF Économie · RGIE Livre 1, § 5.1.6.2", "https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=140"]],
+    nl: [["FOD Economie · AREI Boek 1, § 5.1.6.2", "https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf#page=137"]],
+    en: [["FPS Economy · RGIE Book 1, § 5.1.6.2 (French)", "https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=140"]],
+    de: [["FÖD Wirtschaft · AVBEA Buch 1, § 5.1.6.2 (Französisch)", "https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=140"]],
+  },
   "/questions-controle-electrique#quand-controle-electrique": {"fr": [["Types de contrôles domestiques · SPF Économie", "https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations/types-de-controle-des"]], "nl": [["Soorten huishoudelijke controles · FOD Economie", "https://economie.fgov.be/nl/themas/energie/bronnen-en-dragers-van-energie/elektriciteit/veiligheid-en-controle-van/controle-van-huishoudelijke/soorten-controles-van"]], "en": [["Types of household inspections · FPS Economy (French)", "https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations/types-de-controle-des"]]},
   "/hauteur-prise-sol-belgique": {
     "fr": [
@@ -96,11 +102,11 @@ const references = {
   }
 };
 export function primarySourcesFor(locale, url) {
-  if (!['fr', 'nl', 'en'].includes(locale) || typeof url !== 'string' || !/^\/(?!\/)/.test(url) || /[?]/.test(url)) return [];
+  if (!['fr', 'nl', 'en', 'de'].includes(locale) || typeof url !== 'string' || !/^\/(?!\/)/.test(url) || /[?]/.test(url)) return [];
   const prefix = locale === 'fr' ? '' : '/' + locale;
   if (prefix && !url.startsWith(prefix + '/')) return [];
   const route = url.slice(prefix.length).replace(/\/$/, '');
-  if(/^\/forum#q-(validite|periodicite|important|plans|nouveau|mineur|tableau|perdus|communs|mixte|groupe|description|hauteur|nombre|double|douche|baignoire|lavabo|interrupteur)$/.test(route))return [{title:locale==='nl'?'FOD Economie · AREI':locale==='en'?'FPS Economy · RGIE (FR)':'SPF Économie · RGIE',href:locale==='nl'?'https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de':'https://economie.fgov.be/fr/publications/reglement-general-sur-les'}]
-  const entries = Object.hasOwn(references, route) ? references[route][locale] : [];
+  if(locale !== 'de' && /^\/forum#q-(validite|periodicite|important|plans|nouveau|mineur|tableau|perdus|communs|mixte|groupe|description|hauteur|nombre|double|douche|baignoire|lavabo|interrupteur)$/.test(route))return [{title:locale==='nl'?'FOD Economie · AREI':locale==='en'?'FPS Economy · RGIE (FR)':'SPF Économie · RGIE',href:locale==='nl'?'https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de':'https://economie.fgov.be/fr/publications/reglement-general-sur-les'}]
+  const entries = Object.hasOwn(references, route) ? (references[route][locale] || []) : [];
   return entries.map(([title, href]) => ({ title, href }));
 }
