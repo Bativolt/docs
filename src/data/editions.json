@@ -2,9 +2,19 @@
   "current": "BE",
   "countries": {
     "BE": {
-      "names": { "fr": "Belgique", "nl": "België", "en": "Belgium" },
+      "names": {
+        "fr": "Belgique",
+        "nl": "België",
+        "en": "Belgium",
+        "de": "Belgien"
+      },
       "edition": {
-        "languages": ["fr", "nl", "en"],
+        "languages": [
+          "fr",
+          "nl",
+          "en",
+          "de"
+        ],
         "defaultLanguage": "fr",
         "rules": "RGIE / AREI",
         "docs": "docs",
@@ -12,17 +22,42 @@
         "notice": {
           "fr": "Changer de langue conserve les règles belges.",
           "nl": "Ook in een andere taal blijven de Belgische regels van toepassing.",
-          "en": "Changing language keeps Belgian rules in view."
+          "en": "Changing language keeps Belgian rules in view.",
+          "de": "Alle vier Sprachen beziehen sich auf Anlagen in Belgien."
         }
       }
     },
     "LU": {
-      "names": { "fr": "Luxembourg", "nl": "Luxemburg", "en": "Luxembourg" }
+      "names": {
+        "fr": "Luxembourg",
+        "nl": "Luxemburg",
+        "en": "Luxembourg",
+        "de": "Luxemburg"
+      }
     },
     "NL": {
-      "names": { "fr": "Pays-Bas", "nl": "Nederland", "en": "Netherlands" }
+      "names": {
+        "fr": "Pays-Bas",
+        "nl": "Nederland",
+        "en": "Netherlands",
+        "de": "Niederlande"
+      }
     },
-    "FR": { "names": { "fr": "France", "nl": "Frankrijk", "en": "France" } },
-    "DE": { "names": { "fr": "Allemagne", "nl": "Duitsland", "en": "Germany" } }
+    "FR": {
+      "names": {
+        "fr": "France",
+        "nl": "Frankrijk",
+        "en": "France",
+        "de": "Frankreich"
+      }
+    },
+    "DE": {
+      "names": {
+        "fr": "Allemagne",
+        "nl": "Duitsland",
+        "en": "Germany",
+        "de": "Deutschland"
+      }
+    }
   }
 }

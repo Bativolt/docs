@@ -6,7 +6,7 @@ const paths = new Map(),
   links = [],
   descriptions = new Map(),
   titles = new Map();
-for (const lang of ['fr', 'nl', 'en']) {
+for (const lang of ['fr', 'nl', 'en', 'de']) {
   const base = lang === 'fr' ? '/' : '/' + lang + '/';
   const pages = JSON.parse(read('build' + base + 'guides.json'));
   const index = prepare(pages);
@@ -14,6 +14,7 @@ for (const lang of ['fr', 'nl', 'en']) {
     fr: ['terre', 'salle de bains', 'borne', 'schéma', 'diférentiel'],
     nl: ['aarding', 'laadpaal', 'badkamer'],
     en: ['earthing', 'charging', 'bathroom'],
+    de: ['Erdung','Steckdose','Wallbox'],
   };
   for (const q of queries[lang])
     if (!find(index, q).length) errors.push('No results: ' + q);
@@ -42,8 +43,8 @@ for (const lang of ['fr', 'nl', 'en']) {
       $('h1').length !== 1 ||
       $('link[rel=canonical]').attr('href') !==
         'https://docs.bativolt.com' + url ||
-      $('link[hreflang]').length < 3 ||
-      $('html').attr('lang') !== lang
+      $('link[hreflang]').length < 4 ||
+      $('html').attr('lang')?.split('-')[0] !== lang
     )
       errors.push([url, 'metadata', $('h1').length]);
     for (const [id] of sections) if (id && !ids.has(id)) errors.push([url, id]);

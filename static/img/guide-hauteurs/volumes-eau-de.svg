@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 445" role="img" aria-labelledby="title desc" font-family="system-ui,sans-serif">
+<title id="title">Prinzipdarstellung der belgischen Schutzbereiche im Bad</title>
+<desc id="desc">Offene Dusche ohne Wanne und feste Wand: Bezugspunkt ist der feste Wasseraustritt; Bereich 1 reicht grundsätzlich 1,20 Meter weit. Badewanne: Bereich 2 reicht 60 Zentimeter über Bereich 1 hinaus. Nicht maßstäblich.</desc>
+<rect width="720" height="445" rx="24" fill="#f7f8fb"/>
+<text x="36" y="55" fill="#17243d" font-size="28" font-weight="700">Schutzbereiche in Belgien · Draufsicht</text>
+<text x="42" y="96" fill="#374760" font-size="21">Offene Dusche</text>
+<text x="400" y="96" fill="#374760" font-size="21">Badewanne</text>
+<path d="M376 115v236" stroke="#c6d0e0" stroke-width="2"/>
+<circle cx="177" cy="232" r="105" fill="#deebff" stroke="#2d63a3" stroke-width="4"/>
+<circle cx="177" cy="232" r="7" fill="#163665"/>
+<path d="M188 232h87m-11-7 11 7-11 7" fill="none" stroke="#163665" stroke-width="3"/>
+<text x="193" y="218" fill="#163665" font-size="21" font-weight="700">1,20 m</text>
+<text x="177" y="307" text-anchor="middle" fill="#163665" font-size="22">Bereich 1</text>
+<text x="57" y="360" fill="#374760" font-size="19">● Fester Wasseraustritt</text>
+<rect x="400" y="126" width="274" height="210" rx="18" fill="#fde9cb" stroke="#a45007" stroke-width="4"/>
+<rect x="434" y="170" width="206" height="112" rx="26" fill="#deebff" stroke="#2d63a3" stroke-width="4"/>
+<rect x="465" y="193" width="144" height="64" rx="29" fill="#b3d1ff" stroke="#2d63a3" stroke-width="3"/>
+<text x="537" y="152" text-anchor="middle" fill="#803d07" font-size="19">Bereich 2 · 60 cm</text>
+<text x="537" y="220" text-anchor="middle" fill="#163665" font-size="18">Innenraum</text>
+<text x="537" y="240" text-anchor="middle" fill="#163665" font-size="18">Bereich 0</text>
+<text x="537" y="273" text-anchor="middle" fill="#163665" font-size="17">Bereich 1 bis zum Außenrand</text>
+<text x="42" y="408" fill="#374760" font-size="18">Prinzipskizze, nicht maßstäblich · Wände und Höhen gesondert prüfen</text>
+</svg>

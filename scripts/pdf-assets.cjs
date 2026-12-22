@@ -21,7 +21,7 @@ for (const f of [
   'tesseract-core-simd-lstm.wasm.js',
 ])
   fs.copyFileSync('node_modules/tesseract.js-core/' + f, ocr + '/' + f);
-for (const lang of ['fra', 'nld', 'eng'])
+for (const lang of ['fra', 'nld', 'eng', 'deu'])
   fs.writeFileSync(
     ocr + '/' + lang + '.traineddata',
     require('node:zlib').gunzipSync(

@@ -2,13 +2,13 @@ import React, { useState } from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import Head from '@docusaurus/Head';
-import { terms, translate, fold } from '../components/lexicon.mjs';
+import { terms, fold } from '../components/lexicon.mjs';
 import { useText } from '../components/atlas';
 import s from '../components/solar/solar.module.css';
 export default function Glossary() {
   const { t, lang, prefix } = useText(),
     [q, search] = useState(''),
-    tr = (x) => translate(x, lang);
+    tr = (x) => t(...x.split('|'));
   const title = t(
     'Dictionnaire de l’électricité',
     'Elektrisch woordenboek',

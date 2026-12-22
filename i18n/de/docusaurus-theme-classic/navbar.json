@@ -1,0 +1,193 @@
+{
+  "item.label.Dictionnaire électrique": {
+    "message": "Elektro-Glossar"
+  },
+  "item.label.Dossier et budget travaux": {
+    "message": "Projektplanung und Kosten"
+  },
+  "item.label.Interrupteurs et variateur": {
+    "message": "Schalter und Dimmer"
+  },
+  "item.label.Moteur triphasé": {
+    "message": "Drehstrommotor"
+  },
+  "item.label.Schémas de terre": {
+    "message": "Erdungssysteme"
+  },
+  "item.label.RGIE": {
+    "message": "AVBEA (RGIE/AREI)"
+  },
+  "item.label.Guides": {
+    "message": "Ratgeber"
+  },
+  "item.label.Conformité": {
+    "message": "Elektroprüfung"
+  },
+  "item.label.Installations existantes et dérogations": {
+    "message": "Bestehende Anlagen und Ausnahmen"
+  },
+  "item.label.Après les travaux": {
+    "message": "Nach den Arbeiten"
+  },
+  "item.label.Règles du forum": {
+    "message": "Forenregeln"
+  },
+  "item.label.Énergie": {
+    "message": "Energie"
+  },
+  "item.label.Photovoltaïque": {
+    "message": "Photovoltaik"
+  },
+  "item.label.Batterie domestique": {
+    "message": "Heimspeicher"
+  },
+  "item.label.Chauffage à accumulation": {
+    "message": "Speicherheizung"
+  },
+  "item.label.Pompe à chaleur": {
+    "message": "Wärmepumpe"
+  },
+  "item.label.Eau chaude": {
+    "message": "Warmwasser"
+  },
+  "item.label.Comprendre ma facture": {
+    "message": "Stromrechnung verstehen"
+  },
+  "item.label.De la centrale à la prise": {
+    "message": "Vom Kraftwerk bis zur Steckdose"
+  },
+  "item.label.Panne électrique": {
+    "message": "Stromausfall und Störungen"
+  },
+  "item.label.Préparer mon contrôle": {
+    "message": "Elektroprüfung vorbereiten"
+  },
+  "item.label.Maison interactive": {
+    "message": "Interaktives Haus"
+  },
+  "item.label.Infractions expliquées": {
+    "message": "Beanstandungen verstehen"
+  },
+  "item.label.Lampe qui clignote": {
+    "message": "Flackernde Lampe"
+  },
+  "item.label.Taque de cuisson": {
+    "message": "Elektrokochfeld"
+  },
+  "item.label.Câbles électriques": {
+    "message": "Kabel und Leitungen"
+  },
+  "item.label.Prises et interrupteurs": {
+    "message": "Steckdosen und Schalter"
+  },
+  "item.label.Pratique": {
+    "message": "Ratgeber"
+  },
+  "item.label.Forum et actus": {
+    "message": "Forum und Aktuelles"
+  },
+  "item.label.Apprendre": {
+    "message": "Lernen"
+  },
+  "item.label.Décodeur de rapport": {
+    "message": "Prüfbericht verstehen"
+  },
+  "item.label.Calculateurs": {
+    "message": "Rechner"
+  },
+  "item.label.Fiches interactives": {
+    "message": "Interaktive Lernkarten"
+  },
+  "title": {
+    "message": "docs.bativolt",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "Logo von Bativolt",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Bativolt.com": {
+    "message": "Bativolt.com",
+    "description": "Navbar item with label Bativolt.com"
+  },
+  "item.label.Guide RGIE": {
+    "message": "Leitfaden zu den AVBEA",
+    "description": "Navbar item with label Guide RGIE"
+  },
+  "item.label.Livre 1 · Basse et très basse tension": {
+    "message": "Buch 1 · Nieder- und Kleinspannung",
+    "description": "Navbar item with label Livre 1 · Basse et très basse tension"
+  },
+  "item.label.Livre 2 · Haute tension": {
+    "message": "Buch 2 · Hochspannung",
+    "description": "Navbar item with label Livre 2 · Haute tension"
+  },
+  "item.label.Livre 3 · Transport et distribution": {
+    "message": "Buch 3 · Übertragung und Verteilung",
+    "description": "Navbar item with label Livre 3 · Transport et distribution"
+  },
+  "item.label.Guides pratiques": {
+    "message": "Praxisratgeber",
+    "description": "Navbar item with label Guides pratiques"
+  },
+  "item.label.Par où commencer ?": {
+    "message": "Wo fange ich an?",
+    "description": "Navbar item with label Par où commencer ?"
+  },
+  "item.label.Bibliothèque de l’électricité": {
+    "message": "Bibliothek zur Elektrotechnik",
+    "description": "Navbar item with label Bibliothèque de l’électricité"
+  },
+  "item.label.Formation photovoltaïque": {
+    "message": "Photovoltaik-Kurs",
+    "description": "Navbar item with label Formation photovoltaïque"
+  },
+  "item.label.Bornes de recharge": {
+    "message": "Ladestationen",
+    "description": "Navbar item with label Bornes de recharge"
+  },
+  "item.label.Contrôles": {
+    "message": "Prüfungen",
+    "description": "Navbar item with label Contrôles"
+  },
+  "item.label.Questions fréquentes": {
+    "message": "Häufige Fragen",
+    "description": "Navbar item with label Questions fréquentes"
+  },
+  "item.label.Checklist de conformité": {
+    "message": "Checkliste für die Elektroprüfung",
+    "description": "Navbar item with label Checklist de conformité"
+  },
+  "item.label.Infractions et solutions": {
+    "message": "Beanstandungen und Lösungen",
+    "description": "Navbar item with label Infractions et solutions"
+  },
+  "item.label.Dossier électrique illustré": {
+    "message": "Anlagendokumentation mit Beispielen",
+    "description": "Navbar item with label Dossier électrique illustré"
+  },
+  "item.label.Vente d’un logement": {
+    "message": "Immobilienverkauf",
+    "description": "Navbar item with label Vente d’un logement"
+  },
+  "item.label.Organismes agréés": {
+    "message": "Zugelassene Prüfstellen",
+    "description": "Navbar item with label Organismes agréés"
+  },
+  "item.label.Trouver un électricien": {
+    "message": "Elektrofachbetrieb finden",
+    "description": "Navbar item with label Trouver un électricien"
+  },
+  "item.label.Actualités": {
+    "message": "Aktuelles",
+    "description": "Navbar item with label Actualités"
+  },
+  "item.label.Articles et décryptages": {
+    "message": "Artikel und Erklärungen",
+    "description": "Navbar item with label Articles et décryptages"
+  },
+  "item.label.Chronologie des changements": {
+    "message": "Chronologie der Regeländerungen",
+    "description": "Navbar item with label Chronologie des changements"
+  }
+}

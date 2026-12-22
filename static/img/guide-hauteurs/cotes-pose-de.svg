@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 470" role="img" aria-labelledby="title desc" font-family="system-ui,sans-serif">
+<title id="title">Beispielhafte Einbauhöhen in Wohnraum und Küche</title>
+<desc id="desc">Die Steckdose im Wohnraum liegt beispielhaft 30 Zentimeter hoch, der Schalter 110 und die Wandleuchte 170. Die Küchenarbeitsplatte liegt bei 92 Zentimetern, die Steckdose 18 Zentimeter darüber.</desc>
+<rect width="720" height="470" rx="24" fill="#f7f8fb"/>
+<text x="36" y="55" fill="#17243d" font-size="27" font-weight="700">Planungsbeispiel · vom fertigen Fußboden</text>
+<text x="52" y="96" fill="#374760" font-size="22">Wohnraum</text>
+<text x="404" y="96" fill="#374760" font-size="22">Küche</text>
+<path d="M55 397h610 M370 122v270" stroke="#546481" stroke-width="3" fill="none"/>
+<path d="M75 358h249 M75 254h249 M75 176h249" stroke="#b8c7dd" stroke-width="2" stroke-dasharray="5 5" fill="none"/>
+<g fill="#183d76" font-size="21" font-weight="650">
+<text x="83" y="350">30 cm · Steckdose</text>
+<text x="83" y="246">110 cm · Schalter</text>
+<text x="83" y="168">170 cm · Wandleuchte</text>
+<text x="406" y="237">110 cm · Steckdose</text>
+<text x="406" y="309">92 cm · Arbeitsplatte</text>
+</g>
+<g fill="#fff" stroke="#295d9e" stroke-width="3">
+<rect x="300" y="344" width="29" height="26" rx="5"/><rect x="300" y="240" width="29" height="26" rx="5"/>
+<path d="M300 186h29l-4-18h-21z"/>
+<rect x="624" y="241" width="29" height="26" rx="5"/>
+</g>
+<path d="M400 277h263 M656 254v23" fill="none" stroke="#aa520c" stroke-width="4"/>
+<text x="429" y="272" fill="#884505" font-size="18">+18 cm</text>
+<text x="55" y="429" fill="#374760" font-size="20">Fertiger Fußboden</text>
+<text x="665" y="449" text-anchor="end" fill="#374760" font-size="16">Beispielmaße · keine vorgeschriebenen Höhen</text>
+</svg>

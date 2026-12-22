@@ -1,0 +1,590 @@
+{
+  "home.board.explanation": {
+    "message": "C ist die Schaltung. 1 bezeichnet den Punkt, nicht den Boden."
+  },
+  "home.board.ground": {
+    "message": "Wohnzimmersteckdose · Erdgeschoss"
+  },
+  "home.board.upstairs": {
+    "message": "Studiensteckdose · im Obergeschoss"
+  },
+  "home.hero.dossier": {
+    "message": "Durchsuchen des Musterdossiers"
+  },
+  "home.hero.kicker": {
+    "message": "Praktische elektrische Führung · Belgien"
+  },
+  "docs.bativolt.com - Le Guide RGIE et la Référence en Documentation de Conformité Électrique en Belgique": {
+    "message": "docs.bativolt.com - Der Leitfaden für elektrische Vorschriften und die Referenz zur Konformitätsdokumentation in Belgien"
+  },
+  "Accédez à des ressources complètes pour la conformité électrique : guide RGIE, conseils pratiques, et mise en relation avec des agences de conformité et électriciens agréés, gratuitement.": {
+    "message": "Zugriff auf umfassende Ressourcen für die Einhaltung der elektrischen Vorschriften: Leitfaden, praktische Beratung und Verbindung mit zertifizierten Compliance-Agenturen und qualifizierten Elektrikern, alles kostenlos."
+  },
+  "Accéder au Guide RGIE": {
+    "message": "Zugang zum Electrical Regulations Guide"
+  },
+  "docs.bativolt.com - Guide RGIE et Documentation de Conformité Électrique en Belgique": {
+    "message": "docs.bativolt.com - Electrical Regulations Guide und Compliance Dokumentation in Belgien",
+    "description": "Titre de la page d'accueil pour SEO"
+  },
+  "Le guide RGIE et documentation gratuite pour la conformité électrique en Belgique. Ressources pratiques, articles RGIE, et mise en relation avec des professionnels agréés. Découvrez les normes de sécurité électrique facilement.": {
+    "message": "Der Leitfaden für elektrische Vorschriften und kostenlose Dokumentation für die Einhaltung der elektrischen Vorschriften in Belgien. Praktische Ressourcen, RGIE-Artikel und die Verbindung mit zertifizierten Fachleuten. Entdecken Sie die elektrischen Sicherheitsstandards leicht.",
+    "description": "Description de la page d'accueil pour SEO"
+  },
+  "theme.ErrorPageContent.title": {
+    "message": "Diese Seite ist abgestürzt.",
+    "description": "The title of the fallback page when the page crashed"
+  },
+  "theme.BackToTopButton.buttonAriaLabel": {
+    "message": "Scrollen Sie zurück nach oben",
+    "description": "The ARIA label for the back to top button"
+  },
+  "theme.blog.archive.title": {
+    "message": "Archiv",
+    "description": "The page & hero title of the blog archive page"
+  },
+  "theme.blog.archive.description": {
+    "message": "Archiv",
+    "description": "The page & hero description of the blog archive page"
+  },
+  "theme.blog.paginator.navAriaLabel": {
+    "message": "Blogliste Seite Navigation",
+    "description": "The ARIA label for the blog pagination"
+  },
+  "theme.blog.paginator.newerEntries": {
+    "message": "Neuere Einträge",
+    "description": "The label used to navigate to the newer blog posts page (previous page)"
+  },
+  "theme.blog.paginator.olderEntries": {
+    "message": "Ältere Einträge",
+    "description": "The label used to navigate to the older blog posts page (next page)"
+  },
+  "theme.blog.post.paginator.navAriaLabel": {
+    "message": "Blog Post Page Navigation",
+    "description": "The ARIA label for the blog posts pagination"
+  },
+  "theme.blog.post.paginator.newerPost": {
+    "message": "Neuer Post",
+    "description": "The blog post button label to navigate to the newer/previous post"
+  },
+  "theme.blog.post.paginator.olderPost": {
+    "message": "Ältere Post",
+    "description": "The blog post button label to navigate to the older/next post"
+  },
+  "theme.tags.tagsPageLink": {
+    "message": "Alle Tags ansehen",
+    "description": "The label of the link targeting the tag list page"
+  },
+  "theme.colorToggle.ariaLabel": {
+    "message": "Wechsel zwischen Dunkel- und Lichtmodus (aktuell {mode})",
+    "description": "The ARIA label for the navbar color mode toggle"
+  },
+  "theme.colorToggle.ariaLabel.mode.dark": {
+    "message": "Dunkelmodus",
+    "description": "The name for the dark color mode"
+  },
+  "theme.colorToggle.ariaLabel.mode.light": {
+    "message": "Lichtmodus",
+    "description": "The name for the light color mode"
+  },
+  "theme.docs.breadcrumbs.navAriaLabel": {
+    "message": "Brotkrumen",
+    "description": "The ARIA label for the breadcrumbs"
+  },
+  "theme.docs.DocCard.categoryDescription.plurals": {
+    "message": "1 item|{count}",
+    "description": "The default description for a category card in the generated index about how many items this category includes"
+  },
+  "theme.docs.paginator.navAriaLabel": {
+    "message": "Docs Seiten",
+    "description": "The ARIA label for the docs pagination"
+  },
+  "theme.docs.paginator.previous": {
+    "message": "Vorherig",
+    "description": "The label used to navigate to the previous doc"
+  },
+  "theme.docs.paginator.next": {
+    "message": "Nächster Artikel",
+    "description": "The label used to navigate to the next doc"
+  },
+  "theme.docs.tagDocListPageTitle.nDocsTagged": {
+    "message": "One doc tagged | {count} docs tagged",
+    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.tagDocListPageTitle": {
+    "message": "{nDocsTagged} mit \"{tagName}\"",
+    "description": "The title of the page for a docs tag"
+  },
+  "theme.docs.versionBadge.label": {
+    "message": "Version: {versionLabel}"
+  },
+  "theme.docs.versions.unreleasedVersionLabel": {
+    "message": "Dies ist eine unveröffentlichte Dokumentation für die Version {siteTitle} {versionLabel}.",
+    "description": "The label used to tell the user that he's browsing an unreleased doc version"
+  },
+  "theme.docs.versions.unmaintainedVersionLabel": {
+    "message": "Dies ist eine Dokumentation für {siteTitle} {versionLabel}, die nicht mehr aktiv gepflegt wird.",
+    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
+  },
+  "theme.docs.versions.latestVersionSuggestionLabel": {
+    "message": "Zur aktuellen Dokumentation siehe {latestVersionLink} ({versionLabel}).",
+    "description": "The label used to tell the user to check the latest version"
+  },
+  "theme.docs.versions.latestVersionLinkLabel": {
+    "message": "Aktuelle Version",
+    "description": "The label used for the latest version suggestion link label"
+  },
+  "theme.common.editThisPage": {
+    "message": "Bearbeiten dieser Seite",
+    "description": "The link label to edit the current page"
+  },
+  "theme.common.headingLinkTitle": {
+    "message": "Direkter Link zu {heading}",
+    "description": "Title for link to heading"
+  },
+  "theme.lastUpdated.atDate": {
+    "message": " on {date}",
+    "description": "The words used to describe on which date a page has been last updated"
+  },
+  "theme.lastUpdated.byUser": {
+    "message": " by {user}",
+    "description": "The words used to describe by who the page has been last updated"
+  },
+  "theme.lastUpdated.lastUpdatedAtBy": {
+    "message": "Zuletzt aktualisiert{atDate}{byUser}",
+    "description": "The sentence used to display when a page has been last updated, and by who"
+  },
+  "theme.navbar.mobileVersionsDropdown.label": {
+    "message": "Fassungen",
+    "description": "The label for the navbar versions dropdown on mobile view"
+  },
+  "theme.NotFound.title": {
+    "message": "Seite nicht gefunden",
+    "description": "The title of the 404 page"
+  },
+  "theme.tags.tagsListLabel": {
+    "message": "Tags:",
+    "description": "The label alongside a tag list"
+  },
+  "theme.admonition.caution": {
+    "message": "Vorsichtsmaßnahmen",
+    "description": "The default label used for the Caution admonition (:::caution)"
+  },
+  "theme.admonition.danger": {
+    "message": "Gefahr",
+    "description": "The default label used for the Danger admonition (:::danger)"
+  },
+  "theme.admonition.info": {
+    "message": "Infos",
+    "description": "The default label used for the Info admonition (:::info)"
+  },
+  "theme.admonition.note": {
+    "message": "Anmerkung:",
+    "description": "The default label used for the Note admonition (:::note)"
+  },
+  "theme.admonition.tip": {
+    "message": "Spitze",
+    "description": "The default label used for the Tip admonition (:::tip)"
+  },
+  "theme.admonition.warning": {
+    "message": "Warnung",
+    "description": "The default label used for the Warning admonition (:::warning)"
+  },
+  "theme.AnnouncementBar.closeButtonAriaLabel": {
+    "message": "Schließen",
+    "description": "The ARIA label for close button of announcement bar"
+  },
+  "theme.blog.sidebar.navAriaLabel": {
+    "message": "Blog Aktuelle Posts Navigation",
+    "description": "The ARIA label for recent posts in the blog sidebar"
+  },
+  "theme.CodeBlock.copied": {
+    "message": "kopiert",
+    "description": "The copied button label on code blocks"
+  },
+  "theme.CodeBlock.copyButtonAriaLabel": {
+    "message": "Code ins Clipboard kopieren",
+    "description": "The ARIA label for copy code blocks button"
+  },
+  "theme.CodeBlock.copy": {
+    "message": "Kopie",
+    "description": "The copy button label on code blocks"
+  },
+  "theme.CodeBlock.wordWrapToggle": {
+    "message": "Umschaltwort Wrap",
+    "description": "The title attribute for toggle word wrapping button of code block lines"
+  },
+  "theme.DocSidebarItem.expandCategoryAriaLabel": {
+    "message": "Erweitern Sidebar Kategorie '{label}",
+    "description": "The ARIA label to expand the sidebar category"
+  },
+  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
+    "message": "Collapse Sidebar Kategorie '{label}",
+    "description": "The ARIA label to collapse the sidebar category"
+  },
+  "theme.NavBar.navAriaLabel": {
+    "message": "Hauptverwaltung",
+    "description": "The ARIA label for the main navigation"
+  },
+  "theme.navbar.mobileLanguageDropdown.label": {
+    "message": "Sprachen",
+    "description": "The label for the mobile language switcher dropdown"
+  },
+  "theme.NotFound.p1": {
+    "message": "Wir konnten nicht finden, wonach Sie gesucht haben.",
+    "description": "The first paragraph of the 404 page"
+  },
+  "theme.NotFound.p2": {
+    "message": "Bitte kontaktieren Sie den Besitzer der Website, die Sie mit der ursprünglichen URL verknüpft hat, und teilen Sie ihm mit, dass sein Link unterbrochen ist.",
+    "description": "The 2nd paragraph of the 404 page"
+  },
+  "theme.TOCCollapsible.toggleButtonLabel": {
+    "message": "Auf dieser Seite",
+    "description": "The label used by the button on the collapsible TOC component"
+  },
+  "theme.blog.post.readMore": {
+    "message": "Lesen Sie mehr",
+    "description": "The label used in blog post item excerpts to link to full blog posts"
+  },
+  "theme.blog.post.readMoreLabel": {
+    "message": "Lesen Sie mehr über {title}",
+    "description": "The ARIA label for the link to full blog posts from excerpts"
+  },
+  "theme.blog.post.readingTime.plurals": {
+    "message": "1 min read|{readingTime} min read",
+    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.docs.breadcrumbs.home": {
+    "message": "Startseite",
+    "description": "The ARIA label for the home page in the breadcrumbs"
+  },
+  "theme.docs.sidebar.collapseButtonTitle": {
+    "message": "Absturz-Seitenleiste",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.collapseButtonAriaLabel": {
+    "message": "Absturz-Seitenleiste",
+    "description": "The title attribute for collapse button of doc sidebar"
+  },
+  "theme.docs.sidebar.navAriaLabel": {
+    "message": "Docs Sidebar",
+    "description": "The ARIA label for the sidebar navigation"
+  },
+  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
+    "message": "Navigationsleiste schließen",
+    "description": "The ARIA label for close button of mobile sidebar"
+  },
+  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
+    "message": "← Zurück zum Hauptmenü",
+    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
+  },
+  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
+    "message": "Navigationsleiste umschalten",
+    "description": "The ARIA label for hamburger menu button of mobile navigation"
+  },
+  "theme.docs.sidebar.expandButtonTitle": {
+    "message": "Sidebar erweitern",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.docs.sidebar.expandButtonAriaLabel": {
+    "message": "Sidebar erweitern",
+    "description": "The ARIA label and title attribute for expand button of doc sidebar"
+  },
+  "theme.SearchBar.seeAll": {
+    "message": "Siehe alle {count} Ergebnisse"
+  },
+  "theme.SearchBar.label": {
+    "message": "Suchen",
+    "description": "The ARIA label and placeholder for search button"
+  },
+  "theme.SearchModal.searchBox.resetButtonTitle": {
+    "message": "Löschen Sie die Abfrage",
+    "description": "The label and ARIA label for search box reset button"
+  },
+  "theme.SearchModal.searchBox.cancelButtonText": {
+    "message": "Stornierung",
+    "description": "The label and ARIA label for search box cancel button"
+  },
+  "theme.SearchModal.startScreen.recentSearchesTitle": {
+    "message": "Jüngste",
+    "description": "The title for recent searches"
+  },
+  "theme.SearchModal.startScreen.noRecentSearchesText": {
+    "message": "Keine aktuellen Suchanfragen",
+    "description": "The text when no recent searches"
+  },
+  "theme.SearchModal.startScreen.saveRecentSearchButtonTitle": {
+    "message": "Speichern Sie diese Suche",
+    "description": "The label for save recent search button"
+  },
+  "theme.SearchModal.startScreen.removeRecentSearchButtonTitle": {
+    "message": "Entfernen Sie diese Suche aus der Geschichte",
+    "description": "The label for remove recent search button"
+  },
+  "theme.SearchModal.startScreen.favoriteSearchesTitle": {
+    "message": "Favorit",
+    "description": "The title for favorite searches"
+  },
+  "theme.SearchModal.startScreen.removeFavoriteSearchButtonTitle": {
+    "message": "Entfernen Sie diese Suche von Favoriten",
+    "description": "The label for remove favorite search button"
+  },
+  "theme.SearchModal.errorScreen.titleText": {
+    "message": "Ergebnisse nicht abrufen können",
+    "description": "The title for error screen of search modal"
+  },
+  "theme.SearchModal.errorScreen.helpText": {
+    "message": "Vielleicht möchten Sie Ihre Netzwerkverbindung überprüfen.",
+    "description": "The help text for error screen of search modal"
+  },
+  "theme.SearchModal.footer.selectText": {
+    "message": "zu wählen",
+    "description": "The explanatory text of the action for the enter key"
+  },
+  "theme.SearchModal.footer.selectKeyAriaLabel": {
+    "message": "Enter Key",
+    "description": "The ARIA label for the Enter key button that makes the selection"
+  },
+  "theme.SearchModal.footer.navigateText": {
+    "message": "Navigieren",
+    "description": "The explanatory text of the action for the Arrow up and Arrow down key"
+  },
+  "theme.SearchModal.footer.navigateUpKeyAriaLabel": {
+    "message": "Pfeil nach oben",
+    "description": "The ARIA label for the Arrow up key button that makes the navigation"
+  },
+  "theme.SearchModal.footer.navigateDownKeyAriaLabel": {
+    "message": "Pfeil nach unten",
+    "description": "The ARIA label for the Arrow down key button that makes the navigation"
+  },
+  "theme.SearchModal.footer.closeText": {
+    "message": "bis zum Ende",
+    "description": "The explanatory text of the action for Escape key"
+  },
+  "theme.SearchModal.footer.closeKeyAriaLabel": {
+    "message": "Fluchtschlüssel",
+    "description": "The ARIA label for the Escape key button that close the modal"
+  },
+  "theme.SearchModal.footer.searchByText": {
+    "message": "Suche nach",
+    "description": "The text explain that the search is making by Algolia"
+  },
+  "theme.SearchModal.noResultsScreen.noResultsText": {
+    "message": "Keine Ergebnisse für",
+    "description": "The text explains that there are no results for the following search"
+  },
+  "theme.SearchModal.noResultsScreen.suggestedQueryText": {
+    "message": "Suchen Sie nach",
+    "description": "The text for the suggested query when no results are found for the following search"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsText": {
+    "message": "Glauben Sie, dass diese Abfrage Ergebnisse zurückgeben sollte?",
+    "description": "The text for the question where the user thinks there are missing results"
+  },
+  "theme.SearchModal.noResultsScreen.reportMissingResultsLinkText": {
+    "message": "Lassen Sie es uns wissen.",
+    "description": "The text for the link to report missing results"
+  },
+  "theme.SearchModal.placeholder": {
+    "message": "Suchdocs",
+    "description": "The placeholder of the input of the DocSearch pop-up modal"
+  },
+  "theme.SearchPage.documentsFound.plurals": {
+    "message": "Ein Dokument gefunden | {count} Dokumente gefunden",
+    "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.SearchPage.existingResultsTitle": {
+    "message": "Search results for \"{query}\"",
+    "description": "The search page title for non-empty query"
+  },
+  "theme.SearchPage.emptyResultsTitle": {
+    "message": "Durchsuchen der Dokumentation",
+    "description": "The search page title for empty query"
+  },
+  "theme.SearchPage.inputPlaceholder": {
+    "message": "Geben Sie hier Ihre Suche ein",
+    "description": "The placeholder for search page input"
+  },
+  "theme.SearchPage.inputLabel": {
+    "message": "Suchen",
+    "description": "The ARIA label for search page input"
+  },
+  "theme.SearchPage.algoliaLabel": {
+    "message": "Suche nach Algolia",
+    "description": "The ARIA label for Algolia mention"
+  },
+  "theme.SearchPage.noResultsText": {
+    "message": "Es wurden keine Ergebnisse gefunden",
+    "description": "The paragraph for empty search result"
+  },
+  "theme.SearchPage.fetchingNewResults": {
+    "message": "Neue Ergebnisse holen...",
+    "description": "The paragraph for fetching new search results"
+  },
+  "theme.blog.post.plurals": {
+    "message": "Ein Post | {count} Posts",
+    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
+  },
+  "theme.blog.tagTitle": {
+    "message": "{nPosts} getaggt mit \"{tagName}\"",
+    "description": "The title of the page for a blog tag"
+  },
+  "theme.blog.author.pageTitle": {
+    "message": "{authorName} - {nPosts}",
+    "description": "The title of the page for a blog author"
+  },
+  "theme.blog.authorsList.pageTitle": {
+    "message": "Autoren",
+    "description": "The title of the authors page"
+  },
+  "theme.blog.authorsList.viewAll": {
+    "message": "Alle Autoren ansehen",
+    "description": "The label of the link targeting the blog authors page"
+  },
+  "theme.blog.author.noPosts": {
+    "message": "Dieser Autor hat noch keine Posts geschrieben.",
+    "description": "The text for authors with 0 blog post"
+  },
+  "theme.contentVisibility.unlistedBanner.title": {
+    "message": "Nicht in der Liste aufgeführte Seite",
+    "description": "The unlisted content banner title"
+  },
+  "theme.contentVisibility.unlistedBanner.message": {
+    "message": "Diese Seite ist nicht gelistet. Suchmaschinen indizieren sie nicht, und nur Benutzer, die einen direkten Link haben, können darauf zugreifen.",
+    "description": "The unlisted content banner message"
+  },
+  "theme.contentVisibility.draftBanner.title": {
+    "message": "Entwurfsseite",
+    "description": "The draft content banner title"
+  },
+  "theme.contentVisibility.draftBanner.message": {
+    "message": "Diese Seite ist ein Entwurf. Sie wird nur im Dev sichtbar sein und vom Production Build ausgeschlossen.",
+    "description": "The draft content banner message"
+  },
+  "theme.ErrorPageContent.tryAgain": {
+    "message": "Versuchen Sie es noch einmal",
+    "description": "The label of the button to try again rendering when the React error boundary captures an error"
+  },
+  "theme.common.skipToMainContent": {
+    "message": "Überspringen zum Hauptinhalt",
+    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
+  },
+  "theme.tags.tagsPageTitle": {
+    "message": "Tags",
+    "description": "The title of the tag list page"
+  },
+  "feature.accessSimple": {
+    "message": "Einfacher und intuitiver Zugang zu den belgischen elektrischen Vorschriften"
+  },
+  "feature.alt.accessSimple": {
+    "message": "Bild zeigt einfachen Zugang zu den belgischen elektrischen Vorschriften"
+  },
+  "feature.description.accessSimple": {
+    "message": "Entdecken Sie einen einfachen Zugang zu den Ressourcen der belgischen Elektrizitätsvorschriften, übersichtlich und zugänglich. Unsere Benutzeroberfläche ist für eine effiziente Navigation konzipiert, egal ob Sie ein Anfänger oder ein Profi sind."
+  },
+  "feature.guideComplet": {
+    "message": "Umfassender Leitfaden für elektrische Compliance"
+  },
+  "feature.alt.guideComplet": {
+    "message": "Bild zeigt einen umfassenden Leitfaden für die elektrische Compliance"
+  },
+  "feature.description.guideComplet": {
+    "message": "docs.bativolt.com führt Sie Schritt für Schritt durch die belgischen Elektrovorschriften und erläutert Ihnen jeden Aspekt der Elektroinstallationen. Mit praktischen Beispielen und detaillierten Erläuterungen helfen wir, die Einhaltung Ihrer Projekte sicherzustellen."
+  },
+  "feature.ressourcePedagogique": {
+    "message": "Bildungsressourcen für elektrische Sicherheit"
+  },
+  "feature.alt.ressourcePedagogique": {
+    "message": "Bild zeigt eine Bildungsressource für elektrische Sicherheit"
+  },
+  "feature.description.ressourcePedagogique": {
+    "message": "Mehr als nur Dokumentation, unsere Website ist eine Bildungsressource, die darauf abzielt, die Benutzer zu erziehen und zu unterstützen.Wir bieten ein reibungsloses und zuverlässiges Navigationserlebnis, das es Ihnen ermöglicht, sich auf Sicherheit und Compliance zu konzentrieren."
+  },
+  "feature.miseEnRelation": {
+    "message": "Finden Sie eine anerkannte Kontrollstelle"
+  },
+  "feature.alt.miseEnRelation": {
+    "message": "Illustration einer elektrischen Inspektion"
+  },
+  "feature.description.miseEnRelation": {
+    "message": "Überprüfen Sie die offizielle Liste der anerkannten Stellen und bestätigen Sie, dass die Stelle für Ihre Art der Installation und Inspektion anerkannt ist."
+  },
+  "feature.interpretationNormes": {
+    "message": "Auslegung der belgischen Vorschriften und Verstöße"
+  },
+  "feature.alt.interpretationNormes": {
+    "message": "Bild mit der Interpretation belgischer Vorschriften und Verstöße"
+  },
+  "feature.description.interpretationNormes": {
+    "message": "Mit unserem ausführlichen Leitfaden können Sie die Artikel und Verstöße gegen die belgischen Elektrizitätsvorschriften leicht verstehen. ob Sie ein Hausbesitzer oder ein Fachmann sind, docs.bativolt.com hilft Ihnen, Vorschriften für eine optimale Einhaltung zu interpretieren."
+  },
+  "feature.ameliorationContinue": {
+    "message": "Kontinuierliche Verbesserung der User Experience"
+  },
+  "feature.alt.ameliorationContinue": {
+    "message": "Bild zeigt kontinuierliche Verbesserung der User Experience"
+  },
+  "feature.description.ameliorationContinue": {
+    "message": "Unsere Plattform entwickelt sich ständig weiter, um die Bedürfnisse der Benutzer zu erfüllen und sich an neue Standards anzupassen. Genießen Sie regelmäßige Updates und neue Funktionen für einen umfassenden Support."
+  },
+  "search.title": {
+    "message": "Suche nach einem Elektriker nach Postleitzahl"
+  },
+  "search.placeholder": {
+    "message": "Postleitzahl eintragen..."
+  },
+  "search.button": {
+    "message": "Suchen"
+  },
+  "search.hint": {
+    "message": "Geben Sie die Postleitzahl Ihrer Region ein und drücken Sie \"Suchen\", um dort zertifizierte Elektriker zu finden."
+  },
+  "search.tva": {
+    "message": "🔍 MwSt. n°"
+  },
+  "search.registeredSince": {
+    "message": "📅 Registriert seit"
+  },
+  "search.serviceArea": {
+    "message": "Servicebereich"
+  },
+  "search.openingHours": {
+    "message": "Öffnungszeiten"
+  },
+  "search.phone": {
+    "message": "Telefon"
+  },
+  "search.email": {
+    "message": "E-Mail"
+  },
+  "search.website": {
+    "message": "Website"
+  },
+  "search.contactUs": {
+    "message": "Kontaktieren Sie uns jetzt unter docs@bativolt.com, um in unsere Liste aufgenommen zu werden und einer der am besten zertifizierten Elektriker in der Region zu werden. 🌟"
+  },
+  "search.invalidPostalCode": {
+    "message": "Die eingegebene Postleitzahl wird nicht erkannt. Bitte überprüfen Sie die von Ihnen eingegebene Postleitzahl."
+  },
+  "home.hero.title": {
+    "message": "Leitfaden für elektrische Installationen und Vorschriften in Belgien"
+  },
+  "home.hero.subtitle": {
+    "message": "Verstehen Sie die Belgischen Elektrovorschriften (RGIE / ARI) mit Beispielen, Klartexterklärungen und offiziellen Quellen zu Inspektionen, Diagrammen, Erdung und Regeländerungen."
+  },
+  "home.hero.guide": {
+    "message": "Lesen Sie den Leitfaden für elektrische Vorschriften"
+  },
+  "home.hero.updates": {
+    "message": "Sehen Sie, was sich seit 2024 geändert hat"
+  },
+  "home.seo.title": {
+    "message": "Belgische elektrische Vorschriften: Installations- und Inspektionsleitfaden"
+  },
+  "home.seo.description": {
+    "message": "Praktischer Leitfaden für Belgiens RGIE/AREI: elektrische Inspektionen, Diagramme, Erdung und Änderungen seit 2024. Klare Erklärungen und offizielle Quellen."
+  },
+  "home.features.label": {
+    "message": "Inhalt des elektrischen Führers von Bativolt"
+  }
+}

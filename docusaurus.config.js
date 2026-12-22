@@ -37,6 +37,7 @@ const config = {
       en: {
         label: 'English', // Label for English language
       },
+      de: { label: 'Deutsch', htmlLang: 'de-BE' },
     },
   },  
 

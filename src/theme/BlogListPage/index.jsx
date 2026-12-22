@@ -9,6 +9,6 @@ export default function BativoltBlogListPage(props) {
   if (!Number.isInteger(number) || number < 2) {
     return <BlogListPage {...props} />;
   }
-  const suffix = `${currentLocale === 'nl' ? 'Pagina' : 'Page'} ${number}`;
+  const suffix = `${currentLocale === 'nl' ? 'Pagina' : currentLocale === 'de' ? 'Seite' : 'Page'} ${number}`;
   return <BlogListPage {...props} metadata={{...metadata, blogTitle: `${metadata.blogTitle} · ${suffix}`}} />;
 }

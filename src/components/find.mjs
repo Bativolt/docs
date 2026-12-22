@@ -159,6 +159,29 @@ export function find(pages, query) {
       ];
     }
   }
+  if (pages[0]?.url.startsWith('/de/')) {
+    const match = [
+      [/flacker|flimmer/, 'lampe-qui-clignote'],
+      [/steckdos.*(hoh|hoch|boden)|(?:hoh|hoch|boden).*steckdos/, 'hauteur-prise-sol-belgique'],
+      [/schaltplan|schaltplane|einlinienschema|lageplan/, 'docs/infractions/schema-electriques-absents'],
+      [/prufbericht.*(lesen|pdf|auswerten)/, 'decodeur-rapport'],
+      [/wesentliche anderung/, 'questions-controle-electrique','important'],
+      [/neue.*stromkreis/, 'questions-controle-electrique','nouveau'],
+      [/prufung|pruffrist|kontrollbesuch/, 'questions-controle-electrique','quand-controle-electrique'],
+      [/kabelfarbe|leiterfarbe|farben.*leiter/, 'cables-electriques-belgique'],
+      [/erdung|erdwiderstand/, 'docs/infractions/resistance-terre-non-conforme'],
+      [/wallbox|ladestation/, 'bornes-recharge-belgique'],
+      [/badezimmer|dusche|badewanne/, 'blog/rgie-salle-de-bains-cables-prises'],
+      [/ohmsch/, 'formules-electriques', 'ohm'],
+    ].find(([pattern]) => pattern.test(q));
+    if (match) {
+      const [, slug, anchor] = match;
+      const page = pages.find(p => p.url === '/de/' + slug);
+      const part = page?.parts.find(x => (!anchor || x.id === anchor) && x.text.length > 40);
+      if (part) return [{ title:page.title, h:part.h, url:page.url + (anchor ? '#' + anchor : ''),
+        text:part.text, excerpt:part.text.split('\n')[0], priority:true, score:9000, matched:terms.length }];
+    }
+  }
   const solarPage = [
     [/ombrage|masque solaire|schaduw|shading|shade mask/, 'masque-ombrage','lecture'],
     [/orientation|inclinaison|tableau correcteur|orientatie|helling|solar tilt|roof tilt|pvgis|production solaire|solar yield|zonneopbrengst/, 'production-solaire','base'],

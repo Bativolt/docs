@@ -8,6 +8,32 @@ import review from '../data/forum.json';
 import styles from './forum.module.css';
 
 export default function Forum() {
+  const { lang } = useText();
+  return lang === 'de' ? <GermanQuestions /> : <Community />;
+}
+
+function GermanQuestions() {
+  const topics = [
+    ['Welche Höhe ist für Lichtschalter sinnvoll?', 'Planen Sie Bedienhöhe, Türanschlag und Erreichbarkeit gemeinsam. Kennzeichnen Sie, ob das Maß ab dem fertigen Boden bis zur Mitte des Schalters gilt.', 'hauteur-prises-interrupteurs-appliques-cuisine-salle-de-bain','q-interrupteur'],
+    ['Was ist ein gemischter Stromkreis?', 'Ein solcher Stromkreis versorgt sowohl Steckdosen als auch Beleuchtung. Für die Beurteilung werden die Anschlusspunkte und deren Zuordnung im Plan benötigt.', 'docs/infractions/circuits-mixtes-non-conformes','q-mixte'],
+    ['Warum flackert meine Lampe?', 'Achten Sie darauf, ob nur ein Leuchtmittel oder mehrere Räume betroffen sind. Bei Knistern, Brandgeruch oder Überhitzung nicht weiter benutzen und umgehend eine Fachkraft hinzuziehen.', 'lampe-qui-clignote'],
+    ['Was bedeutet „Schaltpläne nicht in Ordnung“?', 'Ein Plan kann fehlen oder vom tatsächlichen Zustand abweichen. Vergleichen Sie zum Beispiel die Bezeichnung C3 im Einlinienschema und im Lageplan.', 'docs/infractions/schema-electriques-absents'],
+    ['Wann muss meine Anlage wieder geprüft werden?', 'Sehen Sie im letzten Bericht nach dem nächsten Prüftermin. Änderungen oder ein Verkauf können einen eigenen Prüfanlass begründen.', 'questions-controle-electrique','q-validite'],
+    ['Wie hoch muss eine Steckdose sitzen?', 'Entscheidend sind unter anderem Raum, Montageart und die Bezugshöhe über dem fertigen Boden. Die Abbildung im Leitfaden zeigt den Messpunkt.', 'hauteur-prise-sol-belgique'],
+    ['Was kostet eine Stunde Heizen?', 'Bei durchgehend 2 kW Leistung und einem Beispielpreis von 0,30 € je kWh sind es 0,60 €. Ein Thermostat kann die tatsächliche Laufzeit verkürzen.', 'formules-electriques'],
+    ['Wie beginne ich mit der Sanierung meiner Wohnung in Brüssel?', 'Trennen Sie die Befunde zur Wohnung von den Gemeinschaftsanlagen. Fordern Sie fehlende Unterlagen bei der Verwaltung an und holen Sie vergleichbare Angebote ein.', 'mise-en-conformite-appartement-bruxelles'],
+  ];
+  return <Layout title="Fragen zur Elektrizität in Belgien" description="Antworten zu flackernden Lampen, Steckdosen, Prüfungen, Schaltplänen und Heizkosten in Belgien.">
+    <main className={styles.wrap}><article>
+      <h1>Häufige Fragen zur Elektrizität in Belgien</h1>
+      <p>Antworten der Redaktion. Zum Schreiben wechseln Sie ins <a href="/forum">französische</a>, <a href="/nl/forum">niederländische</a> oder <a href="/en/forum">englische Forum</a>.</p>
+      {topics.map(([q,a,url,id])=><section key={url} id={id || url.split('/').pop()}><h2>{q}</h2><p>{a}</p><Link to={'/de/'+url}>Zum Leitfaden →</Link></section>)}
+      <p><Link to="/de/regles-forum">Forenregeln</Link></p>
+    </article></main>
+  </Layout>;
+}
+
+function Community() {
   const { lang, t, prefix } = useText();
   const [data, set] = useState({ posts: [] }),
     [mode, show] = useState('login'),

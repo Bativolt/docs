@@ -1,5 +1,6 @@
 import editions from '../data/editions.json';
-import { definition } from '../components/lexicon.mjs';
+import { definition, translate as translateTerm } from '../components/lexicon.mjs';
+import { german } from '../components/german';
 import SearchFeedback from './SearchFeedback';
 import React, { useEffect, useRef, useState, useMemo } from 'react';
 import { createPortal } from 'react-dom';
@@ -13,6 +14,7 @@ import {
   deviceAvailable,
 } from '../components/answers.mjs';
 const copy = {
+  de: ['Suchen','Frage zur Elektroinstallation eingeben …','Keine Ergebnisse. Versuchen Sie einen kürzeren Suchbegriff.','Zur Bibliothek','Erdung','Badezimmer','Schaltplan','Ladestation','Wird geladen …','Schließen'],
   fr: [
     'Rechercher',
     'Posez votre question sur l’électricité…',
@@ -51,6 +53,7 @@ const copy = {
   ],
 };
 const labels = {
+  de: ['KI fragen','Leitfäden werden durchsucht …','KI-Antwort · Belgien','Auszug aus dem Leitfaden','Quellen','Verwandte Artikel','Nur auf ausdrücklichen Wunsch an die KI senden. Keine personenbezogenen Daten eingeben.','Datenschutz','Geben Sie die Anlage, den Raum oder das Gerät an.','Prüfen Sie die Bedingungen in den Quellen.','Keine bestätigte Antwort.','Wie hoch über dem Boden sollte eine Steckdose liegen?'],
   fr: [
     'Demander à l’IA',
     'Recherche dans les guides…',
@@ -99,8 +102,11 @@ export default function SearchBar({ hero = false }) {
       i18n: { currentLocale },
     } = useDocusaurusContext(),
     t = copy[currentLocale];
-  const beta = {fr: 'Bêta', nl: 'Bèta', en: 'Beta'}[currentLocale];
+  const beta = {fr: 'Bêta', nl: 'Bèta', en: 'Beta', de: 'Beta'}[currentLocale];
   const betaLabel = t[0] + ' · ' + beta;
+  const define = (q) => currentLocale === 'de'
+    ? definition(q, currentLocale, (text) => german(translateTerm(text, 'en')))
+    : definition(q, currentLocale);
   const a = labels[currentLocale],
     policy = useBaseUrl('/policy');
   const [answer, setAnswer] = useState(null),
@@ -114,7 +120,7 @@ export default function SearchBar({ hero = false }) {
   }
   async function ask() {
     const question = q.trim();
-    if(definition(question,currentLocale)){setAnswer({mode:'guides'});return;}
+    if(define(question)){setAnswer({mode:'guides'});return;}
     if (question.length < 4 || answer?.loading) return;
     setActive(-1);
     clearAnswer();
@@ -153,6 +159,7 @@ export default function SearchBar({ hero = false }) {
     fr: 'Obtenir une réponse',
     nl: 'Antwoord zoeken',
     en: 'Get an answer',
+    de: 'Antwort suchen',
   }[currentLocale];
   const dialog = useRef(),
     input = useRef(),
@@ -177,9 +184,9 @@ export default function SearchBar({ hero = false }) {
         : [],
     [answer, hits, q],
   );
-  const term = definition(q,currentLocale);
+  const term = define(q);
   const references = generated ? answer.sources : term ? [term] : extracts;
-  const primaryLabel = {fr: 'Références à consulter', nl: 'Naslagbronnen', en: 'References to check'}[currentLocale];
+  const primaryLabel = {fr: 'Références à consulter', nl: 'Naslagbronnen', en: 'References to check', de: 'Maßgebliche Quellen'}[currentLocale];
   const primary = [...new Map(references.flatMap(({url}) => primarySourcesFor(currentLocale, url)).map(source => [source.href, source])).values()];
   const related = hits.filter(x=>!references[0]?.url.includes('/forum#')||x.url!==hits[1]?.url).filter(
     (item) => !references.some((source) => source.url === item.url),
@@ -206,7 +213,7 @@ export default function SearchBar({ hero = false }) {
   useEffect(() => {
     if (!open) return;
     dialog.current.showModal();
-    fetch('/api/ask')
+    if (currentLocale !== 'de') fetch('/api/ask')
       .then((r) => r.json())
       .then(async (status) => {
         setEngine(
@@ -320,7 +327,7 @@ export default function SearchBar({ hero = false }) {
                 </button>
               </div>
               <p className="bv-search-beta-notice"><span className="bv-search-beta">{beta}</span> {
-                {fr: 'Vérifiez les conditions dans les sources.', nl: 'Controleer de voorwaarden in de bronnen.', en: 'Check the conditions in the sources.'}[currentLocale]
+                {fr: 'Vérifiez les conditions dans les sources.', nl: 'Controleer de voorwaarden in de bronnen.', en: 'Check the conditions in the sources.', de: 'Prüfen Sie die Bedingungen in den Quellen.'}[currentLocale]
               }</p>
               {!q.trim() ? (
                 <>
@@ -331,7 +338,7 @@ export default function SearchBar({ hero = false }) {
                       </button>
                     ))}
                   </div>
-                  {[a[11],...{fr:['Combien de temps suis-je en ordre ?','Je rajoute un circuit, faut-il un contrôle ?','À quelle hauteur placer mon interrupteur ?','Pourquoi ma lampe clignote ?'],nl:['Hoe lang is mijn keuring geldig?', 'Hoe hoog plaats ik een lichtschakelaar?'],en:['How long is my inspection valid?', 'How high should a light switch be?']}[currentLocale]].map(sample=><button key={sample} className="bv-sample" onClick={()=>change(sample)}>{sample} →</button>)}
+                  {[a[11],...{fr:['Combien de temps suis-je en ordre ?','Je rajoute un circuit, faut-il un contrôle ?','À quelle hauteur placer mon interrupteur ?','Pourquoi ma lampe clignote ?'],nl:['Hoe lang is mijn keuring geldig?', 'Hoe hoog plaats ik een lichtschakelaar?'],en:['How long is my inspection valid?', 'How high should a light switch be?'],de:['Wann ist eine Elektroprüfung in Belgien fällig?', 'Welche Farben haben elektrische Leiter?']}[currentLocale]].map(sample=><button key={sample} className="bv-sample" onClick={()=>change(sample)}>{sample} →</button>)}
                 </>
               ) : (
                 <>
@@ -352,6 +359,7 @@ export default function SearchBar({ hero = false }) {
                           fr: 'Recherche sur cet appareil · Guides belges',
                           nl: 'Op dit apparaat · Belgische gidsen',
                           en: 'On this device · Belgian guides',
+                          de: 'Auf diesem Gerät · Belgische Leitfäden',
                         }[currentLocale]}{' '}
                     · <a href={policy}>{a[7]}</a>
                   </small>
@@ -360,7 +368,7 @@ export default function SearchBar({ hero = false }) {
               <article aria-live="polite">
                 {!answer?.loading && references.length > 0 && (
                   <div className="bv-answer">
-                    <strong>{generated ? a[2] : term ? {fr:'Définition',nl:'Definitie',en:'Definition'}[currentLocale] : a[3]}</strong>
+                    <strong>{generated ? a[2] : term ? {fr:'Définition',nl:'Definitie',en:'Definition',de:'Begriffserklärung'}[currentLocale] : a[3]}</strong>
                     {generated && <p>{answer.answer}</p>}
                     {references.map(({ title, url, h, answer: text }) => (
                       <React.Fragment key={url}>
@@ -390,7 +398,7 @@ export default function SearchBar({ hero = false }) {
                   <p>{a[8]}</p>
                 ) : null}
               </article>
-              {pages && !answer?.loading && q.trim().length >= 4 && (references.length > 0 || answer || !hits.length) && <SearchFeedback key={q} query={q} found={references.length > 0} />}
+              {currentLocale !== 'de' && pages && !answer?.loading && q.trim().length >= 4 && (references.length > 0 || answer || !hits.length) && <SearchFeedback key={q} query={q} found={references.length > 0} />}
               {related.length > 0 && <strong>{a[5]}</strong>}
               <nav ref={list}>
                 {related.map(({ title, url, h }, i) => (

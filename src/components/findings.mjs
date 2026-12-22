@@ -5,20 +5,21 @@ const plain = (s) =>
     .normalize('NFD')
     .replace(/\p{M}/gu, '')
     .toLowerCase()
+    .replace(/ß/g, 'ss')
     .replace(/[’']/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
 const lead = /^(?:(?:[a-z][.)]|\d{1,5}(?:\.\d+)*[.)°:\-]?)\s+|[•▪●*–—-]\s*)/i;
 const heading =
-  /^(?:(?:liste|releve|description|detail) des |list of |overzicht (?:van )?(?:de )?)?(?:infractions?(?: (?:constatees?|relevees?|observees?|au rgie|a corriger))?|non[ -]?conformites?(?: constatees?)?|inbreuk(?:en)?|(?:vastgestelde )?(?:inbreuken|overtredingen|tekortkomingen)|violations?|deficiencies|non[ -]?compliances?|non[ -]?conformit(?:y|ies)|defects?)(?:\s*\(\d+\)|\s*\(suite\)|\s*\(vervolg\))?\s*(?:$|[:–—-]\s*(.*)$)/i;
+  /^(?:(?:liste|releve|description|detail) des |list of |overzicht (?:van )?(?:de )?)?(?:infractions?(?: (?:constatees?|relevees?|observees?|au rgie|a corriger))?|non[ -]?conformites?(?: constatees?)?|inbreuk(?:en)?|(?:vastgestelde )?(?:inbreuken|overtredingen|tekortkomingen)|violations?|deficiencies|non[ -]?compliances?|non[ -]?conformit(?:y|ies)|defects?|(?:festgestellte )?(?:mangel|beanstandungen|verstosse|nichtkonformitaten))(?:\s*\(\d+\)|\s*\(suite\)|\s*\(vervolg\))?\s*(?:$|[:–—-]\s*(.*)$)/i;
 const stop =
-  /^(?:remarques?|observations?|derogations?|conclusions?|conseils?|recommandations?|commentaires?|signatures?|annexes?|mesures?|essais?|resultats? (?:des|du)|informations? (?:generales|complementaires)|donnees|identification|description de|renseignements|opmerkingen|afwijkingen|besluit|handtekening|bijlagen|metingen|aanbevelingen|remarks?|comments?|notes?|exemptions?|recommendations?|test results?|measurements?|appendix|general information|inspector|signature)\b/;
+  /^(?:remarques?|observations?|derogations?|conclusions?|conseils?|recommandations?|commentaires?|signatures?|annexes?|mesures?|essais?|resultats? (?:des|du)|informations? (?:generales|complementaires)|donnees|identification|description de|renseignements|opmerkingen|afwijkingen|besluit|handtekening|bijlagen|metingen|aanbevelingen|remarks?|comments?|notes?|exemptions?|recommendations?|test results?|measurements?|appendix|general information|inspector|signature|bemerkungen|schlussfolgerungen|empfehlungen|anlage[n]?|unterschrift)\b/;
 const none =
-  /^(?:aucune?(?: infraction| non[ -]?conformite|$|[.!])|neant|sans objet|nihil|geen(?: inbreuk(?:en)?| overtredingen|$|[.!])|nvt|n a|none|no (?:violations?|defects?|non[ -]?compliances?)|nothing to report|0$)(?:\b|$)/;
+  /^(?:aucune?(?: infraction| non[ -]?conformite|$|[.!])|neant|sans objet|nihil|geen(?: inbreuk(?:en)?| overtredingen|$|[.!])|nvt|n a|none|no (?:violations?|defects?|non[ -]?compliances?)|nothing to report|keine (?:mangel|beanstandungen|verstosse)|0$)(?:\b|$)/;
 const positive =
-  /\b(?:en ordre|satisfaisant|in orde|conforme|conform|ok|passed|compliant|good|satisfactory|non applicable|not applicable)\s*[.!]*$/;
+  /\b(?:en ordre|satisfaisant|in orde|conforme|conform|ok|passed|compliant|good|satisfactory|non applicable|not applicable|in ordnung|vorschriftsmassig|bestanden)\s*[.!]*$/;
 const problem =
-  /\b(?:aucun(?:e)?|geen|absence|absent\w*|manquant\w*|insuffisant\w*|non (?:conformites?|conformes?|assure\w*|raccorde\w*|protege\w*|repere\w*|realise\w*)|sans terre|pas en ordre|a (?:prevoir|completer|corriger|revoir|remplacer)|defectueux|inadequat|trop elevee?|ontbre\w*|niet (?:in orde|conform|aanwezig|aangesloten)|onvoldoende|missing|failed|faulty|not (?:present|connected|compliant)|insufficient|non[ -]?compliant)\b/;
+  /\b(?:aucun(?:e)?|geen|absence|absent\w*|manquant\w*|insuffisant\w*|non (?:conformites?|conformes?|assure\w*|raccorde\w*|protege\w*|repere\w*|realise\w*)|sans terre|pas en ordre|a (?:prevoir|completer|corriger|revoir|remplacer)|defectueux|inadequat|trop elevee?|ontbre\w*|niet (?:in orde|conform|aanwezig|aangesloten)|onvoldoende|missing|failed|faulty|not (?:present|connected|compliant)|insufficient|non[ -]?compliant|fehlt|fehlen|fehlend\w*|nicht (?:nachgewiesen|vorhanden|angeschlossen|in ordnung|konform|bestanden|ausreichend)|zu (?:niedrig|hoch)|unzureichend|beschadigt|defekt)\b/;
 const meta =
   /^(?:(?:page|pagina|bladzijde|p\.)\s*\d|\d+\s*\/\s*\d+|rapport (?:de|n)|kenmerk|keuringsverslag|inspection report|date|datum|nom|naam|name|adresse?|adres|address|ean|tel|e[ -]?mail|client|proprietaire|eigenaar|owner|inspecteur|agent visiteur|organisme|numero|code (?:rgie|description)|article description|www\.)\b/;
 const extra =
@@ -166,7 +167,7 @@ function structured(pages) {
   return out;
 }
 
-export function findings(pages, { strict = false } = {}) {
+export function findings(pages, { strict = false, manual = false } = {}) {
   const parsed = structured(pages);
   if (parsed) {
     const rows = [],
@@ -329,7 +330,7 @@ export function findings(pages, { strict = false } = {}) {
     }
     if (defect(q) && known && !check.test(text.replace(lead, '')))
       rows.push({ text, page });
-    else if (inside && (separate || defect(q)) && review.length < 100)
+    else if ((manual || (inside && (separate || defect(q)))) && review.length < 100)
       review.push({ text, page });
   }
   return {

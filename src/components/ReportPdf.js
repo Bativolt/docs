@@ -4,7 +4,7 @@ import { useText } from './atlas';
 import pdfPackage from 'pdfjs-dist/package.json';
 import s from '../pages/decodeur.module.css';
 export default function ReportPdf({ update, analyze }) {
-  const { t } = useText();
+  const { t, lang } = useText();
   const [loaded, setLoaded] = useState(false),
     [message, status] = useState(''),
     [busy, wait] = useState(false);
@@ -79,7 +79,7 @@ export default function ReportPdf({ update, analyze }) {
           const { default: engine } = await import(
             /* webpackIgnore: true */ path + 'tesseract.esm.min.js'
           );
-          ocr = await engine.createWorker(['fra', 'nld', 'eng'], 1, {
+          ocr = await engine.createWorker(lang === 'de' ? ['deu', 'fra', 'nld'] : ['fra', 'nld', 'eng'], 1, {
             workerPath: path + 'worker.min.js',
             corePath: path,
             langPath: path,

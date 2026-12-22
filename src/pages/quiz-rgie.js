@@ -1,3 +1,4 @@
+import { localeRow } from '../components/german';
 import React, { useEffect, useRef, useState } from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
@@ -214,7 +215,7 @@ export default function Quiz() {
                   <small>
                     {t('Question', 'Vraag', 'Question')} {at + 1} / {total}
                   </small>
-                  <h2>{row[lang][0]}</h2>
+                  <h2>{localeRow(row, lang)[0]}</h2>
                   <div className={s.options}>
                     {game.orders[at].map((n, i) => (
                       <button
@@ -233,7 +234,7 @@ export default function Quiz() {
                         }
                       >
                         <b>{String.fromCharCode(65 + i)}</b>
-                        <span>{row[lang][n]}</span>
+                        <span>{localeRow(row, lang)[n]}</span>
                         {selected && n === 1 ? (
                           <strong>✓</strong>
                         ) : selected === n ? (
@@ -255,20 +256,20 @@ export default function Quiz() {
                           ? t('Bonne réponse !', 'Juist!', 'Correct!')
                           : t('À retenir', 'Onthoud', 'Remember')}
                       </h3>
-                      {selected !== 1 && <strong>{row[lang][1]}</strong>}
-                      <p>{lab[lang][row.why]}</p>
+                      {selected !== 1 && <strong>{localeRow(row, lang)[1]}</strong>}
+                      <p>{localeRow(lab, lang)[row.why]}</p>
                       <div className={s.explain}>
                         <div className={s.board}>
                           <Diagram
                             id={lab.key}
                             b={row.b}
-                            label={lab[lang][row.b ? 4 : 2]}
+                            label={localeRow(lab, lang)[row.b ? 4 : 2]}
                             t={t}
                           />
                         </div>
                         <div>
                           <Link to={target(lab)} target="_blank" rel="noopener">
-                            {lab[lang][0]} →
+                            {localeRow(lab, lang)[0]} →
                           </Link>
                           <a
                             target="_blank"
@@ -345,10 +346,10 @@ export default function Quiz() {
                     return (
                       <details key={id} open={game.picks[i] !== 1}>
                         <summary>
-                          {game.picks[i] === 1 ? '✓' : '×'} {x[lang][0]}
+                          {game.picks[i] === 1 ? '✓' : '×'} {localeRow(x, lang)[0]}
                         </summary>
-                        <strong>{x[lang][1]}</strong>
-                        <p>{l[lang][x.why]}</p>
+                        <strong>{localeRow(x, lang)[1]}</strong>
+                        <p>{localeRow(l, lang)[x.why]}</p>
                         <Link to={target(l)} target="_blank" rel="noopener">
                           {rev} →
                         </Link>

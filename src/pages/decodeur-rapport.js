@@ -12,7 +12,7 @@ import { useText } from '../components/atlas';
 import { topics, decode } from '../components/decode.mjs';
 import s from './decodeur.module.css';
 export default function Decoder() {
-  const { t, prefix } = useText(),
+  const { t, prefix, lang } = useText(),
     tr = (a) => t(...a.split('|'));
   const [auto, autoSet] = useState(null);
   const [text, set] = useState(''),
@@ -41,11 +41,13 @@ export default function Decoder() {
     'Sélectionnez votre PDF. Les infractions sont recherchées automatiquement sur toutes les pages, avec leurs explications et les références du RGIE.',
     'Kies uw pdf. Alle pagina’s worden automatisch doorzocht op inbreuken, met uitleg en AREI-verwijzingen.',
     'Choose a PDF. Every page is automatically checked for findings, with explanations and references to Belgian rules.',
+    'Wählen Sie einen PDF-Prüfbericht aus oder fügen Sie die Feststellungen als Text ein. Das Werkzeug erkennt ausgewählte Begriffe aus belgischen Prüfberichten. Prüfen Sie das Ergebnis am Original, besonders bei eingescannten Berichten.',
   );
   const sample = t(
     'Schémas pas en ordre\nContinuité du PE non assurée sur C3\nRésistance d’isolement insuffisante',
     'Eendraadsschema ontbreekt\nContinuïteit beschermingsgeleider C3 niet verzekerd\nIsolatieweerstand onvoldoende',
     'Missing single-line diagram\nEarth continuity not verified at C3\nInsulation resistance too low',
+    'Einstrich-Schema fehlt\nDurchgängigkeit des Schutzleiters bei C3 nicht nachgewiesen\nIsolationswiderstand zu niedrig',
   );
   const update = (v) => {
     autoSet(null);
@@ -69,7 +71,7 @@ export default function Decoder() {
   }
   function run(v) {
     set(v);
-    analyze({ ...findings([v]), manual: true, scans: [], total: 1 });
+    analyze({ ...findings([v], { manual: true }), manual: true, scans: [], total: 1 });
   }
   const tooLong =
     text.length > 12000 ||
@@ -515,7 +517,7 @@ export default function Decoder() {
               )}
             </section>
           )}
-          <ReportShare />
+          {lang !== 'de' && <ReportShare />}
           <div className={s.list}>
             <h2 id="themes">
               {t(

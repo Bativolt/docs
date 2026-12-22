@@ -16,7 +16,7 @@ export default function Region({ mobile = false }) {
   const [suffix, setSuffix] = React.useState('');
   const dialog = useRef(null);
   const country = names[lang];
-  const title = t('Pays et langue', 'Land en taal', 'Country and language');
+  const title = t('Pays et langue', 'Land en taal', 'Country and language', 'Land und Sprache');
   if (mobile) return null;
   return (
     <div className={s.region} data-country={current}>
@@ -96,7 +96,6 @@ export default function Region({ mobile = false }) {
             {t('Langue de lecture', 'Leestaal', 'Reading language')}
           </small>
           {locales
-            .filter((l) => edition.languages.includes(l))
             .map((l) => (
               <a
                 key={l}

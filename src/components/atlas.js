@@ -1,3 +1,4 @@
+import { german } from './german';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 export function useText() {
   const {
@@ -5,7 +6,7 @@ export function useText() {
   } = useDocusaurusContext();
   return {
     lang,
-    t: (fr, nl, en) => ({ fr, nl, en })[lang],
+    t: (fr, nl, en, de) => lang === 'de' ? (de ?? german(en ?? fr)) : ({ fr, nl, en })[lang],
     prefix: lang === 'fr' ? '' : '/' + lang,
   };
 }

@@ -1,3 +1,4 @@
+import { localeRow } from '../german';
 import React, { useEffect, useState } from 'react';
 import Link from '@docusaurus/Link';
 import { useText } from '../atlas';
@@ -95,7 +96,7 @@ export function official(lang, id) {
 export default function Lab({ id }) {
   const { lang, t, prefix } = useText();
   const lesson = lessons.find((x) => x.key === id);
-  const [title, lead, A, exampleA, B, exampleB, question] = lesson[lang];
+  const [title, lead, A, exampleA, B, exampleB, question] = localeRow(lesson, lang);
   const [b, select] = useState(0),
     [vote, answer] = useState(null);
   const [done, save] = useProgress();
@@ -120,7 +121,7 @@ export default function Lab({ id }) {
   );
   const result = amps + ' A · ' + kva + ' kVA';
   const solved =
-    lesson[lang][
+    localeRow(lesson, lang)[
       ['unites', 'dedie', 'differentiel', 'volumes', 'plans'].includes(id)
         ? 3
         : 5
@@ -263,7 +264,7 @@ export default function Lab({ id }) {
             }
           >
             {next
-              ? next[lang][0]
+              ? localeRow(next, lang)[0]
               : t(
                   'Parcours terminé',
                   'Traject voltooid',
