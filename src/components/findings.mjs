@@ -1,3 +1,4 @@
+import { specific } from './remedies.mjs';
 import { decode } from './decode.mjs';
 const plain = (s) =>
   s
@@ -50,10 +51,149 @@ export function special(text) {
     )
   )
     return 'connections';
-  if (/obturateur|blindplaat|blanking plate/.test(q)) return 'covers';
+  if (specific(q)) return specific(q);
   return null;
 }
-export function findings(pages) {
+// Resolve formats with explicit row boundaries before using free-text heuristics.
+// Markers apply only inside the matching report section, never across appendices.
+function structured(pages) {
+  const all = pages
+    .flatMap((p, i) =>
+      p
+        .split(/\n/)
+        .map((s) => ({ text: s.replace(/\s+/g, ' ').trim(), page: i + 1 })),
+    )
+    .filter((x) => x.text);
+  const types = [
+    [/^opmerkingen\s*-\s*inbreuken\s*-/, 'mix'],
+    [/^vaststellingen\s*:\s*inbreuken/, 'nl'],
+    [/^categorie libelle paragraphe/, 'table'],
+    [/^›\s*liste des infractions/, 'list'],
+    [/^inbreuken\s*\/\s*infractions/, 'double'],
+  ];
+  let mode, at;
+  for (const [re, type] of types) {
+    at = all.findIndex((x) => re.test(plain(x.text)));
+    if (at >= 0) {
+      mode = type;
+      break;
+    }
+  }
+  if (!mode) {
+    at = all.findIndex((x) => /^(?:infractions|inbreuken)\s*:?$/i.test(x.text));
+    if (at < 0) return;
+    const first = all.slice(at + 1, at + 9);
+    if (
+      first.some((x) => /^\d{3,5}\s*:/.test(x.text)) &&
+      first.some((x) =>
+        /voir ci.dessous|dossier de l.installation/i.test(x.text),
+      )
+    )
+      mode = 'numeric';
+    else if (first.some((x) => /^-\s+.*\bo?Afd\b/i.test(x.text))) mode = 'dash';
+    else return;
+  }
+  const out = [];
+  let current = null;
+  for (const row of all.slice(at + 1)) {
+    const q = plain(row.text).replace(/^›\s*/, '');
+    if (
+      /^(?:remarques(?! complementaires)|opmerkingen|vaststellingen: opmerkingen|besluit|conclusion|observations|descriptif de l installation|note d information|annexe|bijlage|nota s|signatures?)\b/.test(
+        q,
+      )
+    )
+      break;
+    if (/^(?:remarques complementaires|uitleg)\s*:/.test(q)) {
+      if (current) current.text += ' · ' + row.text;
+      continue;
+    }
+    if (
+      meta.test(q) ||
+      footer.test(q) ||
+      /^(?:mod_|fde_|date d emission|keuringsverslag|rapport |type de controle|a basse et|electrique basse|www\.|page\s*\d)/.test(
+        q,
+      )
+    ) {
+      current = null;
+      continue;
+    }
+    if (mode === 'mix' && /^[no]\d/.test(q)) break;
+    if (mode === 'nl' && /^inbreuken /.test(q)) {
+      current = null;
+      continue;
+    }
+    if (mode === 'numeric' && /^[A-ZÀ-ÖØ-Þ][^a-zà-ÿ]*$/.test(row.text)) {
+      current = null;
+      continue;
+    }
+    if (mode === 'table' && /^[A-Z]\.\s/.test(row.text)) {
+      current = null;
+      continue;
+    }
+    if (mode === 'list' && row.text === '•') {
+      current = null;
+      continue;
+    }
+    const start =
+      mode === 'numeric'
+        ? /^\d{3,5}\s*:/.test(q)
+        : mode === 'nl'
+          ? /^\d+\.\d+[a-z]?\.?\s*-/.test(q)
+          : mode === 'mix'
+            ? /^i\d+\.\d+/.test(q)
+            : mode === 'dash'
+              ? /^-\s+/.test(q)
+              : mode === 'table'
+                ? /^(?:adapter|renseigner|assurer|prevoir|placer|realiser|installer|remplacer|completer|la tension|les conducteurs|interrupteur|le tableau|les circuits|proteger|fixer|mettre)\b/.test(
+                    q,
+                  )
+                : mode === 'double'
+                  ? !none.test(q) && defect(q)
+                  : !current ||
+                    /^•|^(?:il n y a pas|le tableau|un dispositif)/.test(q);
+    if (mode === 'table' && /^nous conseillons/.test(q)) {
+      current = null;
+      continue;
+    }
+    const text = row.text.replace(/^•\s*|\s*•$/g, '');
+    if (start) {
+      current = { text, page: row.page };
+      out.push(current);
+    } else if (current && current.text.length < 2200)
+      current.text += (current.text.endsWith('-') ? '' : ' ') + text;
+    if (mode === 'list' && row.text.endsWith('•')) current = null;
+  }
+  return out;
+}
+
+export function findings(pages, { strict = false } = {}) {
+  const parsed = structured(pages);
+  if (parsed) {
+    const rows = [],
+      review = [],
+      seen = new Set();
+    for (const { text, page } of parsed) {
+      const q = plain(text);
+      if (
+        seen.has(q) ||
+        boiler.test(q) ||
+        none.test(q) ||
+        (positive.test(q) && !defect(q))
+      )
+        continue;
+      seen.add(q);
+      const known = special(text) || decode(text).result.size;
+      (known ? rows : review).push({ text, page });
+    }
+    return {
+      rows: rows.slice(0, 100),
+      review: review.slice(0, 100),
+      missing: pages.flatMap((s, i) => (s.trim() ? [] : [i + 1])),
+      uncertain: false,
+      clipped: rows.length > 100 || review.length > 100,
+    };
+  }
+
   const blocks = [],
     missing = [],
     review = [],
@@ -124,20 +264,34 @@ export function findings(pages) {
         prev = null;
         continue;
       }
-      if (positive.test(q) && !defect(q) && !(prev && /\b(?:non|pas|niet|not)$/.test(plain(prev.text)))) {
+      if (
+        positive.test(q) &&
+        !defect(q) &&
+        !(prev && /\b(?:non|pas|niet|not)$/.test(plain(prev.text)))
+      ) {
         prev = null;
         continue;
       }
       raw = raw.replace(/^applicable\s*(?:\([^)]*\))?\s*:\s*/i, '');
       const separate = marker.test(raw) || code.test(raw) || check.test(raw);
-      if (prev && !separate && !check.test(prev.text) && prev.text.length < 1800) {
+      if (
+        prev &&
+        !separate &&
+        !check.test(prev.text) &&
+        prev.text.length < 1800
+      ) {
         const last = plain(prev.text);
         const continuation =
           code.test(prev.text) ||
           hanging.test(last) ||
           /^[([]/.test(raw) ||
           (!/[.!?]$/.test(last) &&
-            (linked.test(q) || /^[a-zà-ÿ]/.test(raw) || (!defect(last) && !defect(q)) || /^(?:absent|manquant|non |n |ne |est |sont |ontbre|missing|niet )/.test(q)) &&
+            (linked.test(q) ||
+              /^[a-zà-ÿ]/.test(raw) ||
+              (!defect(last) && !defect(q)) ||
+              /^(?:absent|manquant|non |n |ne |est |sont |ontbre|missing|niet )/.test(
+                q,
+              )) &&
             !(defect(last) && defect(q) && !linked.test(q)) &&
             !(defect(last) && /^[A-ZÀ-Ü]/.test(raw) && !linked.test(q)));
         if (continuation) {
@@ -168,7 +322,13 @@ export function findings(pages) {
     if (unique.has(key)) continue;
     unique.add(key);
     const known = special(text) || decode(text).result.size;
-    if (defect(q) && known && !check.test(text.replace(lead, ''))) rows.push({ text, page });
+    if (strict && !inside) {
+      if (defect(q) && known && review.length < 100)
+        review.push({ text, page });
+      continue;
+    }
+    if (defect(q) && known && !check.test(text.replace(lead, '')))
+      rows.push({ text, page });
     else if (inside && (separate || defect(q)) && review.length < 100)
       review.push({ text, page });
   }

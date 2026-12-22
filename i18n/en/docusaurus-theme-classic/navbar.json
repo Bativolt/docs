@@ -1,4 +1,6 @@
 {
+  "item.label.Dictionnaire électrique":{"message":"Electrical glossary"},
+  "item.label.Dossier et budget travaux":{"message":"Project file and budget"},
   "item.label.Interrupteurs et variateur": {"message": "Switches and dimmer"},
   "item.label.Moteur triphasé": {"message": "Three-phase motor"},
   "item.label.Schémas de terre": {"message": "Earthing systems"},

@@ -156,7 +156,7 @@ export default function ReportPdf({ update, analyze }) {
         page.cleanup();
       }
       if (id !== token.current) return;
-      const found = findings(list);
+      const found = findings(list,{strict:true});
       setLoaded(true);
       status('');
       analyze({ ...found, scans, total: list.length });
@@ -185,16 +185,16 @@ export default function ReportPdf({ update, analyze }) {
     <section className={s.upload}>
       <strong>
         {t(
-          'Votre rapport reste sur votre appareil.',
-          'Uw verslag blijft op uw toestel.',
-          'Your report stays on your device.',
+          'Lecture locale par défaut.',
+          'Standaard lokaal.',
+          'Local by default.',
         )}
       </strong>
       <p>
         {t(
-          'Bativolt ne reçoit ni ne conserve votre PDF ou son texte. La lecture se fait dans votre navigateur. Effacez les données après utilisation, surtout sur un appareil partagé.',
-          'Bativolt ontvangt of bewaart uw pdf of tekst niet. Uw browser leest het bestand. Wis de gegevens na gebruik, zeker op een gedeeld toestel.',
-          'Bativolt does not receive or store your PDF or its text. Your browser reads it locally. Clear the data after use, especially on shared devices.',
+          'Ce lecteur ne transmet pas votre fichier. Le partage volontaire d’une copie séparée se trouve plus bas. La lecture se fait dans votre navigateur. Effacez les données après utilisation, surtout sur un appareil partagé.',
+          'Deze lezer verstuurt geen pdf. U kunt onderaan apart een kopie delen. Uw browser leest het bestand. Wis de gegevens na gebruik, zeker op een gedeeld toestel.',
+          'This reader does not send the PDF. You can separately share a copy below. Your browser reads it locally. Clear the data after use, especially on shared devices.',
         )}
       </p>
       <label className={s.file}>

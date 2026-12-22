@@ -1,3 +1,7 @@
+import ReportShare from '../components/ReportShare';
+import Link from '@docusaurus/Link';
+import { WorkPlan } from '../components/WorkPlan';
+import { remedies } from '../components/remedies.mjs';
 import { findings, special } from '../components/findings.mjs';
 import ReportPdf from '../components/ReportPdf';
 import { refs, official } from '../components/reportRefs';
@@ -392,83 +396,116 @@ export default function Decoder() {
                   'recognised finding(s)',
                 )}
               </div>
+              {report.length > 0 && <WorkPlan report={report} />}
               {report.map((keys, i) => (
                 <section id={'constat-' + i} key={i} className={s.card}>
-                  <small>
-                    {t('Constat', 'Vaststelling', 'Finding')} {i + 1}{' '}
-                    {auto && !auto.manual && ' · p. ' + auto.rows[i].page}
-                  </small>
-                  {auto && <p className={s.private}>{auto.rows[i].text}</p>}
-                  {keys.map((key) => {
-                    if (key === 'connections' || key === 'covers')
+                  <details>
+                    <summary>
+                      <span>
+                        #{i + 1}{' '}
+                        {
+                          auto.rows[i].text.match(
+                            /^(?:[Ii]?\d+(?:\.\d+)?[A-Z]?)\s*(?=[:.]| -)/,
+                          )?.[0]
+                        }{' '}
+                        {auto && !auto.manual && '· p. ' + auto.rows[i].page}
+                      </span>{' '}
+                      {keys
+                        .map((k) =>
+                          remedies[k]
+                            ? tr(remedies[k][1])
+                            : k === 'connections'
+                              ? t(
+                                  'Serrage des connexions',
+                                  'Aansluitingen',
+                                  'Connections',
+                                )
+                              : tr(topics.find((x) => x[0] === k)[3]),
+                        )
+                        .join(' · ')}
+                    </summary>
+                    <p className={s.private}>{auto.rows[i].text}</p>
+                    {keys.map((key) => {
+                      if (remedies[key])
+                        return (
+                          <div key={key}>
+                            <h3>{tr(remedies[key][1])}</h3>
+                            <strong>
+                              {t('Que faire ?', 'Wat doen?', 'What next?')}
+                            </strong>
+                            <p>{tr(remedies[key][2])}</p>
+                            <a
+                              href={
+                                prefix + '/comprendre-les-infractions#' + key
+                              }
+                            >
+                              {guide} →
+                            </a>
+                          </div>
+                        );
+                      if (key === 'connections')
+                        return (
+                          <div key={key}>
+                            <p>
+                              {t(
+                                'Gardez le tableau fermé. Faites contrôler les bornes et les traces d’échauffement par un électricien. Il pourra corriger les serrages selon les prescriptions du fabricant, puis vérifier le résultat.',
+                                'Houd het bord gesloten. Laat een elektricien de klemmen en warmtesporen controleren en de aansluitingen volgens de fabrikant herstellen en testen.',
+                                'Keep the board closed. Have an electrician check terminals for heat damage and correct and verify connections to manufacturer specifications.',
+                              )}
+                            </p>
+                            <Link
+                              to={
+                                prefix +
+                                '/docs/infractions/tableau-electrique-non-conforme'
+                              }
+                            >
+                              {guide} →
+                            </Link>
+                          </div>
+                        );
+                      const row = topics.find((x) => x[0] === key);
                       return (
                         <div key={key}>
-                          <h3>
-                            {key === 'connections'
-                              ? t(
-                                  'Serrage des connexions du tableau',
-                                  'Aansluitingen in het bord',
-                                  'Board connections',
-                                )
-                              : t(
-                                  'Obturateurs du tableau',
-                                  'Blindplaten',
-                                  'Blanking plates',
-                                )}
-                          </h3>
-                          <strong>
-                            {t('Que faire ?', 'Wat doen?', 'What next?')}
-                          </strong>
+                          <h3>{tr(row[3])}</h3>
                           <p>
-                            {key === 'connections'
-                              ? t(
-                                  'Le contrôleur demande de reprendre le serrage. Gardez le tableau fermé. Faites contrôler les bornes et les éventuelles traces d’échauffement par un électricien. Il pourra corriger les raccordements selon les prescriptions du fabricant et vérifier le résultat.',
-                                  'Houd het bord gesloten. Laat een elektricien de klemmen en eventuele tekenen van oververhitting controleren, de aansluitingen volgens de fabrikant herstellen en het resultaat nakijken.',
-                                  'Keep the board closed. Have an electrician check terminals for heat damage, correct connections to manufacturer specifications and verify the result.',
-                                )
-                              : t(
-                                  'Faites vérifier les ouvertures du tableau et poser les obturateurs adaptés par un électricien. Ne touchez pas aux parties accessibles.',
-                                  'Laat een elektricien de openingen controleren en passende blindplaten plaatsen. Raak blootliggende delen niet aan.',
-                                  'Have an electrician check the openings and fit suitable covers. Do not touch exposed parts.',
-                                )}
+                            <strong>
+                              {t('Que faire ?', 'Wat doen?', 'What next?')}
+                            </strong>{' '}
+                            {tr(refs[key][3])}
                           </p>
-                          <a
-                            href={
-                              prefix +
-                              '/docs/infractions/tableau-electrique-non-conforme'
-                            }
-                          >
-                            {guide} →
-                          </a>
+                          <details>
+                            <summary>
+                              {t(
+                                'Explication, référence et guide',
+                                'Uitleg, referentie en gids',
+                                'Explanation, reference and guide',
+                              )}
+                            </summary>
+                            {card(row, true)}
+                          </details>
                         </div>
                       );
-                    const row = topics.find((x) => x[0] === key);
-                    return (
-                      <div key={key}>
-                        <h3>{tr(row[3])}</h3>
-                        <p>
-                          <strong>
-                            {t('Que faire ?', 'Wat doen?', 'What next?')}
-                          </strong>{' '}
-                          {tr(refs[key][3])}
-                        </p>
-                        <details>
-                          <summary>
-                            {t(
-                              'Explication, référence et guide',
-                              'Uitleg, referentie en gids',
-                              'Explanation, reference and guide',
-                            )}
-                          </summary>
-                          {card(row, true)}
-                        </details>
-                      </div>
-                    );
-                  })}
+                    })}
+                  </details>
                 </section>
               ))}
               {report.length > 0 && (
-                <button onClick={() => window.print()}>
+                <button
+                  onClick={() => {
+                    const closed = [
+                      ...out.current.querySelectorAll(
+                        'section > details:not([open])',
+                      ),
+                    ];
+                    closed.forEach((d) => (d.open = true));
+                    window.addEventListener(
+                      'afterprint',
+                      () => closed.forEach((d) => (d.open = false)),
+                      { once: true },
+                    );
+                    window.print();
+                  }}
+                >
                   {t(
                     'Imprimer ou enregistrer en PDF',
                     'Afdrukken of opslaan als pdf',
@@ -478,6 +515,7 @@ export default function Decoder() {
               )}
             </section>
           )}
+          <ReportShare />
           <div className={s.list}>
             <h2 id="themes">
               {t(
@@ -506,6 +544,22 @@ export default function Decoder() {
             ))}
           </div>
           <footer className={s.sources}>
+            <Link to={prefix + '/comprendre-les-infractions'}>
+              {t(
+                'Que demander à l’électricien ?',
+                'Wat vragen aan de elektricien?',
+                'What to ask an electrician',
+              )}{' '}
+              →
+            </Link>
+            <a href={prefix + '/dossier-travaux'}>
+              {t(
+                'Dossier et budget travaux',
+                'Werkdossier en budget',
+                'Project file and budget',
+              )}{' '}
+              →
+            </a>
             <a href={prefix + '/docs/infractions/introduction'}>
               {t('Toutes les fiches', 'Alle fiches', 'All guides')} →
             </a>

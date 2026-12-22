@@ -192,6 +192,7 @@ export default function Studio() {
               )}
             </h2>
             <div className={s.actions}>
+              <Link to={prefix+'/dossier-travaux'}>{t('Dossier et budget travaux','Werkdossier en budget','Project file and budget')} →</Link>
               <Link to={prefix + '/forum'}>
                 {t(
                   'Proposer une idée sur le forum',

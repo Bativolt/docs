@@ -57,3 +57,11 @@ If you have any questions regarding this Privacy Policy or wish to exercise your
 [docs@bativolt.com](mailto:docs@bativolt.com).
 
 **Effective Date:** 10/25/2024.
+
+## Optional report sharing {#pdf}
+
+The decoder works locally without an account. Only the separate submit button and your consent send your chosen redacted copy to Bativolt SRL for review to improve detection and explanations. Refusal does not affect decoding. You must remove all personal and confidential details including hidden text, images and metadata. The entire selected file is transmitted.
+
+Access through private Netlify storage is restricted to authorised project personnel and the technical provider. We store the file, a derivative of the withdrawal code, consent version, receipt time and expiry. No publication or automatic transfer to external AI. Deletion is scheduled after six days with a one-day margin. Withdraw using your private code in the decoder. This does not affect prior processing or anonymous improvements already made.
+
+For access, correction, deletion, restriction or portability contact [docs@bativolt.com](mailto:docs@bativolt.com) with your reference. Complaints can be made to the [Belgian Data Protection Authority](https://www.dataprotectionauthority.be/). Read [Netlify’s processing and transfer terms](https://www.netlify.com/legal/dpa/).

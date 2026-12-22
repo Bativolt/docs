@@ -1,3 +1,4 @@
+import { definition } from '../components/lexicon.mjs';
 import SearchFeedback from './SearchFeedback';
 import React, { useEffect, useRef, useState, useMemo } from 'react';
 import { createPortal } from 'react-dom';
@@ -112,6 +113,7 @@ export default function SearchBar({ hero = false }) {
   }
   async function ask() {
     const question = q.trim();
+    if(definition(question,currentLocale)){setAnswer({mode:'guides'});return;}
     if (question.length < 4 || answer?.loading) return;
     setActive(-1);
     clearAnswer();
@@ -174,7 +176,8 @@ export default function SearchBar({ hero = false }) {
         : [],
     [answer, hits, q],
   );
-  const references = generated ? answer.sources : extracts;
+  const term = definition(q,currentLocale);
+  const references = generated ? answer.sources : term ? [term] : extracts;
   const primaryLabel = {fr: 'Références à consulter', nl: 'Naslagbronnen', en: 'References to check'}[currentLocale];
   const primary = [...new Map(references.flatMap(({url}) => primarySourcesFor(currentLocale, url)).map(source => [source.href, source])).values()];
   const related = hits.filter(x=>!references[0]?.url.includes('/forum#')||x.url!==hits[1]?.url).filter(
@@ -354,7 +357,7 @@ export default function SearchBar({ hero = false }) {
               <article aria-live="polite">
                 {!answer?.loading && references.length > 0 && (
                   <div className="bv-answer">
-                    <strong>{generated ? a[2] : a[3]}</strong>
+                    <strong>{generated ? a[2] : term ? {fr:'Définition',nl:'Definitie',en:'Definition'}[currentLocale] : a[3]}</strong>
                     {generated && <p>{answer.answer}</p>}
                     {references.map(({ title, url, h, answer: text }) => (
                       <React.Fragment key={url}>

@@ -20,6 +20,13 @@ export default function Production() {
   ).split(' ');
   const [annual, ...monthly] = data[tilt][dir],
     total = peak * annual;
+  const [combine, merge] = useState(false);
+  const both = combine && compare;
+  const capacity = peak + (both ? compare.peak : 0);
+  const energy = total + (both ? compare.total : 0);
+  const profile = monthly.map(
+    (v, i) => v * peak + (both ? compare.profile[i] : 0),
+  );
   const num = (v, d = 0) =>
     v.toLocaleString(t('fr-BE', 'nl-BE', 'en-GB'), {
       maximumFractionDigits: d,
@@ -134,7 +141,16 @@ export default function Production() {
               {num(annual, 2)} kWh/kWp · {num((annual / ref) * 100, 1)} %
             </div>
             <div className={s.choices}>
-              <button onClick={() => save({ total, key })}>
+              <button
+                onClick={() =>
+                  save({
+                    total,
+                    key,
+                    peak,
+                    profile: monthly.map((v) => v * peak),
+                  })
+                }
+              >
                 {t(
                   'Garder pour comparer',
                   'Bewaar om te vergelijken',
@@ -142,7 +158,12 @@ export default function Production() {
                 )}
               </button>
               {compare && (
-                <button onClick={() => save(null)}>
+                <button
+                  onClick={() => {
+                    save(null);
+                    merge(false);
+                  }}
+                >
                   ✕ {t('Effacer', 'Wissen', 'Clear')}
                 </button>
               )}
@@ -195,28 +216,75 @@ export default function Production() {
             </text>
           </svg>
         </div>
+        {compare && (
+          <div>
+            <button aria-pressed={combine} onClick={() => merge(!combine)}>
+              {t(
+                'Additionner les deux pans',
+                'Beide dakvlakken optellen',
+                'Combine both roof sections',
+              )}
+            </button>
+            {both && (
+              <output>
+                {num(capacity, 1)} {t('kWc', 'kWp', 'kWp')} · {num(energy)} kWh
+                · {num(energy / capacity, 1)} kWh/kWp
+              </output>
+            )}
+          </div>
+        )}
         <div className={s.bars} aria-hidden="true">
-          {monthly.map((v, i) => (
+          {profile.map((v, i) => (
             <div key={i}>
-              <i style={{ height: (115 * v) / Math.max(...monthly) }} />
+              <i
+                style={{
+                  height: (115 * v) / Math.max(...profile),
+                  background: both
+                    ? 'linear-gradient(to top,#ffb429 ' +
+                      (100 * monthly[i] * peak) / v +
+                      '%, #69e0de ' +
+                      (100 * monthly[i] * peak) / v +
+                      '%)'
+                    : undefined,
+                }}
+              />
               {i + 1}
             </div>
           ))}
         </div>
+        {both && (
+          <p>
+            <span style={{ color: '#ffb429' }}>■ {key}</span>　
+            <span style={{ color: '#69e0de' }}>■ {compare.key}</span>
+          </p>
+        )}
         <details>
           <summary>
             {t('Voir les 12 mois', 'Bekijk 12 maanden', 'See all 12 months')}
           </summary>
           {months.map((m, i) => (
             <div key={m}>
-              {m} · {num(monthly[i] * peak, 1)} kWh
+              {m} ·{' '}
+              {both &&
+                num(monthly[i] * peak, 1) +
+                  ' + ' +
+                  num(compare.profile[i], 1) +
+                  ' ≈ '}
+              {num(profile[i], 1)} kWh
             </div>
           ))}
         </details>
       </div>
       <div className={s.links}>
         <Link
-          to={prefix + '/calculateurs?kwp=' + peak + '&yield=' + annual + '#pv'}
+          to={
+            prefix +
+            '/calculateurs?kwp=' +
+            capacity.toFixed(1) +
+            '&yield=' +
+            (both ? (energy / capacity).toFixed(4) : annual) +
+            '#pv'
+          }
         >
           {t(
             'Utiliser ces valeurs pour calculer les économies',

@@ -1,4 +1,6 @@
 {
+  "item.label.Dictionnaire électrique":{"message":"Elektrisch woordenboek"},
+  "item.label.Dossier et budget travaux":{"message":"Werkdossier en budget"},
   "item.label.Interrupteurs et variateur": {"message": "Schakelaars en dimmer"},
   "item.label.Moteur triphasé": {"message": "Driefasenmotor"},
   "item.label.Schémas de terre": {"message": "Aardingsstelsels"},

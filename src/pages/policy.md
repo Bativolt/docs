@@ -57,3 +57,11 @@ Si vous avez des questions concernant cette Politique de Confidentialité ou si 
 [docs@bativolt.com](mailto:docs@bativolt.com).
 
 **Date d'entrée en vigueur :** 25/10/2024.
+
+## Partage volontaire d’un rapport {#pdf}
+
+Le décodeur fonctionne localement sans inscription. Seul le bouton d’envoi distinct, après sélection d’une copie anonymisée et consentement, transmet ce second PDF à Bativolt SRL. La finalité est la relecture documentaire pour améliorer la détection et les explications. Refuser n’affecte pas la lecture. Ne transmettez aucun renseignement personnel ou confidentiel. Le fichier reçu inclut toutes ses pages, ses données cachées et ses métadonnées. L’anonymisation vous incombe.
+
+Bativolt utilise le stockage privé Netlify. L’accès est réservé aux personnes habilitées du projet et au prestataire technique. Le service enregistre le fichier, une référence aléatoire dérivée du code de retrait, la version du consentement et les dates de dépôt et d’expiration. Aucun envoi automatique du fichier à une IA externe ni publication du document. Suppression programmée après six jours, avec une marge d’un jour. Vous pouvez retirer votre accord dans le décodeur avec le code privé. Le retrait ne remet pas en cause les traitements antérieurs. Les améliorations anonymes déjà produites peuvent subsister.
+
+Pour l’accès, la rectification, l’effacement, la limitation ou la portabilité, contactez [docs@bativolt.com](mailto:docs@bativolt.com) avec la référence du dépôt. Vous pouvez saisir l’[Autorité de protection des données](https://www.autoriteprotectiondonnees.be/). Consultez aussi les [conditions de traitement et de transfert de Netlify](https://www.netlify.com/legal/dpa/).

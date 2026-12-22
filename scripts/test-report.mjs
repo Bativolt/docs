@@ -10,7 +10,8 @@ for (const name of ['pdf.min.mjs', 'pdf.worker.min.mjs', 'LICENSE.txt'])
 for (const prefix of ['', '/nl', '/en']) {
   const path = prefix + '/decodeur-rapport';
   const $ = load(readFileSync('build' + path + '.html'));
-  assert.equal($('input[type=file]').length, 1);
+  assert.equal($('input[type=file]').length, 2);
+  assert.equal($('input[type=checkbox]:checked').length,0);
   const indexed = JSON.parse(
     readFileSync('build' + prefix + '/guides.json'),
   ).find((p) => p.url === path);

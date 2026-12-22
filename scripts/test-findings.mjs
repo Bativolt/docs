@@ -65,5 +65,63 @@ assert.equal(
   ).length,
   0,
 );
-assert.equal(run('Infractions\nTableau de distribution\nSchéma absent\nRepérage non\nconforme').length,2);
-assert.equal(run('Infractions\nx Obturateurs tableaux\nSchéma absent')[0][1],'Schéma absent');
+assert.equal(
+  run(
+    'Infractions\nTableau de distribution\nSchéma absent\nRepérage non\nconforme',
+  ).length,
+  2,
+);
+assert.equal(
+  run('Infractions\nx Obturateurs tableaux\nSchéma absent')[0][1],
+  'Schéma absent',
+);
+// Synthetic formats only. No user PDFs or identifying information are fixtures.
+const coded = findings([
+  'INFRACTIONS\nVoir ci-dessous\n101 : Schémas absents\nII TABLEAUX\n2014 : Enveloppe insuffisante\nx Obturateurs tableaux\n2015 : Il y a lieu de\nresserrer les connexions du tableau\n(section 1.4.1)',
+  'DESCRIPTIF DE L’INSTALLATION\nAbsence de schémas',
+]);
+assert.equal(coded.rows.length, 3);
+assert.equal(coded.review.length, 0);
+assert.match(coded.rows[1].text, /Obturateurs/);
+assert.equal(
+  run(
+    'VASTSTELLINGEN: Inbreuken\n1.01. - Situatieplan ontbreekt\nUitleg: voorbeeld\n2.02B. - PE niet aanwezig\nVASTSTELLINGEN: Opmerkingen\n3. - Geen PE',
+  ).length,
+  2,
+);
+assert.equal(
+  run(
+    'OPMERKINGEN - INBREUKEN - NOTA’S\nI1.03 Situatieplan ontbreekt\nN2 Geen PE',
+  ).length,
+  1,
+);
+assert.equal(
+  run(
+    'Inbreuken / Infractions:\nNéant\nOpmerkingen / Remarques:\nSchéma absent',
+  ).length,
+  0,
+);
+assert.equal(
+  run(
+    'Infractions:\n- PE absent - Afd 1\nRemarques complémentaires: exemple\n- Schéma absent - Afd 2\nRemarques',
+  ).length,
+  2,
+);
+assert.equal(
+  run(
+    '› LISTE DES INFRACTIONS\nSchéma absent\n•\nPE absent\n•\n› REMARQUES\nPE absent',
+  ).length,
+  2,
+);
+assert.equal(
+  run(
+    'Infractions\nCatégorie Libellé Paragraphe\nA. Plans\nAdapter le schéma\nà la réalité.\nL1: 3.1.2.\nRemarques',
+  ).length,
+  1,
+);
+const note = findings(
+  ['Conclusion\nLe différentiel général n’a pas été plombé.'],
+  { strict: true },
+);
+assert.equal(note.rows.length, 0);
+assert.equal(note.review.length, 1);

@@ -57,3 +57,11 @@ Als u vragen heeft over dit Privacybeleid of uw rechten wilt uitoefenen, neem da
 [docs@bativolt.com](mailto:docs@bativolt.com).
 
 **Ingangsdatum:** 25/10/2024.
+
+## Vrijwillig delen van een verslag {#pdf}
+
+De decoder werkt lokaal zonder account. Alleen met uw toestemming en de aparte verzendknop ontvangt Bativolt SRL de gekozen anonieme kopie voor verbetering van de herkenning en uitleg. Weigeren heeft geen gevolgen. Verwijder vooraf alle persoonlijke en vertrouwelijke gegevens, ook uit afbeeldingen, verborgen tekst en metadata. Het volledige bestand wordt verstuurd.
+
+Bevoegde projectleden en de technische dienstverlener hebben toegang via private Netlify-opslag. We bewaren de kopie, een afgeleide van de intrekkingscode, toestemmingsversie en tijdstippen van ontvangst en verval. Geen publicatie of automatische doorgifte aan externe AI. Verwijdering gepland na zes dagen met één dag marge. Trek uw toestemming in de decoder in met uw privécode. Eerdere verwerking en anonieme verbeteringen blijven onverlet.
+
+Voor inzage, verbetering, verwijdering, beperking of overdracht gebruikt u [docs@bativolt.com](mailto:docs@bativolt.com) met de referentie. Klachten bij de [Gegevensbeschermingsautoriteit](https://www.gegevensbeschermingsautoriteit.be/). Zie de [verwerkings- en doorgiftevoorwaarden van Netlify](https://www.netlify.com/legal/dpa/).

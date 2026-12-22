@@ -15,7 +15,7 @@ export function Calc({ id }) {
     if(id!=='pv')return;
     const params=new URLSearchParams(window.location.search);
     const peak=Number(params.get('kwp')),yieldPV=Number(params.get('yield'));
-    if(peak>0&&peak<=30&&yieldPV>0&&yieldPV<=2000)
+    if(peak>0&&peak<=60&&yieldPV>0&&yieldPV<=2000)
       set(prev=>({...prev,peak:String(peak),yieldPV:String(yieldPV)}));
   },[id]);
   const x = Object.fromEntries(

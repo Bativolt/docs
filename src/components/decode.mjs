@@ -18,7 +18,7 @@ export const topics = [
   ],
   [
     'pe',
-    /\bpe\b|conducteurs? de protection|continuite (du |de |d |des |la )*(terre|protection)|prises? (de courant )?(sans|non reliee?s? a la|non raccordee?s? a la) terre|continuite des contacts de terre|contact de terre|terre non raccordee|absence de terre|broche de terre|geen aarding|aardingscontact|beschermingsgeleider|stopcontact\w* zonder aarding|earth continuity|protective conductor|unearthed socket|ungrounded outlet/,
+    /aarding van de stopcontacten|continuite de la mise a la terre|\bpe\b|conducteurs? de protection|continuite (du |de |d |des |la )*(terre|protection)|prises? (de courant )?(sans|non reliee?s? a la|non raccordee?s? a la) terre|continuite des contacts de terre|contact de terre|terre non raccordee|absence de terre|broche de terre|geen aarding|aardingscontact|beschermingsgeleider|stopcontact\w* zonder aarding|earth continuity|protective conductor|unearthed socket|ungrounded outlet/,
     'absence-terre-sur-prises',
     'Prises et conducteur de protection|Stopcontacten en beschermingsgeleider|Sockets and protective conductors',
     'Le PE est le conducteur de protection. La présence visible d’une broche de terre ne prouve pas que le chemin de protection est continu.|PE is de beschermingsgeleider. Een zichtbare aardpen bewijst geen doorlopende verbinding.|PE means protective conductor. A visible earth pin is not proof of a continuous protective path.',
@@ -26,7 +26,7 @@ export const topics = [
   ],
   [
     'bond',
-    /equipotent|potentialvereffening|potentiaalvereffening|earth bonding|main bonding|supplementary bonding/,
+    /canalisations principales d eau|equipotent|potentialvereffening|potentiaalvereffening|earth bonding|main bonding|supplementary bonding/,
     'liaisons-equipotentielles-non-realisees',
     'Liaisons équipotentielles|Equipotentiale verbindingen|Equipotential bonding',
     'Ces liaisons limitent les différences de potentiel entre éléments conducteurs. Une remarque sur une conduite ne signifie pas à elle seule que la terre du bâtiment manque.|Deze verbindingen beperken spanningsverschillen tussen geleidende delen. Een opmerking over een leiding betekent niet automatisch dat de aarding ontbreekt.|Bonding limits voltage differences between conductive parts. A remark about a pipe alone does not mean the building lacks an earth electrode.',
@@ -50,7 +50,7 @@ export const topics = [
   ],
   [
     'board',
-    /reperage|etiquetage|identification des circuits|tableau (de distribution|electrique|de repartition)|coffret|schakelbord|verdeelkast|kringidentificatie|circuit labell?ing|distribution board|consumer unit|fuse box/,
+    /reperage|reperes de maniere|identificatie van de bedienings|etiquetage|identification des circuits|tableau (de distribution|electrique|de repartition)|coffret|schakelbord|verdeelkast|kringidentificatie|circuit labell?ing|distribution board|consumer unit|fuse box/,
     'tableau-electrique-non-conforme',
     'Tableau et repérage|Verdeelbord en markering|Board and labelling',
     'Un repère permet de retrouver un circuit sur le schéma et au tableau. Une observation sur le coffret peut aussi concerner son enveloppe ou une ouverture.|Een code koppelt een kring op het schema aan het bord. De opmerking kan ook de behuizing of een opening betreffen.|A label connects a circuit on the diagram to the board. A remark can also concern the enclosure or an opening.',
@@ -74,7 +74,7 @@ export const topics = [
   ],
   [
     'ip',
-    /\bip *[x0-6][x0-9]|degre de protection|beschermingsgraad|ingress protection/,
+    /indice de protection|\bip *[x0-6][x0-9]|degre de protection|beschermingsgraad|ingress protection/,
     'degres-protection-non-respectes',
     'Indice de protection IP|IP-beschermingsgraad|IP rating',
     'L’indice IP décrit la protection apportée par une enveloppe. Le lieu précis et les conditions d’exposition comptent pour interpréter le constat.|De IP-code beschrijft de bescherming door een behuizing. De exacte plaats en blootstelling zijn van belang.|IP describes protection provided by an enclosure. Exact location and exposure matter.',
