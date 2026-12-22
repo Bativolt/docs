@@ -188,6 +188,7 @@ export default function ReportPdf({ update, analyze }) {
           'Lecture locale par défaut.',
           'Standaard lokaal.',
           'Local by default.',
+          'Lokale Verarbeitung auf Ihrem Gerät.',
         )}
       </strong>
       <p>
@@ -195,6 +196,7 @@ export default function ReportPdf({ update, analyze }) {
           'Ce lecteur ne transmet pas votre fichier. Le partage volontaire d’une copie séparée se trouve plus bas. La lecture se fait dans votre navigateur. Effacez les données après utilisation, surtout sur un appareil partagé.',
           'Deze lezer verstuurt geen pdf. U kunt onderaan apart een kopie delen. Uw browser leest het bestand. Wis de gegevens na gebruik, zeker op een gedeeld toestel.',
           'This reader does not send the PDF. You can separately share a copy below. Your browser reads it locally. Clear the data after use, especially on shared devices.',
+          'Ihr Browser liest die PDF-Datei lokal. Sie wird nicht an Bativolt gesendet. Löschen Sie nach dem Lesen die Ergebnisse, besonders auf gemeinsam genutzten Geräten.',
         )}
       </p>
       <label className={s.file}>

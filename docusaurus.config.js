@@ -3,6 +3,14 @@ import { themes as prismThemes } from 'prism-react-renderer';
 import './scripts/pdf-assets.cjs';
 const {current, countries} = require('./src/data/editions.json');
 const edition = countries[current]?.edition;
+const lessons = require('./src/components/atelier/lessons.json');
+const translations = require('./src/data/ui-de.json');
+// Pass the headings as plugin options so translated titles invalidate cached MDX.
+const germanTitles = Object.fromEntries(lessons.map(lesson => {
+  const heading = translations[lesson.en[0]];
+  if (!heading) throw new Error('Missing German title: ' + lesson.key);
+  return [lesson.key, heading];
+}));
 if (!edition || !edition.languages.includes(edition.defaultLanguage)) {
   throw new Error('Missing country edition or default language');
 }
@@ -51,7 +59,7 @@ const config = {
         docs: {
           path: edition.docs,
           sidebarPath: edition.sidebar,
-          beforeDefaultRemarkPlugins: [[require('./plugins/rgie-labs.js'), { lessons: require('./src/components/atelier/lessons.json') }]],
+          beforeDefaultRemarkPlugins: [[require('./plugins/rgie-labs.js'), { lessons, germanTitles }]],
         },
         blog: {
           blogTitle: 'Actualités de l’électricité en Belgique',

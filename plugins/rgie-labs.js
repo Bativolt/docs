@@ -1,6 +1,5 @@
-const germanMessages = require('../src/data/ui-de.json');
 // Insert lessons before the heading / TOC plugins run. Keep anchors stable across locales.
-module.exports = function rgieLessons({ lessons }) {
+module.exports = function rgieLessons({ lessons, germanTitles }) {
   return (root, file) => {
     const path = file.path.replaceAll('\\', '/').replace(/\.mdx?$/, '');
     const lang = path.match(/\/i18n\/(nl|en|de)\//)?.[1] || 'fr';
@@ -9,7 +8,7 @@ module.exports = function rgieLessons({ lessons }) {
     const { children } = root;
     const h1 = children.findIndex((n) => n.type === 'heading' && n.depth === 1);
     const titleOf = (lesson) => lang === "de"
-      ? germanMessages[lesson.en[0]] || lesson.en[0]
+      ? germanTitles[lesson.key]
       : lesson[lang][0];
     const nav = list.map((x) => ({
       type: 'link',

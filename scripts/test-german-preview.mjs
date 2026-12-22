@@ -20,3 +20,18 @@ assert.match(html('de/docs/guide-rgie/introduction.html')('h1').first().text(), 
 assert.match(html('de/formules-electriques.html')('h1').first().text(), /[Ff]ormel/);
 assert(readFileSync(path.join(root,'sitemap.xml'),'utf8').includes('/de/'));
 console.log('Verified German routes:',localized.length,'; Belgian search records:',pages.length);
+const messages = JSON.parse(readFileSync('src/data/ui-de.json'));
+const lessons = JSON.parse(readFileSync('src/components/atelier/lessons.json'));
+const quiz = JSON.parse(readFileSync('src/components/atelier/quiz.json'));
+for (const item of [...lessons, ...Object.values(quiz).flat()]) {
+  for (const phrase of item.en) {
+    if (/[a-z]{2,}/.test(phrase) && !/^\d+ cm$/.test(phrase)) {
+      assert(messages[phrase], 'German text missing: ' + phrase);
+    }
+  }
+}
+for (const lesson of lessons) {
+  const $ = html('de' + lesson.url + '.html');
+  assert.equal($('#fiche-' + lesson.key).text().replaceAll('\u200b', '').trim(), messages[lesson.en[0]]);
+}
+assert.match(html('de/decodeur-rapport.html')('main').text(), /nicht an Bativolt gesendet/);
