@@ -72,7 +72,7 @@ export function Page({ id, title, desc, children, notes, sources }) {
       </Head>
       <main className={s.page}>
         <article>
-          <nav className={s.nav}>
+          <nav className={s.nav} aria-label={t('Fil d’Ariane','Kruimelpad','Breadcrumbs','Brotkrumennavigation')}>
             <Link to={prefix + '/'}>Bativolt Docs</Link> /{' '}
             <Link to={prefix + '/calculateurs'}>{tr(pages[5][1])}</Link> /{' '}
             {tr(pages[id][1])}

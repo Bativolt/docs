@@ -372,7 +372,7 @@ export default function Quiz() {
                   'Opslag niet beschikbaar. Houd dit tabblad open.',
                   'Storage unavailable. Keep this tab open.',
                 )}{' '}
-            <Link to={prefix + '/fiches-rgie'}>
+            <Link style={{textDecoration:'underline'}} to={prefix + '/fiches-rgie'}>
               {t(
                 'Fiches interactives',
                 'Interactieve fiches',

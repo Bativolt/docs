@@ -78,6 +78,16 @@
   padding: 1.25rem 1.5rem;
   margin-bottom: 0.8rem;
 }
+.community {
+  background: var(--bv-surface);
+  color: var(--bv-ink);
+  padding: .45rem .75rem;
+}
+.community > a, .community > a:hover {
+  color: var(--bv-link);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
 .q {
   margin-right: 6%;
   border-radius: 22px 22px 22px 3px;
@@ -162,10 +172,6 @@
 .permalink {
   float: right;
   padding: 0 0 0.5rem 0.7rem;
-}
-.grid section {
-  content-visibility: auto;
-  contain-intrinsic-size: auto 360px;
 }
 .grid section:has(:target) .a {
   box-shadow: 0 0 0 2px #ffbf39;

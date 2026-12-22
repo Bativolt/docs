@@ -120,7 +120,8 @@ export default function SearchBar({ hero = false }) {
   }
   async function ask() {
     const question = q.trim();
-    if(define(question)){setAnswer({mode:'guides'});return;}
+    if (pages === undefined) return;
+    if (hits[0]?.faultGuide || define(question)){setAnswer({mode:'guides'});return;}
     if (question.length < 4 || answer?.loading) return;
     setActive(-1);
     clearAnswer();
@@ -184,7 +185,7 @@ export default function SearchBar({ hero = false }) {
         : [],
     [answer, hits, q],
   );
-  const term = define(q);
+  const term = hits[0]?.faultGuide ? null : define(q);
   const references = generated ? answer.sources : term ? [term] : extracts;
   const primaryLabel = {fr: 'Références à consulter', nl: 'Naslagbronnen', en: 'References to check', de: 'Maßgebliche Quellen'}[currentLocale];
   const primary = [...new Map(references.flatMap(({url}) => primarySourcesFor(currentLocale, url)).map(source => [source.href, source])).values()];
@@ -226,15 +227,20 @@ export default function SearchBar({ hero = false }) {
       })
       .catch(() => setEngine('guides'));
     input.current.focus();
-    if (!pages)
-      fetch(src)
-        .then((r) => r.json())
-        .then((rows) => prepare(rows.filter((row) =>
-          row.country === editions.current && row.language === currentLocale
-        )))
-        .then(setPages)
-        .catch(() => setPages(null));
+    if (!pages) loadGuides();
   }, [open]);
+  function loadGuides() {
+    setPages(undefined);
+    setActive(-1);
+    input.current.focus();
+    fetch(src, { cache: 'no-cache', signal: window.AbortSignal?.timeout?.(15000) })
+      .then((r) => r.ok ? r.json() : [])
+      .then((rows) => prepare(rows.filter((row) =>
+        row.country === editions.current && row.language === currentLocale
+      )))
+      .then(index => setPages(index.length ? index : null))
+      .catch(() => setPages(null));
+  }
   function change(value) {
     clearAnswer();
     setQ(value);
@@ -243,6 +249,11 @@ export default function SearchBar({ hero = false }) {
   }
   function navigate(e) {
     if (e.nativeEvent.isComposing) return;
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      dialog.current.close();
+      return;
+    }
     if (e.key === 'Enter' && active < 0 && q.trim().length >= 4) {
       e.preventDefault();
       ask();
@@ -268,7 +279,7 @@ export default function SearchBar({ hero = false }) {
     <>
       <button
         type="button"
-        aria-label={betaLabel}
+        aria-label={hero ? t[1] + ' · ' + beta : betaLabel}
         className={hero ? 'bv-query' : 'bv-trigger'}
         onClick={show}
       >
@@ -345,7 +356,7 @@ export default function SearchBar({ hero = false }) {
                   <button
                     className="bv-ask"
                     type="button"
-                    disabled={q.trim().length < 4 || answer?.loading}
+                    disabled={pages === undefined || q.trim().length < 4 || answer?.loading}
                     onClick={ask}
                   >
                     {answer?.loading
@@ -389,13 +400,20 @@ export default function SearchBar({ hero = false }) {
                     {generated && <small>{a[9]}</small>}
                   </div>
                 )}
-                {pages === undefined ? (
+                {pages === null ? (
+                  <p role="alert">
+                    {{fr:'Les guides n’ont pas pu être chargés.',nl:'De gidsen konden niet worden geladen.',en:'The guides could not be loaded.',de:'Die Leitfäden konnten nicht geladen werden.'}[currentLocale]}{' '}
+                    <button type="button" onClick={loadGuides}>
+                      {{fr:'Réessayer',nl:'Opnieuw proberen',en:'Retry',de:'Erneut versuchen'}[currentLocale]}
+                    </button>
+                  </p>
+                ) : pages === undefined ? (
                   t[8]
                 ) : !answer?.loading &&
                   !references.length &&
                   q.trim() &&
                   (!hits.length || answer) ? (
-                  <p>{a[8]}</p>
+                  <p>{hits.length ? a[8] : t[2]}</p>
                 ) : null}
               </article>
               {currentLocale !== 'de' && pages && !answer?.loading && q.trim().length >= 4 && (references.length > 0 || answer || !hits.length) && <SearchFeedback key={q} query={q} found={references.length > 0} />}

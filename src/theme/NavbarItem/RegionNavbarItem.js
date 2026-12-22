@@ -24,7 +24,7 @@ export default function Region({ mobile = false }) {
         type="button"
         className={s.trigger}
         aria-haspopup="dialog"
-        aria-label={title + ' · ' + country + ' · ' + localeConfigs[lang].label}
+        aria-label={country + ' ' + lang.toUpperCase() + ' · ' + title + ' · ' + localeConfigs[lang].label}
         onClick={() => {
           setSuffix(window.location.search + window.location.hash);
           dialog.current.showModal();

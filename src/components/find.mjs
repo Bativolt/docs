@@ -51,6 +51,7 @@ const normalize = (s) =>
   s
     .toLowerCase()
     .replace(/(\d)\s*[x×]\s*(?=\d)/g, '$1x')
+    .replace(/ß/g, 'ss')
     .normalize('NFD')
     .replace(/\p{M}/gu, '')
     .replace(/[^a-z0-9]+/g, ' ')
@@ -93,14 +94,14 @@ export function find(pages, query) {
   if (!terms.length) return [];
   // Route urgent symptoms before generic matches, including forum results.
   const socketFault =
-    /\b(prise|fiche|stopcontact|stekker|outlet|socket|plug)\b/.test(q) &&
-    /\b(chauffe|surchauffe|chaude?|noirci[e]?|fondu[e]?|heet|warm|zwart|gesmolten|hot|overheat(s|ing)?|blackened|melted)\b/.test(q);
+    /\b(prise|fiche|stopcontact|stekker|outlet|socket|plug|steckdose|stecker)\b/.test(q) &&
+    /\b(chauffe|surchauffe|chaude?|noirci[e]?|fondu[e]?|heet|warm|zwart|gesmolten|hot|overheat(s|ing)?|blackened|melted|heiss|uberhitzt|geschwarzt|geschmolzen)\b/.test(q);
   const fault =
-    /\b(fumee|incendie|rook|brand|smoke|fire)\b/.test(q) ? '' :
+    /\b(fumee|incendie|rook|brand|smoke|fire|rauch|feuer|qualm|brennt)\b/.test(q) ? '' :
     socketFault ? 'cas-1' :
-    /panne de courant|coupure de courant|plus de courant|stroomuitval|geen stroom|power (cut|outage)/.test(q) ? 'cas-2' :
-    /differentiel|disjoncteur|automaat|aardlek|breaker|rcd/.test(q) &&
-    /saute|declenche|valt uit|springt|trips|tripping/.test(q) ? 'cas-3' : null;
+    /panne de courant|coupure de courant|plus de courant|stroomuitval|geen stroom|stromausfall|kein strom|power (cut|outage)/.test(q) ? 'cas-2' :
+    /differentiel|disjoncteur|automaat|aardlek|breaker|rcd|sicherung|schutzschalter|fi schalter/.test(q) &&
+    /saute|declenche|valt uit|springt|trips|tripping|fliegt raus|lost .*aus/.test(q) ? 'cas-3' : null;
   if (fault !== null && (fault !== 'cas-3' || !pages.find(p => p.url.endsWith('/forum'))?.parts.some(p => p.heading === q))) {
     const page = pages.find(p => p.url.endsWith('/panne-electrique'));
     const part = page?.parts.find(p => p.id === fault);
@@ -108,7 +109,7 @@ export function find(pages, query) {
       const text = part.text.trim();
       return [{
         title: page.title, url: page.url + (fault ? '#' + fault : ''),
-        h: part.h, text, excerpt: text, priority: true, score: 9000, matched: terms.length,
+        h: part.h, text, excerpt: text, priority: true, faultGuide: true, score: 9000, matched: terms.length,
       }];
     }
   }

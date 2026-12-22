@@ -31,3 +31,13 @@
   for = "/en/assets/css/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/de/assets/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/de/assets/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

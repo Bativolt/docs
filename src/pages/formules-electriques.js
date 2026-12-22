@@ -287,7 +287,7 @@ function Calculator({ block, index, transfer, fromEnergy }) {
   );
 }
 export default function Formulas() {
-  const { tr } = useSim();
+  const { t, tr } = useSim();
   const [cost, setCost] = useState(null);
   function transfer(v) {
     setCost({ value: String(+v.toPrecision(10)) });
@@ -316,7 +316,7 @@ export default function Formulas() {
         ],
       ]}
     >
-      <nav className={css.jump}>
+      <nav className={css.jump} aria-label={t('Choisir une formule','Formule kiezen','Choose a formula','Formel wählen')}>
         {blocks.map(([id, name]) => (
           <a key={id} href={'#' + id}>
             {tr(name)}

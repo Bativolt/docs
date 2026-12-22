@@ -328,13 +328,13 @@ function Community() {
                 </>
               ) : (
                 <>
-                  <h3>
+                  <h2>
                     {t(
                       'Poser une question',
                       'Een vraag stellen',
                       'Ask a question',
                     )}
-                  </h3>
+                  </h2>
                   <button aria-pressed={!signup} onClick={() => show('login')}>
                     {login}
                   </button>{' '}
@@ -503,7 +503,7 @@ function Community() {
                       )}
                     </div>
                   )}
-                  <div className="community">
+                  <div className={'community ' + styles.community}>
                     {rows
                       .filter((x) => x.parent === r.id)
                       .reverse()

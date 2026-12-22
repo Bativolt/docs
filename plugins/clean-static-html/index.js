@@ -1,3 +1,5 @@
+const { load } = require('cheerio');
+const metadata = require('./metadata');
 const fs = require('node:fs/promises');
 const path = require('node:path');
 
@@ -14,17 +16,21 @@ module.exports = function cleanStaticHtml() {
         count += await cleanDirectory(file, pages, locale);
       } else if (entry.isFile() && file.endsWith('.html')) {
         const rendered = await fs.readFile(file);
-        const page = extract(
-          rendered.toString('utf8').replaceAll('\0', ''),
-          locale,
-        );
+        let html = rendered.toString('utf8').replaceAll('\0', '');
+        const page = extract(html, locale);
         if (page) pages.push(page);
-        if (!rendered.includes(0)) continue;
-        await fs.writeFile(
-          file,
-          rendered.filter((byte) => byte !== 0),
-        );
-        count++;
+        if (rendered.includes(0)) count++;
+        if (!file.endsWith('404.html') && !html.includes('application/ld+json')) {
+          const $ = load(html);
+          if (!$('meta[name=robots][content*=noindex]').length) {
+            const json = metadata($('link[rel=canonical]').attr('href'),
+              $('h1').first().text().trim(), $('meta[name=description]').attr('content'),
+              $('html').attr('lang'));
+            if (json) html = html.replace('</head>', () =>
+              '<script type="application/ld+json" id="bv-webpage">' + json + '</script></head>');
+          }
+        }
+        if (html !== rendered.toString('utf8')) await fs.writeFile(file, html);
       }
     }
     return count;

@@ -3,6 +3,7 @@
   padding: 2rem 4% 4rem;
   margin: auto;
 }
+.nav a { text-decoration: underline; text-underline-offset: .2em; }
 .nav {
   font-size: 0.9rem;
 }
