@@ -1,3 +1,4 @@
+import LabLink from '../components/lab10/LabLink';
 import React, { useState } from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
@@ -219,6 +220,7 @@ export default function Studio() {
               </Link>
             </div>
           </div>
+        <LabLink id={3} />
         </article>
       </main>
     </Layout>

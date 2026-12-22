@@ -1,3 +1,4 @@
+import LabLink from '../components/lab10/LabLink';
 import { localeRow } from '../components/german';
 import React, { useState, useEffect } from 'react';
 import Layout from '@theme/Layout';
@@ -156,6 +157,7 @@ export default function Academy() {
               </li>
             ))}
           </ol>
+        <LabLink id={5} />
         </article>
       </main>
     </Layout>

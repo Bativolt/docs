@@ -1,3 +1,4 @@
+import LabLink from '../components/lab10/LabLink';
 import Battery from '../components/Battery';
 import React from 'react';
 import Layout from '@theme/Layout';
@@ -204,6 +205,7 @@ export default function Page() {
             · <a href={prefix + '/quiz-rgie#etudiant'}>Quiz →</a> ·{' '}
             <a href="https://www.bativolt.com/">Bativolt ↗</a>
           </section>
+        <LabLink id={7} />
         </article>
       </main>
     </Layout>

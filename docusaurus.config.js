@@ -175,6 +175,7 @@ const config = {
           position: 'left',
           className: 'bativolt-doc-nav',
           items: [
+            { to: '/lab', label: 'Bativolt Lab' },
             { to: '/interrupteurs', label: 'Interrupteurs et variateur' },
             { to: '/moteurs', label: 'Moteur triphasé' },
             { to: '/regimes-de-terre', label: 'Schémas de terre' },

@@ -1,3 +1,4 @@
+import LabLink from '../components/lab10/LabLink';
 import React from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
@@ -95,6 +96,7 @@ export default function Actions() {
               RGIE / AREI ↗
             </a>
           </div>
+        <LabLink id={4} />
         </article>
       </main>
     </Layout>

@@ -227,6 +227,10 @@ export default function Home() {
  <h2>{t('Testez votre cas','Test uw situatie','Explore your situation')}</h2>
  <Link to={prefix+'/forum'}>{t('Toutes les questions','Alle vragen','All questions')} →</Link>
  </div>
+ <div className={styles.row}>
+   <h2><Link to={prefix+'/lab'}>Bativolt Lab →</Link></h2>
+   <p>{t('10 outils interactifs pour votre installation','10 interactieve tools voor je installatie','10 interactive tools for your installation','10 interaktive Werkzeuge für Ihre Elektroanlage')}</p>
+ </div>
  <Workbench/>
           <div className={styles.row}>
             <h2>

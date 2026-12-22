@@ -1,3 +1,4 @@
+import LabLink from '../components/lab10/LabLink';
 import ReportShare from '../components/ReportShare';
 import Link from '@docusaurus/Link';
 import { WorkPlan } from '../components/WorkPlan';
@@ -582,6 +583,7 @@ export default function Decoder() {
               · § 6.5.7.2 ↗
             </a>
           </footer>
+        <LabLink id={9} />
         </article>
       </main>
     </Layout>

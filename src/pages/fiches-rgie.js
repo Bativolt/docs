@@ -1,3 +1,4 @@
+import LabLink from '../components/lab10/LabLink';
 import { localeRow } from '../components/german';
 import {SimLinks} from '../components/sim/Frame';
 import React from 'react';
@@ -148,6 +149,7 @@ export default function Cards() {
               </Link>
             ))}
           </div>
+        <LabLink id={0} />
         </article>
       </main>
     </Layout>
