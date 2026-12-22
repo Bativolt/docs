@@ -86,7 +86,7 @@ function structured(pages) {
     if (
       first.some((x) => /^\d{3,5}\s*:/.test(x.text)) &&
       first.some((x) =>
-        /voir ci.dessous|dossier de l.installation/i.test(x.text),
+        /^(?:voir ci.dessous|dossier de l.installation)/i.test(x.text),
       )
     )
       mode = 'numeric';

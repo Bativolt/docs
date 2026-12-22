@@ -125,3 +125,4 @@ const note = findings(
 );
 assert.equal(note.rows.length, 0);
 assert.equal(note.review.length, 1);
+assert.equal(findings(['Infractions\n2015 : Il y a lieu de resserrer les connexions du tableau.\nApplicable (voir ci-dessous) : Absence des plans de position.'], {strict:true}).rows.length,2);
