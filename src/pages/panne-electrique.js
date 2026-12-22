@@ -87,6 +87,7 @@ export default function Help() {
               ) : null,
             )}
           </div>
+        <p><a href="https://www.bativolt.com/post/depannage-electrique-tubize-braine-le-comte">{t("Préparer une demande de dépannage autour de Tubize", "Een storing melden in de regio Tubeke (FR)", "Request a repair near Tubize (FR)", "Reparatur bei Tubize anfragen (FR)")} ↗</a></p>
         <LabLink id={1} />
         </article>
       </main>

@@ -231,6 +231,8 @@ const config = {
           title: 'Plus',
           items: [
             { label: 'Bativolt.com', href: 'https://www.bativolt.com' },
+            { label: 'Services autour de Tubize', href: 'https://www.bativolt.com/post/electricien-tubize-et-alentours' },
+            { label: 'Blog Bativolt', href: 'https://www.bativolt.com/blog' },
             { label: 'Contactez-nous', href: 'mailto:docs@bativolt.com' },
             { label: 'Disclaimer', to: '/disclaimer' },
             { label: 'Confidentialité', to: '/policy' },

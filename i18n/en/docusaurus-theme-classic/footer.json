@@ -66,5 +66,11 @@
   "copyright": {
     "message": "<p class=\"footer__educational-note\">Educational information: check the rules that apply to your installation. These guides do not replace advice on your situation or a statutory inspection.</p>© Bativolt. All rights reserved.",
     "description": "The footer copyright"
+  },
+  "link.item.label.Services autour de Tubize": {
+    "message": "Services near Tubize (FR)"
+  },
+  "link.item.label.Blog Bativolt": {
+    "message": "Bativolt blog (FR)"
   }
 }

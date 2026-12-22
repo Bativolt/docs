@@ -66,5 +66,11 @@
   "copyright": {
     "message": "<p class=\"footer__educational-note\">Bildungsinformationen: Überprüfen Sie die Regeln, die für Ihre Installation gelten. Diese Anleitungen ersetzen nicht die Beratung zu Ihrer Situation oder eine gesetzliche Inspektion.</p>© Bativolt. Alle Rechte vorbehalten.",
     "description": "The footer copyright"
+  },
+  "link.item.label.Services autour de Tubize": {
+    "message": "Leistungen rund um Tubize (FR)"
+  },
+  "link.item.label.Blog Bativolt": {
+    "message": "Bativolt-Blog (FR)"
   }
 }

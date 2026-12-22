@@ -583,6 +583,7 @@ export default function Decoder() {
               · § 6.5.7.2 ↗
             </a>
           </footer>
+        <p><a href="https://www.bativolt.com/post/mise-en-conformite-electrique-tubize-rebecq">{t("Après le rapport : préparer les travaux à Tubize et Rebecq", "Na de keuring in Tubeke en Rebecq (FR)", "After inspection in Tubize and Rebecq (FR)", "Nach der Prüfung in Tubize und Rebecq (FR)")} ↗</a></p>
         <LabLink id={9} />
         </article>
       </main>

@@ -66,5 +66,11 @@
   "copyright": {
     "message": "<p class=\"footer__educational-note\">Pedagogische informatie: controleer welke regels op je installatie van toepassing zijn. Deze fiches vervangen geen advies over je situatie of reglementaire keuring.</p>© Bativolt. Alle rechten voorbehouden.",
     "description": "The footer copyright"
+  },
+  "link.item.label.Services autour de Tubize": {
+    "message": "Diensten rond Tubeke (FR)"
+  },
+  "link.item.label.Blog Bativolt": {
+    "message": "Bativolt-blog (FR)"
   }
 }

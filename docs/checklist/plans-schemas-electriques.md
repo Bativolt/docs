@@ -65,6 +65,10 @@ Pour les installations non domestiques, la composition du dossier dépend du typ
 
 [Contenu des deux documents dans le Guide RGIE, §§ 3.1.2.2 et 3.1.2.3](/docs/guide-rgie/partie-3-determination-caracteristiques#contenu-schema-unifilaire).
 
+## Préparer un relevé sur place
+
+Pour une demande de [création de schémas électriques](https://www.bativolt.com/expertises/conformite-electrique-rgie/creation-schemas-electriques), indiquez les niveaux du bâtiment, le nombre de tableaux et les pièces transformées. Joignez les anciens plans, même partiels, et précisez qui peut donner accès aux locaux communs. Consultez aussi le [guide de mise en conformité à Tubize et Rebecq](https://www.bativolt.com/post/mise-en-conformite-electrique-tubize-rebecq).
+
 ## Sources officielles {#sources}
 
 - [Livre 1 du RGIE : documents domestiques, §§ 3.1.2.1 à 3.1.2.3](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=73)
