@@ -119,7 +119,7 @@ Une installation non réalisée selon les règles de l'art est un risque majeur 
 **Sécurité et Conformité :** Respecter les normes n'est pas une option ; c'est une obligation pour protéger la vie et les biens.
 :::
 
-[Lire le rapport de contrôle](../checklist/rapport-conformite.md) · **Source officielle :** [Livre 1 du RGIE](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
+[Lire le rapport de contrôle](/docs/checklist/rapport-conformite) · **Source officielle :** [Livre 1 du RGIE](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
 
 ---
 

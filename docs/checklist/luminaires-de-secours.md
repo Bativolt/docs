@@ -74,7 +74,7 @@ Un essai fonctionnel vérifie le passage en secours. Un essai d’autonomie vér
 
 ## Conclusion {#conclusion}
 
-Gardez ensemble les prescriptions applicables, le plan, les résultats et le suivi des défauts. Voir la [checklist de conformité](./introduction.md), le [dossier électrique](./dossier-electrique.md) et la [bibliothèque électricité](/bibliotheque-electricite).
+Gardez ensemble les prescriptions applicables, le plan, les résultats et le suivi des défauts. Voir la [checklist de conformité](./introduction.md), le [dossier électrique](/docs/checklist/dossier-electrique) et la [bibliothèque électricité](/bibliotheque-electricite).
 
 *Guide pédagogique : il ne remplace ni l’analyse du bâtiment, ni le dimensionnement, ni un contrôle requis.*
 
