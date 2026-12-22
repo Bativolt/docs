@@ -1,3 +1,4 @@
+import { findings, special } from '../components/findings.mjs';
 import ReportPdf from '../components/ReportPdf';
 import { refs, official } from '../components/reportRefs';
 import { useEffect } from 'react';
@@ -49,34 +50,29 @@ export default function Decoder() {
   };
   function analyze(data) {
     autoSet(data);
-    set(data.rows.map((r) => r.text).join('\n'));
-    show(data.rows.map((row) => Array.from(decode(row.text).result.keys())));
-    requestAnimationFrame(() => {
-      out.current?.focus({ preventScroll: true });
-      out.current?.scrollIntoView({ block: 'start' });
-    });
-  }
-  function run(v) {
-    autoSet(null);
-    set(v);
+    if (!data.manual) set(data.rows.map((r) => r.text).join('\n'));
     show(
-      v
-        .split(/[\n;•]+/)
-        .map((line) => line.trim())
-        .filter(Boolean)
-        .map((line) => Array.from(decode(line).result.keys())),
+      data.rows.map((row) =>
+        special(row.text)
+          ? [special(row.text)]
+          : Array.from(decode(row.text).result.keys()),
+      ),
     );
     requestAnimationFrame(() => {
       out.current?.focus({ preventScroll: true });
       out.current?.scrollIntoView({ block: 'start' });
     });
   }
+  function run(v) {
+    set(v);
+    analyze({ ...findings([v]), manual: true, scans: [], total: 1 });
+  }
   const tooLong =
     text.length > 12000 ||
     text.split(/[\n;•]+/).filter((x) => x.trim()).length > 100;
   const help = t('À demander', 'Vraag', 'Ask');
   const guide = t('Lire la fiche', 'Lees de fiche', 'Read the guide');
-  const card = ([key, , slug, title, body, question]) => (
+  const card = ([key, , slug, title, body, question], compact = false) => (
     <React.Fragment>
       <p>{tr(body)}</p>
       {key === 'plans' && (
@@ -95,7 +91,7 @@ export default function Decoder() {
               'If the report limits inspection to visible or accessible parts, ask what was inspected. Missing plans alone do not establish this limit. In sales covered by § 8.4.2 the inspector’s description and sketch record the inspected parts. They do not replace required drawings.',
             )}
           </p>
-          <a href={official + '#page=295'} target="_blank" rel="noreferrer">
+          <a href={official + '295'} target="_blank" rel="noreferrer">
             § 8.4.2.2 d · PDF (FR) ↗
           </a>
           <p>
@@ -138,8 +134,12 @@ export default function Decoder() {
           </a>
         </div>
       )}
-      <strong>{t('Que faire ?', 'Wat doen?', 'What next?')}</strong>
-      <p>{tr(refs[key][3])}</p>
+      {!compact && (
+        <>
+          <strong>{t('Que faire ?', 'Wat doen?', 'What next?')}</strong>
+          <p>{tr(refs[key][3])}</p>
+        </>
+      )}
       <div>
         {t(
           'Repère à vérifier selon le contexte',
@@ -148,7 +148,7 @@ export default function Decoder() {
         )}{' '}
         · {t('Livre 1', 'Boek 1', 'Book 1')} § {refs[key][0]}{' '}
         <a
-          href={official + '#page=' + refs[key][1]}
+          href={official + refs[key][1]}
           target="_blank"
           rel="noopener noreferrer"
         >
@@ -279,16 +279,18 @@ export default function Decoder() {
               </h2>
               {auto && (
                 <>
-                  <strong>
-                    {auto.total}{' '}
-                    {t(
-                      auto.total === 1 ? 'page analysée' : 'pages analysées',
-                      auto.total === 1
-                        ? 'pagina onderzocht'
-                        : 'pagina’s onderzocht',
-                      auto.total === 1 ? 'page processed' : 'pages processed',
-                    )}
-                  </strong>
+                  {!auto.manual && (
+                    <strong>
+                      {auto.total}{' '}
+                      {t(
+                        auto.total === 1 ? 'page analysée' : 'pages analysées',
+                        auto.total === 1
+                          ? 'pagina onderzocht'
+                          : 'pagina’s onderzocht',
+                        auto.total === 1 ? 'page processed' : 'pages processed',
+                      )}
+                    </strong>
+                  )}
                   <p>
                     {t(
                       'Vérifiez la liste avec l’original. Cette lecture peut manquer ou regrouper des constats.',
@@ -344,15 +346,33 @@ export default function Decoder() {
                       </aside>
                     )
                   )}
-                  <ol className={s.private}>
-                    {auto.rows.map((row, i) => (
-                      <li key={i}>
-                        <a href={'#constat-' + i}>
-                          <b>p. {row.page}</b> · {row.text}
-                        </a>
-                      </li>
-                    ))}
-                  </ol>
+                  {auto.review.length > 0 && (
+                    <details className={s.private}>
+                      <summary>
+                        {t(
+                          'À vérifier dans l’original · hors décompte',
+                          'Controleer in het origineel · niet meegeteld',
+                          'Check the original · excluded from count',
+                        )}{' '}
+                        ({auto.review.length})
+                      </summary>
+                      <p>
+                        {t(
+                          'Une case cochée ou un libellé ambigu ne suffit pas à conclure. Vérifiez la légende et le contexte.',
+                          'Controleer de legenda en context van vinkjes of onduidelijke tekst.',
+                          'Check the key and context of ticks or ambiguous wording.',
+                        )}
+                      </p>
+                      <ul>
+                        {auto.review.map((r, i) => (
+                          <li key={i}>
+                            {!auto.manual && 'p. ' + r.page + ' · '}
+                            {r.text}
+                          </li>
+                        ))}
+                      </ul>
+                    </details>
+                  )}
                   <button
                     onClick={() => {
                       resetPdf((x) => x + 1);
@@ -365,32 +385,83 @@ export default function Decoder() {
                 </>
               )}
               <div className={s.meter}>
-                {report.length} {t('extrait(s)', 'fragment(en)', 'extract(s)')}{' '}
-                · {report.filter((keys) => !keys.length).length}{' '}
-                {t('à clarifier', 'te verduidelijken', 'to clarify')}
+                {report.length}{' '}
+                {t(
+                  'constat(s) reconnu(s)',
+                  'herkende vaststelling(en)',
+                  'recognised finding(s)',
+                )}
               </div>
               {report.map((keys, i) => (
                 <section id={'constat-' + i} key={i} className={s.card}>
                   <small>
-                    {t('Extrait', 'Fragment', 'Extract')} {i + 1}{' '}
-                    {auto && ' · p. ' + auto.rows[i].page}
+                    {t('Constat', 'Vaststelling', 'Finding')} {i + 1}{' '}
+                    {auto && !auto.manual && ' · p. ' + auto.rows[i].page}
                   </small>
                   {auto && <p className={s.private}>{auto.rows[i].text}</p>}
-                  {!keys.length && (
-                    <aside>
-                      {t(
-                        'Libellé non reconnu. Demandez à l’organisme de préciser le constat et la référence du Livre 1. Un code seul ne suffit pas.',
-                        'Onbekende tekst. Vraag de instelling om de vaststelling en verwijzing naar Boek 1. Een code alleen volstaat niet.',
-                        'Unrecognised wording. Ask the inspection body for the finding and Book 1 reference. A code alone is insufficient.',
-                      )}
-                    </aside>
-                  )}
                   {keys.map((key) => {
+                    if (key === 'connections' || key === 'covers')
+                      return (
+                        <div key={key}>
+                          <h3>
+                            {key === 'connections'
+                              ? t(
+                                  'Serrage des connexions du tableau',
+                                  'Aansluitingen in het bord',
+                                  'Board connections',
+                                )
+                              : t(
+                                  'Obturateurs du tableau',
+                                  'Blindplaten',
+                                  'Blanking plates',
+                                )}
+                          </h3>
+                          <strong>
+                            {t('Que faire ?', 'Wat doen?', 'What next?')}
+                          </strong>
+                          <p>
+                            {key === 'connections'
+                              ? t(
+                                  'Le contrôleur demande de reprendre le serrage. Gardez le tableau fermé. Faites contrôler les bornes et les éventuelles traces d’échauffement par un électricien. Il pourra corriger les raccordements selon les prescriptions du fabricant et vérifier le résultat.',
+                                  'Houd het bord gesloten. Laat een elektricien de klemmen en eventuele tekenen van oververhitting controleren, de aansluitingen volgens de fabrikant herstellen en het resultaat nakijken.',
+                                  'Keep the board closed. Have an electrician check terminals for heat damage, correct connections to manufacturer specifications and verify the result.',
+                                )
+                              : t(
+                                  'Faites vérifier les ouvertures du tableau et poser les obturateurs adaptés par un électricien. Ne touchez pas aux parties accessibles.',
+                                  'Laat een elektricien de openingen controleren en passende blindplaten plaatsen. Raak blootliggende delen niet aan.',
+                                  'Have an electrician check the openings and fit suitable covers. Do not touch exposed parts.',
+                                )}
+                          </p>
+                          <a
+                            href={
+                              prefix +
+                              '/docs/infractions/tableau-electrique-non-conforme'
+                            }
+                          >
+                            {guide} →
+                          </a>
+                        </div>
+                      );
                     const row = topics.find((x) => x[0] === key);
                     return (
                       <div key={key}>
                         <h3>{tr(row[3])}</h3>
-                        {card(row)}
+                        <p>
+                          <strong>
+                            {t('Que faire ?', 'Wat doen?', 'What next?')}
+                          </strong>{' '}
+                          {tr(refs[key][3])}
+                        </p>
+                        <details>
+                          <summary>
+                            {t(
+                              'Explication, référence et guide',
+                              'Uitleg, referentie en gids',
+                              'Explanation, reference and guide',
+                            )}
+                          </summary>
+                          {card(row, true)}
+                        </details>
                       </div>
                     );
                   })}

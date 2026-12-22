@@ -18,7 +18,7 @@ export const topics = [
   ],
   [
     'pe',
-    /\bpe\b|conducteurs? de protection|continuite (du |de |d |des |la )*(terre|protection)|prises? (de courant )?(sans|non reliee?s? a la|non raccordee?s? a la) terre|continuite des contacts de terre|contact de terre|terre non raccordee|absence de terre|broche de terre|aardingscontact|beschermingsgeleider|stopcontact\w* zonder aarding|earth continuity|protective conductor|unearthed socket|ungrounded outlet/,
+    /\bpe\b|conducteurs? de protection|continuite (du |de |d |des |la )*(terre|protection)|prises? (de courant )?(sans|non reliee?s? a la|non raccordee?s? a la) terre|continuite des contacts de terre|contact de terre|terre non raccordee|absence de terre|broche de terre|geen aarding|aardingscontact|beschermingsgeleider|stopcontact\w* zonder aarding|earth continuity|protective conductor|unearthed socket|ungrounded outlet/,
     'absence-terre-sur-prises',
     'Prises et conducteur de protection|Stopcontacten en beschermingsgeleider|Sockets and protective conductors',
     'Le PE est le conducteur de protection. La présence visible d’une broche de terre ne prouve pas que le chemin de protection est continu.|PE is de beschermingsgeleider. Een zichtbare aardpen bewijst geen doorlopende verbinding.|PE means protective conductor. A visible earth pin is not proof of a continuous protective path.',
