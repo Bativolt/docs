@@ -7,7 +7,7 @@ description: "Trois modules pour comprendre l’effet photovoltaïque, comparer 
 
 Un panneau de **450 Wc** n’annonce ni la puissance de votre toit à midi ni le nombre de kilowattheures qu’il fournira cette année. Pour comprendre pourquoi, il faut partir de la cellule, puis distinguer ce que la technologie change et ce que la fiche mesure réellement.
 
-### Le parcours
+## Le parcours
 
 1. **[Du photon au courant continu](/formation-photovoltaique/cellules).** Expliquer l’effet photovoltaïque, le rôle de la jonction et la différence entre une cellule, un module et une chaîne.
 2. **[PERC, TOPCon, HJT, couches minces et bifacial](/formation-photovoltaique/technologies).** Distinguer une architecture de cellule, la construction du module et sa capacité à capter la lumière à l’arrière.

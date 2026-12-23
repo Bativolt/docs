@@ -7,7 +7,7 @@ description: "Three learning modules on the photovoltaic effect, PERC, TOPCon, H
 
 A **450 Wp** solar panel does not tell you how much power your roof will deliver at noon or how many kilowatt-hours it will produce this year. To understand why, start with the cell, then separate what the technology changes from what the datasheet actually measures.
 
-### The learning path
+## The learning path
 
 1. **[From photon to direct current](/formation-photovoltaique/cellules).** Learn how the photovoltaic effect and the junction work, and distinguish a cell, a module and a string.
 2. **[PERC, TOPCon, HJT, thin film and bifacial modules](/formation-photovoltaique/technologies).** Separate cell architecture, module construction and the ability to collect light from the back.

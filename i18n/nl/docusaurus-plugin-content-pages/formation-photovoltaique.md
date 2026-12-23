@@ -7,7 +7,7 @@ description: "Drie modules over het fotovoltaïsche effect, PERC, TOPCon, HJT en
 
 Een paneel van **450 Wp** vertelt niet hoeveel vermogen jouw dak om twaalf uur levert, of hoeveel kilowattuur je dit jaar opwekt. Om dat verschil te begrijpen, begin je bij de cel. Daarna kijk je wat technologie verandert en wat een technische fiche wel en niet meet.
 
-### Het traject
+## Het traject
 
 1. **[Van foton naar gelijkstroom](/formation-photovoltaique/cellules).** Het fotovoltaïsche effect, de junctie en het verschil tussen een cel, een module en een string.
 2. **[PERC, TOPCon, HJT, dunne film en bifaciale panelen](/formation-photovoltaique/technologies).** Onderscheid de zonneceltechnologie, de opbouw van het paneel en het vermogen om licht aan de achterzijde te benutten.
