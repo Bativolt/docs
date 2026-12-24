@@ -35,4 +35,10 @@ For domestic installations, §6.5.2 sets the ordinary periodic interval at 25 ye
 
 [Book 1 guide: which inspection applies under section 8.4.2?](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#controle-vente-ancienne-installation) · [Selling a home: documents to hand over](/vente-logement-dossier-electrique).
 
+## How can you compare quotes?
+
+Keep the report numbering. For each finding, note the room, plan label and report page. Mark illegible labels as “to be identified on site”. Ask for separate prices for the survey, drawing updates and works. Check who arranges the follow-up inspection and whether its fee is included.
+
+**Example in Tubize.** The distribution board is inside the flat, but the shared meter room is locked. Ask the building manager who can provide access and tell the contractor which areas the quote should cover. [Plan electrical compliance work in Tubize](https://www.bativolt.com/en/mise-en-conformite-electrique-rgie/tubize).
+
 **Official sources:** [Book 1, §§6.4.6.4, 6.5.2 and 6.5.7.2 (French)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).

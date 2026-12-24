@@ -33,4 +33,10 @@ Der Bericht nennt den Verteiler und die Stromkreise der Fassung R1. In R2 wurde 
 
 Wenn der Bericht einen zusätzlichen Stromkreis beanstandet, suchen Sie ihn im Einstrich-Schema und Lageplan. Notieren Sie getrennt, welcher Anlagenteil geprüft werden muss und warum. Siehe auch [Beanstandungen zur fachgerechten Ausführung konkretisieren](/docs/infractions/installation-non-realisee-regles-art#exemple-boite-noircie) und [Unterlagen beim Verkauf einer Wohnung](/vente-logement-dossier-electrique).
 
+## Wie lassen sich Angebote vergleichen?
+
+Übernehmen Sie die Nummerierung des Prüfberichts. Notieren Sie zu jedem Punkt den Raum, die Kennzeichnung im Plan und die Seite im Bericht. Bei unleserlichen Angaben genügt „vor Ort zu klären“. Lassen Sie Bestandsaufnahme, Planänderungen und Arbeiten getrennt ausweisen. Fragen Sie, wer die Nachprüfung organisiert und ob die Gebühr enthalten ist.
+
+**Beispiel aus Tubize.** Der Verteiler befindet sich in der Wohnung, der gemeinsame Zählerraum ist abgeschlossen. Klären Sie vor dem Termin mit der Hausverwaltung, wer Zugang gewährt und welche Bereiche das Angebot umfassen soll. [Arbeiten in Tubize vorbereiten (FR)](https://www.bativolt.com/mise-en-conformite-electrique-rgie/tubize).
+
 **Amtliche Quelle:** [Belgische Elektroregeln, Buch 1, §§ 6.4.6.4, 6.5.2 und 6.5.7.2 (FR)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).

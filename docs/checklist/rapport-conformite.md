@@ -35,4 +35,10 @@ Pour le résidentiel domestique, le §6.5.2 fixe la périodicité ordinaire à 2
 
 [Guide RGIE : identifier la visite de vente du §8.4.2](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#controle-vente-ancienne-installation) · [Vente d’un logement : les documents à remettre](/vente-logement-dossier-electrique).
 
+## Que transmettre pour obtenir un devis comparable ?
+
+Gardez la numérotation du rapport. Pour chaque ligne, notez la pièce, le repère sur le plan et la page du constat. Si le repère est illisible, indiquez « à identifier sur place ». Demandez un prix distinct pour le relevé, la mise à jour des plans et les travaux. Vérifiez aussi qui organise la nouvelle visite et si son coût est inclus.
+
+**Exemple à Tubize.** Dans un appartement, le tableau est privatif et le local des compteurs est fermé à clé. Avant le rendez-vous, demandez au syndic qui peut ouvrir le local et précisez au prestataire les parties concernées. [Préparer une mise en conformité à Tubize](https://www.bativolt.com/mise-en-conformite-electrique-rgie/tubize).
+
 **Sources officielles :** [Livre 1, §§6.4.6.4, 6.5.2 et 6.5.7.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
