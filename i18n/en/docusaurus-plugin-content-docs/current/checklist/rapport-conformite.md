@@ -41,4 +41,9 @@ Keep the report numbering. For each finding, note the room, plan label and repor
 
 **Example in Tubize.** The distribution board is inside the flat, but the shared meter room is locked. Ask the building manager who can provide access and tell the contractor which areas the quote should cover. [Plan electrical compliance work in Tubize](https://www.bativolt.com/en/mise-en-conformite-electrique-rgie/tubize).
 
+**Do you live near Tubize?** In Rebecq, account for outbuilding circuits and missing drawings when buying a home. In Ittre, clarify which systems are shared or private with the building manager.
+
+- [Electrical compliance in Rebecq](https://www.bativolt.com/en/mise-en-conformite-electrique-rgie/rebecq)
+- [Electrical compliance in Ittre](https://www.bativolt.com/en/mise-en-conformite-electrique-rgie/ittre)
+
 **Official sources:** [Book 1, §§6.4.6.4, 6.5.2 and 6.5.7.2 (French)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).

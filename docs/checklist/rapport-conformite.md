@@ -41,4 +41,9 @@ Gardez la numérotation du rapport. Pour chaque ligne, notez la pièce, le repè
 
 **Exemple à Tubize.** Dans un appartement, le tableau est privatif et le local des compteurs est fermé à clé. Avant le rendez-vous, demandez au syndic qui peut ouvrir le local et précisez au prestataire les parties concernées. [Préparer une mise en conformité à Tubize](https://www.bativolt.com/mise-en-conformite-electrique-rgie/tubize).
 
+**Vous habitez près de Tubize ?** À Rebecq, anticipez les circuits des annexes et les plans manquants lors d’un achat. À Ittre, préparez la distinction entre communs et parties privatives avec le syndic.
+
+- [Mise en conformité à Rebecq](https://www.bativolt.com/mise-en-conformite-electrique-rgie/rebecq)
+- [Mise en conformité à Ittre](https://www.bativolt.com/mise-en-conformite-electrique-rgie/ittre)
+
 **Sources officielles :** [Livre 1, §§6.4.6.4, 6.5.2 et 6.5.7.2](https://economie.fgov.be/fr/publications/reglement-general-sur-les).

@@ -41,4 +41,9 @@ Neem de nummering uit het verslag over. Noteer per regel de kamer, de aanduiding
 
 **Voorbeeld in Tubeke.** Het verdeelbord staat in het appartement, maar het gemeenschappelijke meterlokaal is op slot. Vraag de syndicus vooraf wie de deur kan openen en meld de elektricien welke delen in de offerte moeten staan. [Een installatie in Tubeke conform laten maken](https://www.bativolt.com/nl/mise-en-conformite-electrique-rgie/tubize).
 
+**Woont u in de omgeving van Tubeke?** In Rebecq kunt u bij een aankoop de kringen van bijgebouwen en ontbrekende schema’s laten beoordelen. In Ittre kunt u met de syndicus nagaan welke delen gemeenschappelijk en welke privatief zijn.
+
+- [Elektrische installatie conform maken in Rebecq](https://www.bativolt.com/nl/mise-en-conformite-electrique-rgie/rebecq)
+- [Elektrische installatie conform maken in Ittre](https://www.bativolt.com/nl/mise-en-conformite-electrique-rgie/ittre)
+
 **Officiële bronnen:** [Boek 1, §§6.4.6.4, 6.5.2 en 6.5.7.2](https://economie.fgov.be/nl/publicaties/algemeen-reglement-op-de).

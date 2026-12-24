@@ -39,4 +39,9 @@ Wenn der Bericht einen zusätzlichen Stromkreis beanstandet, suchen Sie ihn im E
 
 **Beispiel aus Tubize.** Der Verteiler befindet sich in der Wohnung, der gemeinsame Zählerraum ist abgeschlossen. Klären Sie vor dem Termin mit der Hausverwaltung, wer Zugang gewährt und welche Bereiche das Angebot umfassen soll. [Arbeiten in Tubize vorbereiten (FR)](https://www.bativolt.com/mise-en-conformite-electrique-rgie/tubize).
 
+**Wohnen Sie in der Umgebung von Tubize?** Klären Sie beim Hauskauf in Rebecq, welche Pläne der Nebengebäude fehlen. Besprechen Sie in Ittre mit der Hausverwaltung, welche Anlagen zur Wohnung und welche zum Gemeinschaftseigentum gehören.
+
+- [Elektroarbeiten in Rebecq (FR)](https://www.bativolt.com/mise-en-conformite-electrique-rgie/rebecq)
+- [Elektroarbeiten in Ittre (FR)](https://www.bativolt.com/mise-en-conformite-electrique-rgie/ittre)
+
 **Amtliche Quelle:** [Belgische Elektroregeln, Buch 1, §§ 6.4.6.4, 6.5.2 und 6.5.7.2 (FR)](https://economie.fgov.be/fr/publications/reglement-general-sur-les).
