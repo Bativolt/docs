@@ -53,6 +53,28 @@ Le dossier **R1** comprend les deux plans et le rapport qui se rapporte à cette
 
 **Pour retrouver la bonne feuille :** comparez son numéro, sa version et la date de cette version. Si vous avez des documents contradictoires, faites vérifier la concordance avec l’installation réelle.
 
+## Repérez l’erreur sur la copie du plan
+
+![Deux pièces, un circuit — C1 · Séjour (0), C2 · Bureau (1)](/img/circuit-c-fr.svg)
+
+Dans ce dossier fictif, la feuille du bureau porte C1. La liste des points indique C1 au séjour et C2 au bureau. Quelle information manque avant de corriger la feuille ?
+
+<details>
+<summary>Je remplace immédiatement C1 par C2</summary>
+
+La liste pourrait elle aussi être périmée. Conservez les deux versions et notez la pièce concernée.
+
+</details>
+
+<details>
+<summary>Je compare les versions et les repères</summary>
+
+Oui. Relevez la date et le numéro de chaque feuille. Demandez à l’électricien de confirmer quel repère correspond à la prise du bureau avant de mettre le dossier à jour.
+
+</details>
+
+[Mise en conformité en Belgique](https://www.bativolt.com/expertises/conformite-electrique-rgie) · [Demander un devis pour les plans](https://www.bativolt.com/demander-un-devis?utm_source=bativolt_docs&utm_medium=referral&utm_campaign=plans&utm_content=dossier_fr) · [Blog Bativolt](https://www.bativolt.com/blog)
+
 ## Pour aller plus loin
 
 - [Bibliothèque de l’électricité : éclairage, normes et contrôles](/bibliotheque-electricite)

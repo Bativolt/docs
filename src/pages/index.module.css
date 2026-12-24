@@ -263,3 +263,13 @@
   .board {width:100%;max-width:450px}
   .quick a {padding:.55rem .73rem}
 }
+
+/* Let mobile browsers skip off-screen directories until they approach the viewport. */
+@media screen and (max-width: 760px) {
+  @supports (contain-intrinsic-size: auto 260px) {
+    .groups section {
+      content-visibility: auto;
+      contain-intrinsic-block-size: auto 260px;
+    }
+  }
+}

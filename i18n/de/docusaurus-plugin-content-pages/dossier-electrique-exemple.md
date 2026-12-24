@@ -67,6 +67,28 @@ Vergleichen Sie Blattnummer, Versionsstand und Datum. Bei widersprüchlichen Unt
 
 <span id="meer-lezen" aria-hidden="true"></span>
 
+## Finden Sie den Fehler in der Kopie
+
+![Zwei Räume, ein Stromkreis — C1 · Wohnzimmer (0), C2 · Arbeitszimmer (1)](/img/circuit-c-de.svg)
+
+In diesem fiktiven Fall steht auf dem Blatt für das Arbeitszimmer C1. Laut Liste liegt C1 im Wohnzimmer und C2 im Arbeitszimmer. Was prüfen Sie zuerst?
+
+<details>
+<summary>C1 sofort durch C2 ersetzen</summary>
+
+Auch die Liste kann veraltet sein. Bewahren Sie beide Fassungen auf und vermerken Sie den betroffenen Raum.
+
+</details>
+
+<details>
+<summary>Versionen und Kennzeichnungen vergleichen</summary>
+
+Richtig. Notieren Sie Blattnummer und Versionsdatum. Lassen Sie eine Elektrofachkraft vor der Aktualisierung bestätigen, welche Kennzeichnung zur Steckdose im Arbeitszimmer gehört.
+
+</details>
+
+[Elektroinstallation in Belgien (FR)](https://www.bativolt.com/expertises/conformite-electrique-rgie) · [Angebot für Pläne anfordern (FR)](https://www.bativolt.com/demander-un-devis?utm_source=bativolt_docs&utm_medium=referral&utm_campaign=plans&utm_content=dossier_de) · [Bativolt-Blog (FR)](https://www.bativolt.com/blog)
+
 ## Weiterführende Hinweise {#pour-aller-plus-loin}
 
 - [Bibliothek zur Elektrotechnik](/bibliotheque-electricite) · [Unterlagen der Anlagendokumentation](/docs/checklist/dossier-electrique) · [Den Prüfbericht lesen](/docs/checklist/rapport-conformite)

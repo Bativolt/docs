@@ -53,6 +53,28 @@ In our example, **R1** contains the two drawings and the report that refers to t
 
 **To identify the right drawing:** compare its number, revision and revision date. If records conflict, check which one matches the actual installation.
 
+## Spot the discrepancy on the copy
+
+![Two rooms, one circuit — C1 · Living room (0), C2 · Study (1)](/img/circuit-c-en.svg)
+
+In this fictional example the study sheet says C1, but the list places C1 in the living room and C2 in the study. What should you check first?
+
+<details>
+<summary>Change C1 to C2 immediately</summary>
+
+The list itself may be outdated. Keep both copies and mark the room in question.
+
+</details>
+
+<details>
+<summary>Compare revisions and point labels</summary>
+
+Correct. Record each sheet number and revision date. Ask the electrician to confirm which label belongs to the study socket before updating the file.
+
+</details>
+
+[Electrical compliance in Belgium](https://www.bativolt.com/en/expertises/conformite-electrique-rgie) · [Request a quote for drawings](https://www.bativolt.com/en/demander-un-devis?utm_source=bativolt_docs&utm_medium=referral&utm_campaign=plans&utm_content=dossier_en) · [Bativolt blog](https://www.bativolt.com/en/blog)
+
 ## Further reading
 
 - [Electrical library: lighting, standards and inspections](/bibliotheque-electricite)

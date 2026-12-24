@@ -53,6 +53,28 @@ Bij versie **R1** zitten de twee plannen en het bijbehorende verslag van ons voo
 
 **Het juiste blad terugvinden:** vergelijk nummer, versie en versiedatum. Spreken de documenten elkaar tegen, laat dan nagaan wat overeenstemt met de werkelijke installatie.
 
+## Zoek de fout op de kopie
+
+![Twee kamers, één kring — C1 · Woonkamer (0), C2 · Bureau (1)](/img/circuit-c-nl.svg)
+
+Op het blad van het bureau staat C1. De lijst vermeldt C1 in de woonkamer en C2 in het bureau. Wat moet je in dit fictieve dossier eerst nagaan?
+
+<details>
+<summary>Ik verander C1 meteen in C2</summary>
+
+Ook de lijst kan verouderd zijn. Bewaar beide versies en noteer om welke kamer het gaat.
+
+</details>
+
+<details>
+<summary>Ik vergelijk de versies en de aanduidingen</summary>
+
+Juist. Noteer de datum en het nummer van elk blad. Laat de elektricien bevestigen welke code bij het stopcontact in het bureau hoort voor je het dossier bijwerkt.
+
+</details>
+
+[Elektrische installatie conform maken](https://www.bativolt.com/nl/expertises/conformite-electrique-rgie) · [Offerte voor de schema’s aanvragen](https://www.bativolt.com/nl/demander-un-devis?utm_source=bativolt_docs&utm_medium=referral&utm_campaign=plans&utm_content=dossier_nl) · [Bativolt-blog](https://www.bativolt.com/nl/blog)
+
 ## Meer lezen
 
 - [Elektriciteitsbibliotheek: verlichting, normen en keuring](/bibliotheque-electricite)
