@@ -12,6 +12,14 @@ module.exports = function metadata(url, name, description, inLanguage) {
   };
   const isGuide = /^\/docs\/(guide-rgie|infractions|checklist)\//.test(pagePath);
   const isCollection = ['/blog/archive', '/bibliotheque-electricite', '/formation-photovoltaique'].includes(pagePath);
+  const home = new URL(url).pathname.match(/^\/(nl|en|de)\//)?.[0] || '/';
+  const breadcrumb = {
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {'@type':'ListItem', position:1, name:'Bativolt Docs', item:new URL(home, publication).href},
+      {'@type':'ListItem', position:2, name, item:url},
+    ],
+  };
   return JSON.stringify({
     '@context': 'https://schema.org',
     '@type': isCollection ? 'CollectionPage' : 'WebPage',
@@ -19,6 +27,7 @@ module.exports = function metadata(url, name, description, inLanguage) {
     url, name, description, inLanguage,
     spatialCoverage: {'@type':'Country', name:'Belgium', identifier:'BE'},
     publisher,
+    ...(isGuide ? {breadcrumb} : {}),
     isPartOf: {'@type':'WebSite', '@id': publication + '#website', name:'Bativolt Docs', url:publication},
     ...(isGuide && !pagePath.endsWith('/introduction') && !pagePath.endsWith('/conclusion') ? {
       mainEntity: {

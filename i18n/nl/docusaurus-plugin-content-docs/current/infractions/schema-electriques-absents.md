@@ -106,6 +106,21 @@ Zijn de stukken onvindbaar of achterhaald? Vraag om afzonderlijk te ramen wat he
 
 <span id="conclusie" aria-hidden="true"></span>
 
+## Welke aanduiding moet je verbeteren? {#plan-c2}
+
+In dit fictieve voorbeeld staat stopcontact C2 maar op één blad. Bewijst dat dat kring C moet worden aangepast?
+
+![C2 staat op het plan van het bureau maar ontbreekt op het eendraadschema.](/img/plan-ecart-nl.svg)
+
+<details>
+<summary>Bekijk het antwoord</summary>
+
+Nee. De twee tekeningen komen niet overeen. Noteer de versie van elk blad en laat vaststellen bij welke kring het stopcontact hoort. Vraag aparte prijzen voor de opmeting, de aanpassing van de plannen en eventuele werken.
+
+</details>
+
+[Offerte aanvragen voor de plannen](https://www.bativolt.com/nl/demander-un-devis?utm_source=bativolt_docs&utm_medium=referral&utm_campaign=plans&utm_content=plan_c2_nl) · [Elektrische installatie conform maken in Tubeke](https://www.bativolt.com/nl/mise-en-conformite-electrique-rgie/tubize)
+
 ## Wat kan je nog nakijken? {#suite}
 
 [Het geïllustreerde dossier](/dossier-electrique-exemple) · [Checklist bij oplevering van de werken](/docs/checklist/fin-travaux-electriques) · [Een keuringsverslag lezen](/docs/checklist/rapport-conformite).

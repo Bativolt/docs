@@ -106,6 +106,21 @@ Si le dossier est introuvable ou dépassé, demandez à un professionnel de dist
 
 <span id="conclusion" aria-hidden="true"></span>
 
+## Quel repère faut-il corriger ? {#plan-c2}
+
+Sur ces deux extraits fictifs, la prise C2 apparaît sur une seule feuille. Est-ce une preuve que le circuit C doit être modifié ?
+
+![C2 figure sur le plan du bureau mais manque sur l’unifilaire.](/img/plan-ecart-fr.svg)
+
+<details>
+<summary>Voir la réponse</summary>
+
+Non. Le dessin révèle une incohérence entre les feuilles. Notez la version de chaque document et faites identifier le circuit réel. Dans la demande de devis, séparez le relevé sur place, la correction des plans et les éventuels travaux.
+
+</details>
+
+[Préparer une demande de devis pour les plans](https://www.bativolt.com/demander-un-devis?utm_source=bativolt_docs&utm_medium=referral&utm_campaign=plans&utm_content=plan_c2_fr) · [Mise en conformité à Tubize](https://www.bativolt.com/mise-en-conformite-electrique-rgie/tubize)
+
 ## Et maintenant ? {#suite}
 
 [Voir l’exemple de dossier annoté](/dossier-electrique-exemple) · [Vérifier le dossier à la fin de travaux](/docs/checklist/fin-travaux-electriques) · [Lire un rapport de contrôle](/docs/checklist/rapport-conformite).

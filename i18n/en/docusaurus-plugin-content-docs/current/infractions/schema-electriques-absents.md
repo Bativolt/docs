@@ -106,6 +106,21 @@ If the records cannot be recovered or no longer match, ask for a quote that sepa
 
 <span id="conclusion" aria-hidden="true"></span>
 
+## Which label needs correcting? {#plan-c2}
+
+In these fictional extracts, socket C2 appears on only one sheet. Does that prove circuit C needs to be altered?
+
+![C2 appears on the study plan but is missing from the single-line diagram.](/img/plan-ecart-en.svg)
+
+<details>
+<summary>Show the answer</summary>
+
+No. It shows that the two drawings disagree. Record the revision of each sheet and have the actual circuit identified. Ask for separate prices for the survey, drawing updates and any necessary electrical work.
+
+</details>
+
+[Request a quote for the drawings](https://www.bativolt.com/en/demander-un-devis?utm_source=bativolt_docs&utm_medium=referral&utm_campaign=plans&utm_content=plan_c2_en) · [Electrical compliance work in Tubize](https://www.bativolt.com/en/mise-en-conformite-electrique-rgie/tubize)
+
 ## What to read next {#suite}
 
 [Read the illustrated dossier](/dossier-electrique-exemple) · [Check the handover after electrical work](/docs/checklist/fin-travaux-electriques) · [Read an inspection report](/docs/checklist/rapport-conformite).

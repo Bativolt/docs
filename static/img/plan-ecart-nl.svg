@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="290" viewBox="0 0 480 290" role="img">
+<title>C2 staat op het plan van het bureau maar ontbreekt op het eendraadschema.</title>
+<rect width="480" height="290" rx="16" fill="#10263b"/>
+<g font-family="system-ui,sans-serif" font-size="20" fill="#fff">
+<text x="20" y="34" font-weight="700">Situatieplan</text>
+<path d="M20 48H460V153H20ZM241 48V112M241 137V153" fill="#163a50" stroke="#a3c8db" stroke-width="3"/>
+<text x="38" y="82">Woonkamer</text><text x="262" y="82">Bureau</text>
+<text x="20" y="189" font-weight="700">Eendraadschema</text>
+<path d="M60 238H126" stroke="#a3c8db" stroke-width="4"/>
+<g font-weight="700" text-anchor="middle"><text x="43" y="245">C</text>
+<rect x="114" y="96" width="68" height="44" rx="9" fill="#91eee0" /><text x="148" y="125" fill="#10263b">C1</text><rect x="334" y="96" width="68" height="44" rx="9" fill="#ffc14b" /><text x="368" y="125" fill="#10263b">C2</text><rect x="114" y="216" width="68" height="44" rx="9" fill="#91eee0" /><text x="148" y="245" fill="#10263b">C1</text><rect x="334" y="216" width="68" height="44" rx="9" fill="none" stroke="#ffc14b" stroke-dasharray="6 4" stroke-width="2"/><text x="368" y="245" fill="#ffc14b">?</text>
+</g></g></svg>
