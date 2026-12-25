@@ -1,5 +1,5 @@
 ---
-title: "Equipotentiaalverbindingen en aardgeleiders: functies en AREI-doorsneden"
+title: "Equipotentiaalverbindingen: AREI-secties"
 sidebar_label: "Equipotentiaalverbindingen"
 description: "Begrijp de aardgeleider, PE en hoofd- en bijkomende equipotentiaalverbindingen: functies, doorsneden en verwijzingen naar het Belgische AREI."
 ---

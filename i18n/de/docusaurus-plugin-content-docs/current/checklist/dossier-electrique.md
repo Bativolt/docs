@@ -1,5 +1,5 @@
 ---
-title: "Anlagendokumentation in Belgien: Welche Unterlagen gehören dazu?"
+title: "Anlagendokumentation in Belgien"
 sidebar_label: "Anlagendokumentation"
 description: "Aufgaben von Einstrich-Schema, Lageplan und Prüfbericht sowie zusätzliche Unterlagen für Photovoltaik."
 ---

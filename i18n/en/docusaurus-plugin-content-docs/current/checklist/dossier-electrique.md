@@ -1,5 +1,5 @@
 ---
-title: "Electrical file in Belgium: what documents should you keep?"
+title: "Electrical file: Belgian documents"
 sidebar_label: "Electrical file"
 description: "A Belgian electrical file explained: single-line diagram, layout plan, inspection reports and domestic solar documentation."
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Emergency lighting in Belgium: when it is needed and what to check"
+title: "Emergency lighting in Belgium"
 sidebar_label: Emergency Lighting
 description: "Emergency escape lighting in Belgium: building and workplace rules, lux versus lumens, safety power supplies, testing and records."
 ---

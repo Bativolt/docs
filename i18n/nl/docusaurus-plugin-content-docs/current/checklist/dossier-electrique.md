@@ -1,5 +1,5 @@
 ---
-title: "Elektrisch dossier in België: welke documenten heb je nodig?"
+title: "Elektrisch dossier: welke documenten?"
 sidebar_label: "Elektrisch dossier"
 description: "Eendraadsschema, situatieplan, verslagen en documenten voor fotovoltaïsche installaties: hun rol en de Belgische regels."
 ---

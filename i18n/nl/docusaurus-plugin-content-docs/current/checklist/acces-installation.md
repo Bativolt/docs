@@ -1,7 +1,7 @@
 ---
-title: "Toegang Installatie - Checklist van Elektrische Conformiteit AREI"
+title: "Toegang tot het verdeelbord: AREI"
 sidebar_label: "Toegang Installatie"
-description: "Volledige gids om veilige en conforme toegang tot uw elektrische installatie te garanderen. Volg onze checklist van conformiteit met de AREI-normen om de veiligheid en toegankelijkheid van uw installaties in België te optimaliseren."
+description: "Meubel voor het verdeelbord, toegang tot de meter en plaatsing van het bord: bereid de elektrische keuring voor volgens het AREI."
 ---
 
 # Toegang tot de Elektrische Installatie - AREI

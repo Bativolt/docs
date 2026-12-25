@@ -1,5 +1,5 @@
 ---
-title: "Résistance d’isolement RGIE : lire la mesure d’un circuit"
+title: "Résistance d’isolement : mesure RGIE"
 sidebar_label: "Résistance d’isolement"
 description: "Que signifient 0,30 MΩ et 500 V sur un rapport électrique belge ? Seuils du Livre 1, cas fictif et distinction avec la mesure de terre."
 ---

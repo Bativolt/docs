@@ -1,5 +1,5 @@
 ---
-title: "Éclairage de sécurité en Belgique : quand le prévoir et comment le vérifier"
+title: "Éclairage de sécurité en Belgique"
 sidebar_label: Luminaires de Secours
 description: "Éclairage de sécurité en Belgique : obligations selon le bâtiment et son usage, différence entre lux et lumens, blocs autonomes, essais et suivi."
 ---

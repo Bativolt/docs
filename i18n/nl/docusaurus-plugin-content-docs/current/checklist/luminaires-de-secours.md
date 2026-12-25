@@ -1,5 +1,5 @@
 ---
-title: "Veiligheidsverlichting in België: wanneer is ze nodig en hoe controleer je ze?"
+title: "Veiligheidsverlichting in België"
 sidebar_label: Noodverlichting
 description: "Veiligheidsverlichting in België: verplichtingen per gebouwgebruik, lux en lumen, autonome armaturen, testen en opvolging."
 ---

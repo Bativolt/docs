@@ -1,5 +1,5 @@
 ---
-title: "Aardingsweerstand: de meting en de AREI-grenzen lezen"
+title: "Aardingsweerstand: AREI en meting"
 sidebar_label: "Aardingsweerstand testen"
 description: "Lees de spreidingsweerstand op je AREI-keuringsverslag: 30 Ω, de strikte grens van 100 Ω, gemeenschappelijke aardelektroden, PE en differentieel."
 ---

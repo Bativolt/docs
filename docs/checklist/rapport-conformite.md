@@ -1,5 +1,5 @@
 ---
-title: "Rapport de contrôle électrique en Belgique : le lire"
+title: "Lire un rapport de contrôle électrique"
 sidebar_label: "Rapport de contrôle"
 description: "Identifiez le type de contrôle, le périmètre et les infractions. Comprenez ce qu’un ancien rapport prouve et quand vérifier l’échéance."
 ---

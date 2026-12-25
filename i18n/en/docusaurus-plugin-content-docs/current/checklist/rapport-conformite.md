@@ -1,5 +1,5 @@
 ---
-title: "Belgian electrical inspection report: how to read it"
+title: "Read a Belgian electrical inspection report"
 sidebar_label: "Inspection report"
 description: "Check the inspection type, scope and findings. Understand what an older report proves and why the inspection deadline depends on the case."
 ---

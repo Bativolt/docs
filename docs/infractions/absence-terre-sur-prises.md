@@ -1,5 +1,5 @@
 ---
-title: "Prise sans terre en Belgique : quand le RGIE prévoit une dérogation"
+title: "Prise sans terre : dérogations RGIE"
 sidebar_label: "Prises sans terre"
 description: "Ancienne prise sans terre ou broche non raccordée ? Les distinguer, lire le rapport et comprendre la dérogation du Livre 1 du RGIE."
 ---

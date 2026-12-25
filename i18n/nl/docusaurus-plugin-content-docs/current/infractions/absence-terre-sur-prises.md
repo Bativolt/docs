@@ -1,5 +1,5 @@
 ---
-title: "Stopcontact zonder aarding in België: wanneer het AREI een afwijking toestaat"
+title: "Stopcontact zonder aarding: AREI"
 sidebar_label: "Stopcontacten zonder aarding"
 description: "Oud stopcontact zonder aardingscontact of een niet-aangesloten aardingspen? Lees wat Boek 1 van het AREI zegt en hoe je het keuringsverslag leest."
 ---

@@ -1,7 +1,7 @@
 ---
-title: "Access to Installation - Electrical Compliance Checklist for Belgian Regulations"
+title: "Access to electrical panels: Belgian rules"
 sidebar_label: "Access to Installation"
-description: "Comprehensive guide to ensure secure and compliant access to your electrical installation. Follow our compliance checklist for Belgian Electrical Regulations to optimize the safety and accessibility of your installations in Belgium."
+description: "Furniture in front of a panel, meter access and panel location: prepare for a Belgian electrical inspection and understand the rules."
 ---
 
 # Access to Electrical Installation - Belgian Electrical Regulations

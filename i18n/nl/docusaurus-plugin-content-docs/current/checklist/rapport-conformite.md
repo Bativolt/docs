@@ -1,5 +1,5 @@
 ---
-title: "Elektrisch keuringsverslag in België: zo lees je het"
+title: "Elektrisch keuringsverslag lezen"
 sidebar_label: "Keuringsverslag"
 description: "Herken het soort keuring, de omvang, inbreuken en opmerkingen. Leer wat een oud verslag wel en niet aantoont."
 ---

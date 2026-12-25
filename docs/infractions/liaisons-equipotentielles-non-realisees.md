@@ -1,5 +1,5 @@
 ---
-title: "Liaisons équipotentielles et conducteurs de terre : rôles et sections RGIE"
+title: "Liaisons équipotentielles : sections RGIE"
 sidebar_label: "Liaisons Équipotentielles"
 description: "Comprendre le conducteur de terre, le PE et les liaisons équipotentielles principales et supplémentaires : rôles, sections et références au RGIE belge."
 ---

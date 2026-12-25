@@ -1,5 +1,5 @@
 ---
-title: "Résistance de terre : lire une mesure et les seuils du RGIE"
+title: "Résistance de terre : mesure et seuils RGIE"
 sidebar_label: "Test de Résistance de Terre"
 description: "Comment interpréter un résultat en ohms au contrôle RGIE : 30 Ω, limite stricte de 100 Ω, prise de terre commune, continuité PE et protection différentielle."
 ---

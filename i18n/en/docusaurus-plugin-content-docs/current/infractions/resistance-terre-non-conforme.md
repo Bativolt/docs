@@ -1,7 +1,7 @@
 ---
-title: "Earth resistance: reading the measurement and Belgian limits"
+title: "Earth resistance: Belgian RGIE"
 sidebar_label: "Earth Resistance Testing"
-description: "Interpret an earth-resistance measurement in a Belgian electrical inspection: 30 Ω, the strict 100 Ω limit, shared earth electrodes, PE continuity and RCD protection."
+description: "Read Belgian earth-resistance results: 30 Ω, the strict 100 Ω limit, shared electrodes, PE continuity and RCD protection."
 ---
 
 # Earth resistance: reading the measurement and Belgian limits

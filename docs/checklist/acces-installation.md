@@ -1,7 +1,7 @@
 ---
-title: "Accès Installation - Checklist de Conformité Électrique RGIE"
+title: "Accès au tableau électrique : RGIE"
 sidebar_label: "Accès Installation"
-description: "Guide complet pour garantir un accès sécurisé et conforme à votre installation électrique. Suivez notre checklist de conformité aux normes RGIE pour optimiser la sécurité et l’accessibilité de vos installations en Belgique."
+description: "Meuble devant le tableau, accès au compteur, emplacement du coffret : préparez le contrôle électrique selon les règles du RGIE."
 ---
 
 # Accès à l'Installation Électrique - RGIE

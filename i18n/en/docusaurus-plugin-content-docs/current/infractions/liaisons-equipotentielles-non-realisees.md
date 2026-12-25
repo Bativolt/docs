@@ -1,5 +1,5 @@
 ---
-title: "Equipotential bonding, earthing conductors and PE under Belgian rules"
+title: "Equipotential bonding: Belgian RGIE"
 sidebar_label: "Equipotential Bonding"
 description: "Understand earthing conductors, circuit PE and main and supplementary bonding: functions, cross-sections and references to Belgian electrical rules."
 ---

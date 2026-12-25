@@ -1,5 +1,5 @@
 ---
-title: "Insulation resistance under the Belgian RGIE: read a circuit result"
+title: "Insulation resistance: Belgian RGIE"
 sidebar_label: "Insulation resistance"
 description: "What do 0.30 MΩ and 500 V mean in a Belgian electrical report? Book 1 thresholds, a fictional example and the difference from earth resistance."
 ---

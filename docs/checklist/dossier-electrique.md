@@ -1,5 +1,5 @@
 ---
-title: "Dossier électrique en Belgique : quels documents préparer ?"
+title: "Dossier électrique : documents à garder"
 sidebar_label: "Dossier électrique"
 description: "Schéma unifilaire, plan de position, rapports et pièces photovoltaïques : distinguez leur rôle et retrouvez les textes belges applicables."
 ---

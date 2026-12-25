@@ -1,5 +1,5 @@
 ---
-title: "Unearthed sockets in Belgium: when the RGIE allows an exception"
+title: "Unearthed sockets: Belgian RGIE"
 sidebar_label: "Unearthed sockets"
 description: "An older socket with no earth contact or a socket with an unconnected earth pin? Learn how to tell the issues apart and read the Belgian inspection report."
 ---

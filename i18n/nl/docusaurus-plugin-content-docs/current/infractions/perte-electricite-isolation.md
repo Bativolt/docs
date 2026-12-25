@@ -1,5 +1,5 @@
 ---
-title: "Isolatieweerstand volgens het AREI: lees de waarde per stroombaan"
+title: "Isolatieweerstand: AREI-keuring"
 sidebar_label: "Isolatieweerstand"
 description: "Wat betekenen 0,30 MΩ en 500 V op een Belgisch keuringsverslag? Grenswaarden uit Boek 1, een fictief voorbeeld en verschil met aardingsweerstand."
 ---
