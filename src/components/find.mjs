@@ -135,6 +135,24 @@ export function find(pages, query) {
       ];
     }
   }
+  // Colour rules refer to insulated conductors, not lighting colours or an identification test.
+  const conductorColour =
+    /\b(couleurs?|kleuren?|colou?rs?|farb(?:e|en|code))\b/.test(q) &&
+      /\b(cables?|fils?|conducteurs?|draden?|draad|geleiders?|kabels?|wires?|conductors?|leiters?|ader[n]?)\b/.test(q) ||
+    /^(vert jaune|groen geel|green yellow|grun gelb)$/.test(q) ||
+    /\b(bleu|blauw|blue|blau)\b/.test(q) &&
+      /\b(sans neutre|zonder nul(?:geleider)?|no neutral|without neutral|ohne neutralleiter)\b/.test(q) ||
+    /\b(l1|l2|l3)\b/.test(q) &&
+      /brun noir gris|bruin zwart grijs|brown black gr[ae]y|braun schwarz grau/.test(q);
+  if (conductorColour && !/\b(haute tension|hoogspanning|high voltage|hochspannung|din vde|nf c 15 100|nen 1010|allemagne|deutschland|frankreich|nederland|luxembourg|luxemburg)\b/.test(q)) {
+    const page = pages.find(p => p.url.endsWith('/docs/guide-rgie/partie-5-choix-mise-en-oeuvre'));
+    const part = page?.parts.find(p => p.id === 'couleurs-conducteurs-isoles');
+    if (part?.text) {
+      const excerpt = part.text.split('\n')[0];
+      return [{title:page.title, url:page.url + '#' + part.id, h:part.h,
+        text:part.text, excerpt, priority:true, score:9000, matched:terms.length}];
+    }
+  }
   if (/\b(quiz|quizz|qcm)\b/.test(q)) {
     const quiz = pages.find((p) => p.url.endsWith('/quiz-rgie'));
     if (quiz) {

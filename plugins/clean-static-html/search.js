@@ -21,14 +21,14 @@ function extract(html, locale) {
   if (!title) return;
   const sections = [['', '', '']];
   article
-    .find('h2,h3,p,li,tr,dd,dt,details[id^=cas-] > summary')
+    .find('h2,h3,h4#couleurs-conducteurs-isoles,p,li,tr,dd,dt,details[id^=cas-] > summary')
     .each((_, node) => {
       const el = $(node);
       const anchor =
         el.attr('id') ||
         (el.is('summary') && el.parent().attr('id')) ||
         ((url.endsWith('/calculateurs') || url.endsWith('/formules-electriques')) && el.parent('section').attr('id'));
-      if (el.is('h2,h3,summary') && anchor && anchor !== sections.at(-1)[0])
+      if (el.is('h2,h3,h4#couleurs-conducteurs-isoles,summary') && anchor && anchor !== sections.at(-1)[0])
         sections.push([
           anchor,
           clean(node),

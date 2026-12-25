@@ -134,6 +134,8 @@ Relever C2 sur un document n’exige pas de se fier à une couleur : partez du r
 
 #### Sous-section 5.1.6.2. Couleurs des conducteurs isolés {#couleurs-conducteurs-isoles}
 
+En Belgique, le § 5.1.6.2 du RGIE réserve le bleu au neutre si le circuit en comporte un. Sans neutre, le bleu d’un câble multipolaire peut avoir un autre usage, sauf protection ou équipotentialité. Le vert-jaune sur toute la longueur identifie la protection, l’équipotentialité ou un conducteur actif mis à la terre (PEN, PEM, PEL). Cet article ne fixe pas d’ordre brun/noir/gris pour L1, L2 et L3. La couleur seule ne prouve ni la fonction ni l’absence de tension.
+
 | Isolant | Ce que précise le § 5.1.6.2 |
 | --- | --- |
 | Vert-jaune | La combinaison, présente sur toute la longueur, est réservée au conducteur de protection (PE), d’équipotentialité ou actif mis à la terre (PEN, PEM, PEL) dans le périmètre de la règle. |

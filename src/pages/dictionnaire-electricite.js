@@ -6,7 +6,7 @@ import { terms, fold } from '../components/lexicon.mjs';
 import { useText } from '../components/atlas';
 import s from '../components/solar/solar.module.css';
 export default function Glossary() {
-  const { t, lang, prefix } = useText(),
+  const { t, lang, prefix, htmlLang } = useText(),
     [q, search] = useState(''),
     tr = (x) => t(...x.split('|'));
   const title = t(
@@ -33,7 +33,7 @@ export default function Glossary() {
             '@type': 'DefinedTermSet',
             name: title,
             url,
-            inLanguage: lang,
+            inLanguage: htmlLang,
             hasDefinedTerm: terms.map(([id, name, body]) => ({
               '@type': 'DefinedTerm',
               name: tr(name),

@@ -55,3 +55,6 @@ for (const lang of ['fr', 'nl', 'en']) {
     'cards, diagrams, answers, index, structured data and sitemap OK',
   );
 }
+
+// Validate the finished four-locale sitemap and structured data.
+await import("./test-sitemap-integrity.mjs");

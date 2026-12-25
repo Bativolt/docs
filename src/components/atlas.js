@@ -2,10 +2,11 @@ import { german } from './german';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 export function useText() {
   const {
-    i18n: { currentLocale: lang },
+    i18n: { currentLocale: lang, localeConfigs },
   } = useDocusaurusContext();
   return {
     lang,
+    htmlLang: localeConfigs[lang]?.htmlLang || lang,
     t: (fr, nl, en, de) => lang === 'de' ? (de ?? german(en ?? fr)) : ({ fr, nl, en })[lang],
     prefix: lang === 'fr' ? '' : '/' + lang,
   };

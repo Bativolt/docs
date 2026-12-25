@@ -7,6 +7,9 @@ description: "Meet hoeveel licht op het werkblad valt, houd daglicht apart en be
 
 Hoeveel licht valt er echt op je bureau? **Meet op bureauhoogte, op meerdere plaatsen.** [Lumen op de verpakking](/lumens-lux-watts) beschrijft de lichtstroom die het armatuur uitzendt; **lux** beschrijft de verlichtingssterkte die het oppervlak ontvangt. Een meetpunt recht onder een spot is niet representatief voor de volledige tafel.
 
+
+Wil je eerst bepalen hoeveel lux een magazijn of werkplaats nodig heeft? [Kies de Belgische doelwaarde per zone en taak en bereken het ontvangen licht](/lumens-lux-watts#eclairage-lieux-travail).
+
 ## Zo vergelijk je twee opstellingen
 
 1. **Kies de zone en het meetvlak.** Voor een tafel ligt de sensor horizontaal ter hoogte van het blad. Voor een affiche meet je verticaal in het vlak van de affiche, met de sensor naar de ruimte gericht. Noteer hoogte en oriëntatie.

@@ -53,6 +53,8 @@ Gebruik deze fiches om de juiste vragen te stellen, niet als bedradingsplan.
 
 **Zijn de werken net klaar?** Overloop de [afvinklijst voor eigenaars](/docs/checklist/fin-travaux-electriques) met de elektricien: werking, plannen, keuringsverslag en openstaande punten.
 
+Onvoldoende wifidekking? [Onderzoek het thuisnetwerk en vergelijk mesh en powerline voordat u kabels trekt](/wifi-maison-mesh-ethernet-cpl).
+
 ## Energie opwekken of een wagen laden {#solaire-recharge}
 
 Maak onderscheid tussen de mogelijkheden van het toestel, de netaansluiting en de regels voor uw locatie.

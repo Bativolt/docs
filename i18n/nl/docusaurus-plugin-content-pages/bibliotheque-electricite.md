@@ -76,6 +76,8 @@ Kent u de technische term niet? [Kies een route volgens uw situatie](/parcours-e
 
 ## Tarieven en verbruik
 
+- [Elektriciteitsleveranciers per gewest](/fournisseurs-electricite-belgique). Officiële vergelijkers, huishoudelijke aanbiedingen en vergunningen.
+
 - [Daluren in Wallonië: het nieuwe tijdschema voor 2026](/blog/heures-creuses-wallonie-janvier-2026). Onderscheid het tweevoudig tarief, Impact en het leverancierscontract.
 - [Groenestroomcertificaten voor zonnepanelen in Brussel](/blog/certificats-verts-bruxelles-avril-2026). De datum van gelijkvormigheid en de overgang in april 2026.
 
