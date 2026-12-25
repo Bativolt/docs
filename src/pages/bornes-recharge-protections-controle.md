@@ -31,3 +31,5 @@ L’ajout d’un circuit dans une installation domestique est un exemple de modi
 Sources : [Livre 1, §§ 7.22.1 à 7.22.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/RGIE-Annexe-Livre-1-Installations-a-basse-tenstion-et-a-tres-basse-tension-2026.pdf#page=260) · [contrôle d’une modification ou extension, § 6.4.7.3](/docs/guide-rgie/partie-6-controles-installations#controle-modification-extension) · [IEC 62955, champ de la norme produit RDC-DD](https://webstore.iec.ch/en/publication/32963) · [exemple de documentation fabricant, RDC-DD 6 mA](https://www.se.com/be/fr/faqs/FAQ000234461/). Vérifié le **9 décembre 2026**.
 
 *Cette fiche ne fournit ni plan de raccordement ni choix d’appareil de protection. La solution, les mesures et la conformité se vérifient sur le projet réel.*
+
+Pour un véhicule garé en rue, le contrôle électrique ne donne aucun droit de passage sur le trottoir. [Voir les règles de voirie et les alternatives sans parking privé](https://www.bativolt.com/post/recharger-voiture-electrique-rue-cable-trottoir-belgique).

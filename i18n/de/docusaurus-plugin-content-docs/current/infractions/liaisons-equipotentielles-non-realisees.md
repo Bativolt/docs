@@ -7,7 +7,7 @@ Der Schutzleiter gehört zur Schutzmaßnahme an elektrischen Betriebsmitteln. De
 
 ## In der Praxis
 
-Fragen Sie, welches Teil im Bericht gemeint ist und ob die Verbindung fehlt oder ihre Durchgängigkeit nicht nachgewiesen wurde. Lassen Sie den Messbefund dokumentieren.
+Fragen Sie, welches Teil im Bericht gemeint ist und ob die Verbindung fehlt oder ihre Durchgängigkeit nicht nachgewiesen wurde. Ein niedriger Erdungswiderstand beweist nicht, dass beispielsweise eine im Bericht genannte Metallleitung wirksam in den Schutzpotentialausgleich einbezogen ist. Lassen Sie Messbefund und Einstufung dokumentieren. [Haupt- und zusätzlicher Schutzpotentialausgleich nach § 5.4.4](/docs/guide-rgie/partie-5-choix-mise-en-oeuvre#schutzpotentialausgleich).
 
 ## Weiterlesen
 

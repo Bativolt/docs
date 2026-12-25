@@ -53,6 +53,8 @@ Il faut deux réponses positives : **la fiche de la référence autorise la plei
 
 **Pompe ou tronçon immergé.** Vérifiez la durée d’immersion, la profondeur, la température et le type d’eau prévus par le fabricant (par exemple [cette référence H07RN8-F](https://products.lappgroup.com/online-catalogue/power-and-control-cables/harsh-conditions/rubber-cables/h07rn8-f.html?hl=1600613)). Vérifiez séparément les boîtiers, raccords et presse-étoupes. Résistance aux projections d’eau et immersion sont deux choses différentes.
 
+[Éclairage de jardin : comment garder le câblage réparable sans rouvrir la terrasse](https://www.bativolt.com/post/eclairage-jardin-facade-cables-reparation-belgique).
+
 ## Eca, Cca : qu’est-ce que la classe dit vraiment ? {#reaction-feu}
 
 Une [Euroclasse](https://eur-lex.europa.eu/eli/reg_del/2016/364/oj) décrit la **réaction au feu** : Cca et Eca ne mesurent ni la tenue UV ni la résistance à l’eau ou aux outils. Quand des indices complémentaires sont déclarés, **s** concerne les fumées, **d** les gouttelettes/particules enflammées et **a** l’acidité et la conductivité des gaz. La réaction au feu ne prouve pas le maintien de fonctionnement d’un circuit pendant un incendie.

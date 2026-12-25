@@ -136,6 +136,8 @@ You can locate C2 without relying on colour: follow the identifier [in the worke
 
 #### Subsection 5.1.6.2. Colour code for insulated conductors {#couleurs-conducteurs-isoles}
 
+In Belgium, RGIE § 5.1.6.2 reserves blue for neutral where the circuit includes one. With no neutral, a blue core in a multicore cable may serve a different purpose, except protection or equipotential bonding. Green/yellow along the entire length identifies protection, bonding or an earthed live conductor (PEN, PEM, PEL). This subsection does not assign brown/black/grey to L1, L2 and L3 in a fixed order. Colour alone proves neither function nor absence of voltage.
+
 | Insulation | What § 5.1.6.2 says |
 | --- | --- |
 | Green-and-yellow | Within this rule, the combination along the full length is reserved for a protective conductor (PE), a bonding conductor or an earthed live conductor (PEN, PEM, PEL). |

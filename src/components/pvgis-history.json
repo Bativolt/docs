@@ -1,0 +1,132 @@
+{
+  "dataset": "PVGIS-SARAH3",
+  "modelVersion": "5.3",
+  "units": "kWh/kWp",
+  "latitude": 50.798,
+  "longitude": 4.358,
+  "tilt": 35,
+  "lossPercent": 14,
+  "referenceKwp": 1,
+  "hours": "UTC",
+  "sources": {
+    "south": "https://re.jrc.ec.europa.eu/api/v5_3/seriescalc?lat=50.798&lon=4.358&startyear=2005&endyear=2023&raddatabase=PVGIS-SARAH3&pvcalculation=1&peakpower=1&pvtechchoice=crystSi&mountingplace=free&loss=14&trackingtype=0&angle=35&usehorizon=1&outputformat=csv&aspect=0",
+    "east": "https://re.jrc.ec.europa.eu/api/v5_3/seriescalc?lat=50.798&lon=4.358&startyear=2005&endyear=2023&raddatabase=PVGIS-SARAH3&pvcalculation=1&peakpower=1&pvtechchoice=crystSi&mountingplace=free&loss=14&trackingtype=0&angle=35&usehorizon=1&outputformat=csv&aspect=-90",
+    "west": "https://re.jrc.ec.europa.eu/api/v5_3/seriescalc?lat=50.798&lon=4.358&startyear=2005&endyear=2023&raddatabase=PVGIS-SARAH3&pvcalculation=1&peakpower=1&pvtechchoice=crystSi&mountingplace=free&loss=14&trackingtype=0&angle=35&usehorizon=1&outputformat=csv&aspect=90"
+  },
+  "rows": [
+    [
+      2005,
+      981.76,
+      754.16,
+      821.3
+    ],
+    [
+      2006,
+      1007.0,
+      799.93,
+      797.65
+    ],
+    [
+      2007,
+      984.45,
+      790.86,
+      770.69
+    ],
+    [
+      2008,
+      975.28,
+      779.23,
+      762.93
+    ],
+    [
+      2009,
+      999.24,
+      820.51,
+      800.73
+    ],
+    [
+      2010,
+      952.88,
+      802.56,
+      776.52
+    ],
+    [
+      2011,
+      1052.17,
+      824.74,
+      808.82
+    ],
+    [
+      2012,
+      987.0,
+      800.21,
+      772.27
+    ],
+    [
+      2013,
+      960.29,
+      773.4,
+      773.12
+    ],
+    [
+      2014,
+      1014.76,
+      828.51,
+      784.7
+    ],
+    [
+      2015,
+      1059.47,
+      853.27,
+      827.23
+    ],
+    [
+      2016,
+      989.3,
+      777.64,
+      773.62
+    ],
+    [
+      2017,
+      990.23,
+      810.71,
+      779.26
+    ],
+    [
+      2018,
+      1126.69,
+      888.2,
+      860.05
+    ],
+    [
+      2019,
+      1051.18,
+      856.3,
+      809.44
+    ],
+    [
+      2020,
+      1098.07,
+      893.19,
+      852.28
+    ],
+    [
+      2021,
+      1016.63,
+      814.43,
+      797.67
+    ],
+    [
+      2022,
+      1150.29,
+      918.87,
+      883.15
+    ],
+    [
+      2023,
+      1004.67,
+      835.3,
+      807.5
+    ]
+  ]
+}

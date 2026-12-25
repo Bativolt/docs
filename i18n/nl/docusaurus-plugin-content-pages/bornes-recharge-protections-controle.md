@@ -31,3 +31,5 @@ Een nieuwe kring in een huishoudelijke installatie is een voorbeeld van een bela
 Bronnen: [Boek 1, §§ 7.22.1–7.22.4](https://economie.fgov.be/sites/default/files/Files/Publications/files/AREI-Bijlage-Boek-1-installaties-op-laagspanning-en-op-zeer-lage-spanning-2026.pdf) · [keuring van een wijziging of uitbreiding, § 6.4.7.3](/nl/docs/guide-rgie/partie-6-controles-installations#controle-modification-extension) · [IEC 62955, toepassingsgebied RDC-DD](https://webstore.iec.ch/en/publication/32963) · [voorbeeld productdocumentatie: RDC-DD 6 mA](https://www.se.com/be/fr/faqs/FAQ000234461/). Gecontroleerd op **9 december 2026**.
 
 *Dit is geen aansluitschema of keuze van beveiligingen. De beoordeling, metingen en conformiteit horen bij het werkelijke ontwerp.*
+
+Voor een wagen op straat geeft de elektrische keuring geen toelating om het voetpad te kruisen. [Bekijk de regels voor het voetpad en alternatieven zonder privéparkeerplaats](https://www.bativolt.com/nl/post/elektrische-auto-laden-straat-laadkabel-voetpad-belgie).

@@ -33,6 +33,7 @@ export default function Page() {
               <a href={prefix+'/production-solaire'}>{t('Tableau correcteur solaire','Correctietabel zonne-energie','Solar correction table')} →</a>
               <a href={prefix+'/masque-ombrage'}>{t('Masque d’ombrage','Schaduwprofiel','Shade mask')} →</a>
               <a href={prefix+'/panneaux-onduleur'}>{t('Panneaux et onduleur','Panelen en omvormer','Panels and inverter')} →</a>
+              <a href={prefix+'/production-solaire#pv-history'}>{t('Historique solaire à Uccle','Zonnehistoriek in Ukkel','Solar history in Uccle','Solarerträge in Uccle im Jahresvergleich')} →</a>
               {[...tools, hobTool].map(([id, name], i) => (
                 <a key={id} href={'#' + id}>
                   {String(i + 1).padStart(2, '0')}　{t(...name.split('|'))}
