@@ -7,6 +7,7 @@ import { Calc, Network } from '../components/Energy';
 import { tools } from '../components/energy.mjs';
 import { hobTool } from '../components/hob.mjs';
 import HobCalculator from '../components/HobCalculator';
+import PvHistory from '../components/PvHistory';
 import s from '../components/energy.module.css';
 export default function Page() {
   const { t, prefix } = useText();
@@ -62,6 +63,12 @@ export default function Page() {
           {tools.map(([id]) => (
             <React.Fragment key={id}>
               <Calc id={id} />
+              {id === 'pv' && (
+                <>
+                  <p><a href="#pv-history">{t('Comparer les années solaires à Uccle', 'Zonnejaren in Ukkel vergelijken', 'Compare solar years in Uccle')}</a></p>
+                  <PvHistory />
+                </>
+              )}
               {id === 'accu' && (
                 <section className={s.box} id="depannage">
                   <h2>

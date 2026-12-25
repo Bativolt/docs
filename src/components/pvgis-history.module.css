@@ -1,0 +1,15 @@
+.inputs,.summary { display:grid; gap:.75rem; grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr)); }
+.inputs label { display:grid; align-content:end; gap:.3rem; min-width:0; font-weight:650; }
+.inputs select,.inputs input { min-width:0; width:100%; min-height:44px; font:inherit; font-size:1rem; color:var(--ifm-font-color-base); background:var(--ifm-background-color); border:1px solid var(--ifm-color-emphasis-600); padding:.4rem .55rem; border-radius:.5rem; }
+.inputs :focus-visible,.details summary:focus-visible { outline:2px solid var(--ifm-color-primary); outline-offset:2px; }
+.summary { margin:.8rem 0; }
+.summary > div { padding:.55rem .7rem; background:var(--ifm-color-emphasis-100); border-radius:.5rem; }
+.summary dt { font-size:.82rem; }
+.summary dd { margin:0; font-weight:700; }
+.summary dd span { display:block; }
+.chart { display:block; width:100%; max-width:540px; margin:1rem 0; }
+.details summary { cursor:pointer; padding:.6rem 0; min-height:44px; }
+.table { width:100%; font-size:.9rem; }
+.table th,.table td { padding:.45rem; }
+.table caption { text-align:start; margin-block:.4rem; }
+.csv { display:inline-block; margin:.2rem .85rem .2rem 0; }
