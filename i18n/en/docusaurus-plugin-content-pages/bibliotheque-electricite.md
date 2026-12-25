@@ -76,6 +76,8 @@ Not sure what the technical term is? [Choose a route by situation](/parcours-ele
 
 ## Tariffs and energy use
 
+- [Electricity suppliers by region](/fournisseurs-electricite-belgique). Official comparison tools, household offers and licences.
+
 - [Walloon off-peak hours: the 2026 schedule](/blog/heures-creuses-wallonie-janvier-2026). Distinguish dual rate, the Impact distribution tariff and your supply contract.
 - [Green certificates for solar PV in Brussels](/blog/certificats-verts-bruxelles-avril-2026). The conformity date and the April 2026 changeover.
 

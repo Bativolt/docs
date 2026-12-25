@@ -13,6 +13,8 @@ Zum Lernen eignen sich die Schaltsimulationen. Für eine konkrete Stromrechnung 
 
 ## Weiterlesen
 
+- [Stromanbieter nach Region](/fournisseurs-electricite-belgique). Offizielle Vergleichsportale, Haushaltsangebote und Lizenzen.
+
 - [Mängel verstehen](/comprendre-les-infractions)
 - [Beispielakte](/dossier-electrique-exemple)
 - [Schalter ausprobieren](/interrupteurs)

@@ -5,8 +5,8 @@ import { useText } from '../atlas';
 import { sims } from './core.mjs';
 import s from './sim.module.css';
 export function useSim() {
-  const { t, prefix } = useText();
-  return { t, prefix, tr: (x) => t(...x.split('|')) };
+  const { t, prefix, htmlLang } = useText();
+  return { t, prefix, htmlLang, tr: (x) => t(...x.split('|')) };
 }
 export function SimLinks({ skip }) {
   const { prefix, tr } = useSim();

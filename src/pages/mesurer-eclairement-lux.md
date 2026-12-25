@@ -7,6 +7,9 @@ description: "Mesurer les lux sur un plan de travail, tenir compte du jour et ca
 
 Pour savoir combien de lumière arrive vraiment sur un bureau, **mesurez au niveau du bureau**, à plusieurs endroits. Les [lumens indiqués sur le luminaire](/lumens-lux-watts) décrivent son débit de lumière ; les **lux** décrivent l’éclairement reçu par la surface. Un relevé juste sous un spot n’est pas représentatif de toute la zone.
 
+
+Vous devez choisir une valeur cible dans un entrepôt ou un atelier plutôt que la mesurer ? [Voir les repères belges par zone de travail et le calcul lux/lumens](/lumens-lux-watts#eclairage-lieux-travail).
+
 ## Un protocole simple pour comparer deux éclairages
 
 1. **Définissez la zone et le plan.** Pour une table, le capteur est horizontal à hauteur du plateau. Pour une affiche murale, mesurez dans le plan vertical de l’affiche, capteur orienté vers le local. Notez la hauteur et l’orientation.

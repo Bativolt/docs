@@ -53,6 +53,8 @@ Use these guides to prepare your questions, not as wiring instructions.
 
 **Have the works just finished?** Use the [homeowner’s checklist](/docs/checklist/fin-travaux-electriques) with the electrician: function checks, plans, the inspection report and outstanding items.
 
+Poor Wi-Fi coverage? [Diagnose your home network and compare mesh and powerline before pulling cables](/wifi-maison-mesh-ethernet-cpl).
+
 ## Generate electricity or charge a car {#solaire-recharge}
 
 Separate what the equipment can do from what the grid connection and the rules allow at your site.

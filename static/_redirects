@@ -3,3 +3,8 @@
 
 # Legacy URL reported in Google Search Console.
 /docs/checklist/luminaires-secours /docs/checklist/luminaires-de-secours 301
+
+# Legacy category entry paths reported in Google Search Console (December 2026).
+/docs/infractions /docs/infractions/introduction 301
+/nl/docs/infractions /nl/docs/infractions/introduction 301
+/en/checklist/introduction /en/docs/checklist/introduction 301

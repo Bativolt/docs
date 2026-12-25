@@ -122,7 +122,7 @@ function House({ t, prefix }) {
   );
 }
 export default function Home() {
-  const { t, lang, prefix } = useText();
+  const { t, lang, prefix, htmlLang } = useText();
   const title = t(
     'Électricité en Belgique · Guide RGIE, schémas et contrôles',
     'Elektriciteit in België · AREI, schema’s en keuringen',
@@ -177,7 +177,7 @@ export default function Home() {
             '@type': 'WebSite',
             name: 'Bativolt Docs',
             url: 'https://docs.bativolt.com' + prefix + '/',
-            inLanguage: lang,
+            inLanguage: htmlLang,
             publisher: {
               '@type': 'Organization',
               name: 'Bativolt',

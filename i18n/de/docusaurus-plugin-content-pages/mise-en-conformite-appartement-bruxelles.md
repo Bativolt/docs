@@ -9,7 +9,7 @@ Beginnen Sie mit dem Prüfbericht Ihrer Wohnung. Klären Sie mit der Hausverwalt
 
 ## In der Praxis
 
-Lassen Sie akute Gefahren zuerst sichern. Stimmen Sie dann die Pläne mit dem Bestand ab und holen Sie Angebote je Beanstandung ein. Klären Sie den Termin für die Nachprüfung direkt mit der Kontrollstelle.
+Lassen Sie akute Gefahren zuerst sichern. Stimmen Sie dann die Pläne mit dem Bestand ab und holen Sie Angebote je Beanstandung ein. Klären Sie den Termin für die Nachprüfung mit der Prüfstelle. Bei einem Kauf zählt die Prüfgrundlage im Bericht: [12 und 18 Monate sind unterschiedliche Verfahren](/blog/achat-rapport-electrique-negatif-delai-2026#frist-vergleichen). Eigentumswechsel und [Gemeinschaftsprüfung](/docs/guide-rgie/partie-6-controles-installations#periodicite-communs-residentiels) sind getrennt zu beurteilen.
 
 ## Weiterlesen
 

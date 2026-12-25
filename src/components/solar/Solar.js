@@ -22,7 +22,7 @@ export const pages = [
   ['calculateurs', 'Tous les calculateurs|Alle rekentools|All calculators'],
 ];
 export function Page({ id, title, desc, children, notes, sources }) {
-  const { t, tr, prefix } = useSim();
+  const { t, tr, prefix, htmlLang } = useSim();
   const base = 'https://docs.bativolt.com' + prefix,
     url = base + '/' + pages[id][0];
   const name = tr(title),
@@ -36,7 +36,7 @@ export function Page({ id, title, desc, children, notes, sources }) {
         url,
         name,
         description,
-        inLanguage: prefix.slice(1) || 'fr',
+        inLanguage: htmlLang,
         isPartOf: {
           '@type': 'WebSite',
           url: 'https://docs.bativolt.com/',

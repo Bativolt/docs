@@ -7,6 +7,9 @@ description: "Measure the light reaching a work surface, account for daylight an
 
 To see how much light actually reaches a desk, **measure at desktop height in several places**. The fitting’s [lumen rating](/lumens-lux-watts) describes the light it puts out; **lux** describes the illuminance received by a surface. A reading directly under a spotlight is not representative of the whole area.
 
+
+Need to choose a target for a warehouse or workshop before measuring? [See the Belgian task and area criteria and lux calculation](/lumens-lux-watts#eclairage-lieux-travail).
+
 ## A practical method for comparing two lighting setups
 
 1. **Choose the area and measurement plane.** For a table, set the sensor horizontally at top height. For a wall poster, measure in the vertical plane of the poster with the sensor facing the room. Record the height and orientation.

@@ -138,6 +138,8 @@ Voor C2 hoeft u niet op een kleur af te gaan: volg de aanduiding [in het voorbee
 
 #### Onderafdeling 5.1.6.2. Kleurcode van geïsoleerde geleiders {#couleurs-conducteurs-isoles}
 
+In België reserveert AREI § 5.1.6.2 blauw voor de nulgeleider als de stroombaan er een heeft. Zonder nulgeleider mag blauw in een meeraderige kabel een andere functie hebben, behalve bescherming of potentiaalvereffening. Groen-geel over de hele lengte duidt bescherming, potentiaalvereffening of een geaarde actieve geleider (PEN, PEM, PEL) aan. Dit artikel legt geen volgorde bruin/zwart/grijs op voor L1, L2 en L3. Kleur alleen bewijst geen functie of spanningsloosheid.
+
 | Isolatie | Wat staat in § 5.1.6.2? |
 | --- | --- |
 | Groen-geel | De kleurencombinatie over de hele lengte is binnen deze bepaling voorbehouden voor de beschermingsgeleider (PE), een equipotentiale geleider of een geaarde actieve geleider (PEN, PEM, PEL). |

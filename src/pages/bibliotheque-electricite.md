@@ -76,6 +76,8 @@ Vous ne connaissez pas le terme technique ? [Choisissez un parcours selon votre 
 
 ## Tarifs et usages
 
+- [Fournisseurs d’électricité par région](/fournisseurs-electricite-belgique). Comparateurs officiels, offres résidentielles et licences.
+
 - [Heures creuses en Wallonie : le nouvel horaire 2026](/blog/heures-creuses-wallonie-janvier-2026). Distinguer le bihoraire, le tarif Impact et le contrat fournisseur.
 - [Certificats verts photovoltaïques à Bruxelles](/blog/certificats-verts-bruxelles-avril-2026). La date de conformité et la transition d’avril 2026.
 

@@ -1,5 +1,6 @@
 const { load } = require('cheerio');
 const metadata = require('./metadata');
+const writeAtomic = require('./write-atomic');
 const fs = require('node:fs/promises');
 const path = require('node:path');
 
@@ -30,7 +31,7 @@ module.exports = function cleanStaticHtml() {
               '<script type="application/ld+json" id="bv-webpage">' + json + '</script></head>');
           }
         }
-        if (html !== rendered.toString('utf8')) await fs.writeFile(file, html);
+        if (html !== rendered.toString('utf8')) await writeAtomic(file, html);
       }
     }
     return count;

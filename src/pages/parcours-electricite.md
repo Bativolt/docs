@@ -53,6 +53,8 @@ Ces fiches aident à poser les bonnes questions ; elles ne fournissent pas un pl
 
 **Des travaux viennent de se terminer ?** Utilisez la [checklist à cocher du propriétaire](/docs/checklist/fin-travaux-electriques) avec l’électricien : essais, plans, rapport et points ouverts.
 
+Une couverture Wi-Fi insuffisante ? [Diagnostiquer le réseau domestique, comparer mesh et CPL avant de tirer des câbles](/wifi-maison-mesh-ethernet-cpl).
+
 ## Produire de l’énergie ou recharger une voiture {#solaire-recharge}
 
 Séparez ce que le matériel sait faire de ce que le réseau et les règles permettent sur votre site.

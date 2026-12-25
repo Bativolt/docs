@@ -4,6 +4,7 @@ import { useSim } from '../components/sim/Frame';
 import { Page, Slider } from '../components/solar/Solar';
 import data from '../components/solar/brussels.json';
 import s from '../components/solar/solar.module.css';
+import PvHistory from '../components/PvHistory';
 const angles = [0, 15, 30, 35, 45, 60, 75, 90];
 const ref = data.optimal[0];
 export default function Production() {
@@ -66,6 +67,7 @@ export default function Production() {
         ],
       ]}
     >
+      <p><Link to="#pv-history">{t('Comparer 19 années solaires à Uccle','Vergelijk 19 zonnejaren in Ukkel','Compare 19 solar years in Uccle','19 Solarjahre in Uccle vergleichen')} ↓</Link></p>
       <h2 id="orientation">
         {t(
           'Tableau correcteur · Bruxelles',
@@ -294,6 +296,7 @@ export default function Production() {
           →
         </Link>
       </div>
+      <PvHistory />
     </Page>
   );
 }
