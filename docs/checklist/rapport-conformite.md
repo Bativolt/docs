@@ -1,5 +1,5 @@
 ---
-title: "Rapport de contrôle électrique : comment lire le résultat en Belgique ?"
+title: "Rapport de contrôle électrique en Belgique : le lire"
 sidebar_label: "Rapport de contrôle"
 description: "Identifiez le type de contrôle, le périmètre et les infractions. Comprenez ce qu’un ancien rapport prouve et quand vérifier l’échéance."
 ---
@@ -34,6 +34,23 @@ Pour le résidentiel domestique, le §6.5.2 fixe la périodicité ordinaire à 2
 [Constat sur les règles de l’art : comment le préciser](../infractions/installation-non-realisee-regles-art.md#exemple-boite-noircie).
 
 [Guide RGIE : identifier la visite de vente du §8.4.2](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#controle-vente-ancienne-installation) · [Vente d’un logement : les documents à remettre](/vente-logement-dossier-electrique).
+
+## Que faut-il réellement traiter ? {#rapport-rubriques}
+
+Un rapport réunit des éléments de nature différente. Le Livre 1 distingue notamment les infractions, les remarques et les dérogations dans le rapport de visite périodique (§ 6.5.7.2). Voici quatre extraits fictifs d’un même rapport, sans données réelles.
+
+![Exemple fictif : la conclusion est défavorable, le plan est absent, une pièce n’a pas été examinée et une règle générale est rappelée.](/img/rapport-rubriques-fr.svg)
+
+<details>
+<summary>Combien d’infractions explicites dans ces quatre extraits ?</summary>
+
+Une seule dans cet exemple : le plan de position absent. Le verdict est la conclusion. Le local fermé limite ce qui a pu être vérifié ; il faut clarifier la suite avec l’organisme agréé. Un rappel général n’établit pas à lui seul une infraction. Si la même absence de plan est reprise dans plusieurs rubriques, notez les pages sans la compter deux fois.
+
+</details>
+
+Copiez le libellé exact et le repère du constat. En présence d’un danger signalé, faites sécuriser l’installation par un électricien qualifié en priorité. Pour le reste, établissez l’état réel des plans et des circuits, puis faites chiffrer les corrections et vérifiez les conditions de la nouvelle visite.
+
+[Essayez le décodeur de rapport électrique](/decodeur-rapport) · [Demander un devis pour la remise en conformité](https://www.bativolt.com/demander-un-devis?utm_source=bativolt_docs&utm_medium=referral&utm_campaign=rapport&utm_content=rapport_rubriques_fr) · [SPF Économie : contrôle des installations électriques](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations).
 
 ## Que transmettre pour obtenir un devis comparable ?
 

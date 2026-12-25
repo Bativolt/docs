@@ -1,5 +1,5 @@
 ---
-title: "Elektrisch keuringsverslag: hoe lees je het resultaat in België?"
+title: "Elektrisch keuringsverslag in België: zo lees je het"
 sidebar_label: "Keuringsverslag"
 description: "Herken het soort keuring, de omvang, inbreuken en opmerkingen. Leer wat een oud verslag wel en niet aantoont."
 ---
@@ -34,6 +34,23 @@ Voor een huishoudelijke installatie legt §6.5.2 de gewone periodiciteit vast op
 [Een vaststelling over goed vakmanschap verduidelijken](../infractions/installation-non-realisee-regles-art.md#exemple-boite-noircie).
 
 [AREI-gids: de verkoopkeuring volgens afdeling 8.4.2](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#controle-vente-ancienne-installation) · [Verkoop van een woning: welke documenten geef je door?](/vente-logement-dossier-electrique).
+
+## Welke vaststellingen moet je echt aanpakken? {#rapport-rubriques}
+
+Een verslag bevat verschillende soorten informatie. Boek 1 maakt onder meer onderscheid tussen inbreuken, opmerkingen en afwijkingen in het verslag van een periodiek controlebezoek (§ 6.5.7.2). Hieronder staan vier fictieve uittreksels uit hetzelfde verslag, zonder echte gegevens.
+
+![Fictief voorbeeld: negatief besluit, ontbrekend situatieschema, niet-gekeurd lokaal en algemene wettelijke herinnering.](/img/rapport-rubriques-nl.svg)
+
+<details>
+<summary>Hoeveel uitdrukkelijke inbreuken staan in deze vier uittreksels?</summary>
+
+Slechts één in dit voorbeeld: het ontbrekende situatieschema. Het negatieve besluit is de conclusie. Het afgesloten lokaal beperkt wat kon worden gecontroleerd; bespreek het vervolg met het erkende controleorganisme. Een algemene herinnering bewijst op zichzelf geen inbreuk. Staat hetzelfde ontbrekende plan in meerdere rubrieken, noteer dan de bladzijden zonder de inbreuk dubbel te tellen.
+
+</details>
+
+Neem de exacte tekst en aanduiding over. Meldt het verslag een gevaarlijke situatie, laat dan eerst een vakbekwaam elektricien de installatie beveiligen. Breng voor het overige de werkelijke toestand van de plannen en kringen in kaart, laat de correcties ramen en controleer de voorwaarden voor de volgende keuring.
+
+[Probeer de decoder voor keuringsverslagen](/decodeur-rapport) · [Vraag een offerte voor de elektrische conformiteit](https://www.bativolt.com/nl/demander-un-devis?utm_source=bativolt_docs&utm_medium=referral&utm_campaign=rapport&utm_content=rapport_rubriques_nl) · [FOD Economie: controle van huishoudelijke elektrische installaties](https://economie.fgov.be/nl/themas/energie/bronnen-en-dragers-van-energie/elektriciteit/veiligheid-en-controle-van/controle-van-huishoudelijke).
 
 ## Hoe vergelijk je offertes?
 

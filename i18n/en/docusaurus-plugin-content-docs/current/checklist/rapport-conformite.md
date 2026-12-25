@@ -1,5 +1,5 @@
 ---
-title: "Electrical inspection report: how to read a Belgian result"
+title: "Belgian electrical inspection report: how to read it"
 sidebar_label: "Inspection report"
 description: "Check the inspection type, scope and findings. Understand what an older report proves and why the inspection deadline depends on the case."
 ---
@@ -34,6 +34,23 @@ For domestic installations, §6.5.2 sets the ordinary periodic interval at 25 ye
 [How to clarify a workmanship finding](../infractions/installation-non-realisee-regles-art.md#exemple-boite-noircie).
 
 [Book 1 guide: which inspection applies under section 8.4.2?](/docs/guide-rgie/partie-8-prescriptions-installations-existantes#controle-vente-ancienne-installation) · [Selling a home: documents to hand over](/vente-logement-dossier-electrique).
+
+## Which findings actually need to be addressed? {#rapport-rubriques}
+
+An inspection report contains several kinds of information. Book 1 distinguishes, among other things, infringements, remarks and derogations in periodic inspection reports (§ 6.5.7.2). Here are four fictional extracts from the same report, with no real data.
+
+![Fictional example: adverse conclusion, missing layout plan, room not inspected and general regulatory reminder.](/img/rapport-rubriques-en.svg)
+
+<details>
+<summary>How many explicit infringements are in these four extracts?</summary>
+
+Only one in this example: the missing layout plan. The adverse verdict is the conclusion. The locked room limits what could be checked; clarify next steps with the approved inspection body. A general regulatory reminder does not itself establish an infringement. If the same missing plan is mentioned in several sections, record the page references without counting it twice.
+
+</details>
+
+Record the exact wording and reference. If the report identifies danger, ask a qualified electrician to make the installation safe as a priority. Otherwise establish the actual state of the drawings and circuits, obtain an itemised quote for corrections and check the conditions of the follow-up visit.
+
+[Try the electrical inspection report decoder](/decodeur-rapport) · [Request a quote for electrical compliance work](https://www.bativolt.com/en/demander-un-devis?utm_source=bativolt_docs&utm_medium=referral&utm_campaign=rapport&utm_content=rapport_rubriques_en) · [FPS Economy: inspection of electrical installations (French)](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations).
 
 ## How can you compare quotes?
 

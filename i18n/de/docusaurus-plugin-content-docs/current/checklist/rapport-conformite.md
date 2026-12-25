@@ -1,5 +1,5 @@
 ---
-title: "Belgischen Elektroprüfbericht lesen: Was sagt das Ergebnis aus?"
+title: "Belgischen Elektroprüfbericht richtig lesen"
 sidebar_label: "Elektroprüfbericht"
 description: "Prüfanlass, Umfang und Beanstandungen erkennen. Was ein älterer Prüfbericht belegt und wann Fristen zu prüfen sind."
 ---
@@ -32,6 +32,23 @@ Der Bericht nennt den Verteiler und die Stromkreise der Fassung R1. In R2 wurde 
 [Anlagendokumentation](/docs/checklist/dossier-electrique) · [Beispiel mit Zeichnungen](/dossier-electrique-exemple) · [Negativer Bericht nach dem Kauf](/blog/achat-rapport-electrique-negatif-delai-2026).
 
 Wenn der Bericht einen zusätzlichen Stromkreis beanstandet, suchen Sie ihn im Einstrich-Schema und Lageplan. Notieren Sie getrennt, welcher Anlagenteil geprüft werden muss und warum. Siehe auch [Beanstandungen zur fachgerechten Ausführung konkretisieren](/docs/infractions/installation-non-realisee-regles-art#exemple-boite-noircie) und [Unterlagen beim Verkauf einer Wohnung](/vente-logement-dossier-electrique).
+
+## Welche Beanstandungen sind wirklich zu beheben? {#rapport-rubriques}
+
+Ein Prüfbericht enthält unterschiedliche Arten von Angaben. Buch 1 unterscheidet im Bericht über die wiederkehrende Prüfung unter anderem Verstöße, Bemerkungen und Ausnahmeregelungen (§ 6.5.7.2). Die folgenden vier Auszüge aus einem einzigen Bericht sind frei erfunden.
+
+![Fiktives Beispiel: negatives Ergebnis, fehlender Lageplan, nicht geprüfter Raum und allgemeiner Hinweis auf Vorschriften.](/img/rapport-rubriques-de.svg)
+
+<details>
+<summary>Wie viele ausdrückliche Verstöße stehen in diesen vier Auszügen?</summary>
+
+In diesem Beispiel nur einer: der fehlende Lageplan. Das negative Ergebnis ist die Schlussfolgerung. Der verschlossene Raum begrenzt den Prüfumfang; klären Sie das weitere Vorgehen mit der anerkannten Prüfstelle. Ein allgemeiner Hinweis belegt für sich keinen Verstoß. Wird derselbe fehlende Plan mehrfach erwähnt, notieren Sie die Seiten, ohne ihn doppelt zu zählen.
+
+</details>
+
+Übernehmen Sie den genauen Wortlaut und die Kennzeichnung. Bei einer im Bericht genannten Gefahr hat die Sicherung der Anlage durch eine Elektrofachkraft Vorrang. Klären Sie ansonsten den tatsächlichen Zustand der Pläne und Stromkreise, lassen Sie die erforderlichen Korrekturen getrennt kalkulieren und prüfen Sie die Bedingungen der Nachprüfung.
+
+[Elektroprüfbericht-Decoder ausprobieren](/decodeur-rapport) · [Angebot für Elektroarbeiten anfragen (FR)](https://www.bativolt.com/demander-un-devis?utm_source=bativolt_docs&utm_medium=referral&utm_campaign=rapport&utm_content=rapport_rubriques_de) · [FÖD Wirtschaft: Prüfung elektrischer Anlagen (FR)](https://economie.fgov.be/fr/themes/energie/sources-et-vecteurs-denergie/electricite/securite-et-controle-des/controle-des-installations).
 
 ## Wie lassen sich Angebote vergleichen?
 
